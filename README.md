@@ -11,7 +11,7 @@ An original daily dental trivia game. You get 7 "Name a…" prompts with 25 seco
 | Root | 80 |
 | Hit a Nerve | 100 |
 
-**Play:** https://tc960.github.io/drilldown/
+**Play:** https://www.mohakprakash.com/drilldown/
 
 ## How it works
 

@@ -8,7 +8,7 @@ import { normalize, baseForm, keyVariants } from './normalize.js';
 export const LAUNCH_DATE = '2026-12-07'; // Day #1, in the player's local calendar
 export const CONTENT_DAYS = 30;          // data/days/01.json … 30.json, then loops
 export const STORAGE_KEY = 'drilldown:v1';
-export const SHARE_URL = 'https://tc960.github.io/drilldown/';
+export const SHARE_URL = 'https://www.mohakprakash.com/drilldown/';
 
 const DAY_MS = 86400000;
 const KEY_RE = /^(\d{4})-(\d{2})-(\d{2})$/;

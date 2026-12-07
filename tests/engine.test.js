@@ -607,7 +607,7 @@ describe('shareText', () => {
   test('format: title, score, emoji row, url', () => {
     assert.equal(
       shareText(3, results),
-      'Drilldown #3 🦷 315/700\n🟨⬜🟧🟥🟪⚡⬛\nhttps://tc960.github.io/drilldown/',
+      'Drilldown #3 🦷 315/700\n🟨⬜🟧🟥🟪⚡⬛\nhttps://www.mohakprakash.com/drilldown/',
     );
   });
 
