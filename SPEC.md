@@ -57,7 +57,7 @@ export function matchAnswer(input, prompt)  // -> { answer: {text,count,...} | n
 export function scoreRound(results)         // results: [{tier}] -> { score, deepestTier }
 export function topAnswers(prompt, n = 8)   // [{text, count, tier, perMille}] sorted by count desc
 export function nerveExamples(prompt, n = 3)// a few tier-6 answers for the reveal ("deep cuts you could have said")
-export function shareText(puzzleNumber, results) // "Drilldown #3 🦷 420/700\n⬜🟨🟧🟥🟪⚡⬛\n<url>"
+export function shareText(puzzleNumber, results) // "Drilldown #3 🦷 420/700\n🟨⬜🟧🟥🟪⚡⬛\n<url>"
 export const storage = { load(), save(state), recordRound(dateKey, puzzleNumber, results) }
                                             // localStorage key 'drilldown:v1', every access try/catch, works when storage throws
 export function stats(state)               // { played, currentStreak, maxStreak, best, average, tierHistogram: [7] }

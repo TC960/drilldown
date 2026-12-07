@@ -1,0 +1,6220 @@
+{
+  "day": 7,
+  "prompts": [
+    {
+      "id": "d07p1",
+      "prompt": "Name something you'd find in a bathroom cabinet",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Toothpaste",
+          "aliases": [
+            "tooth paste",
+            "colgate toothpaste",
+            "crest toothpaste"
+          ],
+          "count": 129
+        },
+        {
+          "text": "Toothbrush",
+          "aliases": [
+            "tooth brush",
+            "electric toothbrush",
+            "spare toothbrush",
+            "toothbrush head"
+          ],
+          "count": 86
+        },
+        {
+          "text": "Medicine",
+          "aliases": [
+            "medication",
+            "meds",
+            "pills",
+            "prescription",
+            "pill bottle",
+            "medicine bottle",
+            "prescription bottle",
+            "prescription medication",
+            "old medicine",
+            "expired medicine",
+            "expired pills",
+            "pill organizer",
+            "pill box",
+            "otc medicine",
+            "over the counter medicine",
+            "cold medicine",
+            "flu medicine"
+          ],
+          "count": 79
+        },
+        {
+          "text": "Razor",
+          "aliases": [
+            "razor blade",
+            "shaver",
+            "disposable razor",
+            "electric razor",
+            "razer"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Band-Aids",
+          "aliases": [
+            "bandaid",
+            "bandage",
+            "adhesive bandage",
+            "plaster",
+            "sticking plaster"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Floss",
+          "aliases": [
+            "dental floss",
+            "flosser",
+            "floss pick"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Mouthwash",
+          "aliases": [
+            "mouth wash",
+            "listerine",
+            "mouth rinse",
+            "oral rinse",
+            "fluoride rinse",
+            "act",
+            "scope"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Deodorant",
+          "aliases": [
+            "antiperspirant",
+            "deo",
+            "deoderant",
+            "deodarant"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Cotton swabs",
+          "aliases": [
+            "q tip",
+            "qtip",
+            "cotton bud",
+            "ear bud",
+            "ear swab",
+            "swab"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Pain relievers",
+          "aliases": [
+            "painkiller",
+            "pain killer",
+            "pain medicine",
+            "pain meds",
+            "ibuprofen",
+            "advil",
+            "motrin",
+            "tylenol",
+            "acetaminophen",
+            "paracetamol",
+            "aspirin",
+            "aleve",
+            "naproxen",
+            "excedrin"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Lotion",
+          "aliases": [
+            "moisturizer",
+            "moisturiser",
+            "hand cream",
+            "body lotion",
+            "face cream",
+            "cream",
+            "hand lotion",
+            "foot cream",
+            "eye cream",
+            "night cream",
+            "skincare",
+            "skin care",
+            "body butter"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Shaving cream",
+          "aliases": [
+            "shave cream",
+            "shaving foam",
+            "shaving gel",
+            "shave gel",
+            "barbasol"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Makeup",
+          "aliases": [
+            "make up",
+            "cosmetics",
+            "foundation",
+            "concealer",
+            "mascara",
+            "eyeliner",
+            "lipstick",
+            "blush",
+            "eyeshadow",
+            "powder",
+            "bronzer",
+            "primer",
+            "eyebrow pencil",
+            "lip gloss",
+            "setting spray",
+            "makeup brush",
+            "beauty blender",
+            "makeup bag"
+          ],
+          "count": 17
+        },
+        {
+          "text": "Tweezers",
+          "count": 17
+        },
+        {
+          "text": "Toilet paper",
+          "aliases": [
+            "toilet roll",
+            "tp",
+            "loo roll",
+            "bathroom tissue",
+            "spare toilet paper"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Shampoo",
+          "count": 15
+        },
+        {
+          "text": "Soap",
+          "aliases": [
+            "bar soap",
+            "hand soap",
+            "body wash",
+            "shower gel"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cotton balls",
+          "aliases": [
+            "cotton pads",
+            "cotton wool",
+            "cotton rounds"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Hairbrush",
+          "aliases": [
+            "hair brush",
+            "brush"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Nail clippers",
+          "aliases": [
+            "clippers",
+            "toenail clippers",
+            "nail cutter"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Lip balm",
+          "aliases": [
+            "chapstick",
+            "chap stick",
+            "carmex",
+            "lip salve",
+            "blistex"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Comb",
+          "aliases": [
+            "hair comb"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Mirror",
+          "aliases": [
+            "medicine cabinet mirror",
+            "hand mirror"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Sunscreen",
+          "aliases": [
+            "sunblock",
+            "spf",
+            "sun cream",
+            "suntan lotion"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Vitamins",
+          "aliases": [
+            "multivitamin",
+            "supplements",
+            "gummy vitamins"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Perfume",
+          "aliases": [
+            "cologne",
+            "fragrance",
+            "body spray",
+            "eau de toilette",
+            "scent"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "aliases": [
+            "peroxide",
+            "h2o2"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Antibiotic ointment",
+          "aliases": [
+            "neosporin",
+            "polysporin",
+            "antibiotic cream",
+            "triple antibiotic",
+            "bacitracin",
+            "first aid cream"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Tampons",
+          "aliases": [
+            "feminine products",
+            "feminine hygiene products",
+            "period products",
+            "tampax",
+            "menstrual cup"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Rubbing alcohol",
+          "aliases": [
+            "isopropyl alcohol",
+            "alcohol",
+            "surgical spirit",
+            "alcohol wipes",
+            "alcohol swabs"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Thermometer",
+          "aliases": [
+            "digital thermometer"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Hair gel",
+          "aliases": [
+            "gel",
+            "pomade",
+            "hair wax",
+            "hair product",
+            "mousse",
+            "hair oil"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tissues",
+          "aliases": [
+            "kleenex",
+            "facial tissue",
+            "tissue box"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Towels",
+          "aliases": [
+            "washcloth",
+            "hand towel",
+            "face cloth",
+            "flannel"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nail file",
+          "aliases": [
+            "emery board",
+            "nail filer",
+            "cuticle pusher",
+            "cuticle oil",
+            "nail buffer",
+            "buffer"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nail polish",
+          "aliases": [
+            "nail varnish",
+            "nail polish remover",
+            "acetone",
+            "polish remover"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Vaseline",
+          "aliases": [
+            "petroleum jelly"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Eye drops",
+          "aliases": [
+            "eyedrops",
+            "visine",
+            "artificial tears"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Contact lens solution",
+          "aliases": [
+            "contact solution",
+            "lens solution",
+            "saline solution",
+            "contact lens case",
+            "contact lenses",
+            "contacts",
+            "contact lens"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hairspray",
+          "aliases": [
+            "hair spray"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Conditioner",
+          "aliases": [
+            "hair conditioner",
+            "leave in conditioner"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Cleaning supplies",
+          "aliases": [
+            "toilet cleaner",
+            "bleach",
+            "cleaning products",
+            "cleaner",
+            "windex",
+            "disinfectant",
+            "lysol",
+            "disinfecting wipes",
+            "clorox wipes",
+            "toilet brush",
+            "cleaning sponge",
+            "scrub brush"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Allergy medicine",
+          "aliases": [
+            "antihistamine",
+            "benadryl",
+            "claritin",
+            "zyrtec",
+            "allegra",
+            "allergy pills"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Face wash",
+          "aliases": [
+            "cleanser",
+            "facial cleanser",
+            "face cleanser",
+            "cetaphil"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dental picks",
+          "aliases": [
+            "toothpick",
+            "interdental brush",
+            "soft picks"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pads",
+          "aliases": [
+            "sanitary pads",
+            "maxi pads",
+            "sanitary towels",
+            "panty liners",
+            "pantyliners",
+            "menstrual pads"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nasal spray",
+          "aliases": [
+            "flonase",
+            "afrin",
+            "saline spray",
+            "nose spray",
+            "decongestant spray"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Condoms",
+          "aliases": [
+            "trojans"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Retainer",
+          "aliases": [
+            "retainer case",
+            "invisalign",
+            "aligners",
+            "night guard",
+            "mouth guard",
+            "mouthguard"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Scissors",
+          "aliases": [
+            "nail scissors",
+            "small scissors"
+          ],
+          "count": 4
+        },
+        {
+          "text": "First aid kit",
+          "aliases": [
+            "first aid"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hair ties",
+          "aliases": [
+            "hair tie",
+            "hair elastics",
+            "scrunchies",
+            "scrunchie",
+            "hair bands",
+            "bobby pins",
+            "hair clips",
+            "hair pins",
+            "headband",
+            "rubber bands"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Aftershave",
+          "aliases": [
+            "after shave",
+            "aftershave balm"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Whitening strips",
+          "aliases": [
+            "whitestrips",
+            "crest whitestrips",
+            "white strips",
+            "teeth whitening strips"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hydrocortisone cream",
+          "aliases": [
+            "hydrocortisone",
+            "cortisone cream",
+            "cortisone",
+            "anti itch cream",
+            "calamine lotion",
+            "calamine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Antacids",
+          "aliases": [
+            "tums",
+            "pepto bismol",
+            "pepto",
+            "rolaids",
+            "gaviscon",
+            "milk of magnesia"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cough syrup",
+          "aliases": [
+            "cough medicine",
+            "nyquil",
+            "dayquil",
+            "robitussin",
+            "cough drops",
+            "throat lozenges"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Baby powder",
+          "aliases": [
+            "talc",
+            "talcum powder",
+            "body powder",
+            "gold bond"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Air freshener",
+          "aliases": [
+            "poo pourri",
+            "poopourri",
+            "febreze",
+            "room spray"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Birth control",
+          "aliases": [
+            "birth control pills",
+            "contraceptive pills",
+            "contraceptives"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hand sanitizer",
+          "aliases": [
+            "purell",
+            "sanitizer",
+            "hand sanitiser",
+            "hand gel"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Acne cream",
+          "aliases": [
+            "acne medication",
+            "acne treatment",
+            "benzoyl peroxide",
+            "salicylic acid",
+            "pimple patches",
+            "pimple cream",
+            "spot treatment",
+            "proactiv",
+            "differin",
+            "acne patches",
+            "zit cream"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Antiseptic",
+          "aliases": [
+            "iodine",
+            "betadine",
+            "antiseptic cream",
+            "antiseptic wipes",
+            "antiseptic liquid",
+            "savlon",
+            "germolene",
+            "dettol",
+            "mercurochrome"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tongue scraper",
+          "aliases": [
+            "tongue cleaner"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sleep aid",
+          "aliases": [
+            "melatonin",
+            "sleeping pills",
+            "zzzquil",
+            "unisom"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Beard trimmer",
+          "aliases": [
+            "trimmer",
+            "hair clippers",
+            "electric shaver",
+            "beard oil",
+            "nose hair trimmer",
+            "ear hair trimmer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dry shampoo",
+          "aliases": [
+            "batiste"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pregnancy test",
+          "aliases": [
+            "ovulation test"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Makeup remover",
+          "aliases": [
+            "micellar water",
+            "makeup wipes",
+            "makeup remover wipes",
+            "face wipes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gauze",
+          "aliases": [
+            "gauze pads",
+            "medical tape",
+            "surgical tape",
+            "ace bandage",
+            "elastic bandage",
+            "compression bandage",
+            "gauzes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Denture cleaner",
+          "aliases": [
+            "polident",
+            "efferdent",
+            "denture tablets",
+            "denture adhesive",
+            "fixodent",
+            "denture cream"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Epsom salt",
+          "aliases": [
+            "bath salts",
+            "bath bombs",
+            "bubble bath",
+            "bath oil"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Laxatives",
+          "aliases": [
+            "stool softener",
+            "dulcolax",
+            "miralax",
+            "fiber supplement"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hair dryer",
+          "aliases": [
+            "blow dryer",
+            "hairdryer",
+            "blowdryer",
+            "hair straightener",
+            "straightener",
+            "curling iron"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Face masks",
+          "aliases": [
+            "sheet mask",
+            "clay mask",
+            "facial mask",
+            "surgical mask",
+            "mask"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wipes",
+          "aliases": [
+            "baby wipes",
+            "wet wipes",
+            "flushable wipes",
+            "moist towelettes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Water flosser",
+          "aliases": [
+            "waterpik",
+            "water pik",
+            "oral irrigator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wax strips",
+          "aliases": [
+            "nair",
+            "hair removal cream",
+            "waxing strips",
+            "depilatory cream"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Toner",
+          "aliases": [
+            "facial toner",
+            "witch hazel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Serum",
+          "aliases": [
+            "face serum",
+            "retinol",
+            "vitamin c serum",
+            "facial serum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inhaler",
+          "aliases": [
+            "asthma inhaler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ear plugs",
+          "aliases": [
+            "earplugs"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eyelash curler",
+          "aliases": [
+            "lash curler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Self tanner",
+          "aliases": [
+            "fake tan",
+            "tanning lotion",
+            "spray tan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hair dye",
+          "aliases": [
+            "hair color",
+            "hair colour",
+            "box dye"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spare batteries",
+          "aliases": [
+            "batteries",
+            "toothbrush batteries"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shower cap",
+          "count": 1
+        },
+        {
+          "text": "Loofah",
+          "aliases": [
+            "luffa",
+            "sponge",
+            "bath sponge",
+            "shower pouf",
+            "pouf",
+            "bath pouf",
+            "exfoliating gloves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pumice stone",
+          "aliases": [
+            "pumice",
+            "foot file",
+            "callus remover",
+            "foot scrubber"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plunger",
+          "aliases": [
+            "toilet plunger"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubber gloves",
+          "aliases": [
+            "gloves",
+            "latex gloves",
+            "disposable gloves",
+            "cleaning gloves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Trash bags",
+          "aliases": [
+            "garbage bags",
+            "bin bags",
+            "bin liners"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Candles",
+          "aliases": [
+            "matches",
+            "lighter"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ear drops",
+          "aliases": [
+            "earwax drops",
+            "ear wax drops",
+            "debrox",
+            "ear wax removal",
+            "ear wax remover"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Aloe vera",
+          "aliases": [
+            "aloe",
+            "aloe vera gel",
+            "after sun",
+            "aftersun",
+            "after sun lotion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bug spray",
+          "aliases": [
+            "insect repellent",
+            "mosquito repellent",
+            "deet",
+            "bug repellent",
+            "bite cream",
+            "after bite"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baby oil",
+          "aliases": [
+            "body oil",
+            "johnsons baby oil"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diapers",
+          "aliases": [
+            "nappies",
+            "pull ups"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lubricant",
+          "aliases": [
+            "lube",
+            "personal lubricant",
+            "ky jelly",
+            "k y jelly"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Safety pins",
+          "aliases": [
+            "pins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "False eyelashes",
+          "aliases": [
+            "fake eyelashes",
+            "fake lashes",
+            "false lashes",
+            "lash glue",
+            "eyelash glue",
+            "eyelashes",
+            "lashes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Orajel",
+          "aliases": [
+            "teething gel",
+            "numbing gel",
+            "benzocaine",
+            "anbesol",
+            "oral pain gel",
+            "canker sore gel",
+            "toothache gel",
+            "oragel",
+            "clove oil"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cold sore cream",
+          "aliases": [
+            "abreva",
+            "cold sore medicine",
+            "cold sore treatment",
+            "zovirax",
+            "docosanol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vapor rub",
+          "aliases": [
+            "vicks",
+            "vicks vaporub",
+            "vaporub",
+            "vapo rub",
+            "vapour rub",
+            "chest rub"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Muscle rub",
+          "aliases": [
+            "icy hot",
+            "bengay",
+            "ben gay",
+            "tiger balm",
+            "biofreeze",
+            "deep heat",
+            "voltaren",
+            "pain relief cream"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Reading glasses",
+          "aliases": [
+            "glasses",
+            "eyeglasses",
+            "spectacles",
+            "glasses case",
+            "spare glasses"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jewelry",
+          "aliases": [
+            "jewellery",
+            "rings",
+            "earrings",
+            "necklace",
+            "bracelet",
+            "watch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Face scrub",
+          "aliases": [
+            "scrub",
+            "exfoliator",
+            "exfoliant",
+            "body scrub",
+            "facial scrub",
+            "sugar scrub"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Antifungal cream",
+          "aliases": [
+            "athletes foot cream",
+            "lotrimin",
+            "clotrimazole",
+            "foot powder",
+            "antifungal",
+            "lamisil"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hemorrhoid cream",
+          "aliases": [
+            "preparation h",
+            "haemorrhoid cream",
+            "hemorrhoid ointment"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Breath mints",
+          "aliases": [
+            "mints",
+            "breath spray",
+            "breath strips",
+            "altoids",
+            "tic tacs"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p2",
+      "prompt": "Name a dental material",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Composite",
+          "aliases": [
+            "composite resin",
+            "resin composite",
+            "resin",
+            "tooth colored filling",
+            "tooth colored filling material",
+            "white filling",
+            "white filling material",
+            "composite filling",
+            "dental composite",
+            "resin based composite",
+            "nanocomposite",
+            "nanofill composite",
+            "nanohybrid composite",
+            "microfill composite",
+            "microhybrid composite",
+            "hybrid composite",
+            "packable composite",
+            "condensable composite",
+            "filtek",
+            "tetric"
+          ],
+          "count": 153
+        },
+        {
+          "text": "Amalgam",
+          "aliases": [
+            "silver filling",
+            "dental amalgam",
+            "silver amalgam",
+            "mercury filling",
+            "silver",
+            "amalgum",
+            "amalgram",
+            "amalgam alloy"
+          ],
+          "count": 145
+        },
+        {
+          "text": "Porcelain",
+          "aliases": [
+            "dental porcelain",
+            "feldspathic porcelain",
+            "feldspathic",
+            "feldspar",
+            "feldspathic ceramic"
+          ],
+          "count": 72
+        },
+        {
+          "text": "Gold",
+          "aliases": [
+            "gold alloy",
+            "cast gold",
+            "gold crown",
+            "dental gold",
+            "type iii gold"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Ceramic",
+          "aliases": [
+            "dental ceramic",
+            "glass ceramic"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Zirconia",
+          "aliases": [
+            "zirconium oxide",
+            "zirconium",
+            "zirconium dioxide",
+            "zirc",
+            "zirconia crown",
+            "monolithic zirconia"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Glass ionomer",
+          "aliases": [
+            "gi",
+            "gic",
+            "glass ionomer cement",
+            "glass ionomer restorative",
+            "fuji",
+            "fuji ix",
+            "ketac"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Acrylic",
+          "aliases": [
+            "acrylic resin",
+            "pmma",
+            "polymethyl methacrylate",
+            "denture acrylic",
+            "methyl methacrylate",
+            "poly methyl methacrylate",
+            "denture base resin",
+            "plastic",
+            "self cure acrylic",
+            "cold cure acrylic",
+            "heat cure acrylic",
+            "autopolymerizing resin",
+            "heat cured acrylic",
+            "denture plastic"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Gutta-percha",
+          "aliases": [
+            "gp",
+            "gutta",
+            "guttapercha",
+            "gutta perch",
+            "gp points",
+            "gutta percha points"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Alginate",
+          "aliases": [
+            "alginate impression material",
+            "irreversible hydrocolloid",
+            "algenate",
+            "alginate impression",
+            "impression material"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Titanium",
+          "aliases": [
+            "titanium alloy",
+            "ti",
+            "ti6al4v",
+            "commercially pure titanium",
+            "cp titanium",
+            "grade 4 titanium",
+            "grade 5 titanium"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Sealant",
+          "aliases": [
+            "pit and fissure sealant",
+            "fissure sealant",
+            "dental sealant",
+            "resin sealant"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Bonding agent",
+          "aliases": [
+            "bonding",
+            "bond",
+            "adhesive",
+            "dental adhesive",
+            "dentin bonding agent",
+            "primer",
+            "self etch adhesive",
+            "universal adhesive",
+            "bonding resin",
+            "adper",
+            "scotchbond"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Fluoride varnish",
+          "aliases": [
+            "varnish",
+            "fluoride",
+            "duraphat",
+            "sodium fluoride varnish",
+            "vanish",
+            "5% sodium fluoride varnish",
+            "sodium fluoride"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Lithium disilicate",
+          "aliases": [
+            "e max",
+            "emax",
+            "ips e max",
+            "lithium disilicate ceramic"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Wax",
+          "aliases": [
+            "dental wax",
+            "inlay wax",
+            "baseplate wax",
+            "utility wax",
+            "sticky wax",
+            "boxing wax",
+            "modeling wax",
+            "casting wax"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Gypsum",
+          "aliases": [
+            "dental stone",
+            "stone",
+            "plaster",
+            "dental plaster",
+            "die stone",
+            "improved stone",
+            "plaster of paris",
+            "type iv stone",
+            "type 3 stone",
+            "yellow stone",
+            "model stone",
+            "diestone"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Polyvinyl siloxane",
+          "aliases": [
+            "pvs",
+            "vps",
+            "vinyl polysiloxane",
+            "addition silicone",
+            "silicone",
+            "silicone impression material",
+            "putty",
+            "light body",
+            "heavy body",
+            "poly vinyl siloxane",
+            "elastomeric impression material",
+            "bite registration material",
+            "bite registration"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Zinc oxide eugenol",
+          "aliases": [
+            "zoe",
+            "zinc oxide and eugenol",
+            "zinc oxide eugenol cement",
+            "irm",
+            "intermediate restorative material",
+            "eugenol",
+            "zinc oxide",
+            "impression paste",
+            "zinc oxide eugenol impression paste",
+            "zoe paste"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Calcium hydroxide",
+          "aliases": [
+            "dycal",
+            "ca oh 2",
+            "caoh",
+            "caoh2",
+            "calcium hydroxide liner",
+            "calcium hydroxide paste",
+            "calxyl",
+            "ultracal"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Dental cement",
+          "aliases": [
+            "cement",
+            "luting cement",
+            "luting agent"
+          ],
+          "count": 10
+        },
+        {
+          "text": "MTA",
+          "aliases": [
+            "mineral trioxide aggregate",
+            "proroot",
+            "pro root mta",
+            "white mta",
+            "grey mta"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Etchant",
+          "aliases": [
+            "etch",
+            "phosphoric acid",
+            "acid etch",
+            "phosphoric acid etchant",
+            "37% phosphoric acid",
+            "etching gel"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Stainless steel",
+          "aliases": [
+            "steel",
+            "ss",
+            "18 8 stainless steel",
+            "stainless",
+            "stainless steel crown",
+            "ssc"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Mercury",
+          "aliases": [
+            "hg",
+            "quicksilver"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Porcelain-fused-to-metal",
+          "aliases": [
+            "pfm",
+            "metal ceramic",
+            "ceramometal",
+            "porcelain fused metal"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nickel-titanium",
+          "aliases": [
+            "niti",
+            "nitinol",
+            "nickel titanium alloy",
+            "ni ti"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cobalt-chromium",
+          "aliases": [
+            "cobalt chrome",
+            "cocr",
+            "co cr",
+            "chrome cobalt",
+            "cobalt chromium alloy",
+            "vitallium",
+            "chrome",
+            "elgiloy"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Flowable composite",
+          "aliases": [
+            "flowable",
+            "flowable resin"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Resin-modified glass ionomer",
+          "aliases": [
+            "rmgi",
+            "rmgic",
+            "resin modified gi",
+            "vitrebond",
+            "fuji ii lc",
+            "vitremer",
+            "hybrid ionomer"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bone graft",
+          "aliases": [
+            "bone graft material",
+            "allograft",
+            "xenograft",
+            "autograft",
+            "alloplast",
+            "bio-oss",
+            "bone substitute",
+            "freeze dried bone",
+            "dfdba",
+            "fdba",
+            "synthetic bone graft",
+            "beta tcp",
+            "tricalcium phosphate",
+            "beta tricalcium phosphate",
+            "bone powder"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Zinc phosphate",
+          "aliases": [
+            "zinc phosphate cement"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Resin cement",
+          "aliases": [
+            "resin luting cement",
+            "relyx",
+            "rely x",
+            "panavia",
+            "self adhesive resin cement",
+            "adhesive resin cement",
+            "dual cure resin cement"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Silver diamine fluoride",
+          "aliases": [
+            "sdf",
+            "advantage arrest",
+            "silver diamine",
+            "riva star"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Temporary filling material",
+          "aliases": [
+            "cavit",
+            "temporary filling",
+            "temp filling",
+            "temporary restorative material",
+            "coltosol"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Sodium hypochlorite",
+          "aliases": [
+            "naocl",
+            "hypochlorite",
+            "bleach",
+            "sodium hypo"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Endodontic sealer",
+          "aliases": [
+            "root canal sealer",
+            "sealer",
+            "ah plus",
+            "ah26",
+            "endo sealer",
+            "sealapex",
+            "tubli seal",
+            "roth sealer"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Prophy paste",
+          "aliases": [
+            "polishing paste",
+            "prophylaxis paste",
+            "prophy",
+            "nupro"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bioceramic",
+          "aliases": [
+            "bioceramic sealer",
+            "bc sealer",
+            "calcium silicate",
+            "calcium silicate cement",
+            "endosequence",
+            "totalfill",
+            "theracal",
+            "theracal lc"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Polycarboxylate",
+          "aliases": [
+            "zinc polycarboxylate",
+            "polycarboxylate cement",
+            "zinc polycarboxylate cement",
+            "durelon"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Compomer",
+          "aliases": [
+            "polyacid modified composite",
+            "polyacid-modified resin composite",
+            "dyract"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hydroxyapatite",
+          "aliases": [
+            "ha",
+            "nano hydroxyapatite",
+            "nanohydroxyapatite",
+            "hydroxylapatite"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Investment",
+          "aliases": [
+            "investment material",
+            "phosphate bonded investment",
+            "gypsum bonded investment",
+            "silica bonded investment",
+            "casting investment"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bis-acryl",
+          "aliases": [
+            "bis acrylic",
+            "bisacryl",
+            "protemp",
+            "temp material",
+            "provisional material",
+            "luxatemp",
+            "integrity",
+            "bis acryl composite",
+            "temporary crown material",
+            "temp crown",
+            "temporary crown",
+            "temp crown material"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pumice",
+          "aliases": [
+            "flour of pumice"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Silane",
+          "aliases": [
+            "silane coupling agent",
+            "silane primer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chlorhexidine",
+          "aliases": [
+            "chx",
+            "peridex",
+            "chlorhexidine gluconate",
+            "chlorhexidine varnish"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Polyether",
+          "aliases": [
+            "impregum",
+            "polyether impression material"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Metal",
+          "aliases": [
+            "metal alloy",
+            "dental alloy",
+            "alloy"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fluoride gel",
+          "aliases": [
+            "apf gel",
+            "acidulated phosphate fluoride",
+            "fluoride foam",
+            "stannous fluoride gel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nickel-chromium",
+          "aliases": [
+            "nicr",
+            "ni cr",
+            "nickel chrome",
+            "base metal alloy",
+            "non precious alloy",
+            "non-precious metal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Palladium",
+          "aliases": [
+            "palladium alloy",
+            "palladium silver",
+            "pd"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gold foil",
+          "aliases": [
+            "direct gold",
+            "cohesive gold",
+            "mat gold",
+            "powdered gold"
+          ],
+          "count": 2
+        },
+        {
+          "text": "PEEK",
+          "aliases": [
+            "polyetheretherketone",
+            "polyether ether ketone"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Barrier membrane",
+          "aliases": [
+            "collagen",
+            "resorbable membrane",
+            "ptfe membrane",
+            "d ptfe",
+            "gtr membrane",
+            "Collagen membrane",
+            "membrane",
+            "gbr membrane"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Agar",
+          "aliases": [
+            "agar agar",
+            "reversible hydrocolloid",
+            "agar hydrocolloid"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Impression compound",
+          "aliases": [
+            "compound",
+            "modeling compound",
+            "modelling compound",
+            "greenstick",
+            "green stick",
+            "kerr compound",
+            "tracing compound"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Biodentine",
+          "aliases": [
+            "bio dentine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Formocresol",
+          "aliases": [
+            "buckley's formocresol",
+            "formo cresol"
+          ],
+          "count": 2
+        },
+        {
+          "text": "EDTA",
+          "aliases": [
+            "ethylenediaminetetraacetic acid",
+            "edta solution",
+            "17% edta"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Alumina",
+          "aliases": [
+            "aluminum oxide",
+            "aluminium oxide",
+            "procera",
+            "in ceram",
+            "densely sintered alumina"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bulk-fill composite",
+          "aliases": [
+            "bulk fill",
+            "bulkfill",
+            "sonicfill"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Thermoplastic",
+          "aliases": [
+            "petg",
+            "aligner plastic",
+            "essix plastic",
+            "thermoplastic sheet",
+            "retainer plastic",
+            "polyurethane aligner material"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nylon",
+          "aliases": [
+            "valplast",
+            "flexible denture material",
+            "polyamide",
+            "thermoplastic nylon"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Rubber dam",
+          "aliases": [
+            "latex",
+            "dental dam",
+            "rubber dam sheet",
+            "nonlatex dam",
+            "non latex dam",
+            "dam"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bleaching agent",
+          "aliases": [
+            "carbamide peroxide",
+            "hydrogen peroxide",
+            "whitening gel",
+            "bleaching gel",
+            "tooth whitening gel",
+            "peroxide",
+            "bleach gel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Platinum",
+          "aliases": [
+            "platinum foil"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Copper",
+          "aliases": [
+            "copper amalgam",
+            "copper band"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Leucite-reinforced ceramic",
+          "aliases": [
+            "leucite",
+            "ips empress",
+            "empress",
+            "leucite ceramic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Giomer",
+          "aliases": [
+            "beautifil",
+            "pre reacted glass ionomer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hydrofluoric acid",
+          "aliases": [
+            "hf",
+            "hf acid",
+            "porcelain etch",
+            "ceramic etch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Resin infiltrant",
+          "aliases": [
+            "icon",
+            "resin infiltration",
+            "icon resin infiltration"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fiber-reinforced composite",
+          "aliases": [
+            "ribbond",
+            "everstick",
+            "glass fiber",
+            "fiber post",
+            "fibre post",
+            "frc",
+            "carbon fiber post",
+            "carbon fibre post",
+            "quartz fiber post",
+            "glass fiber post"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Silicate cement",
+          "aliases": [
+            "silicate",
+            "silicophosphate cement"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Condensation silicone",
+          "aliases": [
+            "condensation cured silicone",
+            "c silicone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Polysulfide",
+          "aliases": [
+            "polysulphide",
+            "rubber base",
+            "permlastic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Calcium sulfate",
+          "aliases": [
+            "calcium sulphate",
+            "plaster based graft",
+            "capset"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cyanoacrylate",
+          "aliases": [
+            "tissue adhesive",
+            "super glue",
+            "dermabond"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Soft liner",
+          "aliases": [
+            "soft reline",
+            "tissue conditioner",
+            "denture liner",
+            "resilient liner",
+            "coe soft",
+            "visco gel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Silver points",
+          "aliases": [
+            "silver cones"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Resilon",
+          "aliases": [
+            "epiphany",
+            "resilon points"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Triple antibiotic paste",
+          "aliases": [
+            "tap",
+            "ledermix",
+            "antibiotic paste",
+            "double antibiotic paste"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Iodoform paste",
+          "aliases": [
+            "vitapex",
+            "metapex",
+            "kri paste",
+            "iodoform",
+            "iodoform calcium hydroxide paste"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bioactive glass",
+          "aliases": [
+            "bioglass",
+            "novamin",
+            "45s5"
+          ],
+          "count": 1
+        },
+        {
+          "text": "CPP-ACP",
+          "aliases": [
+            "mi paste",
+            "recaldent",
+            "casein phosphopeptide",
+            "tooth mousse",
+            "mi paste plus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hybrid ceramic",
+          "aliases": [
+            "vita enamic",
+            "enamic",
+            "resin nanoceramic",
+            "lava ultimate",
+            "cerasmart",
+            "polymer infiltrated ceramic",
+            "resin ceramic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tantalum",
+          "aliases": [
+            "trabecular metal",
+            "porous tantalum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Beta-titanium",
+          "aliases": [
+            "tma",
+            "titanium molybdenum alloy",
+            "tma wire"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cavity varnish",
+          "aliases": [
+            "copal varnish",
+            "copalite",
+            "copal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Desensitizer",
+          "aliases": [
+            "gluma",
+            "glutaraldehyde",
+            "desensitizing agent",
+            "dentin desensitizer",
+            "desensitising agent",
+            "potassium nitrate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hemostatic agent",
+          "aliases": [
+            "aluminum chloride",
+            "aluminium chloride",
+            "ferric sulfate",
+            "ferric sulphate",
+            "viscostat",
+            "astringedent",
+            "hemodent",
+            "expasyl",
+            "retraction paste",
+            "hemostatic",
+            "haemostatic agent",
+            "hemostatic gel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Retraction cord",
+          "aliases": [
+            "gingival retraction cord",
+            "cord",
+            "ultrapak",
+            "packing cord"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Acetal resin",
+          "aliases": [
+            "acetal",
+            "polyoxymethylene",
+            "pom",
+            "delrin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "3D printing resin",
+          "aliases": [
+            "printing resin",
+            "3d printed resin",
+            "printed resin",
+            "photopolymer resin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ormocer",
+          "aliases": [
+            "admira",
+            "organically modified ceramic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sutures",
+          "aliases": [
+            "silk suture",
+            "vicryl",
+            "chromic gut",
+            "suture material",
+            "nylon suture",
+            "gut suture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Polycarbonate",
+          "aliases": [
+            "polycarbonate crown"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shellac",
+          "aliases": [
+            "shellac baseplate",
+            "shellac base plate"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p3",
+      "prompt": "Name a cause of bad breath",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Garlic",
+          "aliases": [
+            "garlic bread"
+          ],
+          "count": 202
+        },
+        {
+          "text": "Onions",
+          "aliases": [
+            "raw onion"
+          ],
+          "count": 138
+        },
+        {
+          "text": "Not brushing",
+          "aliases": [
+            "poor oral hygiene",
+            "bad oral hygiene",
+            "poor hygiene",
+            "bad hygiene",
+            "not brushing teeth",
+            "not brushing your teeth",
+            "lack of brushing",
+            "dirty teeth",
+            "no brushing",
+            "forgetting to brush",
+            "poor dental hygiene",
+            "bad dental hygiene",
+            "dirty mouth",
+            "not cleaning teeth",
+            "lazy brushing",
+            "not brushing enough",
+            "not brushing my teeth"
+          ],
+          "count": 106
+        },
+        {
+          "text": "Coffee",
+          "aliases": [
+            "coffee breath",
+            "espresso"
+          ],
+          "count": 73
+        },
+        {
+          "text": "Smoking",
+          "aliases": [
+            "cigarettes",
+            "tobacco",
+            "cigars",
+            "smoking cigarettes",
+            "smoke",
+            "pipe",
+            "hookah",
+            "shisha",
+            "cigarette smoke",
+            "nicotine"
+          ],
+          "count": 69
+        },
+        {
+          "text": "Bacteria",
+          "aliases": [
+            "germs",
+            "oral bacteria",
+            "mouth bacteria",
+            "anaerobic bacteria",
+            "anaerobes",
+            "bacterium",
+            "bacteria in the mouth"
+          ],
+          "count": 53
+        },
+        {
+          "text": "Dry mouth",
+          "aliases": [
+            "xerostomia",
+            "cottonmouth",
+            "cotton mouth",
+            "lack of saliva",
+            "low saliva",
+            "less saliva",
+            "sjogrens",
+            "sjogrens syndrome",
+            "sjogren syndrome",
+            "mouth dryness"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Food stuck in teeth",
+          "aliases": [
+            "food particles",
+            "food debris",
+            "stuck food",
+            "leftover food",
+            "food in teeth",
+            "food between teeth",
+            "trapped food",
+            "food stuck between teeth",
+            "food",
+            "rotting food"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Gum disease",
+          "aliases": [
+            "gingivitis",
+            "periodontitis",
+            "periodontal disease",
+            "gum infection",
+            "pyorrhea",
+            "bleeding gums"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Fish",
+          "aliases": [
+            "tuna",
+            "sardines",
+            "anchovies",
+            "salmon",
+            "canned fish",
+            "fish sauce",
+            "seafood"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Morning breath",
+          "aliases": [
+            "sleeping",
+            "sleep",
+            "waking up",
+            "overnight",
+            "just woke up"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cavities",
+          "aliases": [
+            "tooth decay",
+            "decay",
+            "caries",
+            "rotten teeth",
+            "dental caries",
+            "bad teeth",
+            "rotting teeth",
+            "decayed teeth"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Alcohol",
+          "aliases": [
+            "beer",
+            "wine",
+            "drinking",
+            "booze",
+            "liquor",
+            "whiskey",
+            "vodka",
+            "drinking alcohol",
+            "hangover"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Not flossing",
+          "aliases": [
+            "no flossing",
+            "skipping flossing",
+            "never flossing",
+            "forgetting to floss"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Dehydration",
+          "aliases": [
+            "not drinking water",
+            "not drinking enough water",
+            "being dehydrated",
+            "thirst"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cheese",
+          "aliases": [
+            "blue cheese",
+            "parmesan",
+            "dairy cheese"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Tonsil stones",
+          "aliases": [
+            "tonsilloliths",
+            "tonsilith"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Plaque",
+          "aliases": [
+            "tartar",
+            "calculus",
+            "plaque buildup",
+            "dental plaque",
+            "plaque build up"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Sugar",
+          "aliases": [
+            "candy",
+            "sweets",
+            "sugary foods",
+            "sugary drinks",
+            "soda",
+            "pop",
+            "junk food"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Spicy food",
+          "aliases": [
+            "spices",
+            "hot sauce"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Acid reflux",
+          "aliases": [
+            "gerd",
+            "heartburn",
+            "reflux",
+            "acid",
+            "gastroesophageal reflux",
+            "indigestion",
+            "stomach acid",
+            "lpr",
+            "hiatal hernia",
+            "hiatus hernia",
+            "burping",
+            "belching"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Tongue coating",
+          "aliases": [
+            "dirty tongue",
+            "white tongue",
+            "coated tongue",
+            "not brushing tongue",
+            "not brushing your tongue",
+            "tongue bacteria",
+            "furry tongue",
+            "unbrushed tongue",
+            "tongue plaque",
+            "tongue",
+            "thick tongue coating",
+            "not brushing my tongue"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sinus infection",
+          "aliases": [
+            "sinusitis",
+            "sinus problems",
+            "sinuses",
+            "sinus",
+            "infected sinuses",
+            "stuffy nose",
+            "nasal congestion",
+            "nasal polyps",
+            "rhinitis",
+            "chronic rhinitis"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Mouth breathing",
+          "aliases": [
+            "breathing through your mouth",
+            "breathing through mouth",
+            "snoring",
+            "mouth breather",
+            "open mouth sleeping",
+            "sleep apnea",
+            "sleep apnoea",
+            "sleeping with mouth open",
+            "breathing through my mouth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Curry",
+          "aliases": [
+            "indian food",
+            "cumin",
+            "masala"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Eggs",
+          "aliases": [
+            "hard boiled eggs",
+            "boiled eggs",
+            "deviled eggs"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dentures",
+          "aliases": [
+            "dirty dentures",
+            "false teeth",
+            "unclean dentures",
+            "ill fitting dentures"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Being sick",
+          "aliases": [
+            "illness",
+            "sickness",
+            "cold",
+            "the flu",
+            "common cold",
+            "fever",
+            "virus",
+            "chest infection",
+            "covid",
+            "covid 19",
+            "coronavirus",
+            "respiratory infection"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Keto diet",
+          "aliases": [
+            "ketosis",
+            "keto",
+            "low carb diet",
+            "low carb",
+            "atkins",
+            "ketones",
+            "keto breath",
+            "ketogenic diet"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Milk",
+          "aliases": [
+            "dairy",
+            "dairy products",
+            "spoiled milk",
+            "yogurt"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tooth abscess",
+          "aliases": [
+            "abscess",
+            "infection",
+            "tooth infection",
+            "dental abscess",
+            "infected tooth",
+            "abscessed tooth",
+            "mouth infection",
+            "dead tooth",
+            "dying tooth",
+            "pus"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Medications",
+          "aliases": [
+            "medicine",
+            "meds",
+            "antidepressants",
+            "antihistamines",
+            "pills",
+            "side effects of medication"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Postnasal drip",
+          "aliases": [
+            "post nasal drip",
+            "mucus",
+            "phlegm",
+            "snot",
+            "nasal drip"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Diabetes",
+          "aliases": [
+            "diabetic ketoacidosis",
+            "dka",
+            "uncontrolled diabetes",
+            "high blood sugar",
+            "diabetic"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sulfur compounds",
+          "aliases": [
+            "sulfur",
+            "sulphur",
+            "volatile sulfur compounds",
+            "vscs",
+            "hydrogen sulfide",
+            "methyl mercaptan",
+            "sulphur compounds",
+            "rotten egg smell"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Vaping",
+          "aliases": [
+            "vape",
+            "e cigarettes",
+            "e cig",
+            "juul",
+            "ecig"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Fasting",
+          "aliases": [
+            "skipping meals",
+            "not eating",
+            "hunger",
+            "being hungry",
+            "empty stomach",
+            "intermittent fasting",
+            "crash diet",
+            "dieting"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Braces",
+          "aliases": [
+            "orthodontic braces",
+            "retainer",
+            "aligners",
+            "dirty retainer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Wisdom teeth",
+          "aliases": [
+            "impacted wisdom teeth",
+            "pericoronitis",
+            "partially erupted wisdom tooth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chewing tobacco",
+          "aliases": [
+            "dip",
+            "snuff",
+            "chew",
+            "dipping",
+            "snus",
+            "smokeless tobacco"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Vomiting",
+          "aliases": [
+            "vomit",
+            "throwing up",
+            "puking",
+            "being sick to your stomach",
+            "bulimia",
+            "being sick to my stomach"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Weed",
+          "aliases": [
+            "marijuana",
+            "cannabis",
+            "pot",
+            "smoking weed",
+            "blunts"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Stomach problems",
+          "aliases": [
+            "stomach issues",
+            "digestive issues",
+            "digestive problems",
+            "gut problems",
+            "gut health",
+            "bad stomach",
+            "constipation",
+            "gastritis",
+            "bowel obstruction",
+            "ibs",
+            "gut bacteria",
+            "poor digestion",
+            "stomach"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Thrush",
+          "aliases": [
+            "oral thrush",
+            "candida",
+            "yeast infection",
+            "candidiasis",
+            "fungal infection"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dry socket",
+          "aliases": [
+            "alveolar osteitis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Strep throat",
+          "aliases": [
+            "tonsillitis",
+            "sore throat",
+            "strep",
+            "throat infection",
+            "tonsil infection"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Allergies",
+          "aliases": [
+            "hay fever",
+            "seasonal allergies"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Poor diet",
+          "aliases": [
+            "bad diet",
+            "unhealthy diet",
+            "processed food"
+          ],
+          "count": 2
+        },
+        {
+          "text": "High protein diet",
+          "aliases": [
+            "protein",
+            "protein shakes",
+            "protein diet",
+            "too much protein",
+            "meat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Kidney disease",
+          "aliases": [
+            "kidney failure",
+            "uremia",
+            "renal failure",
+            "uraemia",
+            "chronic kidney disease",
+            "ckd"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Liver disease",
+          "aliases": [
+            "liver failure",
+            "fetor hepaticus",
+            "cirrhosis",
+            "hepatic failure"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stress",
+          "aliases": [
+            "anxiety",
+            "nervousness"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cabbage",
+          "aliases": [
+            "brussels sprouts",
+            "broccoli",
+            "sauerkraut",
+            "cauliflower",
+            "radish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Durian",
+          "count": 1
+        },
+        {
+          "text": "Kimchi",
+          "count": 1
+        },
+        {
+          "text": "Horseradish",
+          "aliases": [
+            "wasabi"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pastrami",
+          "aliases": [
+            "salami",
+            "pepperoni",
+            "cured meat",
+            "deli meat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral cancer",
+          "aliases": [
+            "mouth cancer",
+            "cancer",
+            "throat cancer",
+            "tumor",
+            "oral tumour",
+            "lung cancer",
+            "stomach cancer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lung infection",
+          "aliases": [
+            "pneumonia",
+            "bronchitis",
+            "lung abscess",
+            "bronchiectasis",
+            "tuberculosis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Trimethylaminuria",
+          "aliases": [
+            "fish odor syndrome",
+            "fish odour syndrome",
+            "tmau"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zenker's diverticulum",
+          "aliases": [
+            "esophageal diverticulum",
+            "pharyngeal pouch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "H. pylori",
+          "aliases": [
+            "helicobacter pylori",
+            "stomach ulcer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Foreign object in nose",
+          "aliases": [
+            "something stuck in nose",
+            "nasal foreign body"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pregnancy",
+          "aliases": [
+            "hormones",
+            "hormonal changes",
+            "menstruation"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mouth ulcers",
+          "aliases": [
+            "canker sores",
+            "ulcers",
+            "mouth sores"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Deep periodontal pockets",
+          "aliases": [
+            "gum pockets",
+            "periodontal pockets",
+            "pockets"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Old fillings",
+          "aliases": [
+            "leaky fillings",
+            "broken fillings",
+            "defective restorations",
+            "bad crowns",
+            "old crowns"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tea",
+          "aliases": [
+            "black tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fish oil",
+          "aliases": [
+            "fish oil supplements",
+            "omega 3",
+            "cod liver oil",
+            "omega 3 supplements"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tongue piercing",
+          "aliases": [
+            "oral piercing",
+            "lip piercing",
+            "mouth piercing",
+            "piercing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Aging",
+          "aliases": [
+            "old age",
+            "getting older",
+            "age"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chemotherapy",
+          "aliases": [
+            "chemo",
+            "radiation therapy",
+            "cancer treatment",
+            "radiotherapy"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p4",
+      "prompt": "Name a part of a denture, bridge, or dental implant",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Crown",
+          "aliases": [
+            "implant crown",
+            "prosthetic crown",
+            "cap",
+            "restoration",
+            "bridge crown"
+          ],
+          "count": 182
+        },
+        {
+          "text": "Abutment",
+          "aliases": [
+            "implant abutment",
+            "abutment tooth",
+            "custom abutment",
+            "stock abutment",
+            "angled abutment",
+            "abuttment",
+            "abutmant",
+            "multi unit abutment",
+            "multiunit abutment",
+            "mua",
+            "pier abutment"
+          ],
+          "count": 148
+        },
+        {
+          "text": "Pontic",
+          "aliases": [
+            "bridge pontic",
+            "dummy tooth",
+            "dummy",
+            "replacement tooth",
+            "suspended tooth"
+          ],
+          "count": 107
+        },
+        {
+          "text": "Screw",
+          "aliases": [
+            "implant screw",
+            "abutment screw",
+            "retaining screw",
+            "prosthetic screw",
+            "fixation screw",
+            "crown screw"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Denture teeth",
+          "aliases": [
+            "artificial teeth",
+            "false teeth",
+            "fake teeth",
+            "prosthetic teeth",
+            "acrylic teeth",
+            "porcelain teeth",
+            "plastic teeth",
+            "teeth"
+          ],
+          "count": 53
+        },
+        {
+          "text": "Denture base",
+          "aliases": [
+            "base",
+            "acrylic base",
+            "pink acrylic",
+            "gums",
+            "fake gums",
+            "artificial gums",
+            "pink gums",
+            "gingiva",
+            "gum part",
+            "pink part",
+            "denture gums",
+            "gingival portion",
+            "base plate",
+            "baseplate",
+            "denture base resin",
+            "plate",
+            "acrylic"
+          ],
+          "count": 49
+        },
+        {
+          "text": "Clasp",
+          "aliases": [
+            "wire clasp",
+            "cast clasp",
+            "hook",
+            "clasp arm",
+            "circumferential clasp",
+            "akers clasp",
+            "i bar",
+            "rpi",
+            "bar clasp",
+            "roach clasp",
+            "clasp assembly",
+            "embrasure clasp",
+            "ring clasp",
+            "c clasp",
+            "y bar",
+            "t bar"
+          ],
+          "count": 49
+        },
+        {
+          "text": "Fixture",
+          "aliases": [
+            "implant fixture",
+            "implant body",
+            "post",
+            "implant post",
+            "titanium post",
+            "titanium screw",
+            "implant",
+            "artificial root",
+            "root form implant",
+            "implant root",
+            "anchor",
+            "titanium"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Connector",
+          "aliases": [
+            "solder joint",
+            "joint",
+            "bridge connector",
+            "solder",
+            "soldered joint",
+            "non rigid connector",
+            "nonrigid connector",
+            "key and keyway",
+            "keyway",
+            "rigid connector"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Flange",
+          "aliases": [
+            "buccal flange",
+            "labial flange",
+            "lingual flange",
+            "denture flange"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Framework",
+          "aliases": [
+            "metal framework",
+            "frame",
+            "metal frame",
+            "chrome framework",
+            "cast framework",
+            "metal substructure",
+            "substructure",
+            "cobalt chrome framework",
+            "metal"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Retainer",
+          "aliases": [
+            "bridge retainer",
+            "retainer crown",
+            "major retainer",
+            "minor retainer"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Palate",
+          "aliases": [
+            "palatal portion",
+            "palatal coverage",
+            "denture palate",
+            "roof",
+            "roof of the denture",
+            "palatal surface"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Threads",
+          "aliases": [
+            "implant threads",
+            "threading",
+            "microthreads",
+            "micro threads"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Healing cap",
+          "aliases": [
+            "healing abutment",
+            "healing collar",
+            "gingival former",
+            "healing screw",
+            "healing cuff"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Major connector",
+          "aliases": [
+            "palatal strap",
+            "lingual bar",
+            "palatal plate",
+            "lingual plate",
+            "horseshoe",
+            "anteroposterior palatal strap",
+            "palatal bar",
+            "u shaped palatal connector",
+            "full palatal plate",
+            "sublingual bar",
+            "kennedy bar",
+            "labial bar"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Rest",
+          "aliases": [
+            "occlusal rest",
+            "rest seat",
+            "cingulum rest",
+            "incisal rest",
+            "lingual rest"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cement",
+          "aliases": [
+            "luting cement",
+            "dental cement",
+            "crown cement"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Adhesive",
+          "aliases": [
+            "denture adhesive",
+            "fixodent",
+            "polygrip",
+            "denture glue",
+            "denture cream",
+            "super poligrip",
+            "glue",
+            "seabond"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Wire",
+          "aliases": [
+            "wrought wire",
+            "stainless steel wire",
+            "wrought wire clasp",
+            "orthodontic wire"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Attachment",
+          "aliases": [
+            "precision attachment",
+            "semi precision attachment",
+            "stud attachment",
+            "era attachment",
+            "overdenture attachment"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Saddle",
+          "aliases": [
+            "denture saddle",
+            "saddle area",
+            "edentulous saddle"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Occlusal surface",
+          "aliases": [
+            "biting surface",
+            "chewing surface",
+            "occlusal table",
+            "occlusal",
+            "bite surface"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Locator",
+          "aliases": [
+            "locator attachment",
+            "locator abutment",
+            "snap",
+            "snap on attachment"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Coping",
+          "aliases": [
+            "metal coping",
+            "core",
+            "zirconia coping",
+            "thimble",
+            "telescopic coping",
+            "telescope crown"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Liner",
+          "aliases": [
+            "soft liner",
+            "reline",
+            "denture liner",
+            "soft reline",
+            "relining",
+            "hard reline",
+            "tissue conditioner",
+            "rebase"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cover screw",
+          "aliases": [
+            "cover cap",
+            "sealing screw",
+            "closure screw"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Collar",
+          "aliases": [
+            "implant collar",
+            "neck",
+            "implant neck",
+            "polished collar",
+            "transmucosal collar",
+            "smooth collar",
+            "shoulder",
+            "implant shoulder"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Wing",
+          "aliases": [
+            "maryland wing",
+            "resin bonded wing",
+            "metal wing",
+            "retainer wing",
+            "maryland bridge wing"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Margin",
+          "aliases": [
+            "crown margin",
+            "finish line",
+            "crown edge"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Minor connector",
+          "count": 5
+        },
+        {
+          "text": "Bar",
+          "aliases": [
+            "implant bar",
+            "hader bar",
+            "bar and clip",
+            "dolder bar",
+            "bar attachment",
+            "milled bar",
+            "clip",
+            "hader clip",
+            "bar clip"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Platform",
+          "aliases": [
+            "implant platform",
+            "platform switch",
+            "platform switching",
+            "prosthetic platform"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hex",
+          "aliases": [
+            "internal hex",
+            "external hex",
+            "hexagon",
+            "anti rotation feature",
+            "antirotation",
+            "anti-rotational feature",
+            "internal connection",
+            "external connection",
+            "implant abutment connection"
+          ],
+          "count": 4
+        },
+        {
+          "text": "O-ring",
+          "aliases": [
+            "rubber ring",
+            "o ring attachment"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Screw access hole",
+          "aliases": [
+            "access hole",
+            "screw hole",
+            "access channel",
+            "screw channel",
+            "screw access channel",
+            "access opening"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cusps",
+          "aliases": [
+            "denture cusps",
+            "cusp tips"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ball attachment",
+          "aliases": [
+            "ball abutment",
+            "ball and socket",
+            "ball",
+            "ball anchor",
+            "ball and o ring"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cantilever",
+          "aliases": [
+            "cantilever arm",
+            "cantilever pontic",
+            "cantilever extension"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Denture border",
+          "aliases": [
+            "border",
+            "periphery",
+            "peripheral border",
+            "denture flange border",
+            "border seal"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Post dam",
+          "aliases": [
+            "posterior palatal seal",
+            "palatal seal",
+            "posterior palatal seal area",
+            "vibrating line seal"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Reciprocal arm",
+          "aliases": [
+            "reciprocal clasp arm",
+            "bracing arm",
+            "reciprocating arm"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Retentive arm",
+          "aliases": [
+            "retentive clasp arm",
+            "retentive tip",
+            "retentive terminal",
+            "retentive clasp"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Apex",
+          "aliases": [
+            "implant apex",
+            "tip",
+            "implant tip",
+            "apical end"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Veneer",
+          "aliases": [
+            "porcelain veneer layer",
+            "facing",
+            "porcelain layer",
+            "veneering porcelain",
+            "veneering ceramic",
+            "layered porcelain",
+            "porcelain"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Indirect retainer",
+          "count": 2
+        },
+        {
+          "text": "Guide plane",
+          "aliases": [
+            "guiding plane",
+            "proximal plate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Morse taper",
+          "aliases": [
+            "conical connection",
+            "taper",
+            "morse taper connection",
+            "cone connection",
+            "conical seal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Frenum notch",
+          "aliases": [
+            "labial notch",
+            "buccal notch",
+            "frenal notch",
+            "frenum relief",
+            "frenal relief",
+            "notch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Intaglio surface",
+          "aliases": [
+            "fitting surface",
+            "tissue surface",
+            "impression surface",
+            "intaglio",
+            "inner surface",
+            "tissue side"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Polished surface",
+          "aliases": [
+            "cameo surface",
+            "outer surface"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Magnet",
+          "aliases": [
+            "magnetic attachment",
+            "keeper"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ti-base",
+          "aliases": [
+            "titanium base",
+            "link abutment",
+            "tibase",
+            "interface abutment"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Housing",
+          "aliases": [
+            "metal housing",
+            "attachment housing",
+            "matrix housing",
+            "cap housing"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ovate pontic",
+          "aliases": [
+            "modified ridge lap",
+            "ridge lap",
+            "ridge lap pontic",
+            "sanitary pontic",
+            "hygienic pontic",
+            "bullet pontic",
+            "saddle pontic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mesh",
+          "aliases": [
+            "retention mesh",
+            "retentive mesh",
+            "meshwork",
+            "lattice",
+            "retention beads",
+            "retentive beads",
+            "retention loops"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Superstructure",
+          "aliases": [
+            "suprastructure",
+            "prosthetic superstructure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stress breaker",
+          "aliases": [
+            "stress director"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Matrix",
+          "aliases": [
+            "patrix",
+            "female component",
+            "male component",
+            "insert",
+            "nylon insert",
+            "locator insert",
+            "locator male",
+            "locator cap",
+            "retentive insert"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Embrasure",
+          "aliases": [
+            "gingival embrasure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Implant surface",
+          "aliases": [
+            "sla surface",
+            "roughened surface",
+            "oxidized surface",
+            "surface coating",
+            "implant coating"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Relief area",
+          "aliases": [
+            "relief chamber",
+            "suction chamber",
+            "palatal relief",
+            "relief",
+            "suction cup",
+            "suction disc"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rugae",
+          "aliases": [
+            "palatal rugae",
+            "rugae pattern"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gingival ceramic",
+          "aliases": [
+            "pink porcelain",
+            "gingival porcelain",
+            "pink ceramic",
+            "gum colored porcelain",
+            "pink composite",
+            "gingival mask"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Impression coping",
+          "aliases": [
+            "impression post",
+            "transfer coping",
+            "scan body",
+            "impression transfer",
+            "implant analog",
+            "lab analog"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cutting flutes",
+          "aliases": [
+            "flutes",
+            "apical vents",
+            "self tapping flutes",
+            "vent"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Emergence profile",
+          "count": 1
+        },
+        {
+          "text": "Surveyed crown",
+          "aliases": [
+            "milled crown"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p5",
+      "prompt": "Name a famous fictional rabbit",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Bugs Bunny",
+          "aliases": [
+            "bugs",
+            "bug bunny",
+            "bugs bunny looney tunes",
+            "wabbit",
+            "bugsbunny"
+          ],
+          "count": 234
+        },
+        {
+          "text": "Peter Rabbit",
+          "aliases": [
+            "peter",
+            "peter rabbit beatrix potter",
+            "beatrix potter rabbit"
+          ],
+          "count": 128
+        },
+        {
+          "text": "White Rabbit",
+          "aliases": [
+            "alice in wonderland rabbit",
+            "rabbit from alice in wonderland",
+            "white rabbit alice",
+            "mr white rabbit"
+          ],
+          "count": 81
+        },
+        {
+          "text": "Easter Bunny",
+          "aliases": [
+            "easter rabbit",
+            "easterbunny"
+          ],
+          "count": 68
+        },
+        {
+          "text": "Roger Rabbit",
+          "aliases": [
+            "roger",
+            "who framed roger rabbit"
+          ],
+          "count": 64
+        },
+        {
+          "text": "Thumper",
+          "aliases": [
+            "thumper bambi",
+            "thumper from bambi"
+          ],
+          "count": 47
+        },
+        {
+          "text": "Judy Hopps",
+          "aliases": [
+            "judy",
+            "hopps",
+            "officer hopps",
+            "judy hops",
+            "judy from zootopia",
+            "zootopia rabbit",
+            "zootopia bunny"
+          ],
+          "count": 43
+        },
+        {
+          "text": "Rabbit (Winnie-the-Pooh)",
+          "aliases": [
+            "rabbit",
+            "rabbit from winnie the pooh",
+            "pooh rabbit",
+            "rabbit from pooh",
+            "winnie the pooh rabbit"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Br'er Rabbit",
+          "aliases": [
+            "brer",
+            "brother rabbit"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Lola Bunny",
+          "aliases": [
+            "lola",
+            "lola rabbit"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Energizer Bunny",
+          "aliases": [
+            "energizer",
+            "energizer rabbit",
+            "energiser bunny"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Velveteen Rabbit",
+          "aliases": [
+            "velveteen"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Trix Rabbit",
+          "aliases": [
+            "trix",
+            "silly rabbit",
+            "trix bunny"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Jessica Rabbit",
+          "aliases": [
+            "jessica"
+          ],
+          "count": 15
+        },
+        {
+          "text": "March Hare",
+          "aliases": [
+            "march hair",
+            "mad march hare"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Oswald the Lucky Rabbit",
+          "aliases": [
+            "oswald",
+            "lucky rabbit",
+            "oswald rabbit",
+            "oswald lucky rabbit"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Peter Cottontail",
+          "aliases": [
+            "here comes peter cottontail"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Harvey",
+          "aliases": [
+            "harvey the rabbit",
+            "harvey the pooka"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Frank",
+          "aliases": [
+            "frank the rabbit",
+            "donnie darko rabbit",
+            "donnie darko",
+            "frank donnie darko"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Snowball",
+          "aliases": [
+            "snowball secret life of pets",
+            "snowball the rabbit"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Miffy",
+          "aliases": [
+            "nijntje",
+            "miffy bunny"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hazel",
+          "aliases": [
+            "hazel watership down",
+            "hazel rabbit"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Killer Rabbit",
+          "aliases": [
+            "killer rabbit of caerbannog",
+            "rabbit of caerbannog",
+            "monty python rabbit",
+            "killer bunny",
+            "caerbannog"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Fiver",
+          "aliases": [
+            "fiver watership down"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bonnie",
+          "aliases": [
+            "bonnie the bunny",
+            "bonnie fnaf",
+            "bonnie the rabbit",
+            "toy bonnie",
+            "withered bonnie"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Buster Bunny",
+          "aliases": [
+            "buster bunny tiny toons"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Max & Ruby",
+          "aliases": [
+            "max",
+            "ruby",
+            "max ruby"
+          ],
+          "count": 5
+        },
+        {
+          "text": "The Hare (Tortoise and the Hare)",
+          "aliases": [
+            "hare",
+            "tortoise and the hare",
+            "tortoise and hare"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bigwig",
+          "aliases": [
+            "bigwig watership down",
+            "thlayli"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Benjamin Bunny",
+          "aliases": [
+            "benjamin",
+            "benjamin bunny beatrix potter"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bunnicula",
+          "aliases": [
+            "bunnicula rabbit"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cadbury Bunny",
+          "aliases": [
+            "cadbury rabbit",
+            "caramel bunny",
+            "cadbury caramel bunny"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nesquik Bunny",
+          "aliases": [
+            "quicky",
+            "nesquik rabbit",
+            "quik bunny",
+            "nesquick bunny"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Rabbids",
+          "aliases": [
+            "raving rabbids",
+            "rayman raving rabbids"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Flopsy, Mopsy & Cottontail",
+          "aliases": [
+            "flopsy",
+            "mopsy",
+            "cottontail",
+            "flopsy and mopsy"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Babs Bunny",
+          "aliases": [
+            "babs"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Buster Baxter",
+          "aliases": [
+            "buster from arthur",
+            "arthur rabbit",
+            "buster arthur"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bunnymund",
+          "aliases": [
+            "e aster bunnymund",
+            "aster bunnymund",
+            "easter bunny rise of the guardians",
+            "bunnymund rise of the guardians"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Springtrap",
+          "aliases": [
+            "spring bonnie",
+            "glitchtrap",
+            "springbonnie"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cream the Rabbit",
+          "aliases": [
+            "cream",
+            "cream sonic"
+          ],
+          "count": 2
+        },
+        {
+          "text": "My Melody",
+          "aliases": [
+            "melody",
+            "my melody sanrio"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Usagi Yojimbo",
+          "aliases": [
+            "miyamoto usagi",
+            "usagi"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bucky O'Hare",
+          "aliases": [
+            "bucky",
+            "bucky o hare"
+          ],
+          "count": 2
+        },
+        {
+          "text": "E.B.",
+          "aliases": [
+            "eb",
+            "hop",
+            "eb from hop"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Duracell Bunny",
+          "aliases": [
+            "duracell",
+            "duracell rabbit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Little Bunny Foo Foo",
+          "aliases": [
+            "bunny foo foo",
+            "foo foo",
+            "little bunny foofoo"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Moon Rabbit",
+          "aliases": [
+            "jade rabbit",
+            "moon bunny",
+            "rabbit in the moon",
+            "yutu",
+            "moon rabbit folklore"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jackalope",
+          "count": 2
+        },
+        {
+          "text": "Were-Rabbit",
+          "aliases": [
+            "wererabbit",
+            "curse of the were rabbit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Animal Crossing rabbit villager",
+          "aliases": [
+            "coco animal crossing",
+            "Coco",
+            "francine",
+            "chrissy",
+            "bunnie",
+            "dotty",
+            "genji",
+            "tiffany",
+            "gaston",
+            "pippy",
+            "hopkins",
+            "o hare",
+            "sasha",
+            "mira",
+            "bonbon",
+            "carmen",
+            "cole",
+            "claude",
+            "animal crossing rabbit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Max (Sam & Max)",
+          "aliases": [
+            "sam and max"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lopunny",
+          "aliases": [
+            "buneary"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Scorbunny",
+          "aliases": [
+            "raboot",
+            "cinderace"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jazz Jackrabbit",
+          "aliases": [
+            "jazz jack rabbit",
+            "jazz"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Knuffle Bunny",
+          "count": 1
+        },
+        {
+          "text": "Pat the Bunny",
+          "aliases": [
+            "pat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "The Runaway Bunny",
+          "count": 1
+        },
+        {
+          "text": "Little Nutbrown Hare",
+          "aliases": [
+            "nutbrown hare",
+            "guess how much i love you",
+            "big nutbrown hare"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Uncle Wiggily",
+          "aliases": [
+            "uncle wiggly",
+            "wiggily"
+          ],
+          "count": 1
+        },
+        {
+          "text": "General Woundwort",
+          "aliases": [
+            "woundwort"
+          ],
+          "count": 1
+        },
+        {
+          "text": "El-ahrairah",
+          "aliases": [
+            "elahrairah"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blackberry",
+          "aliases": [
+            "blackberry watership down"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mr. Herriman",
+          "aliases": [
+            "herriman"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rebecca Rabbit",
+          "aliases": [
+            "richard rabbit",
+            "miss rabbit",
+            "peppa pig rabbit"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Angel Bunny",
+          "aliases": [
+            "angel",
+            "fluttershys bunny"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zipper T. Bunny",
+          "aliases": [
+            "zipper"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Molang",
+          "count": 1
+        },
+        {
+          "text": "Ricochet Rabbit",
+          "aliases": [
+            "ricochet"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crusader Rabbit",
+          "count": 1
+        },
+        {
+          "text": "Miss Bunny",
+          "aliases": [
+            "miss bunny bambi"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Skippy",
+          "aliases": [
+            "skippy bunny",
+            "skippy robin hood"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bunny (Toy Story 4)",
+          "aliases": [
+            "ducky and bunny",
+            "bunny toy story"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Goodnight Moon bunny",
+          "aliases": [
+            "goodnight moon",
+            "little bunny goodnight moon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clover",
+          "aliases": [
+            "clover watership down"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bing",
+          "aliases": [
+            "bing bunny"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Haru (Beastars)",
+          "aliases": [
+            "haru"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mrs. Rabbit",
+          "aliases": [
+            "mother rabbit",
+            "peter rabbits mother",
+            "josephine rabbit"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stu & Bonnie Hopps",
+          "aliases": [
+            "stu hopps",
+            "bonnie hopps",
+            "judys parents"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Azumarill",
+          "count": 1
+        },
+        {
+          "text": "Bunnelby",
+          "aliases": [
+            "diggersby"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vanilla the Rabbit",
+          "aliases": [
+            "vanilla",
+            "vanilla sonic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MIPS",
+          "aliases": [
+            "mips rabbit",
+            "mario 64 rabbit"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bun-Bun",
+          "count": 1
+        },
+        {
+          "text": "Babbitty Rabbitty",
+          "aliases": [
+            "babbity rabbity",
+            "babbitty"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Captain Carrot",
+          "count": 1
+        },
+        {
+          "text": "Hutch",
+          "aliases": [
+            "hutch wallace and gromit"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Black Rabbit of Inlé",
+          "aliases": [
+            "black rabbit"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p6",
+      "prompt": "Name a foramen, canal, or fissure of the skull",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Foramen magnum",
+          "aliases": [
+            "magnum",
+            "foramen magnun",
+            "foramen magnam",
+            "formen magnum"
+          ],
+          "count": 211
+        },
+        {
+          "text": "Mental foramen",
+          "aliases": [
+            "mental",
+            "mental foramina",
+            "mentel foramen",
+            "mental canal"
+          ],
+          "count": 125
+        },
+        {
+          "text": "Mandibular foramen",
+          "aliases": [
+            "mandibular",
+            "inferior alveolar foramen",
+            "mandibular foramina"
+          ],
+          "count": 68
+        },
+        {
+          "text": "Infraorbital foramen",
+          "aliases": [
+            "infraorbital",
+            "infra orbital foramen"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Foramen ovale",
+          "aliases": [
+            "ovale",
+            "foramen ovale sphenoid",
+            "oval foramen"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Foramen rotundum",
+          "aliases": [
+            "rotundum",
+            "round foramen"
+          ],
+          "count": 43
+        },
+        {
+          "text": "Foramen spinosum",
+          "aliases": [
+            "spinosum",
+            "spinous foramen"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Optic canal",
+          "aliases": [
+            "optic foramen",
+            "optic"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Superior orbital fissure",
+          "aliases": [
+            "sof",
+            "superior orbital",
+            "sphenoidal fissure",
+            "orbital fissure"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Jugular foramen",
+          "aliases": [
+            "jugular",
+            "jugular foramina"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Mandibular canal",
+          "aliases": [
+            "inferior alveolar canal",
+            "ian canal",
+            "inferior alveolar nerve canal",
+            "inferior dental canal"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Incisive foramen",
+          "aliases": [
+            "nasopalatine foramen",
+            "anterior palatine foramen",
+            "incisive",
+            "incisive fossa",
+            "incisive foramina"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Greater palatine foramen",
+          "aliases": [
+            "greater palatine",
+            "gpf",
+            "greater palatine foramina",
+            "palatine foramen",
+            "posterior palatine foramen",
+            "major palatine foramen"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Inferior orbital fissure",
+          "aliases": [
+            "iof",
+            "inferior orbital"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Internal acoustic meatus",
+          "aliases": [
+            "internal auditory meatus",
+            "internal acoustic canal",
+            "internal auditory canal",
+            "iam",
+            "internal acoustic meatus canal"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Stylomastoid foramen",
+          "aliases": [
+            "stylomastoid",
+            "stylo mastoid foramen"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Carotid canal",
+          "aliases": [
+            "carotid foramen",
+            "carotid"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Hypoglossal canal",
+          "aliases": [
+            "hypoglossal foramen",
+            "anterior condylar canal",
+            "hypoglossal"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Foramen lacerum",
+          "aliases": [
+            "lacerum",
+            "lacerated foramen"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Supraorbital foramen",
+          "aliases": [
+            "supraorbital notch",
+            "supraorbital",
+            "supra orbital foramen"
+          ],
+          "count": 15
+        },
+        {
+          "text": "External acoustic meatus",
+          "aliases": [
+            "external auditory meatus",
+            "ear canal",
+            "external auditory canal",
+            "eam",
+            "external acoustic canal",
+            "auditory canal"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Lesser palatine foramen",
+          "aliases": [
+            "lesser palatine",
+            "lesser palatine foramina",
+            "accessory palatine foramina"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Nasolacrimal canal",
+          "aliases": [
+            "nasolacrimal",
+            "lacrimal canal",
+            "nasolacrimal duct canal",
+            "nasolacrimal foramen"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Incisive canal",
+          "aliases": [
+            "nasopalatine canal",
+            "mandibular incisive canal"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pterygomaxillary fissure",
+          "aliases": [
+            "ptm fissure",
+            "pterygomaxillary",
+            "pterygo maxillary fissure",
+            "ptm"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pterygoid canal",
+          "aliases": [
+            "vidian canal",
+            "vidian",
+            "pterygoid"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cribriform plate foramina",
+          "aliases": [
+            "cribriform plate",
+            "cribriform foramina",
+            "olfactory foramina",
+            "cribriform",
+            "foramina of cribriform plate"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lingual foramen",
+          "aliases": [
+            "genial foramen",
+            "lingual foramina",
+            "median lingual canal",
+            "lingual canal"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Sphenopalatine foramen",
+          "aliases": [
+            "sphenopalatine",
+            "spheno palatine foramen"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Infraorbital canal",
+          "aliases": [
+            "infraorbital groove",
+            "infra orbital canal"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Facial canal",
+          "aliases": [
+            "fallopian canal",
+            "facial nerve canal",
+            "canal for facial nerve"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Petrotympanic fissure",
+          "aliases": [
+            "glaserian fissure",
+            "petrotympanic",
+            "petro tympanic fissure"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Greater palatine canal",
+          "aliases": [
+            "pterygopalatine canal",
+            "palatine canal",
+            "descending palatine canal"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Foramen cecum",
+          "aliases": [
+            "foramen caecum",
+            "cecum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Condylar canal",
+          "aliases": [
+            "posterior condylar canal",
+            "condyloid canal",
+            "condylar foramen",
+            "condyloid foramen"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mastoid foramen",
+          "aliases": [
+            "mastoid emissary foramen"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Zygomaticofacial foramen",
+          "aliases": [
+            "zygomatico facial foramen",
+            "zygomaticofacial",
+            "zygomatic foramen"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Semicircular canals",
+          "aliases": [
+            "semi circular canals",
+            "bony labyrinth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Anterior ethmoidal foramen",
+          "aliases": [
+            "anterior ethmoidal canal",
+            "ethmoidal foramen",
+            "ethmoid foramen",
+            "ethmoidal foramina"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Posterior superior alveolar foramina",
+          "aliases": [
+            "alveolar foramina",
+            "psa foramina",
+            "posterior superior alveolar foramen",
+            "alveolar canals"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Posterior ethmoidal foramen",
+          "aliases": [
+            "posterior ethmoidal canal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Parietal foramen",
+          "aliases": [
+            "parietal foramina"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Zygomaticotemporal foramen",
+          "aliases": [
+            "zygomaticotemporal",
+            "zygomatico temporal foramen"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Foramen of Vesalius",
+          "aliases": [
+            "emissary sphenoidal foramen",
+            "sphenoidal emissary foramen",
+            "vesalius",
+            "foramen vesalii"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hiatus of the facial canal",
+          "aliases": [
+            "hiatus for greater petrosal nerve",
+            "facial hiatus",
+            "hiatus of facial canal",
+            "hiatus for the greater petrosal nerve"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Squamotympanic fissure",
+          "aliases": [
+            "squamotympanic",
+            "tympanosquamous fissure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Petrosquamous fissure",
+          "aliases": [
+            "petrosquamous",
+            "petro squamous fissure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Petro-occipital fissure",
+          "aliases": [
+            "petrooccipital fissure",
+            "petro-occipital"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sphenopetrosal fissure",
+          "aliases": [
+            "sphenopetrosal",
+            "spheno petrosal fissure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zygomatico-orbital foramen",
+          "aliases": [
+            "zygomaticoorbital foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Palatovaginal canal",
+          "aliases": [
+            "pharyngeal canal",
+            "palatovaginal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vomerovaginal canal",
+          "aliases": [
+            "vomerovaginal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tympanic canaliculus",
+          "aliases": [
+            "inferior tympanic canaliculus",
+            "tympanic canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mastoid canaliculus",
+          "aliases": [
+            "mastoid canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Musculotubal canal",
+          "aliases": [
+            "musculotubal",
+            "canal for auditory tube",
+            "tensor tympani canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Retromolar foramen",
+          "aliases": [
+            "retromolar canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nutrient canals",
+          "aliases": [
+            "nutrient foramina",
+            "nutrient foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Foramen of Huschke",
+          "aliases": [
+            "foramen tympanicum",
+            "huschke"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cochlear aqueduct",
+          "aliases": [
+            "cochlear canaliculus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Innominate foramen",
+          "aliases": [
+            "canaliculus innominatus",
+            "foramen innominatum",
+            "foramen of arnold"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Accessory mental foramen",
+          "aliases": [
+            "accessory mental foramina"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vestibular aqueduct",
+          "count": 1
+        },
+        {
+          "text": "Frontal foramen",
+          "aliases": [
+            "frontal notch",
+            "supratrochlear notch",
+            "supratrochlear foramen",
+            "frontal foramina"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Canalis sinuosus",
+          "aliases": [
+            "canalis sinuosis",
+            "sinuous canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Foramina of Scarpa",
+          "aliases": [
+            "scarpa foramina",
+            "foramen of scarpa",
+            "scarpas foramina"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Foramina of Stensen",
+          "aliases": [
+            "stensen foramina",
+            "stenson foramina",
+            "foramen of stensen",
+            "stensens foramina",
+            "lateral incisive foramina"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Subarcuate canal",
+          "aliases": [
+            "petromastoid canal",
+            "subarcuate fossa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Emissary foramina",
+          "aliases": [
+            "emissary foramen",
+            "emissary canals"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Caroticoclinoid foramen",
+          "aliases": [
+            "carotico clinoid foramen",
+            "clinocarotid foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Foramen petrosum",
+          "aliases": [
+            "petrosal foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tympanomastoid fissure",
+          "aliases": [
+            "tympanomastoid",
+            "tympano mastoid fissure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chorda tympani canal",
+          "aliases": [
+            "canaliculus for chorda tympani",
+            "iter chordae anterius",
+            "iter chordae posterius",
+            "canal of huguier",
+            "anterior canaliculus of chorda tympani",
+            "posterior canaliculus of chorda tympani"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hiatus for lesser petrosal nerve",
+          "aliases": [
+            "lesser petrosal hiatus",
+            "hiatus of lesser petrosal nerve"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nasal foramina",
+          "aliases": [
+            "nasal foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Accessory mandibular foramen",
+          "aliases": [
+            "accessory mandibular foramina",
+            "accessory lingual foramina"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d07p7",
+      "prompt": "Name an idiom or expression that mentions the mouth, lips, or tongue",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Cat got your tongue",
+          "aliases": [
+            "cats got your tongue",
+            "has the cat got your tongue",
+            "cat got my tongue",
+            "cat got ur tongue",
+            "has the cat got my tongue"
+          ],
+          "count": 128
+        },
+        {
+          "text": "Bite your tongue",
+          "aliases": [
+            "bite my tongue",
+            "biting my tongue",
+            "biting your tongue",
+            "bite one's tongue",
+            "bit my tongue",
+            "bite ur tongue"
+          ],
+          "count": 104
+        },
+        {
+          "text": "Put your money where your mouth is",
+          "aliases": [
+            "money where your mouth is",
+            "put my money where my mouth is",
+            "money where my mouth is",
+            "put your money where ur mouth is"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Loose lips sink ships",
+          "aliases": [
+            "loose lips",
+            "loose lips sinks ships",
+            "loose lipped"
+          ],
+          "count": 52
+        },
+        {
+          "text": "Tongue-tied",
+          "aliases": [
+            "tongue tide"
+          ],
+          "count": 47
+        },
+        {
+          "text": "Foot in mouth",
+          "aliases": [
+            "put your foot in your mouth",
+            "foot in your mouth",
+            "foot in my mouth",
+            "foot in mouth disease",
+            "open mouth insert foot",
+            "put my foot in my mouth"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Tongue in cheek",
+          "aliases": [
+            "tongue in your cheek",
+            "tongue in my cheek",
+            "tounge in cheek"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Word of mouth",
+          "aliases": [
+            "by word of mouth"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Slip of the tongue",
+          "aliases": [
+            "slip of tongue",
+            "slip of the toungue",
+            "slip of the lip"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Tip of my tongue",
+          "aliases": [
+            "on the tip of my tongue",
+            "tip of the tongue",
+            "on the tip of your tongue",
+            "tip of your tongue",
+            "at the tip of my tongue"
+          ],
+          "count": 26
+        },
+        {
+          "text": "My lips are sealed",
+          "aliases": [
+            "lips are sealed",
+            "lips sealed",
+            "my lips are seal",
+            "sealed lips",
+            "seal your lips",
+            "seal my lips"
+          ],
+          "count": 26
+        },
+        {
+          "text": "Straight from the horse's mouth",
+          "aliases": [
+            "from the horses mouth",
+            "horses mouth"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Don't look a gift horse in the mouth",
+          "aliases": [
+            "gift horse",
+            "look a gift horse in the mouth",
+            "never look a gift horse in the mouth",
+            "gift horse in the mouth"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Read my lips",
+          "count": 21
+        },
+        {
+          "text": "Big mouth",
+          "aliases": [
+            "bigmouth",
+            "have a big mouth",
+            "you have a big mouth",
+            "big mouthed",
+            "me and my big mouth"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Took the words right out of my mouth",
+          "aliases": [
+            "take the words right out of my mouth",
+            "words right out of my mouth",
+            "words out of my mouth",
+            "you took the words out of my mouth",
+            "took the words out of my mouth"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Stiff upper lip",
+          "aliases": [
+            "keep a stiff upper lip",
+            "stiff upper lipped"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Hold your tongue",
+          "aliases": [
+            "hold my tongue",
+            "holding my tongue",
+            "hold ur tongue"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Mouth-watering",
+          "aliases": [
+            "makes my mouth water",
+            "my mouth is watering",
+            "make your mouth water",
+            "mouthwatering",
+            "makes your mouth water"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Born with a silver spoon in your mouth",
+          "aliases": [
+            "silver spoon in your mouth",
+            "silver spoon in his mouth",
+            "silver spoon in mouth",
+            "born with a silver spoon",
+            "silver spoon",
+            "silver spoon in her mouth",
+            "born with a silver spoon in his mouth",
+            "born with a silver spoon in my mouth",
+            "silver spoon in my mouth"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Keep your mouth shut",
+          "aliases": [
+            "keep my mouth shut",
+            "keep ur mouth shut",
+            "kept my mouth shut"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Lip service",
+          "aliases": [
+            "pay lip service",
+            "paying lip service",
+            "paid lip service"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Leave a bad taste in your mouth",
+          "aliases": [
+            "bad taste in my mouth",
+            "left a bad taste in my mouth",
+            "bad taste in your mouth",
+            "leaves a bad taste in your mouth",
+            "bad taste in the mouth",
+            "left a bad taste in your mouth",
+            "leave a bad taste in my mouth",
+            "leaves a bad taste in my mouth"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Watch your mouth",
+          "aliases": [
+            "watch ur mouth",
+            "mind your mouth",
+            "mind my mouth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Put words in my mouth",
+          "aliases": [
+            "putting words in my mouth",
+            "dont put words in my mouth",
+            "put words in your mouth",
+            "words in my mouth",
+            "putting words in your mouth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Shut your mouth",
+          "aliases": [
+            "shut my mouth",
+            "well shut my mouth",
+            "shut ur mouth",
+            "shut your mouth up",
+            "shut your fat mouth",
+            "shut your big mouth",
+            "shut my mouth up",
+            "shut my fat mouth",
+            "shut my big mouth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Zip your lip",
+          "aliases": [
+            "zip my lip",
+            "zip it lock it",
+            "zip ur lip",
+            "zip your lips shut",
+            "zip my lips shut"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Mouth off",
+          "aliases": [
+            "mouthing off",
+            "mouthed off",
+            "mouths off"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Foaming at the mouth",
+          "aliases": [
+            "foam at the mouth",
+            "foams at the mouth",
+            "frothing at the mouth",
+            "froth at the mouth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tongue twister",
+          "aliases": [
+            "tonguetwister"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Loudmouth",
+          "aliases": [
+            "loud mouth",
+            "loud mouthed"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Potty mouth",
+          "aliases": [
+            "pottymouth",
+            "potty-mouthed"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Bad-mouth",
+          "aliases": [
+            "badmouth",
+            "bad mouthing",
+            "badmouthing",
+            "bad mouthed"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hand to mouth",
+          "aliases": [
+            "living hand to mouth",
+            "from hand to mouth",
+            "live hand to mouth"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Button your lip",
+          "aliases": [
+            "button it",
+            "keep your lips buttoned",
+            "button my lip",
+            "keep my lips buttoned"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Roll off the tongue",
+          "aliases": [
+            "rolls off the tongue",
+            "rolled off the tongue",
+            "rolls off your tongue",
+            "rolls off my tongue"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mother tongue",
+          "aliases": [
+            "your mother tongue",
+            "my mother tongue"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Wash your mouth out with soap",
+          "aliases": [
+            "wash your mouth out",
+            "wash your mouth with soap",
+            "wash out your mouth with soap",
+            "wash your mouth",
+            "wash my mouth out with soap",
+            "wash my mouth out",
+            "wash my mouth with soap",
+            "wash out my mouth with soap",
+            "wash my mouth"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Don't talk with your mouth full",
+          "aliases": [
+            "talk with your mouth full",
+            "mouth full",
+            "dont speak with your mouth full",
+            "talking with your mouth full",
+            "don't talk with my mouth full",
+            "talk with my mouth full",
+            "dont speak with my mouth full",
+            "talking with my mouth full"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Motor mouth",
+          "aliases": [
+            "motormouth",
+            "motor mouthed"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Silver tongue",
+          "aliases": [
+            "silver tongued",
+            "silver tongued devil"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Forked tongue",
+          "aliases": [
+            "speak with forked tongue",
+            "speaks with a forked tongue",
+            "forked tongued"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sharp tongue",
+          "aliases": [
+            "sharp tongued",
+            "acid tongue",
+            "acid tongued",
+            "vicious tongue",
+            "razor tongue"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tongue-lashing",
+          "aliases": [
+            "tongue lash",
+            "got a tongue lashing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bite your lip",
+          "aliases": [
+            "bite my lip",
+            "biting my lip",
+            "biting your lip"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Melt in your mouth",
+          "aliases": [
+            "melts in your mouth",
+            "melt in my mouth",
+            "melts in my mouth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Shoot your mouth off",
+          "aliases": [
+            "shooting your mouth off",
+            "shoot my mouth off",
+            "shoot off your mouth",
+            "shot my mouth off",
+            "shooting my mouth off",
+            "shoot off my mouth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Run your mouth",
+          "aliases": [
+            "running your mouth",
+            "run my mouth",
+            "running my mouth",
+            "runs his mouth",
+            "run off at the mouth",
+            "running off at the mouth",
+            "runs off at the mouth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Smart mouth",
+          "aliases": [
+            "smart mouthed",
+            "smartmouth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tight-lipped",
+          "aliases": [
+            "close lipped",
+            "tightlipped"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Out of the mouths of babes",
+          "aliases": [
+            "from the mouths of babes",
+            "mouths of babes",
+            "out of the mouth of babes"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Don't give me any lip",
+          "aliases": [
+            "dont give me lip",
+            "give me lip",
+            "giving lip",
+            "no lip",
+            "enough lip from you"
+          ],
+          "count": 3
+        },
+        {
+          "text": "From your lips to God's ears",
+          "aliases": [
+            "your lips to gods ears",
+            "from my lips to god's ears"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lipstick on a pig",
+          "aliases": [
+            "put lipstick on a pig",
+            "putting lipstick on a pig",
+            "lipstick on pig"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Heart in my mouth",
+          "aliases": [
+            "heart in your mouth",
+            "my heart was in my mouth",
+            "heart in mouth",
+            "my heart in my mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Foul mouth",
+          "aliases": [
+            "foul mouthed",
+            "foulmouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mouth breather",
+          "aliases": [
+            "mouthbreather"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Watch your tongue",
+          "aliases": [
+            "mind your tongue",
+            "watch ur tongue",
+            "guard your tongue",
+            "mind my tongue",
+            "guard my tongue"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hush your mouth",
+          "aliases": [
+            "hush ur mouth",
+            "hush my mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blabbermouth",
+          "aliases": [
+            "blabber mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lick your lips",
+          "aliases": [
+            "licking your lips",
+            "licking my lips",
+            "lick my lips",
+            "lips licking"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Another mouth to feed",
+          "aliases": [
+            "mouth to feed",
+            "mouths to feed",
+            "extra mouth to feed",
+            "hungry mouths to feed"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mouth-to-mouth",
+          "aliases": [
+            "mouth to mouth resuscitation"
+          ],
+          "count": 2
+        },
+        {
+          "text": "You said a mouthful",
+          "aliases": [
+            "said a mouthful",
+            "mouthful",
+            "thats a mouthful",
+            "what a mouthful"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Tongues wagging",
+          "aliases": [
+            "set tongues wagging",
+            "tongues will wag",
+            "tongues are wagging",
+            "wagging tongues"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Speak in tongues",
+          "aliases": [
+            "speaking in tongues",
+            "spoke in tongues",
+            "gift of tongues"
+          ],
+          "count": 2
+        },
+        {
+          "text": "On everyone's lips",
+          "aliases": [
+            "on the lips of everyone",
+            "on everybodys lips"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Butter wouldn't melt in your mouth",
+          "aliases": [
+            "butter wouldnt melt in his mouth",
+            "butter wouldnt melt",
+            "butter wouldn't melt in her mouth",
+            "butter wouldn't melt in my mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Down in the mouth",
+          "aliases": [
+            "down at the mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lip sync",
+          "aliases": [
+            "lip synch",
+            "lip syncing",
+            "lip synching",
+            "lip sync battle"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Many a slip 'twixt cup and lip",
+          "aliases": [
+            "theres many a slip twixt the cup and the lip",
+            "many a slip twixt the cup and the lip",
+            "many a slip between cup and lip",
+            "slip twixt cup and lip",
+            "many a slip between the cup and the lip"
+          ],
+          "count": 2
+        },
+        {
+          "text": "A closed mouth catches no flies",
+          "aliases": [
+            "a closed mouth gathers no flies",
+            "closed mouths catch no flies"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Closed mouths don't get fed",
+          "aliases": [
+            "closed mouth dont get fed",
+            "a closed mouth doesnt get fed",
+            "closed mouths dont eat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mouth is writing checks your body can't cash",
+          "aliases": [
+            "your mouth is writing checks your body cant cash",
+            "mouth writing checks",
+            "mouth writing checks your body cant cash",
+            "your mouth is writing checks",
+            "mouth is writing checks my body can't cash",
+            "mouth writing checks my body cant cash"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mealy-mouthed",
+          "aliases": [
+            "mealymouthed"
+          ],
+          "count": 1
+        },
+        {
+          "text": "All mouth and no trousers",
+          "aliases": [
+            "all mouth no trousers",
+            "all mouth",
+            "all mouth and trousers",
+            "all mouth and no action"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lip-smacking",
+          "aliases": [
+            "lip smacking good",
+            "smack your lips",
+            "smacking lips",
+            "smack my lips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fat lip",
+          "aliases": [
+            "give you a fat lip",
+            "gave him a fat lip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Leave a sour taste in your mouth",
+          "aliases": [
+            "sour taste in my mouth",
+            "sour taste in your mouth",
+            "left a sour taste in my mouth",
+            "leave a sour taste in my mouth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Never passed my lips",
+          "aliases": [
+            "pass your lips",
+            "passed my lips",
+            "passes your lips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lose your tongue",
+          "aliases": [
+            "lost your tongue",
+            "lost my tongue",
+            "lose my tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Get your tongue around",
+          "aliases": [
+            "get my tongue around",
+            "wrap your tongue around",
+            "wrap my tongue around"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Loose tongue",
+          "aliases": [
+            "loose tongued",
+            "loosen your tongue",
+            "loosened his tongue",
+            "loosen tongues",
+            "loosens the tongue",
+            "loosen my tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mouth like a sailor",
+          "aliases": [
+            "mouth like a sewer",
+            "mouth like a trucker",
+            "mouth like a gutter",
+            "swears like a sailor"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stick your tongue out",
+          "aliases": [
+            "stick out your tongue",
+            "sticking your tongue out",
+            "stick my tongue out",
+            "stick out my tongue",
+            "sticking my tongue out"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Find your tongue",
+          "aliases": [
+            "found my tongue",
+            "found your tongue",
+            "find my tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thin-lipped",
+          "count": 1
+        },
+        {
+          "text": "Mouthpiece",
+          "aliases": [
+            "a mouthpiece for"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lippy",
+          "aliases": [
+            "getting lippy",
+            "dont get lippy",
+            "dont be lippy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Marbles in your mouth",
+          "aliases": [
+            "mouth full of marbles",
+            "talking with marbles in your mouth",
+            "marbles in my mouth",
+            "talking with marbles in my mouth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shoot from the lip",
+          "count": 1
+        },
+        {
+          "text": "Talk out of both sides of your mouth",
+          "aliases": [
+            "talk out of the side of your mouth",
+            "out of the side of your mouth",
+            "talking out of both sides of your mouth",
+            "out of both sides of your mouth",
+            "speak out of both sides of your mouth",
+            "talk out of both sides of my mouth",
+            "talk out of the side of my mouth",
+            "out of the side of my mouth",
+            "talking out of both sides of my mouth",
+            "out of both sides of my mouth",
+            "speak out of both sides of my mouth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Honey tongue",
+          "aliases": [
+            "honey tongued",
+            "honeyed tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mouth agape",
+          "aliases": [
+            "mouth hanging open",
+            "mouth hanging wide open"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Swallow your tongue",
+          "aliases": [
+            "swallowed my tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wet your lips",
+          "aliases": [
+            "wet my lips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lip reading",
+          "aliases": [
+            "lip read",
+            "reading lips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cotton mouth",
+          "count": 1
+        },
+        {
+          "text": "Tongue and groove",
+          "aliases": [
+            "tongue in groove"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Purse your lips",
+          "aliases": [
+            "pursed lips",
+            "pursing lips",
+            "purse my lips",
+            "pursed his lips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Open your mouth and remove all doubt",
+          "aliases": [
+            "better to remain silent and be thought a fool",
+            "better to keep your mouth shut and be thought a fool",
+            "than to open your mouth and remove all doubt",
+            "remove all doubt",
+            "open my mouth and remove all doubt",
+            "better to keep my mouth shut and be thought a fool",
+            "than to open my mouth and remove all doubt"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lock lips",
+          "aliases": [
+            "locking lips",
+            "locked lips",
+            "lip lock",
+            "liplock",
+            "lip locking"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tongue hanging out",
+          "aliases": [
+            "tongue hanging out of your mouth",
+            "with your tongue hanging out",
+            "tongue out",
+            "tongue hanging out of my mouth",
+            "with my tongue hanging out"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Quivering lip",
+          "aliases": [
+            "lip quivering",
+            "trembling lip",
+            "lip trembling",
+            "bottom lip trembling",
+            "quivering bottom lip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "His lips are moving",
+          "aliases": [
+            "lips are moving",
+            "if their lips are moving",
+            "how do you know hes lying his lips are moving"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lips that touch liquor shall never touch mine",
+          "aliases": [
+            "lips that touch liquor",
+            "lips that touch liquor shall not touch mine"
+          ],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

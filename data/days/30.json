@@ -1,0 +1,5900 @@
+{
+  "day": 30,
+  "prompts": [
+    {
+      "id": "d30p1",
+      "prompt": "Name something people dip in chocolate",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Strawberries",
+          "count": 275,
+          "aliases": [
+            "chocolate covered strawberries",
+            "strawberies"
+          ]
+        },
+        {
+          "text": "Pretzels",
+          "count": 125,
+          "aliases": [
+            "pretzel rods",
+            "pretzel sticks"
+          ]
+        },
+        {
+          "text": "Marshmallows",
+          "count": 80,
+          "aliases": [
+            "marshmellow"
+          ]
+        },
+        {
+          "text": "Bananas",
+          "count": 70,
+          "aliases": [
+            "frozen banana",
+            "banana slices"
+          ]
+        },
+        {
+          "text": "Cookies",
+          "count": 35,
+          "aliases": [
+            "cookie",
+            "biscuits",
+            "nutter butters",
+            "animal crackers",
+            "digestives",
+            "digestive biscuits",
+            "tim tams",
+            "sandwich cookies",
+            "butter cookies",
+            "teddy grahams"
+          ]
+        },
+        {
+          "text": "Cherries",
+          "count": 32,
+          "aliases": [
+            "chocolate-covered cherries",
+            "maraschino cherries",
+            "cordial cherries"
+          ]
+        },
+        {
+          "text": "Potato chips",
+          "count": 32,
+          "aliases": [
+            "chips",
+            "crisps",
+            "ruffles",
+            "pringles",
+            "kettle chips"
+          ]
+        },
+        {
+          "text": "Fruit",
+          "count": 20,
+          "aliases": [
+            "fruit skewers",
+            "dried fruit",
+            "fresh fruit"
+          ]
+        },
+        {
+          "text": "Oreos",
+          "count": 18
+        },
+        {
+          "text": "Apples",
+          "count": 17,
+          "aliases": [
+            "apple slices",
+            "caramel apples",
+            "candy apples"
+          ]
+        },
+        {
+          "text": "Pineapple",
+          "count": 16,
+          "aliases": [
+            "pineapple chunks"
+          ]
+        },
+        {
+          "text": "Bacon",
+          "count": 15
+        },
+        {
+          "text": "Graham crackers",
+          "count": 12,
+          "aliases": [
+            "grahams"
+          ]
+        },
+        {
+          "text": "Almonds",
+          "count": 12
+        },
+        {
+          "text": "Churros",
+          "count": 10
+        },
+        {
+          "text": "Ice cream",
+          "count": 10,
+          "aliases": [
+            "ice cream bar",
+            "klondike",
+            "ice cream sandwich",
+            "frozen custard",
+            "popsicle"
+          ]
+        },
+        {
+          "text": "Nuts",
+          "count": 10,
+          "aliases": [
+            "mixed nuts"
+          ]
+        },
+        {
+          "text": "Oranges",
+          "count": 10,
+          "aliases": [
+            "orange slices",
+            "orange segments",
+            "clementines",
+            "tangerines",
+            "mandarins"
+          ]
+        },
+        {
+          "text": "Rice Krispies treats",
+          "count": 8,
+          "aliases": [
+            "rice krispie treats",
+            "rice crispy treats",
+            "krispie treats",
+            "rice krispy treats",
+            "rice krispie"
+          ]
+        },
+        {
+          "text": "Cake pops",
+          "count": 8
+        },
+        {
+          "text": "Donuts",
+          "count": 8,
+          "aliases": [
+            "doughnuts"
+          ]
+        },
+        {
+          "text": "Ice cream cone",
+          "count": 8,
+          "aliases": [
+            "cones",
+            "dipped cone",
+            "dip cone",
+            "waffle cone"
+          ]
+        },
+        {
+          "text": "Raspberries",
+          "count": 6
+        },
+        {
+          "text": "Coffee beans",
+          "count": 6,
+          "aliases": [
+            "espresso beans",
+            "coffee"
+          ]
+        },
+        {
+          "text": "Peanuts",
+          "count": 6
+        },
+        {
+          "text": "Caramels",
+          "count": 6,
+          "aliases": [
+            "caramel squares"
+          ]
+        },
+        {
+          "text": "Cake",
+          "count": 6,
+          "aliases": [
+            "pound cake",
+            "angel food cake",
+            "sponge cake",
+            "cake bites",
+            "twinkies",
+            "twinkie"
+          ]
+        },
+        {
+          "text": "Peanut butter balls",
+          "count": 5,
+          "aliases": [
+            "buckeyes",
+            "peanut butter",
+            "peanut butter cups"
+          ]
+        },
+        {
+          "text": "Cookie dough",
+          "count": 4,
+          "aliases": [
+            "cookie dough bites"
+          ]
+        },
+        {
+          "text": "Brownies",
+          "count": 4,
+          "aliases": [
+            "brownie",
+            "brownie bites"
+          ]
+        },
+        {
+          "text": "Biscotti",
+          "count": 4,
+          "aliases": [
+            "biscotto"
+          ]
+        },
+        {
+          "text": "Blueberries",
+          "count": 4
+        },
+        {
+          "text": "Grapes",
+          "count": 4
+        },
+        {
+          "text": "Mango",
+          "count": 4,
+          "aliases": [
+            "dried mango",
+            "mangoes"
+          ]
+        },
+        {
+          "text": "Apricots",
+          "count": 4,
+          "aliases": [
+            "dried apricots"
+          ]
+        },
+        {
+          "text": "Raisins",
+          "count": 4,
+          "aliases": [
+            "raisinets"
+          ]
+        },
+        {
+          "text": "Popcorn",
+          "count": 4
+        },
+        {
+          "text": "French fries",
+          "count": 4,
+          "aliases": [
+            "fries",
+            "frosty and fries"
+          ]
+        },
+        {
+          "text": "Crackers",
+          "count": 4,
+          "aliases": [
+            "ritz",
+            "ritz crackers",
+            "saltines",
+            "saltine crackers"
+          ]
+        },
+        {
+          "text": "Cheesecake",
+          "count": 3,
+          "aliases": [
+            "cheesecake bites",
+            "cheesecake on a stick"
+          ]
+        },
+        {
+          "text": "Waffles",
+          "count": 3
+        },
+        {
+          "text": "Wafers",
+          "count": 3,
+          "aliases": [
+            "wafer cookies",
+            "wafer sticks",
+            "pirouline",
+            "rolled wafers"
+          ]
+        },
+        {
+          "text": "Kiwi",
+          "count": 3,
+          "aliases": [
+            "kiwis",
+            "kiwi fruit"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 3,
+          "aliases": [
+            "coconut flakes",
+            "coconut macaroons",
+            "macaroons"
+          ]
+        },
+        {
+          "text": "Peeps",
+          "count": 3,
+          "aliases": [
+            "marshmallow peeps"
+          ]
+        },
+        {
+          "text": "Candy canes",
+          "count": 3,
+          "aliases": [
+            "peppermint sticks"
+          ]
+        },
+        {
+          "text": "Toffee",
+          "count": 3,
+          "aliases": [
+            "english toffee"
+          ]
+        },
+        {
+          "text": "Truffles",
+          "count": 3,
+          "aliases": [
+            "ganache"
+          ]
+        },
+        {
+          "text": "Orange peel",
+          "count": 3,
+          "aliases": [
+            "orangettes",
+            "candied orange peel",
+            "citrus peel",
+            "candied peel",
+            "candied citrus"
+          ]
+        },
+        {
+          "text": "Mint",
+          "count": 3,
+          "aliases": [
+            "peppermint",
+            "mint leaves",
+            "peppermint patties"
+          ]
+        },
+        {
+          "text": "Crickets",
+          "count": 3,
+          "aliases": [
+            "ants",
+            "insects",
+            "bugs",
+            "grasshoppers",
+            "scorpions"
+          ]
+        },
+        {
+          "text": "Fingers",
+          "count": 3,
+          "aliases": [
+            "your finger"
+          ]
+        },
+        {
+          "text": "Cashews",
+          "count": 2
+        },
+        {
+          "text": "Hazelnuts",
+          "count": 2,
+          "aliases": [
+            "filberts"
+          ]
+        },
+        {
+          "text": "Macadamia nuts",
+          "count": 2,
+          "aliases": [
+            "macadamias"
+          ]
+        },
+        {
+          "text": "Pecans",
+          "count": 2,
+          "aliases": [
+            "pecan turtles"
+          ]
+        },
+        {
+          "text": "Figs",
+          "count": 2,
+          "aliases": [
+            "dried figs"
+          ]
+        },
+        {
+          "text": "Dates",
+          "count": 2,
+          "aliases": [
+            "medjool dates"
+          ]
+        },
+        {
+          "text": "Cranberries",
+          "count": 2,
+          "aliases": [
+            "dried cranberries",
+            "craisins"
+          ]
+        },
+        {
+          "text": "Pears",
+          "count": 2
+        },
+        {
+          "text": "Shortbread",
+          "count": 2,
+          "aliases": [
+            "shortbread cookies"
+          ]
+        },
+        {
+          "text": "Pocky",
+          "count": 2,
+          "aliases": [
+            "pocky sticks"
+          ]
+        },
+        {
+          "text": "Gummy bears",
+          "count": 2,
+          "aliases": [
+            "gummies",
+            "gummy worms"
+          ]
+        },
+        {
+          "text": "Ginger",
+          "count": 2,
+          "aliases": [
+            "candied ginger",
+            "crystallized ginger"
+          ]
+        },
+        {
+          "text": "Madeleines",
+          "count": 2
+        },
+        {
+          "text": "Profiteroles",
+          "count": 2,
+          "aliases": [
+            "cream puffs",
+            "eclairs"
+          ]
+        },
+        {
+          "text": "Rice cakes",
+          "count": 2
+        },
+        {
+          "text": "Honeycomb",
+          "count": 2,
+          "aliases": [
+            "sponge toffee"
+          ]
+        },
+        {
+          "text": "Marzipan",
+          "count": 2
+        },
+        {
+          "text": "Spoons",
+          "count": 2,
+          "aliases": [
+            "hot chocolate spoons",
+            "hot cocoa spoons"
+          ]
+        },
+        {
+          "text": "Ladyfingers",
+          "count": 1,
+          "aliases": [
+            "savoiardi"
+          ]
+        },
+        {
+          "text": "Nougat",
+          "count": 1
+        },
+        {
+          "text": "Lollipops",
+          "count": 1
+        },
+        {
+          "text": "Croissants",
+          "count": 1
+        },
+        {
+          "text": "Watermelon",
+          "count": 1
+        },
+        {
+          "text": "Granola bars",
+          "count": 1,
+          "aliases": [
+            "granola"
+          ]
+        },
+        {
+          "text": "Cannoli",
+          "count": 1,
+          "aliases": [
+            "cannolis"
+          ]
+        },
+        {
+          "text": "Blackberries",
+          "count": 1
+        },
+        {
+          "text": "Prunes",
+          "count": 1
+        },
+        {
+          "text": "Pistachios",
+          "count": 1
+        },
+        {
+          "text": "Walnuts",
+          "count": 1
+        },
+        {
+          "text": "Brazil nuts",
+          "count": 1
+        },
+        {
+          "text": "Fortune cookies",
+          "count": 1,
+          "aliases": [
+            "fortune cookie"
+          ]
+        },
+        {
+          "text": "Stroopwafels",
+          "count": 1,
+          "aliases": [
+            "stroopwafel"
+          ]
+        },
+        {
+          "text": "Cheetos",
+          "count": 1,
+          "aliases": [
+            "cheese puffs"
+          ]
+        },
+        {
+          "text": "Sunflower seeds",
+          "count": 1,
+          "aliases": [
+            "sunny seeds"
+          ]
+        },
+        {
+          "text": "Pomegranate seeds",
+          "count": 1,
+          "aliases": [
+            "pomegranate",
+            "pomegranate arils"
+          ]
+        },
+        {
+          "text": "Peaches",
+          "count": 1,
+          "aliases": [
+            "peach"
+          ]
+        },
+        {
+          "text": "Turkish delight",
+          "count": 1,
+          "aliases": [
+            "lokum"
+          ]
+        },
+        {
+          "text": "Licorice",
+          "count": 1,
+          "aliases": [
+            "liquorice"
+          ]
+        },
+        {
+          "text": "Meringues",
+          "count": 1,
+          "aliases": [
+            "meringue"
+          ]
+        },
+        {
+          "text": "Petit fours",
+          "count": 1,
+          "aliases": [
+            "petits fours"
+          ]
+        },
+        {
+          "text": "Matzo",
+          "count": 1,
+          "aliases": [
+            "matzah",
+            "matzoh"
+          ]
+        },
+        {
+          "text": "S'mores",
+          "count": 1,
+          "aliases": [
+            "smores"
+          ]
+        },
+        {
+          "text": "Bread",
+          "count": 1,
+          "aliases": [
+            "toast",
+            "baguette",
+            "brioche"
+          ]
+        },
+        {
+          "text": "Goji berries",
+          "count": 1,
+          "aliases": [
+            "goji"
+          ]
+        },
+        {
+          "text": "Beef jerky",
+          "count": 1,
+          "aliases": [
+            "jerky"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30p2",
+      "prompt": "Name an invention or discovery that changed dentistry",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "X-rays",
+          "count": 180,
+          "aliases": [
+            "xray",
+            "radiography",
+            "radiographs",
+            "dental x-rays",
+            "roentgen rays",
+            "dental radiography"
+          ]
+        },
+        {
+          "text": "Fluoride",
+          "count": 100,
+          "aliases": [
+            "flouride",
+            "floride",
+            "fluorine",
+            "colorado brown stain",
+            "fluorosis"
+          ]
+        },
+        {
+          "text": "Anesthesia",
+          "count": 80,
+          "aliases": [
+            "anaesthesia",
+            "anesthetic",
+            "anaesthetic",
+            "numbing",
+            "numbing shot",
+            "anastasia",
+            "anesthesia shot"
+          ]
+        },
+        {
+          "text": "Dental drill",
+          "count": 55,
+          "aliases": [
+            "drill",
+            "high-speed drill",
+            "handpiece",
+            "high-speed handpiece",
+            "air turbine",
+            "air-driven handpiece",
+            "dental handpiece",
+            "air rotor",
+            "electric drill",
+            "turbine drill",
+            "airotor"
+          ]
+        },
+        {
+          "text": "Toothbrush",
+          "count": 40,
+          "aliases": [
+            "tooth brush",
+            "nylon toothbrush",
+            "nylon bristles",
+            "bristle toothbrush"
+          ]
+        },
+        {
+          "text": "Dental implants",
+          "count": 35,
+          "aliases": [
+            "implants",
+            "titanium implants",
+            "titanium"
+          ]
+        },
+        {
+          "text": "Local anesthesia",
+          "count": 30,
+          "aliases": [
+            "local anesthetic",
+            "local anaesthesia",
+            "local anaesthetic",
+            "local"
+          ]
+        },
+        {
+          "text": "Novocaine",
+          "count": 30,
+          "aliases": [
+            "novocain",
+            "procaine",
+            "novacaine"
+          ]
+        },
+        {
+          "text": "Nitrous oxide",
+          "count": 22,
+          "aliases": [
+            "laughing gas",
+            "n2o",
+            "nitrous",
+            "gas"
+          ]
+        },
+        {
+          "text": "Braces",
+          "count": 20,
+          "aliases": [
+            "orthodontics",
+            "orthodontic braces",
+            "brackets",
+            "ceramic brackets"
+          ]
+        },
+        {
+          "text": "Water fluoridation",
+          "count": 20,
+          "aliases": [
+            "fluoridation",
+            "fluoridated water",
+            "community water fluoridation",
+            "fluoride in water",
+            "water fluoride"
+          ]
+        },
+        {
+          "text": "Clear aligners",
+          "count": 16,
+          "aliases": [
+            "invisalign",
+            "aligners",
+            "clear braces",
+            "invisible braces"
+          ]
+        },
+        {
+          "text": "Dental floss",
+          "count": 16,
+          "aliases": [
+            "floss",
+            "flossing"
+          ]
+        },
+        {
+          "text": "Toothpaste",
+          "count": 16,
+          "aliases": [
+            "tooth paste"
+          ]
+        },
+        {
+          "text": "Electric toothbrush",
+          "count": 12,
+          "aliases": [
+            "power toothbrush",
+            "sonicare",
+            "oral-b electric"
+          ]
+        },
+        {
+          "text": "Amalgam",
+          "count": 12,
+          "aliases": [
+            "silver fillings",
+            "amalgam fillings",
+            "silver amalgam",
+            "dental amalgam"
+          ]
+        },
+        {
+          "text": "Composite resin",
+          "count": 12,
+          "aliases": [
+            "composite",
+            "tooth-colored fillings",
+            "white fillings",
+            "resin",
+            "bis-gma"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 12,
+          "aliases": [
+            "false teeth"
+          ]
+        },
+        {
+          "text": "Root canal",
+          "count": 12,
+          "aliases": [
+            "root canal treatment",
+            "endodontics",
+            "rct"
+          ]
+        },
+        {
+          "text": "3D printing",
+          "count": 12,
+          "aliases": [
+            "3d printers",
+            "3-d printing",
+            "three d printing"
+          ]
+        },
+        {
+          "text": "Lasers",
+          "count": 12,
+          "aliases": [
+            "dental laser",
+            "laser dentistry"
+          ]
+        },
+        {
+          "text": "Lidocaine",
+          "count": 10,
+          "aliases": [
+            "xylocaine",
+            "lignocaine"
+          ]
+        },
+        {
+          "text": "Fillings",
+          "count": 8,
+          "aliases": [
+            "dental fillings"
+          ]
+        },
+        {
+          "text": "Digital X-rays",
+          "count": 8,
+          "aliases": [
+            "digital radiography",
+            "digital radiographs",
+            "digital xray",
+            "digital sensors",
+            "sensors"
+          ]
+        },
+        {
+          "text": "Sterilization",
+          "count": 8,
+          "aliases": [
+            "autoclave",
+            "sterilizer",
+            "sterilisation",
+            "sterilizing",
+            "heat sterilization"
+          ]
+        },
+        {
+          "text": "Antibiotics",
+          "count": 8,
+          "aliases": [
+            "penicillin"
+          ]
+        },
+        {
+          "text": "CAD/CAM",
+          "count": 6,
+          "aliases": [
+            "cerec",
+            "cadcam",
+            "computer-aided design",
+            "chairside milling",
+            "milling machine"
+          ]
+        },
+        {
+          "text": "CBCT",
+          "count": 6,
+          "aliases": [
+            "cone beam ct",
+            "cone beam",
+            "ct scan",
+            "3d imaging",
+            "cone beam computed tomography",
+            "3d x-ray"
+          ]
+        },
+        {
+          "text": "Intraoral scanner",
+          "count": 6,
+          "aliases": [
+            "digital impressions",
+            "itero",
+            "scanner",
+            "intraoral scanning",
+            "digital scanner",
+            "intra-oral scanner",
+            "3d scanner"
+          ]
+        },
+        {
+          "text": "Sealants",
+          "count": 6,
+          "aliases": [
+            "dental sealants",
+            "pit and fissure sealants",
+            "fissure sealants"
+          ]
+        },
+        {
+          "text": "Suction",
+          "count": 6,
+          "aliases": [
+            "saliva ejector",
+            "high-volume evacuation",
+            "hve",
+            "vacuum",
+            "suction tip",
+            "high volume suction"
+          ]
+        },
+        {
+          "text": "Dental chair",
+          "count": 6,
+          "aliases": [
+            "reclining chair",
+            "chair",
+            "reclining dental chair",
+            "dentist chair"
+          ]
+        },
+        {
+          "text": "Gloves",
+          "count": 6,
+          "aliases": [
+            "latex gloves",
+            "nitrile gloves",
+            "rubber gloves",
+            "dental gloves"
+          ]
+        },
+        {
+          "text": "Crowns",
+          "count": 6,
+          "aliases": [
+            "dental crowns",
+            "porcelain crowns",
+            "gold crowns"
+          ]
+        },
+        {
+          "text": "Acid etching",
+          "count": 6,
+          "aliases": [
+            "acid etch",
+            "etching",
+            "enamel etching",
+            "acid-etch technique",
+            "etch"
+          ]
+        },
+        {
+          "text": "Bonding",
+          "count": 6,
+          "aliases": [
+            "dental bonding",
+            "bonding agents",
+            "adhesive dentistry",
+            "adhesives",
+            "dentin bonding"
+          ]
+        },
+        {
+          "text": "Porcelain veneers",
+          "count": 6,
+          "aliases": [
+            "veneers"
+          ]
+        },
+        {
+          "text": "Teeth whitening",
+          "count": 6,
+          "aliases": [
+            "whitening",
+            "bleaching",
+            "tooth whitening",
+            "whitening trays",
+            "carbamide peroxide"
+          ]
+        },
+        {
+          "text": "Osseointegration",
+          "count": 5,
+          "aliases": [
+            "branemark"
+          ]
+        },
+        {
+          "text": "Fluoride toothpaste",
+          "count": 5,
+          "aliases": [
+            "crest"
+          ]
+        },
+        {
+          "text": "Fluoride varnish",
+          "count": 5,
+          "aliases": [
+            "varnish"
+          ]
+        },
+        {
+          "text": "Panoramic X-ray",
+          "count": 5,
+          "aliases": [
+            "panorex",
+            "pano",
+            "panoramic",
+            "panoramic radiograph",
+            "panoramic xray"
+          ]
+        },
+        {
+          "text": "Ultrasonic scaler",
+          "count": 5,
+          "aliases": [
+            "cavitron",
+            "ultrasonic",
+            "ultrasonic scaling",
+            "piezo scaler"
+          ]
+        },
+        {
+          "text": "AI",
+          "count": 5,
+          "aliases": [
+            "artificial intelligence",
+            "machine learning"
+          ]
+        },
+        {
+          "text": "Porcelain teeth",
+          "count": 4,
+          "aliases": [
+            "porcelain",
+            "ceramic teeth",
+            "ceramics"
+          ]
+        },
+        {
+          "text": "Intraoral camera",
+          "count": 4,
+          "aliases": [
+            "intra-oral camera",
+            "dental camera"
+          ]
+        },
+        {
+          "text": "Dental mirror",
+          "count": 4,
+          "aliases": [
+            "mirror",
+            "mouth mirror"
+          ]
+        },
+        {
+          "text": "Dental syringe",
+          "count": 4,
+          "aliases": [
+            "cartridge syringe",
+            "aspirating syringe",
+            "syringe",
+            "carpule",
+            "anesthetic cartridge",
+            "disposable needle",
+            "needles",
+            "hypodermic needle",
+            "hypodermic syringe"
+          ]
+        },
+        {
+          "text": "Rubber dam",
+          "count": 4,
+          "aliases": [
+            "dental dam",
+            "dam"
+          ]
+        },
+        {
+          "text": "Water flosser",
+          "count": 4,
+          "aliases": [
+            "waterpik",
+            "water pik",
+            "oral irrigator"
+          ]
+        },
+        {
+          "text": "General anesthesia",
+          "count": 4,
+          "aliases": [
+            "general anaesthesia",
+            "general anesthetic",
+            "being put to sleep"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 4,
+          "aliases": [
+            "listerine",
+            "mouth wash",
+            "mouthrinse"
+          ]
+        },
+        {
+          "text": "Ether",
+          "count": 3,
+          "aliases": [
+            "ether anesthesia"
+          ]
+        },
+        {
+          "text": "Germ theory",
+          "count": 3,
+          "aliases": [
+            "chemoparasitic theory",
+            "miller's theory",
+            "acidogenic theory",
+            "bacteria cause cavities",
+            "plaque bacteria",
+            "bacteria",
+            "oral bacteria"
+          ]
+        },
+        {
+          "text": "Electricity",
+          "count": 3,
+          "aliases": [
+            "electric light",
+            "electric power"
+          ]
+        },
+        {
+          "text": "Dental loupes",
+          "count": 3,
+          "aliases": [
+            "loupes",
+            "magnification",
+            "magnifying loupes"
+          ]
+        },
+        {
+          "text": "Bone grafting",
+          "count": 3,
+          "aliases": [
+            "bone graft"
+          ]
+        },
+        {
+          "text": "Silver diamine fluoride",
+          "count": 3,
+          "aliases": [
+            "sdf"
+          ]
+        },
+        {
+          "text": "Impression materials",
+          "count": 3,
+          "aliases": [
+            "alginate",
+            "impressions",
+            "pvs",
+            "polyvinyl siloxane",
+            "dental impressions"
+          ]
+        },
+        {
+          "text": "Forceps",
+          "count": 3,
+          "aliases": [
+            "extraction forceps",
+            "dental forceps"
+          ]
+        },
+        {
+          "text": "Sedation",
+          "count": 3,
+          "aliases": [
+            "iv sedation",
+            "conscious sedation",
+            "sleep dentistry"
+          ]
+        },
+        {
+          "text": "Glass ionomer",
+          "count": 3,
+          "aliases": [
+            "glass ionomer cement",
+            "gic"
+          ]
+        },
+        {
+          "text": "Curing light",
+          "count": 3,
+          "aliases": [
+            "light curing",
+            "light-cured composite",
+            "light cure",
+            "blue light",
+            "uv light"
+          ]
+        },
+        {
+          "text": "Dental microscope",
+          "count": 2,
+          "aliases": [
+            "operating microscope",
+            "microscope",
+            "surgical microscope"
+          ]
+        },
+        {
+          "text": "Rotary endodontics",
+          "count": 2,
+          "aliases": [
+            "rotary files",
+            "niti files",
+            "nickel-titanium files",
+            "rotary endo"
+          ]
+        },
+        {
+          "text": "Apex locator",
+          "count": 2,
+          "aliases": [
+            "electronic apex locator"
+          ]
+        },
+        {
+          "text": "Gutta-percha",
+          "count": 2
+        },
+        {
+          "text": "Nitinol wire",
+          "count": 2,
+          "aliases": [
+            "niti wire",
+            "nickel titanium wire",
+            "nitinol",
+            "nickel-titanium archwire"
+          ]
+        },
+        {
+          "text": "Vulcanite",
+          "count": 2,
+          "aliases": [
+            "vulcanized rubber",
+            "vulcanite dentures",
+            "vulcanized rubber dentures"
+          ]
+        },
+        {
+          "text": "Acrylic",
+          "count": 2,
+          "aliases": [
+            "pmma",
+            "acrylic resin",
+            "acrylic dentures"
+          ]
+        },
+        {
+          "text": "Universal precautions",
+          "count": 2,
+          "aliases": [
+            "standard precautions",
+            "infection control"
+          ]
+        },
+        {
+          "text": "Streptococcus mutans",
+          "count": 2,
+          "aliases": [
+            "s mutans",
+            "strep mutans",
+            "mutans"
+          ]
+        },
+        {
+          "text": "Xylitol",
+          "count": 2
+        },
+        {
+          "text": "Chlorhexidine",
+          "count": 2,
+          "aliases": [
+            "peridex"
+          ]
+        },
+        {
+          "text": "Face masks",
+          "count": 2,
+          "aliases": [
+            "mask"
+          ]
+        },
+        {
+          "text": "Computers",
+          "count": 2,
+          "aliases": [
+            "digital records",
+            "electronic health records",
+            "ehr",
+            "software",
+            "practice management software"
+          ]
+        },
+        {
+          "text": "Bridges",
+          "count": 2,
+          "aliases": [
+            "dental bridges",
+            "fixed bridge"
+          ]
+        },
+        {
+          "text": "Dental hygienists",
+          "count": 2,
+          "aliases": [
+            "hygienist",
+            "dental hygiene"
+          ]
+        },
+        {
+          "text": "Zirconia",
+          "count": 2,
+          "aliases": [
+            "zirconia crowns",
+            "zirconium"
+          ]
+        },
+        {
+          "text": "Chloroform",
+          "count": 1
+        },
+        {
+          "text": "Electric pulp tester",
+          "count": 1,
+          "aliases": [
+            "pulp tester",
+            "pulp vitality tester"
+          ]
+        },
+        {
+          "text": "Air abrasion",
+          "count": 1
+        },
+        {
+          "text": "Hepatitis B vaccine",
+          "count": 1,
+          "aliases": [
+            "hep b vaccine",
+            "hepatitis vaccine"
+          ]
+        },
+        {
+          "text": "Guided tissue regeneration",
+          "count": 1,
+          "aliases": [
+            "gtr",
+            "guided bone regeneration",
+            "gbr"
+          ]
+        },
+        {
+          "text": "MTA",
+          "count": 1,
+          "aliases": [
+            "mineral trioxide aggregate"
+          ]
+        },
+        {
+          "text": "Edgewise appliance",
+          "count": 1,
+          "aliases": [
+            "edgewise",
+            "edgewise brackets"
+          ]
+        },
+        {
+          "text": "Foot-pedal drill",
+          "count": 1,
+          "aliases": [
+            "treadle drill",
+            "foot engine",
+            "foot drill",
+            "foot powered drill"
+          ]
+        },
+        {
+          "text": "Teledentistry",
+          "count": 1,
+          "aliases": [
+            "tele dentistry",
+            "telehealth"
+          ]
+        },
+        {
+          "text": "Calcium hydroxide",
+          "count": 1
+        },
+        {
+          "text": "Dental light",
+          "count": 1,
+          "aliases": [
+            "operatory light",
+            "overhead light",
+            "dental lamp"
+          ]
+        },
+        {
+          "text": "Mouthguards",
+          "count": 1,
+          "aliases": [
+            "mouth guard",
+            "sports mouthguard"
+          ]
+        },
+        {
+          "text": "Retainers",
+          "count": 1
+        },
+        {
+          "text": "Gold fillings",
+          "count": 1,
+          "aliases": [
+            "gold foil",
+            "gold inlays",
+            "gold"
+          ]
+        },
+        {
+          "text": "Dental schools",
+          "count": 1,
+          "aliases": [
+            "first dental school",
+            "dental college",
+            "baltimore college of dental surgery",
+            "dental education"
+          ]
+        },
+        {
+          "text": "Dental insurance",
+          "count": 1,
+          "aliases": [
+            "insurance"
+          ]
+        },
+        {
+          "text": "Cocaine",
+          "count": 1
+        },
+        {
+          "text": "Articaine",
+          "count": 1,
+          "aliases": [
+            "septocaine"
+          ]
+        },
+        {
+          "text": "Epinephrine",
+          "count": 1,
+          "aliases": [
+            "adrenaline",
+            "vasoconstrictor",
+            "epinephrine in anesthetic"
+          ]
+        },
+        {
+          "text": "Lithium disilicate",
+          "count": 1,
+          "aliases": [
+            "e.max",
+            "emax"
+          ]
+        },
+        {
+          "text": "Porcelain-fused-to-metal",
+          "count": 1,
+          "aliases": [
+            "pfm",
+            "porcelain fused to metal",
+            "pfm crowns"
+          ]
+        },
+        {
+          "text": "Lost-wax casting",
+          "count": 1,
+          "aliases": [
+            "casting",
+            "lost wax",
+            "cast gold",
+            "taggart",
+            "casting machine"
+          ]
+        },
+        {
+          "text": "Dental stone",
+          "count": 1,
+          "aliases": [
+            "plaster",
+            "plaster of paris",
+            "gypsum",
+            "stone models"
+          ]
+        },
+        {
+          "text": "Articulator",
+          "count": 1,
+          "aliases": [
+            "dental articulator",
+            "face bow",
+            "facebow"
+          ]
+        },
+        {
+          "text": "Dental cement",
+          "count": 1,
+          "aliases": [
+            "zinc phosphate",
+            "zinc oxide eugenol",
+            "zoe"
+          ]
+        },
+        {
+          "text": "Stainless steel crowns",
+          "count": 1,
+          "aliases": [
+            "ssc",
+            "stainless steel",
+            "stainless steel wire"
+          ]
+        },
+        {
+          "text": "Fiber optics",
+          "count": 1,
+          "aliases": [
+            "fiber optic handpiece",
+            "fiber optic lighting",
+            "fibre optics"
+          ]
+        },
+        {
+          "text": "Three-way syringe",
+          "count": 1,
+          "aliases": [
+            "3-way syringe",
+            "air water syringe",
+            "air/water syringe"
+          ]
+        },
+        {
+          "text": "Four-handed dentistry",
+          "count": 1,
+          "aliases": [
+            "four handed dentistry",
+            "sit-down dentistry",
+            "dental assistant"
+          ]
+        },
+        {
+          "text": "Electrosurgery",
+          "count": 1,
+          "aliases": [
+            "electrocautery",
+            "cautery",
+            "electrosurge"
+          ]
+        },
+        {
+          "text": "Piezosurgery",
+          "count": 1,
+          "aliases": [
+            "piezo surgery",
+            "piezoelectric surgery"
+          ]
+        },
+        {
+          "text": "Platelet-rich fibrin",
+          "count": 1,
+          "aliases": [
+            "prf",
+            "prp",
+            "platelet rich plasma"
+          ]
+        },
+        {
+          "text": "Stem cells",
+          "count": 1,
+          "aliases": [
+            "dental pulp stem cells",
+            "regenerative endodontics"
+          ]
+        },
+        {
+          "text": "Bioactive glass",
+          "count": 1,
+          "aliases": [
+            "novamin",
+            "bioglass"
+          ]
+        },
+        {
+          "text": "Hydroxyapatite",
+          "count": 1,
+          "aliases": [
+            "nano hydroxyapatite",
+            "nano-hydroxyapatite"
+          ]
+        },
+        {
+          "text": "Periodontal probe",
+          "count": 1,
+          "aliases": [
+            "probe",
+            "perio probe"
+          ]
+        },
+        {
+          "text": "Gracey curette",
+          "count": 1,
+          "aliases": [
+            "gracey",
+            "curettes",
+            "curette"
+          ]
+        },
+        {
+          "text": "Matrix band",
+          "count": 1,
+          "aliases": [
+            "tofflemire",
+            "matrix",
+            "matrix retainer"
+          ]
+        },
+        {
+          "text": "Black's classification",
+          "count": 1,
+          "aliases": [
+            "gv black",
+            "g.v. black",
+            "cavity classification",
+            "extension for prevention"
+          ]
+        },
+        {
+          "text": "Angle's classification",
+          "count": 1,
+          "aliases": [
+            "angle classification",
+            "malocclusion classification",
+            "edward angle"
+          ]
+        },
+        {
+          "text": "Cephalometrics",
+          "count": 1,
+          "aliases": [
+            "cephalometric x-ray",
+            "ceph",
+            "lateral ceph",
+            "cephalostat"
+          ]
+        },
+        {
+          "text": "Night guard",
+          "count": 1,
+          "aliases": [
+            "occlusal splint",
+            "occlusal guard",
+            "bite splint",
+            "splint"
+          ]
+        },
+        {
+          "text": "Palatal expander",
+          "count": 1,
+          "aliases": [
+            "rapid palatal expander",
+            "rpe",
+            "expander"
+          ]
+        },
+        {
+          "text": "Headgear",
+          "count": 1
+        },
+        {
+          "text": "Self-ligating brackets",
+          "count": 1,
+          "aliases": [
+            "damon",
+            "self ligating",
+            "damon braces"
+          ]
+        },
+        {
+          "text": "Mini implants",
+          "count": 1,
+          "aliases": [
+            "tads",
+            "temporary anchorage devices",
+            "mini screws"
+          ]
+        },
+        {
+          "text": "All-on-4",
+          "count": 1,
+          "aliases": [
+            "all on 4",
+            "all-on-four",
+            "all on four"
+          ]
+        },
+        {
+          "text": "Dental robot",
+          "count": 1,
+          "aliases": [
+            "robotics",
+            "robot",
+            "yomi",
+            "robotic surgery"
+          ]
+        },
+        {
+          "text": "Digital smile design",
+          "count": 1,
+          "aliases": [
+            "dsd",
+            "smile design"
+          ]
+        },
+        {
+          "text": "Caries detection device",
+          "count": 1,
+          "aliases": [
+            "diagnodent",
+            "laser fluorescence",
+            "caries detector"
+          ]
+        },
+        {
+          "text": "Oral cancer screening light",
+          "count": 1,
+          "aliases": [
+            "velscope",
+            "oral cancer screening",
+            "tissue fluorescence"
+          ]
+        },
+        {
+          "text": "Disclosing tablets",
+          "count": 1,
+          "aliases": [
+            "disclosing solution",
+            "disclosing agent",
+            "plaque disclosing"
+          ]
+        },
+        {
+          "text": "Interdental brush",
+          "count": 1,
+          "aliases": [
+            "proxabrush",
+            "interdental brushes"
+          ]
+        },
+        {
+          "text": "Sugar-free gum",
+          "count": 1,
+          "aliases": [
+            "sugarless gum",
+            "chewing gum",
+            "trident"
+          ]
+        },
+        {
+          "text": "Ibuprofen",
+          "count": 1,
+          "aliases": [
+            "nsaids",
+            "advil"
+          ]
+        },
+        {
+          "text": "Sugar",
+          "count": 1,
+          "aliases": [
+            "refined sugar",
+            "sugar cane"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30p3",
+      "prompt": "Name something besides teeth that people polish",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Shoes",
+          "count": 260,
+          "aliases": [
+            "dress shoes",
+            "leather shoes",
+            "shoe shine",
+            "shine shoes",
+            "sneakers"
+          ]
+        },
+        {
+          "text": "Nails",
+          "count": 125,
+          "aliases": [
+            "fingernails",
+            "manicure",
+            "finger nails",
+            "nail polish"
+          ]
+        },
+        {
+          "text": "Silver",
+          "count": 90,
+          "aliases": [
+            "silverware",
+            "cutlery",
+            "flatware",
+            "sterling silver",
+            "silver spoons"
+          ]
+        },
+        {
+          "text": "Cars",
+          "count": 80,
+          "aliases": [
+            "vehicle",
+            "car paint",
+            "paintwork",
+            "paint",
+            "dashboard",
+            "dash",
+            "wax the car"
+          ]
+        },
+        {
+          "text": "Furniture",
+          "count": 50,
+          "aliases": [
+            "wood furniture",
+            "tables",
+            "desk",
+            "dresser",
+            "wooden furniture",
+            "cabinets"
+          ]
+        },
+        {
+          "text": "Jewelry",
+          "count": 45,
+          "aliases": [
+            "jewellery",
+            "rings",
+            "necklace",
+            "bracelet"
+          ]
+        },
+        {
+          "text": "Floors",
+          "count": 35,
+          "aliases": [
+            "hardwood floors",
+            "wood floors",
+            "flooring"
+          ]
+        },
+        {
+          "text": "Boots",
+          "count": 30,
+          "aliases": [
+            "combat boots",
+            "military boots",
+            "army boots",
+            "leather boots"
+          ]
+        },
+        {
+          "text": "Rocks",
+          "count": 25,
+          "aliases": [
+            "stones",
+            "rock tumbling",
+            "pebbles",
+            "tumbled stones",
+            "sea glass",
+            "rock tumbler",
+            "geodes"
+          ]
+        },
+        {
+          "text": "Brass",
+          "count": 17,
+          "aliases": [
+            "brass fixtures",
+            "brass ornaments",
+            "brass casings",
+            "shell casings",
+            "brass rail",
+            "brass bed"
+          ]
+        },
+        {
+          "text": "Apples",
+          "count": 16
+        },
+        {
+          "text": "Gemstones",
+          "count": 12,
+          "aliases": [
+            "gems",
+            "precious stones",
+            "jewels",
+            "agates",
+            "jade",
+            "opal"
+          ]
+        },
+        {
+          "text": "Mirrors",
+          "count": 10
+        },
+        {
+          "text": "Trophies",
+          "count": 10
+        },
+        {
+          "text": "Wood",
+          "count": 10,
+          "aliases": [
+            "woodwork",
+            "hardwood",
+            "wooden",
+            "timber",
+            "banister",
+            "handrail",
+            "railing",
+            "stair rail"
+          ]
+        },
+        {
+          "text": "Glasses",
+          "count": 8,
+          "aliases": [
+            "eyeglasses",
+            "lenses",
+            "spectacles",
+            "lens",
+            "sunglasses"
+          ]
+        },
+        {
+          "text": "Diamonds",
+          "count": 6
+        },
+        {
+          "text": "Gold",
+          "count": 6,
+          "aliases": [
+            "gold jewelry"
+          ]
+        },
+        {
+          "text": "Windows",
+          "count": 6,
+          "aliases": [
+            "glass",
+            "windshield",
+            "car windows"
+          ]
+        },
+        {
+          "text": "Wheels",
+          "count": 6,
+          "aliases": [
+            "rims",
+            "hubcaps",
+            "hub caps",
+            "alloys"
+          ]
+        },
+        {
+          "text": "Resume",
+          "count": 6,
+          "aliases": [
+            "cv",
+            "curriculum vitae"
+          ]
+        },
+        {
+          "text": "Essay",
+          "count": 6,
+          "aliases": [
+            "paper",
+            "writing",
+            "draft",
+            "manuscript",
+            "writing skills"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 6,
+          "aliases": [
+            "false teeth"
+          ]
+        },
+        {
+          "text": "Toenails",
+          "count": 5,
+          "aliases": [
+            "toe nails",
+            "pedicure"
+          ]
+        },
+        {
+          "text": "Marble",
+          "count": 5,
+          "aliases": [
+            "marble floors",
+            "marble countertops"
+          ]
+        },
+        {
+          "text": "Chrome",
+          "count": 5,
+          "aliases": [
+            "chrome bumper",
+            "bumpers",
+            "exhaust",
+            "exhaust pipes",
+            "tailpipe"
+          ]
+        },
+        {
+          "text": "Granite",
+          "count": 4,
+          "aliases": [
+            "granite countertop"
+          ]
+        },
+        {
+          "text": "Countertops",
+          "count": 4,
+          "aliases": [
+            "counters",
+            "kitchen counter"
+          ]
+        },
+        {
+          "text": "Stainless steel",
+          "count": 4,
+          "aliases": [
+            "appliances",
+            "stainless appliances",
+            "stainless steel appliances",
+            "fridge",
+            "sink",
+            "kitchen sink"
+          ]
+        },
+        {
+          "text": "Motorcycle",
+          "count": 4,
+          "aliases": [
+            "motorbike",
+            "bike tank"
+          ]
+        },
+        {
+          "text": "Coins",
+          "count": 4
+        },
+        {
+          "text": "Pots and pans",
+          "count": 4,
+          "aliases": [
+            "pots",
+            "pans",
+            "cookware",
+            "copper pots",
+            "copper pans"
+          ]
+        },
+        {
+          "text": "Metal",
+          "count": 4,
+          "aliases": [
+            "steel",
+            "aluminum",
+            "aluminium",
+            "sheet metal"
+          ]
+        },
+        {
+          "text": "Bowling ball",
+          "count": 4
+        },
+        {
+          "text": "Leather",
+          "count": 4,
+          "aliases": [
+            "leather jacket",
+            "leather bag",
+            "purse",
+            "handbag",
+            "leather goods",
+            "belt"
+          ]
+        },
+        {
+          "text": "Boat",
+          "count": 3,
+          "aliases": [
+            "yacht",
+            "sailboat"
+          ]
+        },
+        {
+          "text": "Headlights",
+          "count": 3,
+          "aliases": [
+            "car headlights"
+          ]
+        },
+        {
+          "text": "Copper",
+          "count": 3,
+          "aliases": [
+            "copper kettle"
+          ]
+        },
+        {
+          "text": "Knives",
+          "count": 3,
+          "aliases": [
+            "knife",
+            "blades"
+          ]
+        },
+        {
+          "text": "Medals",
+          "count": 3
+        },
+        {
+          "text": "Doorknobs",
+          "count": 3,
+          "aliases": [
+            "door knobs",
+            "door handles",
+            "door knocker",
+            "handles"
+          ]
+        },
+        {
+          "text": "Guitar",
+          "count": 3,
+          "aliases": [
+            "electric guitar"
+          ]
+        },
+        {
+          "text": "Piano",
+          "count": 3,
+          "aliases": [
+            "grand piano"
+          ]
+        },
+        {
+          "text": "Brass instruments",
+          "count": 3,
+          "aliases": [
+            "trumpet",
+            "trombone",
+            "tuba",
+            "saxophone",
+            "french horn",
+            "instrument",
+            "flute"
+          ]
+        },
+        {
+          "text": "Speech",
+          "count": 3,
+          "aliases": [
+            "presentation",
+            "pitch",
+            "talk"
+          ]
+        },
+        {
+          "text": "Skills",
+          "count": 3,
+          "aliases": [
+            "your skills"
+          ]
+        },
+        {
+          "text": "Watch",
+          "count": 3,
+          "aliases": [
+            "wristwatch",
+            "watch face"
+          ]
+        },
+        {
+          "text": "Crowns",
+          "count": 3,
+          "aliases": [
+            "dental crowns",
+            "royal crown",
+            "veneers"
+          ]
+        },
+        {
+          "text": "Faucets",
+          "count": 3,
+          "aliases": [
+            "taps",
+            "fixtures",
+            "bathroom fixtures"
+          ]
+        },
+        {
+          "text": "Swords",
+          "count": 2
+        },
+        {
+          "text": "Armor",
+          "count": 2,
+          "aliases": [
+            "armour",
+            "suit of armor",
+            "breastplate"
+          ]
+        },
+        {
+          "text": "Badges",
+          "count": 2
+        },
+        {
+          "text": "Buttons",
+          "count": 2,
+          "aliases": [
+            "brass buttons",
+            "uniform buttons"
+          ]
+        },
+        {
+          "text": "Belt buckle",
+          "count": 2,
+          "aliases": [
+            "buckle"
+          ]
+        },
+        {
+          "text": "Fillings",
+          "count": 2,
+          "aliases": [
+            "amalgam",
+            "amalgam fillings",
+            "restorations"
+          ]
+        },
+        {
+          "text": "Bike",
+          "count": 2,
+          "aliases": [
+            "bicycle"
+          ]
+        },
+        {
+          "text": "Saddle",
+          "count": 2,
+          "aliases": [
+            "tack",
+            "horse tack"
+          ]
+        },
+        {
+          "text": "Helmet",
+          "count": 2,
+          "aliases": [
+            "military helmet"
+          ]
+        },
+        {
+          "text": "Statues",
+          "count": 2,
+          "aliases": [
+            "bronze",
+            "sculpture",
+            "monument"
+          ]
+        },
+        {
+          "text": "Concrete",
+          "count": 2,
+          "aliases": [
+            "polished concrete",
+            "concrete floors",
+            "terrazzo"
+          ]
+        },
+        {
+          "text": "Tiles",
+          "count": 2
+        },
+        {
+          "text": "Crystal",
+          "count": 2,
+          "aliases": [
+            "crystal glasses",
+            "quartz",
+            "glassware",
+            "wine glasses",
+            "chandelier"
+          ]
+        },
+        {
+          "text": "Guns",
+          "count": 2,
+          "aliases": [
+            "rifle",
+            "firearms",
+            "pistol"
+          ]
+        },
+        {
+          "text": "Pewter",
+          "count": 1
+        },
+        {
+          "text": "Candlesticks",
+          "count": 1,
+          "aliases": [
+            "candle holders",
+            "candelabra"
+          ]
+        },
+        {
+          "text": "Teapot",
+          "count": 1,
+          "aliases": [
+            "tea set",
+            "tea service",
+            "silver tea set"
+          ]
+        },
+        {
+          "text": "Headstones",
+          "count": 1,
+          "aliases": [
+            "gravestone",
+            "tombstone"
+          ]
+        },
+        {
+          "text": "Airplane",
+          "count": 1,
+          "aliases": [
+            "aircraft",
+            "plane"
+          ]
+        },
+        {
+          "text": "Pearls",
+          "count": 1
+        },
+        {
+          "text": "Amber",
+          "count": 1
+        },
+        {
+          "text": "Shells",
+          "count": 1,
+          "aliases": [
+            "seashells"
+          ]
+        },
+        {
+          "text": "Violin",
+          "count": 1,
+          "aliases": [
+            "cello",
+            "fiddle"
+          ]
+        },
+        {
+          "text": "Cufflinks",
+          "count": 1,
+          "aliases": [
+            "cuff links"
+          ]
+        },
+        {
+          "text": "Performance",
+          "count": 1,
+          "aliases": [
+            "act",
+            "routine",
+            "your act",
+            "manners",
+            "image",
+            "reputation",
+            "personal brand",
+            "persona"
+          ]
+        },
+        {
+          "text": "Hooves",
+          "count": 1,
+          "aliases": [
+            "hoof",
+            "horse hooves",
+            "hoof polish"
+          ]
+        },
+        {
+          "text": "Telescope mirror",
+          "count": 1,
+          "aliases": [
+            "telescope",
+            "telescope lens"
+          ]
+        },
+        {
+          "text": "Silicon wafers",
+          "count": 1,
+          "aliases": [
+            "wafers",
+            "semiconductor wafers"
+          ]
+        },
+        {
+          "text": "Cymbals",
+          "count": 1,
+          "aliases": [
+            "cymbal",
+            "drums",
+            "drum kit"
+          ]
+        },
+        {
+          "text": "Golf clubs",
+          "count": 1,
+          "aliases": [
+            "golf club",
+            "irons"
+          ]
+        },
+        {
+          "text": "Bell",
+          "count": 1,
+          "aliases": [
+            "bells",
+            "church bell"
+          ]
+        },
+        {
+          "text": "Fossils",
+          "count": 1,
+          "aliases": [
+            "fossil"
+          ]
+        },
+        {
+          "text": "Antlers",
+          "count": 1,
+          "aliases": [
+            "antler",
+            "deer antlers"
+          ]
+        },
+        {
+          "text": "Ivory",
+          "count": 1
+        },
+        {
+          "text": "Skin",
+          "count": 1,
+          "aliases": [
+            "face",
+            "body polish",
+            "microdermabrasion",
+            "lips",
+            "lip polish"
+          ]
+        },
+        {
+          "text": "Code",
+          "count": 1,
+          "aliases": [
+            "software",
+            "program",
+            "app",
+            "website"
+          ]
+        },
+        {
+          "text": "Song",
+          "count": 1,
+          "aliases": [
+            "music",
+            "track",
+            "album",
+            "lyrics"
+          ]
+        },
+        {
+          "text": "Project",
+          "count": 1,
+          "aliases": [
+            "work",
+            "product",
+            "design",
+            "proposal",
+            "pitch deck"
+          ]
+        },
+        {
+          "text": "Plate of food",
+          "count": 1,
+          "aliases": [
+            "plate",
+            "food",
+            "meal",
+            "leftovers",
+            "bottle of wine",
+            "dessert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30p4",
+      "prompt": "Name a part of the brain",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Cerebellum",
+          "count": 136,
+          "aliases": [
+            "cerebelum",
+            "cerebellem",
+            "little brain"
+          ]
+        },
+        {
+          "text": "Cerebrum",
+          "count": 120,
+          "aliases": [
+            "cerebral",
+            "cerebrum brain"
+          ]
+        },
+        {
+          "text": "Frontal lobe",
+          "count": 100,
+          "aliases": [
+            "frontal",
+            "frontal cortex"
+          ]
+        },
+        {
+          "text": "Brainstem",
+          "count": 70,
+          "aliases": [
+            "brain stem",
+            "lizard brain",
+            "reptilian brain"
+          ]
+        },
+        {
+          "text": "Hippocampus",
+          "count": 65,
+          "aliases": [
+            "hippocampi",
+            "hipocampus",
+            "hippocampas"
+          ]
+        },
+        {
+          "text": "Amygdala",
+          "count": 50,
+          "aliases": [
+            "amygdalae",
+            "amigdala",
+            "amygdyla",
+            "fear center"
+          ]
+        },
+        {
+          "text": "Hypothalamus",
+          "count": 40,
+          "aliases": [
+            "hypothalmus",
+            "hypothalamas"
+          ]
+        },
+        {
+          "text": "Temporal lobe",
+          "count": 40,
+          "aliases": [
+            "temporal",
+            "temporal cortex"
+          ]
+        },
+        {
+          "text": "Occipital lobe",
+          "count": 35,
+          "aliases": [
+            "occipital",
+            "occipital cortex"
+          ]
+        },
+        {
+          "text": "Parietal lobe",
+          "count": 35,
+          "aliases": [
+            "parietal",
+            "parietal cortex"
+          ]
+        },
+        {
+          "text": "Thalamus",
+          "count": 30,
+          "aliases": [
+            "thalamas",
+            "thalami"
+          ]
+        },
+        {
+          "text": "Medulla oblongata",
+          "count": 30,
+          "aliases": [
+            "medulla",
+            "medula",
+            "medulla oblongota"
+          ]
+        },
+        {
+          "text": "Prefrontal cortex",
+          "count": 25,
+          "aliases": [
+            "pfc",
+            "prefrontal",
+            "pre-frontal cortex",
+            "prefrontal lobe"
+          ]
+        },
+        {
+          "text": "Pons",
+          "count": 20
+        },
+        {
+          "text": "Cerebral cortex",
+          "count": 20,
+          "aliases": [
+            "cortex",
+            "neocortex",
+            "cerebral cortices"
+          ]
+        },
+        {
+          "text": "Corpus callosum",
+          "count": 20,
+          "aliases": [
+            "corpus collosum",
+            "corpus calosum"
+          ]
+        },
+        {
+          "text": "Pituitary gland",
+          "count": 15,
+          "aliases": [
+            "pituitary",
+            "hypophysis"
+          ]
+        },
+        {
+          "text": "Pineal gland",
+          "count": 10,
+          "aliases": [
+            "pineal",
+            "pineal body",
+            "third eye"
+          ]
+        },
+        {
+          "text": "Midbrain",
+          "count": 10,
+          "aliases": [
+            "mesencephalon",
+            "mid brain"
+          ]
+        },
+        {
+          "text": "Basal ganglia",
+          "count": 8,
+          "aliases": [
+            "basal nuclei",
+            "basal ganglion"
+          ]
+        },
+        {
+          "text": "Gray matter",
+          "count": 8,
+          "aliases": [
+            "grey matter",
+            "gray",
+            "grey"
+          ]
+        },
+        {
+          "text": "Broca's area",
+          "count": 8,
+          "aliases": [
+            "broca"
+          ]
+        },
+        {
+          "text": "Limbic system",
+          "count": 6,
+          "aliases": [
+            "limbic"
+          ]
+        },
+        {
+          "text": "Hemispheres",
+          "count": 6,
+          "aliases": [
+            "left hemisphere",
+            "right hemisphere",
+            "cerebral hemisphere",
+            "left brain",
+            "right brain"
+          ]
+        },
+        {
+          "text": "Motor cortex",
+          "count": 6,
+          "aliases": [
+            "primary motor cortex",
+            "precentral gyrus",
+            "m1",
+            "motor strip"
+          ]
+        },
+        {
+          "text": "White matter",
+          "count": 5,
+          "aliases": [
+            "white"
+          ]
+        },
+        {
+          "text": "Wernicke's area",
+          "count": 5,
+          "aliases": [
+            "wernicke"
+          ]
+        },
+        {
+          "text": "Somatosensory cortex",
+          "count": 4,
+          "aliases": [
+            "sensory cortex",
+            "postcentral gyrus",
+            "s1",
+            "primary somatosensory cortex",
+            "sensory strip"
+          ]
+        },
+        {
+          "text": "Visual cortex",
+          "count": 4,
+          "aliases": [
+            "v1",
+            "primary visual cortex",
+            "striate cortex"
+          ]
+        },
+        {
+          "text": "Ventricles",
+          "count": 4,
+          "aliases": [
+            "lateral ventricle",
+            "third ventricle",
+            "fourth ventricle",
+            "ventricular system"
+          ]
+        },
+        {
+          "text": "Insula",
+          "count": 3,
+          "aliases": [
+            "insular cortex",
+            "insula lobe",
+            "insular lobe"
+          ]
+        },
+        {
+          "text": "Cingulate gyrus",
+          "count": 3,
+          "aliases": [
+            "cingulate cortex",
+            "anterior cingulate",
+            "acc",
+            "cingulate",
+            "anterior cingulate cortex"
+          ]
+        },
+        {
+          "text": "Meninges",
+          "count": 3,
+          "aliases": [
+            "dura mater",
+            "dura",
+            "arachnoid",
+            "pia mater",
+            "arachnoid mater",
+            "pia",
+            "meninx"
+          ]
+        },
+        {
+          "text": "Neurons",
+          "count": 3,
+          "aliases": [
+            "nerve cells",
+            "brain cells",
+            "synapses",
+            "axons",
+            "dendrites"
+          ]
+        },
+        {
+          "text": "Auditory cortex",
+          "count": 2,
+          "aliases": [
+            "primary auditory cortex",
+            "a1",
+            "heschl",
+            "heschls gyrus",
+            "transverse temporal gyrus"
+          ]
+        },
+        {
+          "text": "Substantia nigra",
+          "count": 2
+        },
+        {
+          "text": "Nucleus accumbens",
+          "count": 2,
+          "aliases": [
+            "accumbens",
+            "pleasure center",
+            "reward center"
+          ]
+        },
+        {
+          "text": "Olfactory bulb",
+          "count": 2
+        },
+        {
+          "text": "Gyri",
+          "count": 2,
+          "aliases": [
+            "gyrus",
+            "folds",
+            "wrinkles"
+          ]
+        },
+        {
+          "text": "Sulci",
+          "count": 2,
+          "aliases": [
+            "sulcus",
+            "central sulcus",
+            "fissures"
+          ]
+        },
+        {
+          "text": "Forebrain",
+          "count": 2,
+          "aliases": [
+            "prosencephalon"
+          ]
+        },
+        {
+          "text": "Hindbrain",
+          "count": 2,
+          "aliases": [
+            "rhombencephalon"
+          ]
+        },
+        {
+          "text": "Glial cells",
+          "count": 1,
+          "aliases": [
+            "glia",
+            "neuroglia",
+            "astrocytes",
+            "microglia",
+            "oligodendrocytes"
+          ]
+        },
+        {
+          "text": "Cerebral aqueduct",
+          "count": 1,
+          "aliases": [
+            "aqueduct of sylvius"
+          ]
+        },
+        {
+          "text": "Choroid plexus",
+          "count": 1
+        },
+        {
+          "text": "Caudate nucleus",
+          "count": 1,
+          "aliases": [
+            "caudate"
+          ]
+        },
+        {
+          "text": "Putamen",
+          "count": 1
+        },
+        {
+          "text": "Globus pallidus",
+          "count": 1
+        },
+        {
+          "text": "Striatum",
+          "count": 1
+        },
+        {
+          "text": "Reticular formation",
+          "count": 1,
+          "aliases": [
+            "reticular activating system",
+            "ras"
+          ]
+        },
+        {
+          "text": "Fornix",
+          "count": 1
+        },
+        {
+          "text": "Mammillary bodies",
+          "count": 1,
+          "aliases": [
+            "mamillary bodies"
+          ]
+        },
+        {
+          "text": "Optic chiasm",
+          "count": 1,
+          "aliases": [
+            "optic chiasma"
+          ]
+        },
+        {
+          "text": "Superior colliculus",
+          "count": 1,
+          "aliases": [
+            "colliculi",
+            "inferior colliculus",
+            "colliculus",
+            "tectum"
+          ]
+        },
+        {
+          "text": "Cerebral peduncles",
+          "count": 1,
+          "aliases": [
+            "crus cerebri"
+          ]
+        },
+        {
+          "text": "Vermis",
+          "count": 1,
+          "aliases": [
+            "cerebellar vermis"
+          ]
+        },
+        {
+          "text": "Septum pellucidum",
+          "count": 1
+        },
+        {
+          "text": "Lateral sulcus",
+          "count": 1,
+          "aliases": [
+            "sylvian fissure",
+            "lateral fissure"
+          ]
+        },
+        {
+          "text": "Longitudinal fissure",
+          "count": 1,
+          "aliases": [
+            "interhemispheric fissure",
+            "great longitudinal fissure"
+          ]
+        },
+        {
+          "text": "Diencephalon",
+          "count": 1
+        },
+        {
+          "text": "Telencephalon",
+          "count": 1
+        },
+        {
+          "text": "Claustrum",
+          "count": 1
+        },
+        {
+          "text": "Subthalamic nucleus",
+          "count": 1
+        },
+        {
+          "text": "Red nucleus",
+          "count": 1
+        },
+        {
+          "text": "Locus coeruleus",
+          "count": 1,
+          "aliases": [
+            "locus ceruleus"
+          ]
+        },
+        {
+          "text": "Entorhinal cortex",
+          "count": 1
+        },
+        {
+          "text": "Dentate gyrus",
+          "count": 1
+        },
+        {
+          "text": "Angular gyrus",
+          "count": 1
+        },
+        {
+          "text": "Fusiform gyrus",
+          "count": 1,
+          "aliases": [
+            "fusiform face area",
+            "ffa"
+          ]
+        },
+        {
+          "text": "Orbitofrontal cortex",
+          "count": 1,
+          "aliases": [
+            "ofc"
+          ]
+        },
+        {
+          "text": "Internal capsule",
+          "count": 1
+        },
+        {
+          "text": "Arbor vitae",
+          "count": 1
+        },
+        {
+          "text": "Purkinje cells",
+          "count": 1,
+          "aliases": [
+            "purkinje"
+          ]
+        },
+        {
+          "text": "Inferior olive",
+          "count": 1,
+          "aliases": [
+            "olive",
+            "olivary nucleus",
+            "olivary body"
+          ]
+        },
+        {
+          "text": "Premotor cortex",
+          "count": 1,
+          "aliases": [
+            "supplementary motor area",
+            "sma"
+          ]
+        },
+        {
+          "text": "Habenula",
+          "count": 1
+        },
+        {
+          "text": "Area postrema",
+          "count": 1
+        },
+        {
+          "text": "Trigeminal nucleus",
+          "count": 1,
+          "aliases": [
+            "trigeminal nuclei",
+            "spinal trigeminal nucleus",
+            "trigeminal motor nucleus",
+            "mesencephalic trigeminal nucleus",
+            "principal sensory nucleus",
+            "chief sensory nucleus"
+          ]
+        },
+        {
+          "text": "Brodmann areas",
+          "count": 1
+        },
+        {
+          "text": "Lobes",
+          "count": 1,
+          "aliases": [
+            "brain lobes",
+            "four lobes"
+          ]
+        },
+        {
+          "text": "Epithalamus",
+          "count": 1
+        },
+        {
+          "text": "Metencephalon",
+          "count": 1
+        },
+        {
+          "text": "Myelencephalon",
+          "count": 1
+        },
+        {
+          "text": "Precuneus",
+          "count": 1
+        },
+        {
+          "text": "Cuneus",
+          "count": 1
+        },
+        {
+          "text": "Lingual gyrus",
+          "count": 1
+        },
+        {
+          "text": "Parahippocampal gyrus",
+          "count": 1,
+          "aliases": [
+            "parahippocampal cortex"
+          ]
+        },
+        {
+          "text": "Superior temporal gyrus",
+          "count": 1,
+          "aliases": [
+            "stg",
+            "superior temporal"
+          ]
+        },
+        {
+          "text": "Inferior frontal gyrus",
+          "count": 1,
+          "aliases": [
+            "ifg"
+          ]
+        },
+        {
+          "text": "Supramarginal gyrus",
+          "count": 1
+        },
+        {
+          "text": "Calcarine sulcus",
+          "count": 1,
+          "aliases": [
+            "calcarine fissure"
+          ]
+        },
+        {
+          "text": "Septal nuclei",
+          "count": 1,
+          "aliases": [
+            "septal area"
+          ]
+        },
+        {
+          "text": "Ventral tegmental area",
+          "count": 1,
+          "aliases": [
+            "vta"
+          ]
+        },
+        {
+          "text": "Periaqueductal gray",
+          "count": 1,
+          "aliases": [
+            "pag",
+            "periaqueductal grey"
+          ]
+        },
+        {
+          "text": "Raphe nuclei",
+          "count": 1,
+          "aliases": [
+            "raphe"
+          ]
+        },
+        {
+          "text": "Suprachiasmatic nucleus",
+          "count": 1,
+          "aliases": [
+            "scn"
+          ]
+        },
+        {
+          "text": "Lateral geniculate nucleus",
+          "count": 1,
+          "aliases": [
+            "lgn",
+            "lateral geniculate body"
+          ]
+        },
+        {
+          "text": "Medial geniculate nucleus",
+          "count": 1,
+          "aliases": [
+            "mgn",
+            "medial geniculate body"
+          ]
+        },
+        {
+          "text": "Pulvinar",
+          "count": 1
+        },
+        {
+          "text": "Tegmentum",
+          "count": 1
+        },
+        {
+          "text": "Flocculus",
+          "count": 1,
+          "aliases": [
+            "flocculonodular lobe"
+          ]
+        },
+        {
+          "text": "Dentate nucleus",
+          "count": 1,
+          "aliases": [
+            "deep cerebellar nuclei",
+            "fastigial nucleus",
+            "interposed nucleus"
+          ]
+        },
+        {
+          "text": "Cerebellar peduncles",
+          "count": 1,
+          "aliases": [
+            "middle cerebellar peduncle"
+          ]
+        },
+        {
+          "text": "Lentiform nucleus",
+          "count": 1,
+          "aliases": [
+            "lenticular nucleus"
+          ]
+        },
+        {
+          "text": "Corona radiata",
+          "count": 1
+        },
+        {
+          "text": "Anterior commissure",
+          "count": 1,
+          "aliases": [
+            "posterior commissure",
+            "commissure"
+          ]
+        },
+        {
+          "text": "Medullary pyramids",
+          "count": 1,
+          "aliases": [
+            "pyramids",
+            "pyramid"
+          ]
+        },
+        {
+          "text": "Interventricular foramen",
+          "count": 1,
+          "aliases": [
+            "foramen of monro"
+          ]
+        },
+        {
+          "text": "Infundibulum",
+          "count": 1,
+          "aliases": [
+            "pituitary stalk"
+          ]
+        },
+        {
+          "text": "Solitary nucleus",
+          "count": 1,
+          "aliases": [
+            "nucleus of the solitary tract",
+            "nts",
+            "solitary tract nucleus"
+          ]
+        },
+        {
+          "text": "Hypoglossal nucleus",
+          "count": 1
+        },
+        {
+          "text": "Facial motor nucleus",
+          "count": 1,
+          "aliases": [
+            "facial nucleus"
+          ]
+        },
+        {
+          "text": "Nucleus ambiguus",
+          "count": 1
+        },
+        {
+          "text": "Vestibular nuclei",
+          "count": 1,
+          "aliases": [
+            "vestibular nucleus"
+          ]
+        },
+        {
+          "text": "Gustatory cortex",
+          "count": 1,
+          "aliases": [
+            "taste cortex",
+            "primary gustatory cortex"
+          ]
+        },
+        {
+          "text": "Olfactory cortex",
+          "count": 1,
+          "aliases": [
+            "piriform cortex"
+          ]
+        },
+        {
+          "text": "Arcuate fasciculus",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d30p5",
+      "prompt": "Name a word that comes before \"pick\"",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Tooth",
+          "count": 390,
+          "aliases": [
+            "toothpick",
+            "tooth pick"
+          ]
+        },
+        {
+          "text": "Ice",
+          "count": 140,
+          "aliases": [
+            "ice pick",
+            "icepick"
+          ]
+        },
+        {
+          "text": "Guitar",
+          "count": 110,
+          "aliases": [
+            "guitar pick"
+          ]
+        },
+        {
+          "text": "Cherry",
+          "count": 65,
+          "aliases": [
+            "cherry-pick",
+            "cherrypick"
+          ]
+        },
+        {
+          "text": "Lock",
+          "count": 45,
+          "aliases": [
+            "lockpick",
+            "lock pick"
+          ]
+        },
+        {
+          "text": "Hand",
+          "count": 35,
+          "aliases": [
+            "handpick",
+            "hand-pick",
+            "handpicked"
+          ]
+        },
+        {
+          "text": "Nit",
+          "count": 32,
+          "aliases": [
+            "nitpick",
+            "nit-pick"
+          ]
+        },
+        {
+          "text": "Nose",
+          "count": 25,
+          "aliases": [
+            "nosepick",
+            "nose pick"
+          ]
+        },
+        {
+          "text": "Draft",
+          "count": 22,
+          "aliases": [
+            "draft pick",
+            "draught"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 17,
+          "aliases": [
+            "floss pick",
+            "flosser"
+          ]
+        },
+        {
+          "text": "Hair",
+          "count": 16,
+          "aliases": [
+            "hair pick"
+          ]
+        },
+        {
+          "text": "Top",
+          "count": 10,
+          "aliases": [
+            "top pick"
+          ]
+        },
+        {
+          "text": "First",
+          "count": 8,
+          "aliases": [
+            "first pick",
+            "first-round"
+          ]
+        },
+        {
+          "text": "Dental",
+          "count": 8,
+          "aliases": [
+            "dental pick"
+          ]
+        },
+        {
+          "text": "Afro",
+          "count": 6,
+          "aliases": [
+            "afro pick"
+          ]
+        },
+        {
+          "text": "Ear",
+          "count": 4,
+          "aliases": [
+            "ear pick",
+            "earpick"
+          ]
+        },
+        {
+          "text": "Quick",
+          "count": 4,
+          "aliases": [
+            "quick pick",
+            "quickpick"
+          ]
+        },
+        {
+          "text": "Staff",
+          "count": 4,
+          "aliases": [
+            "staff pick"
+          ]
+        },
+        {
+          "text": "Editor",
+          "count": 3,
+          "aliases": [
+            "editors pick"
+          ]
+        },
+        {
+          "text": "Toe",
+          "count": 3,
+          "aliases": [
+            "toe pick",
+            "toepick"
+          ]
+        },
+        {
+          "text": "Lottery",
+          "count": 2,
+          "aliases": [
+            "lottery pick"
+          ]
+        },
+        {
+          "text": "Rock",
+          "count": 2,
+          "aliases": [
+            "rock pick"
+          ]
+        },
+        {
+          "text": "Thumb",
+          "count": 2,
+          "aliases": [
+            "thumb pick"
+          ]
+        },
+        {
+          "text": "Finger",
+          "count": 2,
+          "aliases": [
+            "finger pick",
+            "fingerpick"
+          ]
+        },
+        {
+          "text": "Nut",
+          "count": 2,
+          "aliases": [
+            "nut pick",
+            "pecan pick"
+          ]
+        },
+        {
+          "text": "Cocktail",
+          "count": 2,
+          "aliases": [
+            "cocktail pick",
+            "martini pick"
+          ]
+        },
+        {
+          "text": "Hoof",
+          "count": 2,
+          "aliases": [
+            "hoof pick"
+          ]
+        },
+        {
+          "text": "Soft",
+          "count": 2,
+          "aliases": [
+            "soft pick",
+            "gum soft pick"
+          ]
+        },
+        {
+          "text": "U",
+          "count": 2,
+          "aliases": [
+            "u-pick",
+            "you pick",
+            "upick"
+          ]
+        },
+        {
+          "text": "Plaque",
+          "count": 2,
+          "aliases": [
+            "plaque pick"
+          ]
+        },
+        {
+          "text": "Critic",
+          "count": 1,
+          "aliases": [
+            "critics pick"
+          ]
+        },
+        {
+          "text": "Fan",
+          "count": 1,
+          "aliases": [
+            "fan pick"
+          ]
+        },
+        {
+          "text": "Flat",
+          "count": 1,
+          "aliases": [
+            "flatpick",
+            "flat pick"
+          ]
+        },
+        {
+          "text": "Banjo",
+          "count": 1,
+          "aliases": [
+            "banjo pick"
+          ]
+        },
+        {
+          "text": "Bass",
+          "count": 1,
+          "aliases": [
+            "bass pick"
+          ]
+        },
+        {
+          "text": "Mandolin",
+          "count": 1,
+          "aliases": [
+            "mandolin pick"
+          ]
+        },
+        {
+          "text": "Crab",
+          "count": 1,
+          "aliases": [
+            "crab pick"
+          ]
+        },
+        {
+          "text": "Lobster",
+          "count": 1,
+          "aliases": [
+            "lobster pick"
+          ]
+        },
+        {
+          "text": "Seafood",
+          "count": 1,
+          "aliases": [
+            "seafood pick",
+            "shellfish"
+          ]
+        },
+        {
+          "text": "Miner",
+          "count": 1,
+          "aliases": [
+            "miners pick",
+            "mining",
+            "mining pick"
+          ]
+        },
+        {
+          "text": "Wax",
+          "count": 1,
+          "aliases": [
+            "wax pick"
+          ]
+        },
+        {
+          "text": "Bamboo",
+          "count": 1,
+          "aliases": [
+            "bamboo pick"
+          ]
+        },
+        {
+          "text": "Expert",
+          "count": 1,
+          "aliases": [
+            "expert pick"
+          ]
+        },
+        {
+          "text": "Number one",
+          "count": 1,
+          "aliases": [
+            "number 1",
+            "#1",
+            "no 1",
+            "number one pick"
+          ]
+        },
+        {
+          "text": "Sleeper",
+          "count": 1,
+          "aliases": [
+            "sleeper pick"
+          ]
+        },
+        {
+          "text": "Lucky",
+          "count": 1,
+          "aliases": [
+            "lucky pick"
+          ]
+        },
+        {
+          "text": "Hook",
+          "count": 1,
+          "aliases": [
+            "hook pick"
+          ]
+        },
+        {
+          "text": "Rake",
+          "count": 1,
+          "aliases": [
+            "rake pick"
+          ]
+        },
+        {
+          "text": "Cotton",
+          "count": 1,
+          "aliases": [
+            "cotton picking",
+            "cotton-pickin"
+          ]
+        },
+        {
+          "text": "Sword",
+          "count": 1,
+          "aliases": [
+            "sword pick"
+          ]
+        },
+        {
+          "text": "Best",
+          "count": 1,
+          "aliases": [
+            "best pick"
+          ]
+        },
+        {
+          "text": "Safe",
+          "count": 1,
+          "aliases": [
+            "safe pick"
+          ]
+        },
+        {
+          "text": "Fantasy",
+          "count": 1,
+          "aliases": [
+            "fantasy pick"
+          ]
+        },
+        {
+          "text": "Olive",
+          "count": 1,
+          "aliases": [
+            "olive pick"
+          ]
+        },
+        {
+          "text": "Second",
+          "count": 1,
+          "aliases": [
+            "second pick",
+            "second round"
+          ]
+        },
+        {
+          "text": "Fruit",
+          "count": 1,
+          "aliases": [
+            "fruit pick"
+          ]
+        },
+        {
+          "text": "Party",
+          "count": 1,
+          "aliases": [
+            "party pick",
+            "cheese pick",
+            "frill pick",
+            "frilled pick"
+          ]
+        },
+        {
+          "text": "Interdental",
+          "count": 1,
+          "aliases": [
+            "interdental pick"
+          ]
+        },
+        {
+          "text": "Root",
+          "count": 1,
+          "aliases": [
+            "root tip",
+            "root tip pick",
+            "root pick",
+            "apical"
+          ]
+        },
+        {
+          "text": "Rubber",
+          "count": 1,
+          "aliases": [
+            "rubber tip",
+            "rubber-tip pick"
+          ]
+        },
+        {
+          "text": "Ukulele",
+          "count": 1,
+          "aliases": [
+            "ukulele pick",
+            "uke pick"
+          ]
+        },
+        {
+          "text": "Jazz",
+          "count": 1,
+          "aliases": [
+            "jazz pick",
+            "jazz iii"
+          ]
+        },
+        {
+          "text": "Tortoiseshell",
+          "count": 1,
+          "aliases": [
+            "tortoise shell",
+            "tortoiseshell pick"
+          ]
+        },
+        {
+          "text": "Appetizer",
+          "count": 1,
+          "aliases": [
+            "appetizer pick",
+            "hors doeuvre pick"
+          ]
+        },
+        {
+          "text": "Food",
+          "count": 1,
+          "aliases": [
+            "food pick"
+          ]
+        },
+        {
+          "text": "Sandwich",
+          "count": 1,
+          "aliases": [
+            "sandwich pick",
+            "club sandwich pick"
+          ]
+        },
+        {
+          "text": "Bento",
+          "count": 1,
+          "aliases": [
+            "bento pick"
+          ]
+        },
+        {
+          "text": "Nail",
+          "count": 1,
+          "aliases": [
+            "nail pick"
+          ]
+        },
+        {
+          "text": "Clay",
+          "count": 1,
+          "aliases": [
+            "clay pick"
+          ]
+        },
+        {
+          "text": "Coal",
+          "count": 1,
+          "aliases": [
+            "coal pick"
+          ]
+        },
+        {
+          "text": "Railroad",
+          "count": 1,
+          "aliases": [
+            "railroad pick"
+          ]
+        },
+        {
+          "text": "Garden",
+          "count": 1,
+          "aliases": [
+            "garden pick"
+          ]
+        },
+        {
+          "text": "Stone",
+          "count": 1,
+          "aliases": [
+            "stone pick"
+          ]
+        },
+        {
+          "text": "Diamond",
+          "count": 1,
+          "aliases": [
+            "half diamond",
+            "diamond pick"
+          ]
+        },
+        {
+          "text": "Snake",
+          "count": 1,
+          "aliases": [
+            "snake rake",
+            "snake pick"
+          ]
+        },
+        {
+          "text": "Electric",
+          "count": 1,
+          "aliases": [
+            "electric pick",
+            "pick gun"
+          ]
+        },
+        {
+          "text": "Apple",
+          "count": 1,
+          "aliases": [
+            "apple pick",
+            "apple picking"
+          ]
+        },
+        {
+          "text": "Round",
+          "count": 1,
+          "aliases": [
+            "round pick",
+            "late round pick"
+          ]
+        },
+        {
+          "text": "Upset",
+          "count": 1,
+          "aliases": [
+            "upset pick"
+          ]
+        },
+        {
+          "text": "Value",
+          "count": 1,
+          "aliases": [
+            "value pick"
+          ]
+        },
+        {
+          "text": "Bold",
+          "count": 1,
+          "aliases": [
+            "bold pick"
+          ]
+        },
+        {
+          "text": "Reader",
+          "count": 1,
+          "aliases": [
+            "readers pick",
+            "reader's pick"
+          ]
+        },
+        {
+          "text": "People",
+          "count": 1,
+          "aliases": [
+            "peoples pick",
+            "people's pick"
+          ]
+        },
+        {
+          "text": "Chef",
+          "count": 1,
+          "aliases": [
+            "chefs pick",
+            "chef's pick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30p6",
+      "prompt": "Name a university with a dental school",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Harvard",
+          "count": 142,
+          "aliases": [
+            "harvard university",
+            "harvard school of dental medicine",
+            "hsdm",
+            "havard"
+          ]
+        },
+        {
+          "text": "UCLA",
+          "count": 75,
+          "aliases": [
+            "university of california los angeles",
+            "uc los angeles",
+            "ucla dentistry"
+          ]
+        },
+        {
+          "text": "NYU",
+          "count": 65,
+          "aliases": [
+            "new york university",
+            "nyu dentistry",
+            "nyu college of dentistry"
+          ]
+        },
+        {
+          "text": "UCSF",
+          "count": 50,
+          "aliases": [
+            "university of california san francisco",
+            "uc san francisco",
+            "san francisco"
+          ]
+        },
+        {
+          "text": "Michigan",
+          "count": 50,
+          "aliases": [
+            "university of michigan",
+            "umich",
+            "u mich",
+            "michigan dentistry"
+          ]
+        },
+        {
+          "text": "Penn",
+          "count": 45,
+          "aliases": [
+            "upenn",
+            "university of pennsylvania",
+            "pennsylvania",
+            "penn dental",
+            "u penn"
+          ]
+        },
+        {
+          "text": "USC",
+          "count": 40,
+          "aliases": [
+            "university of southern california",
+            "southern cal",
+            "ostrow",
+            "usc dentistry"
+          ]
+        },
+        {
+          "text": "Columbia",
+          "count": 30,
+          "aliases": [
+            "columbia university"
+          ]
+        },
+        {
+          "text": "Tufts",
+          "count": 25,
+          "aliases": [
+            "tufts university"
+          ]
+        },
+        {
+          "text": "UNC",
+          "count": 25,
+          "aliases": [
+            "north carolina",
+            "university of north carolina",
+            "unc chapel hill",
+            "chapel hill",
+            "adams school of dentistry"
+          ]
+        },
+        {
+          "text": "Boston University",
+          "count": 16,
+          "aliases": [
+            "bu",
+            "boston u",
+            "goldman"
+          ]
+        },
+        {
+          "text": "Pittsburgh",
+          "count": 15,
+          "aliases": [
+            "pitt",
+            "university of pittsburgh",
+            "upitt"
+          ]
+        },
+        {
+          "text": "Ohio State",
+          "count": 15,
+          "aliases": [
+            "osu",
+            "the ohio state university"
+          ]
+        },
+        {
+          "text": "Loma Linda",
+          "count": 12,
+          "aliases": [
+            "loma linda university",
+            "llu"
+          ]
+        },
+        {
+          "text": "University of Washington",
+          "count": 12,
+          "aliases": [
+            "uw",
+            "udub",
+            "washington",
+            "u of washington"
+          ]
+        },
+        {
+          "text": "Maryland",
+          "count": 12,
+          "aliases": [
+            "university of maryland",
+            "umb",
+            "baltimore college of dental surgery",
+            "umaryland"
+          ]
+        },
+        {
+          "text": "Texas A&M",
+          "count": 12,
+          "aliases": [
+            "tamu",
+            "texas am",
+            "a&m",
+            "baylor college of dentistry",
+            "baylor"
+          ]
+        },
+        {
+          "text": "Minnesota",
+          "count": 12,
+          "aliases": [
+            "university of minnesota",
+            "umn"
+          ]
+        },
+        {
+          "text": "Iowa",
+          "count": 10,
+          "aliases": [
+            "university of iowa",
+            "uiowa"
+          ]
+        },
+        {
+          "text": "Indiana",
+          "count": 10,
+          "aliases": [
+            "indiana university",
+            "iu",
+            "iupui"
+          ]
+        },
+        {
+          "text": "University of the Pacific",
+          "count": 10,
+          "aliases": [
+            "pacific",
+            "uop",
+            "dugoni",
+            "university of pacific"
+          ]
+        },
+        {
+          "text": "Florida",
+          "count": 10,
+          "aliases": [
+            "university of florida",
+            "uf"
+          ]
+        },
+        {
+          "text": "Marquette",
+          "count": 8,
+          "aliases": [
+            "marquette university"
+          ]
+        },
+        {
+          "text": "Colorado",
+          "count": 8,
+          "aliases": [
+            "university of colorado",
+            "cu anschutz"
+          ]
+        },
+        {
+          "text": "UAB",
+          "count": 8,
+          "aliases": [
+            "alabama",
+            "university of alabama at birmingham",
+            "university of alabama"
+          ]
+        },
+        {
+          "text": "LSU",
+          "count": 8,
+          "aliases": [
+            "louisiana state",
+            "louisiana state university",
+            "lsu health"
+          ]
+        },
+        {
+          "text": "Howard",
+          "count": 8,
+          "aliases": [
+            "howard university"
+          ]
+        },
+        {
+          "text": "Toronto",
+          "count": 8,
+          "aliases": [
+            "university of toronto",
+            "u of t",
+            "uoft"
+          ]
+        },
+        {
+          "text": "Creighton",
+          "count": 6,
+          "aliases": [
+            "creighton university"
+          ]
+        },
+        {
+          "text": "UMKC",
+          "count": 6,
+          "aliases": [
+            "missouri",
+            "university of missouri kansas city",
+            "university of missouri"
+          ]
+        },
+        {
+          "text": "OHSU",
+          "count": 6,
+          "aliases": [
+            "oregon health and science university",
+            "oregon health & science",
+            "oregon"
+          ]
+        },
+        {
+          "text": "Tennessee",
+          "count": 6,
+          "aliases": [
+            "university of tennessee",
+            "uthsc",
+            "ut memphis"
+          ]
+        },
+        {
+          "text": "VCU",
+          "count": 6,
+          "aliases": [
+            "virginia commonwealth",
+            "virginia commonwealth university",
+            "virginia"
+          ]
+        },
+        {
+          "text": "Augusta",
+          "count": 6,
+          "aliases": [
+            "dental college of georgia",
+            "augusta university",
+            "medical college of georgia",
+            "georgia"
+          ]
+        },
+        {
+          "text": "Temple",
+          "count": 6,
+          "aliases": [
+            "temple university",
+            "kornberg"
+          ]
+        },
+        {
+          "text": "Rutgers",
+          "count": 6,
+          "aliases": [
+            "rutgers university",
+            "umdnj",
+            "rutgers school of dental medicine"
+          ]
+        },
+        {
+          "text": "Buffalo",
+          "count": 6,
+          "aliases": [
+            "university at buffalo",
+            "ub",
+            "suny buffalo"
+          ]
+        },
+        {
+          "text": "Case Western",
+          "count": 6,
+          "aliases": [
+            "case western reserve",
+            "cwru",
+            "case"
+          ]
+        },
+        {
+          "text": "UIC",
+          "count": 6,
+          "aliases": [
+            "university of illinois chicago",
+            "illinois",
+            "university of illinois"
+          ]
+        },
+        {
+          "text": "UT Health San Antonio",
+          "count": 6,
+          "aliases": [
+            "ut san antonio",
+            "uthscsa",
+            "uthealth san antonio"
+          ]
+        },
+        {
+          "text": "UTHealth Houston",
+          "count": 6,
+          "aliases": [
+            "ut houston",
+            "uthealth",
+            "university of texas houston"
+          ]
+        },
+        {
+          "text": "King's College London",
+          "count": 6,
+          "aliases": [
+            "kcl",
+            "kings college"
+          ]
+        },
+        {
+          "text": "McGill",
+          "count": 6,
+          "aliases": [
+            "mcgill university"
+          ]
+        },
+        {
+          "text": "Nebraska",
+          "count": 5,
+          "aliases": [
+            "unmc",
+            "university of nebraska"
+          ]
+        },
+        {
+          "text": "Western University",
+          "count": 5,
+          "aliases": [
+            "westernu",
+            "western university of health sciences",
+            "schulich",
+            "western ontario",
+            "uwo",
+            "western"
+          ]
+        },
+        {
+          "text": "Nova Southeastern",
+          "count": 5,
+          "aliases": [
+            "nsu",
+            "nova",
+            "nova southeastern university"
+          ]
+        },
+        {
+          "text": "Stony Brook",
+          "count": 5,
+          "aliases": [
+            "stony brook university",
+            "suny stony brook"
+          ]
+        },
+        {
+          "text": "UConn",
+          "count": 5,
+          "aliases": [
+            "connecticut",
+            "university of connecticut"
+          ]
+        },
+        {
+          "text": "University of Texas",
+          "count": 4,
+          "aliases": [
+            "ut",
+            "texas"
+          ]
+        },
+        {
+          "text": "Utah",
+          "count": 4,
+          "aliases": [
+            "university of utah"
+          ]
+        },
+        {
+          "text": "UNLV",
+          "count": 4,
+          "aliases": [
+            "nevada",
+            "university of nevada las vegas"
+          ]
+        },
+        {
+          "text": "Midwestern",
+          "count": 4,
+          "aliases": [
+            "midwestern university"
+          ]
+        },
+        {
+          "text": "Meharry",
+          "count": 4,
+          "aliases": [
+            "meharry medical college"
+          ]
+        },
+        {
+          "text": "West Virginia",
+          "count": 4,
+          "aliases": [
+            "wvu",
+            "west virginia university"
+          ]
+        },
+        {
+          "text": "Kentucky",
+          "count": 4,
+          "aliases": [
+            "university of kentucky"
+          ]
+        },
+        {
+          "text": "Louisville",
+          "count": 4,
+          "aliases": [
+            "university of louisville",
+            "uofl"
+          ]
+        },
+        {
+          "text": "MUSC",
+          "count": 4,
+          "aliases": [
+            "medical university of south carolina",
+            "south carolina"
+          ]
+        },
+        {
+          "text": "Oklahoma",
+          "count": 4,
+          "aliases": [
+            "university of oklahoma",
+            "ou"
+          ]
+        },
+        {
+          "text": "UBC",
+          "count": 4,
+          "aliases": [
+            "university of british columbia",
+            "british columbia"
+          ]
+        },
+        {
+          "text": "Roseman",
+          "count": 3,
+          "aliases": [
+            "roseman university"
+          ]
+        },
+        {
+          "text": "A.T. Still University",
+          "count": 3,
+          "aliases": [
+            "atsu",
+            "at still",
+            "arizona school of dentistry",
+            "still university",
+            "a t still"
+          ]
+        },
+        {
+          "text": "East Carolina",
+          "count": 3,
+          "aliases": [
+            "ecu",
+            "east carolina university"
+          ]
+        },
+        {
+          "text": "Touro",
+          "count": 3,
+          "aliases": [
+            "touro college",
+            "touro university"
+          ]
+        },
+        {
+          "text": "Detroit Mercy",
+          "count": 3,
+          "aliases": [
+            "university of detroit mercy",
+            "udm",
+            "detroit"
+          ]
+        },
+        {
+          "text": "Mississippi",
+          "count": 3,
+          "aliases": [
+            "university of mississippi",
+            "ummc",
+            "ole miss"
+          ]
+        },
+        {
+          "text": "UCL",
+          "count": 3,
+          "aliases": [
+            "university college london",
+            "eastman",
+            "eastman dental institute"
+          ]
+        },
+        {
+          "text": "Sydney",
+          "count": 3,
+          "aliases": [
+            "university of sydney"
+          ]
+        },
+        {
+          "text": "Melbourne",
+          "count": 3,
+          "aliases": [
+            "university of melbourne"
+          ]
+        },
+        {
+          "text": "Otago",
+          "count": 3,
+          "aliases": [
+            "university of otago"
+          ]
+        },
+        {
+          "text": "Hong Kong",
+          "count": 3,
+          "aliases": [
+            "hku",
+            "university of hong kong"
+          ]
+        },
+        {
+          "text": "Southern Illinois",
+          "count": 2,
+          "aliases": [
+            "siu",
+            "siue",
+            "southern illinois university"
+          ]
+        },
+        {
+          "text": "Puerto Rico",
+          "count": 2,
+          "aliases": [
+            "university of puerto rico",
+            "upr"
+          ]
+        },
+        {
+          "text": "University of New England",
+          "count": 2,
+          "aliases": [
+            "une"
+          ]
+        },
+        {
+          "text": "LECOM",
+          "count": 2,
+          "aliases": [
+            "lake erie college of osteopathic medicine"
+          ]
+        },
+        {
+          "text": "Texas Tech",
+          "count": 2,
+          "aliases": [
+            "texas tech el paso",
+            "ttuhsc",
+            "texas tech health el paso",
+            "woody l hunt",
+            "woody hunt"
+          ]
+        },
+        {
+          "text": "Queen Mary",
+          "count": 2,
+          "aliases": [
+            "barts",
+            "queen mary university of london",
+            "qmul"
+          ]
+        },
+        {
+          "text": "Manchester",
+          "count": 2,
+          "aliases": [
+            "university of manchester"
+          ]
+        },
+        {
+          "text": "Birmingham",
+          "count": 2,
+          "aliases": [
+            "university of birmingham"
+          ]
+        },
+        {
+          "text": "Trinity College Dublin",
+          "count": 2,
+          "aliases": [
+            "trinity",
+            "tcd"
+          ]
+        },
+        {
+          "text": "Alberta",
+          "count": 2,
+          "aliases": [
+            "university of alberta"
+          ]
+        },
+        {
+          "text": "Dalhousie",
+          "count": 2,
+          "aliases": [
+            "dalhousie university"
+          ]
+        },
+        {
+          "text": "National University of Singapore",
+          "count": 2,
+          "aliases": [
+            "nus"
+          ]
+        },
+        {
+          "text": "Tokyo Medical and Dental",
+          "count": 2,
+          "aliases": [
+            "tmdu",
+            "tokyo medical and dental university",
+            "institute of science tokyo"
+          ]
+        },
+        {
+          "text": "Seoul National",
+          "count": 2,
+          "aliases": [
+            "snu",
+            "seoul national university"
+          ]
+        },
+        {
+          "text": "Karolinska",
+          "count": 2,
+          "aliases": [
+            "karolinska institute",
+            "karolinska institutet"
+          ]
+        },
+        {
+          "text": "Manipal",
+          "count": 2,
+          "aliases": [
+            "manipal university"
+          ]
+        },
+        {
+          "text": "São Paulo",
+          "count": 2,
+          "aliases": [
+            "usp",
+            "university of sao paulo"
+          ]
+        },
+        {
+          "text": "High Point",
+          "count": 1,
+          "aliases": [
+            "high point university",
+            "workman school of dental medicine"
+          ]
+        },
+        {
+          "text": "Lincoln Memorial",
+          "count": 1,
+          "aliases": [
+            "lmu",
+            "lincoln memorial university"
+          ]
+        },
+        {
+          "text": "Kansas City University",
+          "count": 1,
+          "aliases": [
+            "kcu"
+          ]
+        },
+        {
+          "text": "Bristol",
+          "count": 1,
+          "aliases": [
+            "university of bristol"
+          ]
+        },
+        {
+          "text": "Leeds",
+          "count": 1,
+          "aliases": [
+            "university of leeds"
+          ]
+        },
+        {
+          "text": "Liverpool",
+          "count": 1,
+          "aliases": [
+            "university of liverpool"
+          ]
+        },
+        {
+          "text": "Newcastle",
+          "count": 1,
+          "aliases": [
+            "newcastle university"
+          ]
+        },
+        {
+          "text": "Sheffield",
+          "count": 1,
+          "aliases": [
+            "university of sheffield"
+          ]
+        },
+        {
+          "text": "Glasgow",
+          "count": 1,
+          "aliases": [
+            "university of glasgow"
+          ]
+        },
+        {
+          "text": "Dundee",
+          "count": 1,
+          "aliases": [
+            "university of dundee"
+          ]
+        },
+        {
+          "text": "Cardiff",
+          "count": 1,
+          "aliases": [
+            "cardiff university"
+          ]
+        },
+        {
+          "text": "Belfast",
+          "count": 1,
+          "aliases": [
+            "queens university belfast",
+            "qub"
+          ]
+        },
+        {
+          "text": "University College Cork",
+          "count": 1,
+          "aliases": [
+            "cork",
+            "ucc"
+          ]
+        },
+        {
+          "text": "Manitoba",
+          "count": 1,
+          "aliases": [
+            "university of manitoba"
+          ]
+        },
+        {
+          "text": "Saskatchewan",
+          "count": 1,
+          "aliases": [
+            "university of saskatchewan"
+          ]
+        },
+        {
+          "text": "Laval",
+          "count": 1,
+          "aliases": [
+            "université laval"
+          ]
+        },
+        {
+          "text": "Montréal",
+          "count": 1,
+          "aliases": [
+            "université de montréal"
+          ]
+        },
+        {
+          "text": "Adelaide",
+          "count": 1,
+          "aliases": [
+            "university of adelaide"
+          ]
+        },
+        {
+          "text": "Queensland",
+          "count": 1,
+          "aliases": [
+            "university of queensland",
+            "uq"
+          ]
+        },
+        {
+          "text": "Osaka",
+          "count": 1,
+          "aliases": [
+            "osaka university"
+          ]
+        },
+        {
+          "text": "Yonsei",
+          "count": 1,
+          "aliases": [
+            "yonsei university"
+          ]
+        },
+        {
+          "text": "Copenhagen",
+          "count": 1,
+          "aliases": [
+            "university of copenhagen"
+          ]
+        },
+        {
+          "text": "Oslo",
+          "count": 1,
+          "aliases": [
+            "university of oslo"
+          ]
+        },
+        {
+          "text": "ACTA",
+          "count": 1,
+          "aliases": [
+            "academic centre for dentistry amsterdam",
+            "amsterdam"
+          ]
+        },
+        {
+          "text": "KU Leuven",
+          "count": 1,
+          "aliases": [
+            "leuven"
+          ]
+        },
+        {
+          "text": "Geneva",
+          "count": 1,
+          "aliases": [
+            "university of geneva"
+          ]
+        },
+        {
+          "text": "Zurich",
+          "count": 1,
+          "aliases": [
+            "university of zurich"
+          ]
+        },
+        {
+          "text": "Bern",
+          "count": 1,
+          "aliases": [
+            "university of bern"
+          ]
+        },
+        {
+          "text": "Charité",
+          "count": 1
+        },
+        {
+          "text": "Witwatersrand",
+          "count": 1,
+          "aliases": [
+            "wits"
+          ]
+        },
+        {
+          "text": "King Saud",
+          "count": 1,
+          "aliases": [
+            "king saud university"
+          ]
+        },
+        {
+          "text": "Mahidol",
+          "count": 1,
+          "aliases": [
+            "mahidol university"
+          ]
+        },
+        {
+          "text": "UNAM",
+          "count": 1
+        },
+        {
+          "text": "Edinburgh",
+          "count": 1,
+          "aliases": [
+            "university of edinburgh"
+          ]
+        },
+        {
+          "text": "Aberdeen",
+          "count": 1,
+          "aliases": [
+            "university of aberdeen"
+          ]
+        },
+        {
+          "text": "Plymouth",
+          "count": 1,
+          "aliases": [
+            "university of plymouth",
+            "peninsula dental school"
+          ]
+        },
+        {
+          "text": "Central Lancashire",
+          "count": 1,
+          "aliases": [
+            "uclan",
+            "university of central lancashire"
+          ]
+        },
+        {
+          "text": "UWA",
+          "count": 1,
+          "aliases": [
+            "university of western australia"
+          ]
+        },
+        {
+          "text": "Griffith",
+          "count": 1,
+          "aliases": [
+            "griffith university"
+          ]
+        },
+        {
+          "text": "James Cook",
+          "count": 1,
+          "aliases": [
+            "james cook university",
+            "jcu"
+          ]
+        },
+        {
+          "text": "Charles Sturt",
+          "count": 1,
+          "aliases": [
+            "charles sturt university"
+          ]
+        },
+        {
+          "text": "La Trobe",
+          "count": 1,
+          "aliases": [
+            "la trobe university"
+          ]
+        },
+        {
+          "text": "Peking University",
+          "count": 1,
+          "aliases": [
+            "pku",
+            "peking"
+          ]
+        },
+        {
+          "text": "Sichuan University",
+          "count": 1,
+          "aliases": [
+            "west china",
+            "west china school of stomatology",
+            "sichuan"
+          ]
+        },
+        {
+          "text": "Kyung Hee",
+          "count": 1,
+          "aliases": [
+            "kyung hee university"
+          ]
+        },
+        {
+          "text": "National Taiwan University",
+          "count": 1,
+          "aliases": [
+            "ntu"
+          ]
+        },
+        {
+          "text": "Chulalongkorn",
+          "count": 1,
+          "aliases": [
+            "chulalongkorn university"
+          ]
+        },
+        {
+          "text": "University of Malaya",
+          "count": 1,
+          "aliases": [
+            "malaya"
+          ]
+        },
+        {
+          "text": "Saveetha",
+          "count": 1,
+          "aliases": [
+            "saveetha university"
+          ]
+        },
+        {
+          "text": "AIIMS",
+          "count": 1,
+          "aliases": [
+            "all india institute of medical sciences"
+          ]
+        },
+        {
+          "text": "Hebrew University",
+          "count": 1,
+          "aliases": [
+            "hadassah",
+            "hebrew university of jerusalem"
+          ]
+        },
+        {
+          "text": "Tel Aviv University",
+          "count": 1,
+          "aliases": [
+            "tel aviv",
+            "tau"
+          ]
+        },
+        {
+          "text": "Tehran University of Medical Sciences",
+          "count": 1,
+          "aliases": [
+            "tums",
+            "tehran"
+          ]
+        },
+        {
+          "text": "Cairo University",
+          "count": 1,
+          "aliases": [
+            "cairo"
+          ]
+        },
+        {
+          "text": "Istanbul University",
+          "count": 1,
+          "aliases": [
+            "istanbul"
+          ]
+        },
+        {
+          "text": "King Abdulaziz",
+          "count": 1,
+          "aliases": [
+            "king abdulaziz university",
+            "kau"
+          ]
+        },
+        {
+          "text": "Pretoria",
+          "count": 1,
+          "aliases": [
+            "university of pretoria"
+          ]
+        },
+        {
+          "text": "Western Cape",
+          "count": 1,
+          "aliases": [
+            "uwc",
+            "university of the western cape"
+          ]
+        },
+        {
+          "text": "Aarhus",
+          "count": 1,
+          "aliases": [
+            "aarhus university"
+          ]
+        },
+        {
+          "text": "Malmö",
+          "count": 1,
+          "aliases": [
+            "malmo university",
+            "malmo"
+          ]
+        },
+        {
+          "text": "Gothenburg",
+          "count": 1,
+          "aliases": [
+            "university of gothenburg",
+            "sahlgrenska"
+          ]
+        },
+        {
+          "text": "Helsinki",
+          "count": 1,
+          "aliases": [
+            "university of helsinki"
+          ]
+        },
+        {
+          "text": "Vienna",
+          "count": 1,
+          "aliases": [
+            "medical university of vienna"
+          ]
+        },
+        {
+          "text": "LMU Munich",
+          "count": 1,
+          "aliases": [
+            "munich",
+            "ludwig maximilian university"
+          ]
+        },
+        {
+          "text": "Heidelberg",
+          "count": 1,
+          "aliases": [
+            "heidelberg university"
+          ]
+        },
+        {
+          "text": "Barcelona",
+          "count": 1,
+          "aliases": [
+            "university of barcelona"
+          ]
+        },
+        {
+          "text": "Complutense",
+          "count": 1,
+          "aliases": [
+            "complutense university of madrid",
+            "madrid"
+          ]
+        },
+        {
+          "text": "Université Paris Cité",
+          "count": 1,
+          "aliases": [
+            "paris",
+            "paris cite",
+            "universite de paris"
+          ]
+        },
+        {
+          "text": "Milan",
+          "count": 1,
+          "aliases": [
+            "university of milan"
+          ]
+        },
+        {
+          "text": "Sapienza",
+          "count": 1,
+          "aliases": [
+            "sapienza university of rome",
+            "rome"
+          ]
+        },
+        {
+          "text": "Buenos Aires",
+          "count": 1,
+          "aliases": [
+            "uba",
+            "university of buenos aires"
+          ]
+        },
+        {
+          "text": "UNICAMP",
+          "count": 1,
+          "aliases": [
+            "piracicaba",
+            "state university of campinas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30p7",
+      "prompt": "Name a cephalometric landmark",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Sella",
+          "count": 223,
+          "aliases": [
+            "s",
+            "sella turcica",
+            "s point",
+            "center of sella",
+            "sella point"
+          ]
+        },
+        {
+          "text": "Nasion",
+          "count": 190,
+          "aliases": [
+            "n",
+            "n point",
+            "nasion point",
+            "nasium"
+          ]
+        },
+        {
+          "text": "A point",
+          "count": 90,
+          "aliases": [
+            "point a",
+            "subspinale",
+            "downs point a",
+            "apoint",
+            "a",
+            "ss"
+          ]
+        },
+        {
+          "text": "B point",
+          "count": 75,
+          "aliases": [
+            "point b",
+            "supramentale",
+            "b",
+            "b pt",
+            "bpoint",
+            "sm"
+          ]
+        },
+        {
+          "text": "Pogonion",
+          "count": 65,
+          "aliases": [
+            "pog",
+            "pg",
+            "pogonion point",
+            "pognion",
+            "chin",
+            "chin point"
+          ]
+        },
+        {
+          "text": "Menton",
+          "count": 50,
+          "aliases": [
+            "me",
+            "menton point"
+          ]
+        },
+        {
+          "text": "Gonion",
+          "count": 45,
+          "aliases": [
+            "go",
+            "gonion point"
+          ]
+        },
+        {
+          "text": "Gnathion",
+          "count": 40,
+          "aliases": [
+            "gn",
+            "gnathion point"
+          ]
+        },
+        {
+          "text": "Porion",
+          "count": 30,
+          "aliases": [
+            "po",
+            "porion point",
+            "machine porion",
+            "anatomic porion"
+          ]
+        },
+        {
+          "text": "Orbitale",
+          "count": 25,
+          "aliases": [
+            "or",
+            "orbitale point",
+            "orbital",
+            "orbitalis"
+          ]
+        },
+        {
+          "text": "ANS",
+          "count": 25,
+          "aliases": [
+            "anterior nasal spine"
+          ]
+        },
+        {
+          "text": "PNS",
+          "count": 15,
+          "aliases": [
+            "posterior nasal spine"
+          ]
+        },
+        {
+          "text": "Basion",
+          "count": 12,
+          "aliases": [
+            "ba"
+          ]
+        },
+        {
+          "text": "Articulare",
+          "count": 12,
+          "aliases": [
+            "ar",
+            "articulare point"
+          ]
+        },
+        {
+          "text": "Condylion",
+          "count": 10,
+          "aliases": [
+            "co",
+            "condyle",
+            "condylar head",
+            "condylion point"
+          ]
+        },
+        {
+          "text": "Pterygomaxillary fissure",
+          "count": 8,
+          "aliases": [
+            "ptm",
+            "ptm fissure",
+            "pterygomaxillary",
+            "pterygomaxillary fissure point",
+            "pt fissure"
+          ]
+        },
+        {
+          "text": "Upper incisor tip",
+          "count": 8,
+          "aliases": [
+            "u1",
+            "upper incisor",
+            "incisal edge of upper incisor",
+            "maxillary incisor",
+            "upper incisor edge",
+            "uit",
+            "u1 tip",
+            "upper incisal edge",
+            "maxillary incisor tip",
+            "is",
+            "incision superius"
+          ]
+        },
+        {
+          "text": "Lower incisor tip",
+          "count": 6,
+          "aliases": [
+            "l1",
+            "lower incisor",
+            "mandibular incisor",
+            "lit",
+            "l1 tip",
+            "lower incisal edge",
+            "mandibular incisor tip",
+            "ii",
+            "incision inferius"
+          ]
+        },
+        {
+          "text": "Pronasale",
+          "count": 6,
+          "aliases": [
+            "prn",
+            "nose tip",
+            "tip of nose",
+            "pronasal",
+            "tip of the nose"
+          ]
+        },
+        {
+          "text": "Subnasale",
+          "count": 6,
+          "aliases": [
+            "sn"
+          ]
+        },
+        {
+          "text": "Soft tissue pogonion",
+          "count": 6,
+          "aliases": [
+            "soft tissue chin",
+            "pogonion soft tissue",
+            "pog prime"
+          ]
+        },
+        {
+          "text": "Glabella",
+          "count": 6,
+          "aliases": [
+            "g",
+            "soft tissue glabella"
+          ]
+        },
+        {
+          "text": "Labrale superius",
+          "count": 5,
+          "aliases": [
+            "ls",
+            "upper lip",
+            "ul",
+            "labrale superior",
+            "upper lip point"
+          ]
+        },
+        {
+          "text": "Labrale inferius",
+          "count": 4,
+          "aliases": [
+            "li",
+            "lower lip",
+            "ll",
+            "labrale inferior",
+            "lower lip point"
+          ]
+        },
+        {
+          "text": "Soft tissue nasion",
+          "count": 3,
+          "aliases": [
+            "n prime"
+          ]
+        },
+        {
+          "text": "Bolton point",
+          "count": 3,
+          "aliases": [
+            "bolton",
+            "bo"
+          ]
+        },
+        {
+          "text": "Upper incisor apex",
+          "count": 2,
+          "aliases": [
+            "u1 apex",
+            "maxillary incisor apex",
+            "uia",
+            "upper incisor root apex",
+            "apu1",
+            "apex of upper incisor"
+          ]
+        },
+        {
+          "text": "Stomion",
+          "count": 2,
+          "aliases": [
+            "st",
+            "stomion superius",
+            "stomion inferius",
+            "stms",
+            "stmi"
+          ]
+        },
+        {
+          "text": "Soft tissue menton",
+          "count": 2
+        },
+        {
+          "text": "Soft tissue B point",
+          "count": 2,
+          "aliases": [
+            "mentolabial sulcus",
+            "inferior labial sulcus",
+            "labiomental fold"
+          ]
+        },
+        {
+          "text": "Xi point",
+          "count": 2,
+          "aliases": [
+            "xi"
+          ]
+        },
+        {
+          "text": "Prosthion",
+          "count": 2,
+          "aliases": [
+            "pr",
+            "supradentale",
+            "upper alveolar point",
+            "sd"
+          ]
+        },
+        {
+          "text": "Upper first molar",
+          "count": 2,
+          "aliases": [
+            "u6",
+            "mesial cusp of upper first molar",
+            "upper molar",
+            "maxillary first molar",
+            "ms",
+            "molar superius"
+          ]
+        },
+        {
+          "text": "Lower incisor apex",
+          "count": 1,
+          "aliases": [
+            "l1 apex",
+            "lia",
+            "mandibular incisor apex",
+            "apl1",
+            "apex of lower incisor"
+          ]
+        },
+        {
+          "text": "Columella",
+          "count": 1,
+          "aliases": [
+            "cm",
+            "columella point"
+          ]
+        },
+        {
+          "text": "Soft tissue gnathion",
+          "count": 1
+        },
+        {
+          "text": "Soft tissue A point",
+          "count": 1,
+          "aliases": [
+            "superior labial sulcus",
+            "sls",
+            "subnasal sulcus"
+          ]
+        },
+        {
+          "text": "Trichion",
+          "count": 1,
+          "aliases": [
+            "tr",
+            "hairline"
+          ]
+        },
+        {
+          "text": "Cervical point",
+          "count": 1,
+          "aliases": [
+            "c point",
+            "cervical",
+            "c",
+            "throat point"
+          ]
+        },
+        {
+          "text": "Pt point",
+          "count": 1,
+          "aliases": [
+            "pt",
+            "ricketts pt point"
+          ]
+        },
+        {
+          "text": "Dc point",
+          "count": 1,
+          "aliases": [
+            "dc",
+            "center of condyle"
+          ]
+        },
+        {
+          "text": "PM point",
+          "count": 1,
+          "aliases": [
+            "pm",
+            "protuberance menti",
+            "suprapogonion"
+          ]
+        },
+        {
+          "text": "D point",
+          "count": 1,
+          "aliases": [
+            "d",
+            "center of symphysis",
+            "symphysis center",
+            "symphysis"
+          ]
+        },
+        {
+          "text": "Infradentale",
+          "count": 1,
+          "aliases": [
+            "id",
+            "lower alveolar point"
+          ]
+        },
+        {
+          "text": "Key ridge",
+          "count": 1,
+          "aliases": [
+            "key ridge point"
+          ]
+        },
+        {
+          "text": "Lower first molar",
+          "count": 1,
+          "aliases": [
+            "l6",
+            "lower molar",
+            "mandibular first molar",
+            "mi",
+            "molar inferius"
+          ]
+        },
+        {
+          "text": "Opisthion",
+          "count": 1
+        },
+        {
+          "text": "Antegonial notch",
+          "count": 1,
+          "aliases": [
+            "antegonial",
+            "ag"
+          ]
+        },
+        {
+          "text": "Cc point",
+          "count": 1,
+          "aliases": [
+            "cc",
+            "center of cranium"
+          ]
+        },
+        {
+          "text": "CF point",
+          "count": 1,
+          "aliases": [
+            "cf",
+            "center of face"
+          ]
+        },
+        {
+          "text": "Ramus point",
+          "count": 1,
+          "aliases": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "ramus"
+          ]
+        },
+        {
+          "text": "Hyoidale",
+          "count": 1,
+          "aliases": [
+            "hyoid",
+            "hyoid point",
+            "hy"
+          ]
+        },
+        {
+          "text": "C3",
+          "count": 1,
+          "aliases": [
+            "c3 vertebra",
+            "third cervical vertebra"
+          ]
+        },
+        {
+          "text": "Tuberculum sellae",
+          "count": 1,
+          "aliases": [
+            "tuberculum"
+          ]
+        },
+        {
+          "text": "Coronoid process",
+          "count": 1,
+          "aliases": [
+            "coronoid",
+            "cor",
+            "coronoid point"
+          ]
+        },
+        {
+          "text": "Sigmoid notch",
+          "count": 1,
+          "aliases": [
+            "mandibular notch"
+          ]
+        },
+        {
+          "text": "SE point",
+          "count": 1,
+          "aliases": [
+            "se",
+            "sphenoethmoidal point",
+            "sphenoethmoidal"
+          ]
+        }
+      ]
+    }
+  ]
+}

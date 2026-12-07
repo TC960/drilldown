@@ -4,8 +4,8 @@
 
 export const TIERS = [
   { id: 'missed', name: 'Missed the tooth', points: 0,   emoji: '⬛', color: 'var(--tier-missed)' },
-  { id: 'plaque', name: 'Plaque',           points: 10,  emoji: '⬜', color: 'var(--tier-plaque)', minPerMille: 120 },
-  { id: 'enamel', name: 'Enamel',           points: 25,  emoji: '🟨', color: 'var(--tier-enamel)', minPerMille: 60 },
+  { id: 'plaque', name: 'Plaque',           points: 10,  emoji: '🟨', color: 'var(--tier-plaque)', minPerMille: 120 },
+  { id: 'enamel', name: 'Enamel',           points: 25,  emoji: '⬜', color: 'var(--tier-enamel)', minPerMille: 60 },
   { id: 'dentin', name: 'Dentin',           points: 40,  emoji: '🟧', color: 'var(--tier-dentin)', minPerMille: 30 },
   { id: 'pulp',   name: 'Pulp',             points: 60,  emoji: '🟥', color: 'var(--tier-pulp)',   minPerMille: 15 },
   { id: 'root',   name: 'Root',             points: 80,  emoji: '🟪', color: 'var(--tier-root)',   minPerMille: 5 },

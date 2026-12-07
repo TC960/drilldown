@@ -1,0 +1,7608 @@
+{
+ "day": 16,
+ "prompts": [
+  {
+   "id": "d16p1",
+   "prompt": "Name an energy drink or sports drink",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Red Bull",
+     "aliases": [
+      "redbull",
+      "red bull sugarfree",
+      "red bull energy",
+      "red bull sugar free"
+     ],
+     "count": 212
+    },
+    {
+     "text": "Monster",
+     "aliases": [
+      "monster energy",
+      "java monster",
+      "monster ultra",
+      "monster zero",
+      "white monster",
+      "monster rehab",
+      "monster energy drink",
+      "monster hydro",
+      "monster reserve",
+      "monster java"
+     ],
+     "count": 180
+    },
+    {
+     "text": "Gatorade",
+     "aliases": [
+      "gatorade zero",
+      "g2",
+      "gatorlyte",
+      "gator aid",
+      "gatoraid",
+      "gatorade fast twitch",
+      "gatorade g zero",
+      "gatorade endurance",
+      "gatorade g2",
+      "gatorade gx"
+     ],
+     "count": 160
+    },
+    {
+     "text": "Powerade",
+     "aliases": [
+      "powerade zero",
+      "power aid",
+      "poweraid",
+      "powerade ion4",
+      "powerade power water",
+      "power ade"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Celsius",
+     "aliases": [
+      "celcius",
+      "celsius energy",
+      "celsius essentials",
+      "celsius live fit"
+     ],
+     "count": 62
+    },
+    {
+     "text": "Prime",
+     "aliases": [
+      "prime hydration",
+      "prime energy",
+      "prime drink",
+      "prime energy drink",
+      "logan paul prime"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Rockstar",
+     "aliases": [
+      "rockstar energy",
+      "rock star",
+      "rockstar energy drink",
+      "rockstar recovery"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Bang",
+     "aliases": [
+      "bang energy"
+     ],
+     "count": 32
+    },
+    {
+     "text": "5-hour Energy",
+     "aliases": [
+      "five hour energy",
+      "5hr energy",
+      "5 hour",
+      "5 hour energy shot",
+      "five hour"
+     ],
+     "count": 18
+    },
+    {
+     "text": "BodyArmor",
+     "aliases": [
+      "body armor",
+      "bodyarmour",
+      "body armour",
+      "body armor lyte",
+      "bodyarmor edge",
+      "body armor edge",
+      "body armor sports drink"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Alani Nu",
+     "aliases": [
+      "alani",
+      "alani nu energy",
+      "alani energy"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Reign",
+     "aliases": [
+      "reign energy",
+      "reign total body fuel"
+     ],
+     "count": 10
+    },
+    {
+     "text": "C4",
+     "aliases": [
+      "c4 energy",
+      "c 4",
+      "cellucor c4"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ghost",
+     "aliases": [
+      "ghost energy",
+      "ghost energy drink"
+     ],
+     "count": 8
+    },
+    {
+     "text": "NOS",
+     "aliases": [
+      "nos energy",
+      "nos energy drink"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Liquid I.V.",
+     "aliases": [
+      "liquid iv",
+      "liquidiv",
+      "liquid ivs"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Propel",
+     "aliases": [
+      "propel water",
+      "propel fitness water"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Lucozade",
+     "aliases": [
+      "lucozade sport",
+      "lucozade energy"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Vitaminwater",
+     "aliases": [
+      "vitamin water",
+      "vitamin water zero",
+      "glaceau vitaminwater"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Pedialyte",
+     "aliases": [
+      "pedialyte sport",
+      "pedialite"
+     ],
+     "count": 5
+    },
+    {
+     "text": "G Fuel",
+     "aliases": [
+      "gfuel",
+      "g fuel energy"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Full Throttle",
+     "aliases": [
+      "full throttle energy",
+      "fullthrottle"
+     ],
+     "count": 5
+    },
+    {
+     "text": "AMP",
+     "aliases": [
+      "amp energy",
+      "mountain dew amp",
+      "mtn dew amp"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Electrolit",
+     "aliases": [
+      "electrolit drink"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Kickstart",
+     "aliases": [
+      "mountain dew kickstart",
+      "mtn dew kickstart",
+      "dew kickstart",
+      "kick start"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Rip It",
+     "aliases": [
+      "ripit",
+      "rip it energy"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Zoa",
+     "aliases": [
+      "zoa energy"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pocari Sweat",
+     "aliases": [
+      "pocari"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Burn",
+     "aliases": [
+      "burn energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Relentless",
+     "aliases": [
+      "relentless energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Venom",
+     "aliases": [
+      "venom energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Sting",
+     "aliases": [
+      "sting energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Bucked Up",
+     "aliases": [
+      "bucked up energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "3D Energy",
+     "aliases": [
+      "3d",
+      "3d energy drink"
+     ],
+     "count": 2
+    },
+    {
+     "text": "BioSteel",
+     "aliases": [
+      "bio steel",
+      "biosteel sports drink"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Nuun",
+     "aliases": [
+      "nuun tablets",
+      "nuun hydration",
+      "nuun sport"
+     ],
+     "count": 2
+    },
+    {
+     "text": "All Sport",
+     "aliases": [
+      "allsport",
+      "all sport body quencher"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Jolt",
+     "aliases": [
+      "jolt cola",
+      "jolt energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Starbucks Doubleshot",
+     "aliases": [
+      "starbucks energy",
+      "starbucks tripleshot",
+      "doubleshot",
+      "starbucks doubleshot energy",
+      "tripleshot"
+     ],
+     "count": 2
+    },
+    {
+     "text": "LMNT",
+     "aliases": [
+      "element",
+      "lmnt electrolytes"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Zipfizz",
+     "aliases": [
+      "zip fizz"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Bloom",
+     "aliases": [
+      "bloom energy",
+      "bloom sparkling energy",
+      "bloom nutrition"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Guayaki",
+     "aliases": [
+      "guayaki yerba mate",
+      "yerba mate",
+      "yerba mate energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Coca-Cola Energy",
+     "aliases": [
+      "coke energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Redline",
+     "aliases": [
+      "red line",
+      "redline energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Bawls",
+     "aliases": [
+      "bawls guarana"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Xyience",
+     "aliases": [
+      "xyience energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Guru",
+     "aliases": [
+      "guru energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Uptime",
+     "aliases": [
+      "uptime energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Raze",
+     "aliases": [
+      "raze energy",
+      "repp raze"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kill Cliff",
+     "aliases": [
+      "killcliff"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Gorilla Mind",
+     "aliases": [
+      "gorilla mind energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mtn Dew Rise",
+     "aliases": [
+      "mountain dew rise",
+      "rise energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Aquarius",
+     "aliases": [
+      "aquarius sports drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "100Plus",
+     "aliases": [
+      "100 plus",
+      "hundred plus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Isostar",
+     "aliases": [
+      "isostar sports drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lipovitan",
+     "aliases": [
+      "lipovitan d"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Krating Daeng",
+     "aliases": [
+      "thai red bull"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Carabao",
+     "aliases": [
+      "carabao energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mother",
+     "aliases": [
+      "mother energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "V Energy",
+     "aliases": [
+      "v energy drink",
+      "v"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hiball",
+     "aliases": [
+      "hiball energy",
+      "hi ball"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Accelerade",
+     "aliases": [
+      "accelerade sports drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "SoBe Adrenaline Rush",
+     "aliases": [
+      "sobe",
+      "adrenaline rush",
+      "sobe energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tab Energy",
+     "aliases": [
+      "tab energy drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hell",
+     "aliases": [
+      "hell energy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ultima",
+     "aliases": [
+      "ultima replenisher"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mountain Dew Game Fuel",
+     "aliases": [
+      "game fuel",
+      "mtn dew game fuel"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ryse",
+     "aliases": [
+      "ryse energy",
+      "ryse fuel"
+     ],
+     "count": 1
+    },
+    {
+     "text": "XS Energy",
+     "aliases": [
+      "xs",
+      "xs energy drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sqwincher",
+     "aliases": [
+      "squincher"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cytomax",
+     "aliases": [
+      "cytomax sports drink"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Skratch Labs",
+     "aliases": [
+      "skratch",
+      "scratch labs"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Spike Hardcore Energy",
+     "aliases": [
+      "spike energy",
+      "spike"
+     ],
+     "count": 1
+    },
+    {
+     "text": "NOCCO",
+     "aliases": [
+      "nocco bcaa"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mtn Dew Energy",
+     "aliases": [
+      "mountain dew energy"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p2",
+   "prompt": "Name something a patient shouldn't do right after a tooth extraction",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Drink through a straw",
+     "aliases": [
+      "straw",
+      "use a straw",
+      "using a straw",
+      "drinking through a straw",
+      "drink from a straw",
+      "drinking from a straw",
+      "drink with a straw",
+      "drinking with a straw",
+      "sip through a straw",
+      "suck through a straw",
+      "drink out of a straw",
+      "drinking out of a straw",
+      "use straws"
+     ],
+     "count": 250
+    },
+    {
+     "text": "Smoke",
+     "aliases": [
+      "smoking",
+      "cigarettes",
+      "smoke cigarettes",
+      "smoke a cigarette",
+      "tobacco",
+      "cigar",
+      "hookah",
+      "smoke hookah",
+      "smoking cigarettes"
+     ],
+     "count": 190
+    },
+    {
+     "text": "Spit",
+     "aliases": [
+      "spitting",
+      "spit out",
+      "spit blood",
+      "spitting blood",
+      "spit hard",
+      "spit forcefully",
+      "spitting forcefully"
+     ],
+     "count": 100
+    },
+    {
+     "text": "Eat hard or crunchy food",
+     "aliases": [
+      "hard food",
+      "crunchy food",
+      "eat hard food",
+      "eat crunchy food",
+      "eating hard food",
+      "eating crunchy food",
+      "chips",
+      "eat chips",
+      "hard candy",
+      "chew ice",
+      "chewing ice",
+      "eat ice"
+     ],
+     "count": 65
+    },
+    {
+     "text": "Drink alcohol",
+     "aliases": [
+      "alcohol",
+      "drinking alcohol",
+      "drinking",
+      "booze",
+      "beer",
+      "wine",
+      "drink beer",
+      "liquor"
+     ],
+     "count": 45
+    },
+    {
+     "text": "Exercise",
+     "aliases": [
+      "work out",
+      "workout",
+      "working out",
+      "exercising",
+      "gym",
+      "go to the gym",
+      "going to the gym",
+      "strenuous activity",
+      "strenuous exercise",
+      "heavy exercise",
+      "physical activity",
+      "lift weights",
+      "lifting weights",
+      "heavy lifting",
+      "lift heavy things",
+      "running",
+      "go running",
+      "sports",
+      "play sports",
+      "cardio",
+      "swim",
+      "swimming",
+      "go swimming"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Rinse vigorously",
+     "aliases": [
+      "rinse",
+      "rinsing",
+      "rinse your mouth",
+      "rinse mouth",
+      "rinsing mouth",
+      "swish",
+      "swishing",
+      "rinse hard",
+      "rinse too hard",
+      "gargle",
+      "gargling",
+      "rinse in the first 24 hours",
+      "vigorous rinsing",
+      "rinse my mouth"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Drink hot liquids",
+     "aliases": [
+      "hot drinks",
+      "hot liquids",
+      "hot food",
+      "hot coffee",
+      "coffee",
+      "hot tea",
+      "hot soup",
+      "drink something hot",
+      "drink hot drinks",
+      "eat hot food",
+      "drinking hot drinks",
+      "hot beverages"
+     ],
+     "count": 28
+    },
+    {
+     "text": "Poke the socket",
+     "aliases": [
+      "touch the socket",
+      "tongue the socket",
+      "poke the hole",
+      "touch the hole",
+      "poke it",
+      "touch it",
+      "touch the area",
+      "poke with tongue",
+      "poke it with your tongue",
+      "play with it with your tongue",
+      "tongue it",
+      "poke with finger",
+      "touch with fingers",
+      "touch with tongue",
+      "poke the site",
+      "touch the site",
+      "feel the hole",
+      "lick it",
+      "lick the socket",
+      "poke it with my tongue",
+      "play with it with my tongue"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Disturb the blood clot",
+     "aliases": [
+      "disturb the clot",
+      "pick at the clot",
+      "remove the clot",
+      "dislodge the clot",
+      "pick the scab",
+      "pick at it",
+      "blood clot",
+      "clot",
+      "dislodge blood clot",
+      "cause dry socket",
+      "dry socket",
+      "disturb the socket",
+      "mess with the clot"
+     ],
+     "count": 22
+    },
+    {
+     "text": "Eat spicy food",
+     "aliases": [
+      "spicy food",
+      "spicy",
+      "eat spicy",
+      "hot sauce"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Chew on that side",
+     "aliases": [
+      "chew on the extraction side",
+      "chew on the side",
+      "chew near the site",
+      "chewing on that side",
+      "chew on the same side",
+      "chew on the extraction site",
+      "chew there"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Brush the extraction site",
+     "aliases": [
+      "brush the area",
+      "brush the socket",
+      "brush the site",
+      "brush near the extraction",
+      "brush too hard",
+      "brush",
+      "brushing",
+      "brush teeth",
+      "brush your teeth",
+      "brushing teeth",
+      "brush the wound",
+      "brush my teeth"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Vape",
+     "aliases": [
+      "vaping",
+      "juul",
+      "e cigarette",
+      "e cig",
+      "vape pen",
+      "ecig"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Drink soda",
+     "aliases": [
+      "soda",
+      "pop",
+      "carbonated drinks",
+      "fizzy drinks",
+      "coke",
+      "soft drinks",
+      "drink pop",
+      "sparkling water",
+      "drink carbonated drinks"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Eat right away",
+     "aliases": [
+      "eat",
+      "eating",
+      "eat while numb",
+      "eat while still numb",
+      "eat immediately",
+      "eat right after",
+      "eat too soon",
+      "eat solid food",
+      "solid food",
+      "eat solids",
+      "eating while numb"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Use mouthwash",
+     "aliases": [
+      "mouthwash",
+      "mouth wash",
+      "listerine",
+      "alcohol mouthwash",
+      "alcohol based mouthwash",
+      "using mouthwash"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Eat chewy or sticky food",
+     "aliases": [
+      "chewy food",
+      "sticky food",
+      "eat chewy food",
+      "eat sticky food",
+      "caramel",
+      "taffy",
+      "gummies",
+      "gummy candy",
+      "steak",
+      "tough meat",
+      "chewy candy"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Eat popcorn",
+     "aliases": [
+      "popcorn"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Drive",
+     "aliases": [
+      "driving",
+      "drive home",
+      "drive a car",
+      "drive yourself home",
+      "drive after sedation",
+      "driving home"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Eat seeds or nuts",
+     "aliases": [
+      "seeds",
+      "nuts",
+      "eat nuts",
+      "eat seeds",
+      "sesame seeds",
+      "rice",
+      "grains",
+      "small seeds",
+      "small grains",
+      "seeds and nuts",
+      "nuts and seeds",
+      "quinoa"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Chew gum",
+     "aliases": [
+      "gum",
+      "chewing gum",
+      "bubble gum"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Take aspirin",
+     "aliases": [
+      "aspirin",
+      "blood thinners",
+      "take blood thinners",
+      "taking aspirin"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Lie flat",
+     "aliases": [
+      "lay down",
+      "lie down",
+      "lay flat",
+      "lying flat",
+      "laying flat",
+      "sleep flat",
+      "lie down flat",
+      "sleep without pillows",
+      "no pillows",
+      "lay flat on your back",
+      "sleep lying flat",
+      "lay flat on my back"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Blow your nose",
+     "aliases": [
+      "blow nose",
+      "blowing your nose",
+      "blowing nose",
+      "nose blowing",
+      "blow my nose",
+      "blowing my nose"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Remove the gauze too soon",
+     "aliases": [
+      "remove gauze",
+      "take out gauze",
+      "take gauze out",
+      "take out the gauze",
+      "remove the gauze",
+      "gauze",
+      "spit out gauze",
+      "take the gauze out",
+      "gauzes"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Use a water flosser",
+     "aliases": [
+      "waterpik",
+      "water pik",
+      "water flosser",
+      "water flossing",
+      "use a waterpik"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Make sucking motions",
+     "aliases": [
+      "suck",
+      "sucking",
+      "suck on things",
+      "suck on candy",
+      "lollipop",
+      "sucking motion",
+      "suck your thumb",
+      "thumb sucking",
+      "suck through teeth",
+      "sucking on candy",
+      "suck my thumb"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Bite your numb lip or cheek",
+     "aliases": [
+      "bite lip",
+      "bite cheek",
+      "bite your lip",
+      "bite your cheek",
+      "chew lip",
+      "chew cheek",
+      "bite tongue",
+      "bite your tongue",
+      "chew on your lip",
+      "chew your cheek",
+      "bite your lip while numb",
+      "bite my numb lip or cheek",
+      "bite my lip",
+      "bite my cheek",
+      "bite my tongue",
+      "chew on my lip",
+      "chew my cheek",
+      "bite my lip while numb"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Use chewing tobacco",
+     "aliases": [
+      "chewing tobacco",
+      "chew tobacco",
+      "dip",
+      "snuff",
+      "zyn",
+      "nicotine pouch",
+      "snus"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Smoke marijuana",
+     "aliases": [
+      "weed",
+      "smoke weed",
+      "marijuana",
+      "cannabis",
+      "pot",
+      "smoking weed",
+      "joint",
+      "blunt"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Floss near the site",
+     "aliases": [
+      "floss",
+      "flossing",
+      "floss the area"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Sneeze with your mouth closed",
+     "aliases": [
+      "sneeze",
+      "sneezing",
+      "hold in a sneeze",
+      "sneeze with mouth closed",
+      "stifle a sneeze",
+      "sneeze with my mouth closed"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Play a wind instrument",
+     "aliases": [
+      "wind instrument",
+      "play trumpet",
+      "play the trumpet",
+      "play saxophone",
+      "play the saxophone",
+      "play flute",
+      "play the flute",
+      "play clarinet",
+      "brass instrument",
+      "play an instrument",
+      "trumpet",
+      "saxophone"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pull at the stitches",
+     "aliases": [
+      "pull stitches",
+      "remove stitches",
+      "pick at stitches",
+      "stitches",
+      "sutures",
+      "pull out stitches",
+      "pull at sutures",
+      "pick at sutures"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Bend over",
+     "aliases": [
+      "bending over",
+      "bend down",
+      "bending down"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Eat acidic or citrus food",
+     "aliases": [
+      "citrus",
+      "acidic food",
+      "orange juice",
+      "lemon",
+      "tomato",
+      "tomatoes",
+      "citrus fruit",
+      "acidic drinks",
+      "oranges",
+      "juice"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Blow up balloons",
+     "aliases": [
+      "blow balloons",
+      "balloon",
+      "blow up a balloon"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Kiss",
+     "aliases": [
+      "kissing",
+      "make out",
+      "making out"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Operate heavy machinery",
+     "aliases": [
+      "operate machinery",
+      "use machinery",
+      "heavy machinery",
+      "operating machinery"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Make big decisions",
+     "aliases": [
+      "sign documents",
+      "sign contracts",
+      "sign legal documents",
+      "make important decisions",
+      "sign anything important"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Skip prescribed meds",
+     "aliases": [
+      "skip antibiotics",
+      "stop antibiotics",
+      "skip meds",
+      "skip medication",
+      "skip pain meds",
+      "not take meds",
+      "stop taking antibiotics",
+      "skip your medication",
+      "skip my medication"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Go straight back to work",
+     "aliases": [
+      "go to work",
+      "go back to work",
+      "return to work",
+      "work"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Drink from a bottle",
+     "aliases": [
+      "bottle",
+      "drink from a water bottle",
+      "sports bottle",
+      "squeeze bottle"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hot shower or sauna",
+     "aliases": [
+      "hot tub",
+      "sauna",
+      "hot bath",
+      "jacuzzi",
+      "steam room",
+      "hot shower"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Drink caffeine",
+     "aliases": [
+      "caffeine",
+      "energy drinks",
+      "drink energy drinks"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Use a toothpick",
+     "aliases": [
+      "toothpick",
+      "pick your teeth",
+      "pick at your teeth",
+      "pick my teeth",
+      "pick at my teeth"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Play contact sports",
+     "aliases": [
+      "contact sports",
+      "football",
+      "boxing",
+      "wrestling"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Talk a lot",
+     "aliases": [
+      "talk",
+      "talking",
+      "talk too much",
+      "excessive talking"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Whistle",
+     "aliases": [
+      "whistling"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Remove immediate dentures",
+     "aliases": [
+      "take out dentures",
+      "remove dentures",
+      "take dentures out",
+      "remove your dentures",
+      "remove my dentures"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Eat dairy after sedation",
+     "aliases": [
+      "dairy",
+      "milk",
+      "eat dairy",
+      "drink milk",
+      "dairy products"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p3",
+   "prompt": "Name a hard candy",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Jolly Rancher",
+     "aliases": [
+      "jolly rancher stix",
+      "jollyrancher",
+      "jolly rancher hard candy",
+      "jolly rancher lollipop"
+     ],
+     "count": 160
+    },
+    {
+     "text": "Lollipop",
+     "aliases": [
+      "lolly",
+      "sucker",
+      "lolli pop",
+      "lollypop",
+      "lolipop",
+      "swirl lollipop",
+      "whirly pop",
+      "rainbow lollipop",
+      "lolly pop"
+     ],
+     "count": 100
+    },
+    {
+     "text": "Candy cane",
+     "aliases": [
+      "candycane",
+      "peppermint stick"
+     ],
+     "count": 80
+    },
+    {
+     "text": "Werther's Original",
+     "aliases": [
+      "werthers",
+      "werthers caramel"
+     ],
+     "count": 75
+    },
+    {
+     "text": "Life Savers",
+     "aliases": [
+      "lifesavers",
+      "life saver candy"
+     ],
+     "count": 65
+    },
+    {
+     "text": "Peppermint",
+     "aliases": [
+      "mint",
+      "starlight mint",
+      "peppermint swirl",
+      "pinwheel mint",
+      "peppermint candy",
+      "red and white mint",
+      "peppermint disc",
+      "restaurant mint"
+     ],
+     "count": 55
+    },
+    {
+     "text": "Butterscotch",
+     "aliases": [
+      "butterscotch disc",
+      "butterscotch disk",
+      "butterscotch candy",
+      "butter scotch"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Jawbreaker",
+     "aliases": [
+      "jaw breaker",
+      "gobstopper",
+      "everlasting gobstopper",
+      "jawbreaker candy"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Dum Dums",
+     "aliases": [
+      "dumdums",
+      "dum dum pops",
+      "dum dums lollipop",
+      "dum dum lollipop"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Tootsie Pop",
+     "aliases": [
+      "tootsie roll pop",
+      "tootsiepop"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Rock candy",
+     "aliases": [
+      "rock sugar",
+      "sugar crystals",
+      "crystal candy",
+      "rock candy stick"
+     ],
+     "count": 22
+    },
+    {
+     "text": "Ring Pop",
+     "aliases": [
+      "ringpop",
+      "candy ring"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Blow Pop",
+     "aliases": [
+      "blowpop",
+      "charms blow pop"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Atomic Fireball",
+     "aliases": [
+      "fireball",
+      "fire ball"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Chupa Chups",
+     "aliases": [
+      "chupa chupa",
+      "chupachups",
+      "chupa chups lollipop"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Cough drop",
+     "aliases": [
+      "throat lozenge",
+      "lozenge",
+      "throat drops",
+      "cough candy"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Strawberry candy",
+     "aliases": [
+      "strawberry hard candy",
+      "strawberry bon bon",
+      "strawberry bonbon",
+      "strawberry wrapper candy"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Warheads",
+     "aliases": [
+      "warheads sour candy",
+      "war heads"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Lemon drops",
+     "aliases": [
+      "lemon candy",
+      "lemon hard candy"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Push Pop",
+     "aliases": [
+      "pushpop",
+      "push up pop"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Root beer barrels",
+     "aliases": [
+      "root beer candy",
+      "rootbeer barrels"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Halls",
+     "aliases": [
+      "halls cough drops",
+      "halls mentho lyptus"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Pop Rocks",
+     "aliases": [
+      "poprocks",
+      "popping candy"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Toffee",
+     "aliases": [
+      "english toffee",
+      "hard toffee",
+      "butter toffee"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Altoids",
+     "aliases": [
+      "altoids mints"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Ricola",
+     "aliases": [
+      "ricola cough drops"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Lemonheads",
+     "aliases": [
+      "lemon heads"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Brittle",
+     "aliases": [
+      "peanut brittle",
+      "nut brittle"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Coffee candy",
+     "aliases": [
+      "kopiko",
+      "coffee rio",
+      "coffee hard candy",
+      "coffee drops"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Sour balls",
+     "aliases": [
+      "sourballs",
+      "sour hard candy"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Ribbon candy",
+     "aliases": [
+      "christmas ribbon candy"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Red Hots",
+     "aliases": [
+      "redhots",
+      "cinnamon imperials",
+      "cinnamon candy",
+      "cinnamon drops",
+      "cinnamon disks",
+      "cinnamon discs"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Charms",
+     "aliases": [
+      "charms squares",
+      "charms candy",
+      "charms sour balls"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Tic Tac",
+     "aliases": [
+      "tictac"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Brach's",
+     "aliases": [
+      "brachs candy"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Saf-T-Pop",
+     "aliases": [
+      "safety pop",
+      "saftpop"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Baby Bottle Pop",
+     "aliases": [
+      "baby bottle"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Nerds",
+     "aliases": [
+      "nerds candy"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Butter rum",
+     "aliases": [
+      "butter rum lifesavers",
+      "butter rum candy"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Horehound",
+     "aliases": [
+      "horehound candy",
+      "horehound drops"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Humbugs",
+     "aliases": [
+      "mint humbug"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Spearmint",
+     "aliases": [
+      "spearmint candy",
+      "spearmint starlight",
+      "spearmint leaves"
+     ],
+     "count": 3
+    },
+    {
+     "text": "SweeTarts",
+     "aliases": [
+      "sweet tarts",
+      "sweettarts"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Smarties",
+     "aliases": [
+      "smarties candy",
+      "smarties rolls",
+      "smartie"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pez",
+     "aliases": [
+      "pez candy",
+      "pez dispenser"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Fruit drops",
+     "aliases": [
+      "fruit hard candy",
+      "tin of fruit drops",
+      "fruit drops tin",
+      "cherry drops",
+      "cherry hard candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Stick candy",
+     "aliases": [
+      "candy sticks",
+      "old fashioned stick candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Wintergreen",
+     "aliases": [
+      "wintergreen mint",
+      "wintergreen lifesaver"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Ginger candy",
+     "aliases": [
+      "ginger drops",
+      "ginger hard candy",
+      "ginger sweets"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pear drops",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Sherbet lemons",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Barley sugar",
+     "aliases": [
+      "barley candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Fisherman's Friend",
+     "aliases": [
+      "fisherman friend"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Luden's",
+     "aliases": [
+      "ludens cough drops"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Whistle pop",
+     "aliases": [
+      "candy whistle",
+      "whistle lollipop"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hard caramel",
+     "aliases": [
+      "caramel",
+      "caramel hard candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Honey drops",
+     "aliases": [
+      "honey candy",
+      "honey lozenge"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Spree",
+     "aliases": [
+      "spree candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Necco Wafers",
+     "aliases": [
+      "necco",
+      "neco wafers"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Sweethearts",
+     "aliases": [
+      "conversation hearts",
+      "candy hearts",
+      "sweetheart candy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Sakuma drops",
+     "aliases": [
+      "sakuma",
+      "sakuma drops tin"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vicks drops",
+     "aliases": [
+      "vicks",
+      "vicks cough drops",
+      "vicks lozenges"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Clear toy candy",
+     "aliases": [
+      "clear toys",
+      "barley toys",
+      "barley candy toys"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kola cubes",
+     "aliases": [
+      "cola cubes"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rhubarb and custard",
+     "aliases": [
+      "rhubarb custard sweets"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Fox's Glacier Mints",
+     "aliases": [
+      "glacier mints",
+      "fox glacier mint"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Zollipops",
+     "aliases": [
+      "zolli pops"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sugar-free hard candy",
+     "aliases": [
+      "sugarless hard candy",
+      "sugar free candy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Anise candy",
+     "aliases": [
+      "anise",
+      "anise drops",
+      "aniseed balls",
+      "anise hard candy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Clove candy",
+     "aliases": [
+      "clove",
+      "clove drops"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hard tack candy",
+     "aliases": [
+      "hard tack",
+      "hardtack candy",
+      "old fashioned hard candy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sassafras candy",
+     "aliases": [
+      "sassafras"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Maple hard candy",
+     "aliases": [
+      "maple candy",
+      "maple drops"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Zotz",
+     "aliases": [
+      "zotz fizz"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mint Imperials",
+     "aliases": [
+      "imperials"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Polo",
+     "aliases": [
+      "polo mints"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Murray Mints",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Strepsils",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Cepacol",
+     "aliases": [
+      "cepacol lozenges"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ice Breakers",
+     "aliases": [
+      "icebreakers",
+      "ice breakers mints"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vero Mango",
+     "aliases": [
+      "vero pop",
+      "vero mango lollipop",
+      "chili lollipop"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p4",
+   "prompt": "Name a part of the eye",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Retina",
+     "aliases": [
+      "retinal"
+     ],
+     "count": 160
+    },
+    {
+     "text": "Cornea",
+     "aliases": [
+      "corneal"
+     ],
+     "count": 135
+    },
+    {
+     "text": "Pupil",
+     "aliases": [
+      "black part",
+      "black dot",
+      "black part of the eye"
+     ],
+     "count": 130
+    },
+    {
+     "text": "Iris",
+     "aliases": [
+      "irises",
+      "iris of the eye",
+      "colored part",
+      "colored part of the eye",
+      "coloured part"
+     ],
+     "count": 115
+    },
+    {
+     "text": "Lens",
+     "aliases": [
+      "lenses",
+      "eye lens",
+      "crystalline lens",
+      "lens of the eye"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Sclera",
+     "aliases": [
+      "white of the eye",
+      "whites of the eyes",
+      "white part",
+      "sclerae",
+      "scleral"
+     ],
+     "count": 55
+    },
+    {
+     "text": "Optic nerve",
+     "aliases": [
+      "cranial nerve 2",
+      "cn ii",
+      "cn 2",
+      "second cranial nerve",
+      "optic"
+     ],
+     "count": 45
+    },
+    {
+     "text": "Eyelid",
+     "aliases": [
+      "lid",
+      "eye lid",
+      "upper eyelid",
+      "lower eyelid"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Macula",
+     "aliases": [
+      "macula lutea",
+      "yellow spot",
+      "macular"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Conjunctiva",
+     "aliases": [
+      "conjunctivae",
+      "conjunctival"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Vitreous humor",
+     "aliases": [
+      "vitreous",
+      "vitreous humour",
+      "vitreous body",
+      "vitreous gel",
+      "vitreous fluid"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Eyelash",
+     "aliases": [
+      "lashes",
+      "eye lash"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Aqueous humor",
+     "aliases": [
+      "aqueous",
+      "aqueous humour",
+      "aqueous fluid"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Rods",
+     "aliases": [
+      "rod cells"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Cones",
+     "aliases": [
+      "cone cells"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Tear duct",
+     "aliases": [
+      "nasolacrimal duct",
+      "lacrimal duct",
+      "tearduct"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Choroid",
+     "aliases": [
+      "choroidal",
+      "choroid layer"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Fovea",
+     "aliases": [
+      "fovea centralis",
+      "foveola"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ciliary body",
+     "aliases": [
+      "ciliary processes",
+      "ciliary process"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Lacrimal gland",
+     "aliases": [
+      "tear gland",
+      "lacrimal"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Optic disc",
+     "aliases": [
+      "blind spot",
+      "optic disk",
+      "optic nerve head",
+      "papilla"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Ciliary muscle",
+     "aliases": [],
+     "count": 5
+    },
+    {
+     "text": "Eyebrow",
+     "aliases": [
+      "brow",
+      "eye brow"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Orbit",
+     "aliases": [
+      "eye socket",
+      "bony orbit",
+      "orbital"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Extraocular muscles",
+     "aliases": [
+      "eye muscles",
+      "rectus",
+      "rectus muscles",
+      "superior rectus",
+      "inferior rectus",
+      "lateral rectus",
+      "medial rectus",
+      "superior oblique",
+      "inferior oblique",
+      "oblique muscles",
+      "eom"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Anterior chamber",
+     "aliases": [
+      "anterior chamber of the eye"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Photoreceptors",
+     "aliases": [
+      "photoreceptor cells"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Uvea",
+     "aliases": [
+      "uveal tract",
+      "uveal"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Trabecular meshwork",
+     "aliases": [
+      "trabecular network",
+      "trabeculae"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Canal of Schlemm",
+     "aliases": [
+      "schlemms canal",
+      "schlemm canal",
+      "scleral venous sinus"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Zonules",
+     "aliases": [
+      "zonular fibers",
+      "zonules of zinn",
+      "suspensory ligament"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Meibomian glands",
+     "aliases": [
+      "tarsal glands",
+      "oil glands"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Tear film",
+     "aliases": [
+      "tears",
+      "tear layer",
+      "precorneal tear film"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Posterior chamber",
+     "aliases": [
+      "posterior chamber of the eye"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Limbus",
+     "aliases": [
+      "corneal limbus",
+      "corneoscleral junction"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Caruncle",
+     "aliases": [
+      "lacrimal caruncle"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Punctum",
+     "aliases": [
+      "puncta",
+      "lacrimal punctum",
+      "tear punctum"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Descemet's membrane",
+     "aliases": [
+      "descemet membrane"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Retinal pigment epithelium",
+     "aliases": [
+      "rpe",
+      "pigment epithelium"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Retinal blood vessels",
+     "aliases": [
+      "blood vessels",
+      "retinal vessels",
+      "retinal artery",
+      "retinal vein",
+      "central retinal artery",
+      "central retinal vein"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Levator palpebrae",
+     "aliases": [
+      "levator palpebrae superioris",
+      "levator",
+      "levator muscle"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Orbicularis oculi",
+     "aliases": [
+      "orbicularis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Canthus",
+     "aliases": [
+      "canthi",
+      "corner of the eye",
+      "corners of the eye",
+      "medial canthus",
+      "lateral canthus",
+      "inner canthus",
+      "outer canthus"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Corneal epithelium",
+     "aliases": [
+      "epithelium"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Corneal endothelium",
+     "aliases": [
+      "endothelium"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vitreous chamber",
+     "aliases": [
+      "vitreous cavity",
+      "posterior segment"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Plica semilunaris",
+     "aliases": [
+      "plica",
+      "semilunar fold",
+      "third eyelid"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tarsal plate",
+     "aliases": [
+      "tarsus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lacrimal sac",
+     "aliases": [
+      "tear sac"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lacrimal canaliculi",
+     "aliases": [
+      "canaliculi",
+      "canaliculus",
+      "lacrimal canaliculus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Bowman's layer",
+     "aliases": [
+      "bowmans membrane",
+      "bowman layer"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Bruch's membrane",
+     "aliases": [
+      "bruch membrane"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ganglion cells",
+     "aliases": [
+      "retinal ganglion cells"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Bipolar cells",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Ora serrata",
+     "aliases": [
+      "ora"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hyaloid canal",
+     "aliases": [
+      "cloquets canal",
+      "hyaloid"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Iris sphincter",
+     "aliases": [
+      "sphincter pupillae",
+      "pupillary sphincter"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Iris dilator",
+     "aliases": [
+      "dilator pupillae",
+      "dilator muscle"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lens capsule",
+     "aliases": [
+      "capsule",
+      "capsular bag"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Stroma",
+     "aliases": [
+      "corneal stroma",
+      "iris stroma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tenon's capsule",
+     "aliases": [
+      "tenon capsule"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Episclera",
+     "aliases": [
+      "episcleral"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Amacrine cells",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Horizontal cells",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Muller cells",
+     "aliases": [
+      "mueller cells"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Anterior segment",
+     "aliases": [
+      "front of the eye"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Eyelid margin",
+     "aliases": [
+      "lid margin",
+      "waterline",
+      "lash line"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Zeis and Moll glands",
+     "aliases": [
+      "glands of zeis",
+      "glands of moll",
+      "zeis gland",
+      "moll gland"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Palpebral fissure",
+     "aliases": [
+      "eye opening"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Epicanthal fold",
+     "aliases": [
+      "epicanthic fold",
+      "epicanthus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Trochlea",
+     "aliases": [
+      "trochlea of the eye",
+      "superior oblique pulley"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Annulus of Zinn",
+     "aliases": [
+      "common tendinous ring",
+      "annular tendon"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Choriocapillaris",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Nerve fiber layer",
+     "aliases": [
+      "retinal nerve fiber layer",
+      "rnfl",
+      "nerve fibre layer"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lamina cribrosa",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Conjunctival fornix",
+     "aliases": [
+      "fornix",
+      "fornices"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p5",
+   "prompt": "Name a job where people usually wear scrubs",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Nurse",
+     "aliases": [
+      "rn",
+      "registered nurse",
+      "lpn",
+      "lvn",
+      "er nurse",
+      "icu nurse",
+      "or nurse",
+      "nicu nurse",
+      "travel nurse",
+      "school nurse",
+      "surgical nurse",
+      "labor and delivery nurse",
+      "nursing",
+      "scrub nurse",
+      "charge nurse",
+      "pediatric nurse",
+      "cosmetic nurse",
+      "hospice nurse",
+      "home nurse",
+      "psych nurse",
+      "psychiatric nurse",
+      "dialysis nurse",
+      "endoscopy nurse",
+      "home health nurse",
+      "operating room nurse",
+      "wound care nurse",
+      "emergency nurse",
+      "oncology nurse",
+      "l and d nurse"
+     ],
+     "count": 260
+    },
+    {
+     "text": "Doctor",
+     "aliases": [
+      "physician",
+      "md",
+      "er doctor",
+      "emergency doctor",
+      "medical doctor",
+      "hospitalist",
+      "doc",
+      "emergency physician",
+      "attending",
+      "attending physician",
+      "er physician",
+      "pediatrician",
+      "family doctor",
+      "gp",
+      "general practitioner",
+      "cardiologist",
+      "dermatologist",
+      "radiologist",
+      "oncologist",
+      "intensivist",
+      "icu doctor",
+      "er doc",
+      "urologist",
+      "gastroenterologist"
+     ],
+     "count": 140
+    },
+    {
+     "text": "Surgeon",
+     "aliases": [
+      "plastic surgeon",
+      "heart surgeon",
+      "neurosurgeon",
+      "orthopedic surgeon",
+      "general surgeon",
+      "cardiac surgeon",
+      "trauma surgeon"
+     ],
+     "count": 120
+    },
+    {
+     "text": "Dentist",
+     "aliases": [
+      "dds",
+      "dmd",
+      "general dentist",
+      "family dentist"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Dental hygienist",
+     "aliases": [
+      "hygienist",
+      "rdh",
+      "dental hygiene"
+     ],
+     "count": 60
+    },
+    {
+     "text": "Dental assistant",
+     "aliases": [
+      "rda",
+      "dental nurse",
+      "da",
+      "orthodontic assistant",
+      "ortho assistant",
+      "chairside assistant"
+     ],
+     "count": 45
+    },
+    {
+     "text": "Veterinarian",
+     "aliases": [
+      "vet",
+      "veterinary",
+      "animal doctor",
+      "dvm",
+      "veterinary surgeon",
+      "vet surgeon"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Vet tech",
+     "aliases": [
+      "veterinary technician",
+      "vet technician",
+      "veterinary tech",
+      "rvt",
+      "lvt",
+      "cvt"
+     ],
+     "count": 30
+    },
+    {
+     "text": "Medical assistant",
+     "aliases": [
+      "ma",
+      "cma"
+     ],
+     "count": 25
+    },
+    {
+     "text": "CNA",
+     "aliases": [
+      "certified nursing assistant",
+      "nursing assistant",
+      "nurse aide",
+      "nurses aide",
+      "nurse assistant",
+      "stna",
+      "nursing home worker",
+      "nursing home aide"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Surgical tech",
+     "aliases": [
+      "surgical technologist",
+      "scrub tech",
+      "or tech",
+      "surgical technician",
+      "operating room tech",
+      "surg tech"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Phlebotomist",
+     "aliases": [
+      "phlebotomy",
+      "phlebotomy tech",
+      "blood drawer",
+      "plasma center tech"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Physician assistant",
+     "aliases": [
+      "pa",
+      "pa c",
+      "physician associate",
+      "physicians assistant"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Radiology tech",
+     "aliases": [
+      "x ray tech",
+      "xray tech",
+      "radiographer",
+      "radiologic technologist",
+      "mri tech",
+      "ct tech",
+      "rad tech",
+      "radiology technician",
+      "x ray technician",
+      "radiologic tech"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Nurse practitioner",
+     "aliases": [
+      "np",
+      "fnp"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Anesthesiologist",
+     "aliases": [
+      "anaesthetist",
+      "anesthesia",
+      "anesthetist",
+      "anaesthesiologist"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Respiratory therapist",
+     "aliases": [
+      "rt",
+      "respiratory tech",
+      "rrt",
+      "respiratory therapy"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Lab tech",
+     "aliases": [
+      "medical lab tech",
+      "lab technician",
+      "medical laboratory scientist",
+      "mls",
+      "mlt",
+      "clinical lab scientist",
+      "laboratory technician",
+      "lab scientist",
+      "medical technologist"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Medical student",
+     "aliases": [
+      "med student",
+      "med school student"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Resident",
+     "aliases": [
+      "medical resident",
+      "resident doctor",
+      "intern",
+      "junior doctor",
+      "surgical resident"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Orthodontist",
+     "aliases": [
+      "ortho"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Oral surgeon",
+     "aliases": [
+      "oral and maxillofacial surgeon",
+      "omfs",
+      "maxillofacial surgeon"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Physical therapist",
+     "aliases": [
+      "pt",
+      "physiotherapist",
+      "physical therapy",
+      "pta",
+      "physical therapist assistant",
+      "physio"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Dog groomer",
+     "aliases": [
+      "groomer",
+      "pet groomer",
+      "dog grooming",
+      "pet grooming"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Pharmacy tech",
+     "aliases": [
+      "pharmacy technician",
+      "pharm tech",
+      "cpht"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Sonographer",
+     "aliases": [
+      "ultrasound tech",
+      "ultrasound technician",
+      "ultrasound",
+      "echo tech",
+      "diagnostic medical sonographer",
+      "sonography"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Midwife",
+     "aliases": [
+      "midwives",
+      "cnm",
+      "nurse midwife"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Home health aide",
+     "aliases": [
+      "hha",
+      "home health",
+      "home health worker"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Nursing student",
+     "aliases": [
+      "student nurse"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Mortician",
+     "aliases": [
+      "embalmer",
+      "funeral director",
+      "undertaker",
+      "mortuary worker",
+      "funeral home worker"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Medical examiner",
+     "aliases": [
+      "coroner",
+      "forensic pathologist",
+      "morgue worker",
+      "autopsy technician",
+      "diener",
+      "morgue attendant",
+      "autopsy tech"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Esthetician",
+     "aliases": [
+      "aesthetician",
+      "facialist",
+      "skin care specialist",
+      "medical esthetician",
+      "skincare specialist",
+      "laser tech",
+      "laser technician",
+      "med spa worker"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Orderly",
+     "aliases": [
+      "hospital orderly",
+      "porter",
+      "patient transporter",
+      "transporter"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Patient care tech",
+     "aliases": [
+      "pct",
+      "patient care technician",
+      "er tech",
+      "ed tech"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Caregiver",
+     "aliases": [
+      "caretaker",
+      "care worker",
+      "carer",
+      "personal care aide",
+      "pca"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Dental student",
+     "aliases": [
+      "dentistry student"
+     ],
+     "count": 3
+    },
+    {
+     "text": "CRNA",
+     "aliases": [
+      "nurse anesthetist",
+      "certified registered nurse anesthetist"
+     ],
+     "count": 3
+    },
+    {
+     "text": "OB-GYN",
+     "aliases": [
+      "obgyn",
+      "obstetrician",
+      "gynecologist",
+      "ob"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hospital worker",
+     "aliases": [
+      "healthcare worker",
+      "health care worker",
+      "hospital staff",
+      "medical staff",
+      "medical worker",
+      "healthcare",
+      "health care",
+      "hospital employee"
+     ],
+     "count": 3
+    },
+    {
+     "text": "EMT",
+     "aliases": [
+      "paramedic",
+      "emergency medical technician",
+      "medic",
+      "ambulance worker",
+      "first responder"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Occupational therapist",
+     "aliases": [
+      "ot",
+      "occupational therapy",
+      "cota"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Vet assistant",
+     "aliases": [
+      "veterinary assistant",
+      "kennel assistant",
+      "kennel tech",
+      "kennel attendant"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pathologist",
+     "aliases": [
+      "pathology"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Dialysis tech",
+     "aliases": [
+      "dialysis technician",
+      "dialysis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Medical receptionist",
+     "aliases": [
+      "front desk",
+      "receptionist",
+      "dental receptionist",
+      "front office",
+      "medical secretary",
+      "unit secretary",
+      "unit clerk",
+      "ward clerk"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hospital housekeeper",
+     "aliases": [
+      "housekeeping",
+      "environmental services",
+      "evs",
+      "hospital janitor",
+      "hospital cleaner"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Sterile processing tech",
+     "aliases": [
+      "sterile processing",
+      "spd tech",
+      "sterilization tech",
+      "central sterile",
+      "sterilization technician"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pediatric dentist",
+     "aliases": [
+      "pedodontist",
+      "kids dentist",
+      "childrens dentist"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Medical scribe",
+     "aliases": [
+      "scribe"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Radiation therapist",
+     "aliases": [
+      "radiation therapy",
+      "radiation tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Psych tech",
+     "aliases": [
+      "mental health tech",
+      "psychiatric technician",
+      "behavioral health tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Periodontist",
+     "aliases": [
+      "perio"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Endodontist",
+     "aliases": [
+      "endo"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Prosthodontist",
+     "aliases": [
+      "prosthodontics"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dental lab tech",
+     "aliases": [
+      "dental technician",
+      "dental lab technician",
+      "dental tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cath lab tech",
+     "aliases": [
+      "cardiovascular tech",
+      "cath lab",
+      "cardiovascular technologist"
+     ],
+     "count": 1
+    },
+    {
+     "text": "EKG tech",
+     "aliases": [
+      "ecg tech",
+      "ekg technician",
+      "telemetry tech",
+      "monitor tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Endoscopy tech",
+     "aliases": [
+      "gi tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "EEG tech",
+     "aliases": [
+      "eeg technician",
+      "neurodiagnostic tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Optometric assistant",
+     "aliases": [
+      "optometric tech",
+      "ophthalmic tech",
+      "ophthalmic assistant"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Animal shelter worker",
+     "aliases": [
+      "shelter worker",
+      "animal care worker",
+      "shelter tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chiropractic assistant",
+     "aliases": [
+      "chiro assistant"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nurse injector",
+     "aliases": [
+      "botox nurse",
+      "aesthetic nurse",
+      "injector"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lab animal tech",
+     "aliases": [
+      "animal research tech",
+      "vivarium tech",
+      "lab animal technician"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Speech therapist",
+     "aliases": [
+      "speech language pathologist",
+      "slp",
+      "speech pathologist"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Perfusionist",
+     "aliases": [
+      "cardiac perfusionist"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Anesthesia tech",
+     "aliases": [
+      "anesthesia technician",
+      "anesthesia technologist"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Podiatrist",
+     "aliases": [
+      "foot doctor",
+      "dpm"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chiropractor",
+     "aliases": [
+      "chiro"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Massage therapist",
+     "aliases": [
+      "masseuse",
+      "lmt"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nuclear medicine tech",
+     "aliases": [
+      "nuclear medicine technologist",
+      "nuc med tech"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sleep tech",
+     "aliases": [
+      "polysomnographer",
+      "sleep technologist",
+      "polysomnographic tech"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p6",
+   "prompt": "Name a cyst or tumor of the jaws",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Ameloblastoma",
+     "aliases": [
+      "unicystic ameloblastoma",
+      "multicystic ameloblastoma",
+      "adamantinoma",
+      "ameloblastic tumor",
+      "follicular ameloblastoma",
+      "plexiform ameloblastoma",
+      "desmoplastic ameloblastoma",
+      "peripheral ameloblastoma",
+      "conventional ameloblastoma",
+      "solid ameloblastoma"
+     ],
+     "count": 225
+    },
+    {
+     "text": "Dentigerous cyst",
+     "aliases": [
+      "dentigerous",
+      "follicular cyst",
+      "follicular"
+     ],
+     "count": 135
+    },
+    {
+     "text": "Odontogenic keratocyst",
+     "aliases": [
+      "okc",
+      "keratocyst",
+      "keratocystic odontogenic tumor",
+      "kcot",
+      "primordial cyst",
+      "primordial"
+     ],
+     "count": 120
+    },
+    {
+     "text": "Radicular cyst",
+     "aliases": [
+      "periapical cyst",
+      "radicular",
+      "apical periodontal cyst",
+      "periapical",
+      "apical periodontal"
+     ],
+     "count": 90
+    },
+    {
+     "text": "Odontoma",
+     "aliases": [
+      "compound odontoma",
+      "complex odontoma",
+      "odontome"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Central giant cell granuloma",
+     "aliases": [
+      "cgcg",
+      "giant cell granuloma",
+      "central giant cell lesion",
+      "giant cell lesion"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Osteosarcoma",
+     "aliases": [
+      "osteogenic sarcoma",
+      "osteosarcoma of the jaw"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Adenomatoid odontogenic tumor",
+     "aliases": [
+      "aot",
+      "adenomatoid",
+      "adenomatoid tumor"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Odontogenic myxoma",
+     "aliases": [
+      "myxoma",
+      "myxofibroma",
+      "odontogenic myxofibroma"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Calcifying epithelial odontogenic tumor",
+     "aliases": [
+      "ceot",
+      "pindborg tumor",
+      "pindborg",
+      "pindborg tumour"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Calcifying odontogenic cyst",
+     "aliases": [
+      "coc",
+      "gorlin cyst",
+      "calcifying cystic odontogenic tumor",
+      "ccot",
+      "calcifying cyst",
+      "calcifying odontogenic",
+      "gorlin",
+      "calcifying"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Lateral periodontal cyst",
+     "aliases": [
+      "lpc",
+      "lateral periodontal"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Nasopalatine duct cyst",
+     "aliases": [
+      "nasopalatine cyst",
+      "incisive canal cyst",
+      "npdc",
+      "incisive cyst",
+      "nasopalatine",
+      "nasopalatine duct",
+      "incisive canal",
+      "incisive"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Traumatic bone cyst",
+     "aliases": [
+      "simple bone cyst",
+      "solitary bone cyst",
+      "hemorrhagic bone cyst",
+      "tbc",
+      "traumatic cyst",
+      "idiopathic bone cavity",
+      "traumatic bone",
+      "simple bone",
+      "solitary bone",
+      "hemorrhagic bone",
+      "traumatic"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Cementoblastoma",
+     "aliases": [
+      "cementoma",
+      "benign cementoblastoma",
+      "true cementoma"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Residual cyst",
+     "aliases": [
+      "residual"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ameloblastic fibroma",
+     "aliases": [],
+     "count": 10
+    },
+    {
+     "text": "Stafne bone cyst",
+     "aliases": [
+      "stafne defect",
+      "static bone cyst",
+      "lingual mandibular bone depression",
+      "stafne",
+      "static bone cavity",
+      "stafne cyst",
+      "stafne bone",
+      "static bone"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Aneurysmal bone cyst",
+     "aliases": [
+      "abc",
+      "aneurysmal cyst",
+      "aneurysmal bone",
+      "aneurysmal"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Ossifying fibroma",
+     "aliases": [
+      "cemento ossifying fibroma",
+      "cof",
+      "juvenile ossifying fibroma",
+      "cementifying fibroma",
+      "central ossifying fibroma",
+      "psammomatoid ossifying fibroma",
+      "juvenile trabecular ossifying fibroma"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Squamous cell carcinoma",
+     "aliases": [
+      "scc",
+      "oral cancer",
+      "carcinoma",
+      "oral squamous cell carcinoma",
+      "primary intraosseous squamous cell carcinoma"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Glandular odontogenic cyst",
+     "aliases": [
+      "goc",
+      "sialo odontogenic cyst",
+      "glandular odontogenic",
+      "sialo odontogenic"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Eruption cyst",
+     "aliases": [
+      "eruption hematoma",
+      "eruption"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Multiple myeloma",
+     "aliases": [
+      "myeloma"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Burkitt lymphoma",
+     "aliases": [
+      "burkitts lymphoma",
+      "burkitt"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Osteoma",
+     "aliases": [
+      "peripheral osteoma"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Odontogenic fibroma",
+     "aliases": [
+      "central odontogenic fibroma"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Langerhans cell histiocytosis",
+     "aliases": [
+      "lch",
+      "histiocytosis x",
+      "eosinophilic granuloma",
+      "langerhans cell disease"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Fibrous dysplasia",
+     "aliases": [
+      "monostotic fibrous dysplasia",
+      "polyostotic fibrous dysplasia",
+      "craniofacial fibrous dysplasia",
+      "mccune albright"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Botryoid odontogenic cyst",
+     "aliases": [
+      "botryoid cyst",
+      "boc",
+      "botryoid odontogenic",
+      "botryoid"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Buccal bifurcation cyst",
+     "aliases": [
+      "paradental cyst",
+      "inflammatory collateral cyst",
+      "mandibular buccal bifurcation cyst",
+      "buccal bifurcation",
+      "paradental",
+      "inflammatory collateral",
+      "mandibular buccal bifurcation"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Squamous odontogenic tumor",
+     "aliases": [
+      "sot"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Ameloblastic carcinoma",
+     "aliases": [
+      "malignant ameloblastoma",
+      "metastasizing ameloblastoma"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Ameloblastic fibro-odontoma",
+     "aliases": [
+      "afo",
+      "ameloblastic fibroodontoma"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Odontogenic cyst",
+     "aliases": [
+      "jaw cyst",
+      "dental cyst"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Cemento-osseous dysplasia",
+     "aliases": [
+      "cod",
+      "periapical cemento osseous dysplasia",
+      "florid cemento osseous dysplasia",
+      "focal cemento osseous dysplasia",
+      "periapical cemental dysplasia",
+      "osseous dysplasia",
+      "florid osseous dysplasia"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Odontogenic tumor",
+     "aliases": [
+      "odontogenic tumour",
+      "jaw tumor"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Orthokeratinized odontogenic cyst",
+     "aliases": [
+      "ooc",
+      "orthokeratinized cyst",
+      "orthokeratinized odontogenic",
+      "orthokeratinized"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Gingival cyst",
+     "aliases": [
+      "gingival cyst of the adult",
+      "gingival cyst of the newborn",
+      "dental lamina cyst",
+      "bohns nodules",
+      "gingival",
+      "dental lamina"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Nasolabial cyst",
+     "aliases": [
+      "nasoalveolar cyst",
+      "klestadt cyst",
+      "nasolabial",
+      "nasoalveolar",
+      "klestadt"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Globulomaxillary cyst",
+     "aliases": [
+      "globulomaxillary"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Osteoblastoma",
+     "aliases": [
+      "benign osteoblastoma"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Chondrosarcoma",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Metastatic tumor",
+     "aliases": [
+      "metastasis",
+      "metastatic carcinoma",
+      "jaw metastasis",
+      "metastatic cancer"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hemangioma",
+     "aliases": [
+      "central hemangioma",
+      "intraosseous hemangioma"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Lymphoma",
+     "aliases": [
+      "non hodgkin lymphoma",
+      "nhl"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Brown tumor",
+     "aliases": [
+      "brown tumour",
+      "brown tumor of hyperparathyroidism"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Cherubism",
+     "aliases": [
+      "familial fibrous dysplasia of the jaws"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Median palatine cyst",
+     "aliases": [
+      "median palatal cyst",
+      "median palatine",
+      "median palatal"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ewing sarcoma",
+     "aliases": [
+      "ewings sarcoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Plasmacytoma",
+     "aliases": [
+      "solitary plasmacytoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ameloblastic fibrosarcoma",
+     "aliases": [
+      "ameloblastic sarcoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Clear cell odontogenic carcinoma",
+     "aliases": [
+      "ccoc",
+      "clear cell carcinoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ghost cell odontogenic carcinoma",
+     "aliases": [
+      "ghost cell carcinoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Primary intraosseous carcinoma",
+     "aliases": [
+      "pioc",
+      "intraosseous carcinoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Central mucoepidermoid carcinoma",
+     "aliases": [
+      "intraosseous mucoepidermoid carcinoma",
+      "mucoepidermoid carcinoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Surgical ciliated cyst",
+     "aliases": [
+      "postoperative maxillary cyst",
+      "surgical ciliated cyst of the maxilla",
+      "surgical ciliated",
+      "postoperative maxillary"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Osteoid osteoma",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Chondroma",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Schwannoma",
+     "aliases": [
+      "neurilemmoma",
+      "intraosseous schwannoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Neurofibroma",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Dentinogenic ghost cell tumor",
+     "aliases": [
+      "dgct",
+      "dentinogenic ghost cell tumour"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Primordial odontogenic tumor",
+     "aliases": [
+      "pot"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sclerosing odontogenic carcinoma",
+     "aliases": [
+      "sclerosing odontogenic"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Desmoplastic fibroma",
+     "aliases": [
+      "desmoplastic fibroma of bone"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Fibrosarcoma",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Odontogenic carcinosarcoma",
+     "aliases": [
+      "carcinosarcoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Osteochondroma",
+     "aliases": [
+      "coronoid osteochondroma",
+      "condylar osteochondroma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Odontoameloblastoma",
+     "aliases": [
+      "odonto ameloblastoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ameloblastic fibrodentinoma",
+     "aliases": [
+      "ameloblastic fibro dentinoma"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Adenoid ameloblastoma",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Familial gigantiform cementoma",
+     "aliases": [
+      "gigantiform cementoma"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d16p7",
+   "prompt": "Name something around the house you could clean with an old toothbrush",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Grout",
+     "aliases": [
+      "tile grout",
+      "grout lines",
+      "bathroom grout",
+      "grout between tiles",
+      "kitchen grout",
+      "shower grout",
+      "grouting",
+      "clean grout",
+      "cleaning grout",
+      "scrub grout",
+      "scrubbing grout",
+      "clean the grout",
+      "cleaning the grout",
+      "scrub the grout",
+      "scrubbing the grout",
+      "clean tile grout",
+      "cleaning tile grout",
+      "scrub tile grout",
+      "scrubbing tile grout",
+      "clean the tile grout",
+      "cleaning the tile grout",
+      "scrub the tile grout",
+      "scrubbing the tile grout",
+      "clean grout lines",
+      "cleaning grout lines",
+      "scrub grout lines",
+      "scrubbing grout lines",
+      "clean the grout lines",
+      "cleaning the grout lines",
+      "scrub the grout lines",
+      "scrubbing the grout lines"
+     ],
+     "count": 265
+    },
+    {
+     "text": "Shoes",
+     "aliases": [
+      "sneakers",
+      "shoe soles",
+      "soles",
+      "trainers",
+      "tennis shoes",
+      "white shoes",
+      "sneaker soles",
+      "kicks",
+      "suede shoes",
+      "cleats",
+      "boots",
+      "running shoes",
+      "shoe laces",
+      "laces",
+      "clean shoes",
+      "cleaning shoes",
+      "scrub shoes",
+      "scrubbing shoes",
+      "clean the shoes",
+      "cleaning the shoes",
+      "scrub the shoes",
+      "scrubbing the shoes",
+      "clean sneakers",
+      "cleaning sneakers",
+      "scrub sneakers",
+      "scrubbing sneakers",
+      "clean the sneakers",
+      "cleaning the sneakers",
+      "scrub the sneakers",
+      "scrubbing the sneakers",
+      "clean shoe soles",
+      "cleaning shoe soles",
+      "scrub shoe soles",
+      "scrubbing shoe soles",
+      "clean the shoe soles",
+      "cleaning the shoe soles",
+      "scrub the shoe soles",
+      "scrubbing the shoe soles"
+     ],
+     "count": 75
+    },
+    {
+     "text": "Faucet",
+     "aliases": [
+      "tap",
+      "around the faucet",
+      "faucet base",
+      "sink faucet",
+      "fixtures",
+      "sink fixtures",
+      "faucet aerator",
+      "aerator",
+      "spigot",
+      "clean faucet",
+      "cleaning faucet",
+      "scrub faucet",
+      "scrubbing faucet",
+      "clean the faucet",
+      "cleaning the faucet",
+      "scrub the faucet",
+      "scrubbing the faucet",
+      "clean tap",
+      "cleaning tap",
+      "scrub tap",
+      "scrubbing tap",
+      "clean the tap",
+      "cleaning the tap",
+      "scrub the tap",
+      "scrubbing the tap"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Jewelry",
+     "aliases": [
+      "jewellery",
+      "rings",
+      "earrings",
+      "necklace",
+      "diamond ring",
+      "engagement ring",
+      "jewelery",
+      "bracelet",
+      "jewels",
+      "clean jewelry",
+      "cleaning jewelry",
+      "scrub jewelry",
+      "scrubbing jewelry",
+      "clean the jewelry",
+      "cleaning the jewelry",
+      "scrub the jewelry",
+      "scrubbing the jewelry",
+      "clean jewellery",
+      "cleaning jewellery",
+      "scrub jewellery",
+      "scrubbing jewellery",
+      "clean the jewellery",
+      "cleaning the jewellery",
+      "scrub the jewellery",
+      "scrubbing the jewellery",
+      "clean rings",
+      "cleaning rings",
+      "scrub rings",
+      "scrubbing rings",
+      "clean the rings",
+      "cleaning the rings",
+      "scrub the rings",
+      "scrubbing the rings"
+     ],
+     "count": 50
+    },
+    {
+     "text": "Tile",
+     "aliases": [
+      "bathroom tile",
+      "shower tile",
+      "tile floor",
+      "backsplash",
+      "tile corners",
+      "kitchen tile",
+      "clean tile",
+      "cleaning tile",
+      "scrub tile",
+      "scrubbing tile",
+      "clean the tile",
+      "cleaning the tile",
+      "scrub the tile",
+      "scrubbing the tile",
+      "clean bathroom tile",
+      "cleaning bathroom tile",
+      "scrub bathroom tile",
+      "scrubbing bathroom tile",
+      "clean the bathroom tile",
+      "cleaning the bathroom tile",
+      "scrub the bathroom tile",
+      "scrubbing the bathroom tile"
+     ],
+     "count": 34
+    },
+    {
+     "text": "Toilet",
+     "aliases": [
+      "toilet rim",
+      "under the toilet rim",
+      "toilet seat",
+      "toilet hinges",
+      "toilet seat hinges",
+      "toilet base",
+      "around the toilet",
+      "toilet bowl",
+      "base of the toilet",
+      "toilet bolts",
+      "clean toilet",
+      "cleaning toilet",
+      "scrub toilet",
+      "scrubbing toilet",
+      "clean the toilet",
+      "cleaning the toilet",
+      "scrub the toilet",
+      "scrubbing the toilet",
+      "clean toilet rim",
+      "cleaning toilet rim",
+      "scrub toilet rim",
+      "scrubbing toilet rim",
+      "clean the toilet rim",
+      "cleaning the toilet rim",
+      "scrub the toilet rim",
+      "scrubbing the toilet rim",
+      "clean under the toilet rim",
+      "cleaning under the toilet rim",
+      "scrub under the toilet rim",
+      "scrubbing under the toilet rim",
+      "clean the under the toilet rim",
+      "cleaning the under the toilet rim",
+      "scrub the under the toilet rim",
+      "scrubbing the under the toilet rim"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Keyboard",
+     "aliases": [
+      "computer keyboard",
+      "keyboard keys",
+      "laptop keyboard",
+      "keys",
+      "laptop",
+      "computer",
+      "clean keyboard",
+      "cleaning keyboard",
+      "scrub keyboard",
+      "scrubbing keyboard",
+      "clean the keyboard",
+      "cleaning the keyboard",
+      "scrub the keyboard",
+      "scrubbing the keyboard",
+      "clean computer keyboard",
+      "cleaning computer keyboard",
+      "scrub computer keyboard",
+      "scrubbing computer keyboard",
+      "clean the computer keyboard",
+      "cleaning the computer keyboard",
+      "scrub the computer keyboard",
+      "scrubbing the computer keyboard",
+      "clean keyboard keys",
+      "cleaning keyboard keys",
+      "scrub keyboard keys",
+      "scrubbing keyboard keys",
+      "clean the keyboard keys",
+      "cleaning the keyboard keys",
+      "scrub the keyboard keys",
+      "scrubbing the keyboard keys"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Window tracks",
+     "aliases": [
+      "window sills",
+      "windowsill",
+      "window frames",
+      "window grooves",
+      "windows",
+      "clean window tracks",
+      "cleaning window tracks",
+      "scrub window tracks",
+      "scrubbing window tracks",
+      "clean the window tracks",
+      "cleaning the window tracks",
+      "scrub the window tracks",
+      "scrubbing the window tracks",
+      "clean window sills",
+      "cleaning window sills",
+      "scrub window sills",
+      "scrubbing window sills",
+      "clean the window sills",
+      "cleaning the window sills",
+      "scrub the window sills",
+      "scrubbing the window sills"
+     ],
+     "count": 22
+    },
+    {
+     "text": "Stovetop",
+     "aliases": [
+      "stove",
+      "stove top",
+      "burners",
+      "gas burners",
+      "stove burners",
+      "cooktop",
+      "range",
+      "stove grates",
+      "burner grates",
+      "gas stove",
+      "clean stovetop",
+      "cleaning stovetop",
+      "scrub stovetop",
+      "scrubbing stovetop",
+      "clean the stovetop",
+      "cleaning the stovetop",
+      "scrub the stovetop",
+      "scrubbing the stovetop",
+      "clean stove",
+      "cleaning stove",
+      "scrub stove",
+      "scrubbing stove",
+      "clean the stove",
+      "cleaning the stove",
+      "scrub the stove",
+      "scrubbing the stove",
+      "clean stove top",
+      "cleaning stove top",
+      "scrub stove top",
+      "scrubbing stove top",
+      "clean the stove top",
+      "cleaning the stove top",
+      "scrub the stove top",
+      "scrubbing the stove top"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Laundry stains",
+     "aliases": [
+      "stains",
+      "clothes stains",
+      "clothing stains",
+      "shirt collars",
+      "collars",
+      "ring around the collar",
+      "pre treat stains",
+      "pretreat stains",
+      "laundry",
+      "clothes",
+      "stained clothes",
+      "remove stains",
+      "ink stains",
+      "grass stains",
+      "stain removal",
+      "armpit stains",
+      "clean laundry stains",
+      "cleaning laundry stains",
+      "scrub laundry stains",
+      "scrubbing laundry stains",
+      "clean the laundry stains",
+      "cleaning the laundry stains",
+      "scrub the laundry stains",
+      "scrubbing the laundry stains",
+      "clean stains",
+      "cleaning stains",
+      "scrub stains",
+      "scrubbing stains",
+      "clean the stains",
+      "cleaning the stains",
+      "scrub the stains",
+      "scrubbing the stains"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Hairbrush",
+     "aliases": [
+      "hair brush",
+      "comb",
+      "hair comb",
+      "brush",
+      "clean hairbrush",
+      "cleaning hairbrush",
+      "scrub hairbrush",
+      "scrubbing hairbrush",
+      "clean the hairbrush",
+      "cleaning the hairbrush",
+      "scrub the hairbrush",
+      "scrubbing the hairbrush",
+      "clean hair brush",
+      "cleaning hair brush",
+      "scrub hair brush",
+      "scrubbing hair brush",
+      "clean the hair brush",
+      "cleaning the hair brush",
+      "scrub the hair brush",
+      "scrubbing the hair brush",
+      "clean comb",
+      "cleaning comb",
+      "scrub comb",
+      "scrubbing comb",
+      "clean the comb",
+      "cleaning the comb",
+      "scrub the comb",
+      "scrubbing the comb"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Drain",
+     "aliases": [
+      "sink drain",
+      "drain stopper",
+      "sink overflow",
+      "overflow",
+      "bathtub drain",
+      "shower drain",
+      "sink strainer",
+      "drain cover",
+      "drain hole",
+      "clean drain",
+      "cleaning drain",
+      "scrub drain",
+      "scrubbing drain",
+      "clean the drain",
+      "cleaning the drain",
+      "scrub the drain",
+      "scrubbing the drain",
+      "clean sink drain",
+      "cleaning sink drain",
+      "scrub sink drain",
+      "scrubbing sink drain",
+      "clean the sink drain",
+      "cleaning the sink drain",
+      "scrub the sink drain",
+      "scrubbing the sink drain"
+     ],
+     "count": 16
+    },
+    {
+     "text": "Sink",
+     "aliases": [
+      "kitchen sink",
+      "bathroom sink",
+      "sink edges",
+      "around the sink",
+      "sink rim",
+      "sink basin",
+      "sink corners",
+      "clean sink",
+      "cleaning sink",
+      "scrub sink",
+      "scrubbing sink",
+      "clean the sink",
+      "cleaning the sink",
+      "scrub the sink",
+      "scrubbing the sink",
+      "clean kitchen sink",
+      "cleaning kitchen sink",
+      "scrub kitchen sink",
+      "scrubbing kitchen sink",
+      "clean the kitchen sink",
+      "cleaning the kitchen sink",
+      "scrub the kitchen sink",
+      "scrubbing the kitchen sink"
+     ],
+     "count": 14
+    },
+    {
+     "text": "Shower door tracks",
+     "aliases": [
+      "shower track",
+      "shower door",
+      "shower door frame",
+      "shower door rails",
+      "clean shower door tracks",
+      "cleaning shower door tracks",
+      "scrub shower door tracks",
+      "scrubbing shower door tracks",
+      "clean the shower door tracks",
+      "cleaning the shower door tracks",
+      "scrub the shower door tracks",
+      "scrubbing the shower door tracks",
+      "clean shower track",
+      "cleaning shower track",
+      "scrub shower track",
+      "scrubbing shower track",
+      "clean the shower track",
+      "cleaning the shower track",
+      "scrub the shower track",
+      "scrubbing the shower track",
+      "clean shower door",
+      "cleaning shower door",
+      "scrub shower door",
+      "scrubbing shower door",
+      "clean the shower door",
+      "cleaning the shower door",
+      "scrub the shower door",
+      "scrubbing the shower door"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Carpet stains",
+     "aliases": [
+      "carpet",
+      "rug",
+      "upholstery",
+      "couch",
+      "sofa",
+      "couch stains",
+      "upholstery stains",
+      "spot clean",
+      "spot cleaning",
+      "furniture",
+      "mattress stains",
+      "clean carpet stains",
+      "cleaning carpet stains",
+      "scrub carpet stains",
+      "scrubbing carpet stains",
+      "clean the carpet stains",
+      "cleaning the carpet stains",
+      "scrub the carpet stains",
+      "scrubbing the carpet stains",
+      "clean carpet",
+      "cleaning carpet",
+      "scrub carpet",
+      "scrubbing carpet",
+      "clean the carpet",
+      "cleaning the carpet",
+      "scrub the carpet",
+      "scrubbing the carpet",
+      "clean rug",
+      "cleaning rug",
+      "scrub rug",
+      "scrubbing rug",
+      "clean the rug",
+      "cleaning the rug",
+      "scrub the rug",
+      "scrubbing the rug"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Cheese grater",
+     "aliases": [
+      "grater",
+      "box grater",
+      "zester",
+      "microplane",
+      "clean cheese grater",
+      "cleaning cheese grater",
+      "scrub cheese grater",
+      "scrubbing cheese grater",
+      "clean the cheese grater",
+      "cleaning the cheese grater",
+      "scrub the cheese grater",
+      "scrubbing the cheese grater",
+      "clean grater",
+      "cleaning grater",
+      "scrub grater",
+      "scrubbing grater",
+      "clean the grater",
+      "cleaning the grater",
+      "scrub the grater",
+      "scrubbing the grater",
+      "clean box grater",
+      "cleaning box grater",
+      "scrub box grater",
+      "scrubbing box grater",
+      "clean the box grater",
+      "cleaning the box grater",
+      "scrub the box grater",
+      "scrubbing the box grater"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Caulk",
+     "aliases": [
+      "caulking",
+      "silicone",
+      "caulk lines",
+      "sealant",
+      "bathtub caulk",
+      "shower caulk",
+      "clean caulk",
+      "cleaning caulk",
+      "scrub caulk",
+      "scrubbing caulk",
+      "clean the caulk",
+      "cleaning the caulk",
+      "scrub the caulk",
+      "scrubbing the caulk",
+      "clean caulking",
+      "cleaning caulking",
+      "scrub caulking",
+      "scrubbing caulking",
+      "clean the caulking",
+      "cleaning the caulking",
+      "scrub the caulking",
+      "scrubbing the caulking",
+      "clean silicone",
+      "cleaning silicone",
+      "scrub silicone",
+      "scrubbing silicone",
+      "clean the silicone",
+      "cleaning the silicone",
+      "scrub the silicone",
+      "scrubbing the silicone"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Mold",
+     "aliases": [
+      "mildew",
+      "mould",
+      "black mold",
+      "mold spots",
+      "mildew stains",
+      "mold in the shower",
+      "clean mold",
+      "cleaning mold",
+      "scrub mold",
+      "scrubbing mold",
+      "clean the mold",
+      "cleaning the mold",
+      "scrub the mold",
+      "scrubbing the mold",
+      "clean mildew",
+      "cleaning mildew",
+      "scrub mildew",
+      "scrubbing mildew",
+      "clean the mildew",
+      "cleaning the mildew",
+      "scrub the mildew",
+      "scrubbing the mildew",
+      "clean mould",
+      "cleaning mould",
+      "scrub mould",
+      "scrubbing mould",
+      "clean the mould",
+      "cleaning the mould",
+      "scrub the mould",
+      "scrubbing the mould"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Garlic press",
+     "aliases": [
+      "garlic crusher",
+      "garlic presses",
+      "clean garlic press",
+      "cleaning garlic press",
+      "scrub garlic press",
+      "scrubbing garlic press",
+      "clean the garlic press",
+      "cleaning the garlic press",
+      "scrub the garlic press",
+      "scrubbing the garlic press",
+      "clean garlic crusher",
+      "cleaning garlic crusher",
+      "scrub garlic crusher",
+      "scrubbing garlic crusher",
+      "clean the garlic crusher",
+      "cleaning the garlic crusher",
+      "scrub the garlic crusher",
+      "scrubbing the garlic crusher",
+      "clean garlic presses",
+      "cleaning garlic presses",
+      "scrub garlic presses",
+      "scrubbing garlic presses",
+      "clean the garlic presses",
+      "cleaning the garlic presses",
+      "scrub the garlic presses",
+      "scrubbing the garlic presses"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Bathtub",
+     "aliases": [
+      "tub",
+      "bath tub",
+      "bath",
+      "tub corners",
+      "bathtub corners",
+      "tub jets",
+      "jacuzzi jets",
+      "bathtub ring",
+      "tub surround",
+      "clean bathtub",
+      "cleaning bathtub",
+      "scrub bathtub",
+      "scrubbing bathtub",
+      "clean the bathtub",
+      "cleaning the bathtub",
+      "scrub the bathtub",
+      "scrubbing the bathtub",
+      "clean tub",
+      "cleaning tub",
+      "scrub tub",
+      "scrubbing tub",
+      "clean the tub",
+      "cleaning the tub",
+      "scrub the tub",
+      "scrubbing the tub",
+      "clean bath tub",
+      "cleaning bath tub",
+      "scrub bath tub",
+      "scrubbing bath tub",
+      "clean the bath tub",
+      "cleaning the bath tub",
+      "scrub the bath tub",
+      "scrubbing the bath tub"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Showerhead",
+     "aliases": [
+      "shower head",
+      "showerhead nozzles",
+      "shower nozzles",
+      "clean showerhead",
+      "cleaning showerhead",
+      "scrub showerhead",
+      "scrubbing showerhead",
+      "clean the showerhead",
+      "cleaning the showerhead",
+      "scrub the showerhead",
+      "scrubbing the showerhead",
+      "clean shower head",
+      "cleaning shower head",
+      "scrub shower head",
+      "scrubbing shower head",
+      "clean the shower head",
+      "cleaning the shower head",
+      "scrub the shower head",
+      "scrubbing the shower head",
+      "clean showerhead nozzles",
+      "cleaning showerhead nozzles",
+      "scrub showerhead nozzles",
+      "scrubbing showerhead nozzles",
+      "clean the showerhead nozzles",
+      "cleaning the showerhead nozzles",
+      "scrub the showerhead nozzles",
+      "scrubbing the showerhead nozzles"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Baseboards",
+     "aliases": [
+      "skirting boards",
+      "skirting",
+      "baseboard corners",
+      "clean baseboards",
+      "cleaning baseboards",
+      "scrub baseboards",
+      "scrubbing baseboards",
+      "clean the baseboards",
+      "cleaning the baseboards",
+      "scrub the baseboards",
+      "scrubbing the baseboards",
+      "clean skirting boards",
+      "cleaning skirting boards",
+      "scrub skirting boards",
+      "scrubbing skirting boards",
+      "clean the skirting boards",
+      "cleaning the skirting boards",
+      "scrub the skirting boards",
+      "scrubbing the skirting boards"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Coffee maker",
+     "aliases": [
+      "coffee machine",
+      "espresso machine",
+      "coffee pot",
+      "keurig",
+      "coffee grinder",
+      "french press",
+      "espresso machine portafilter",
+      "clean coffee maker",
+      "cleaning coffee maker",
+      "scrub coffee maker",
+      "scrubbing coffee maker",
+      "clean the coffee maker",
+      "cleaning the coffee maker",
+      "scrub the coffee maker",
+      "scrubbing the coffee maker",
+      "clean coffee machine",
+      "cleaning coffee machine",
+      "scrub coffee machine",
+      "scrubbing coffee machine",
+      "clean the coffee machine",
+      "cleaning the coffee machine",
+      "scrub the coffee machine",
+      "scrubbing the coffee machine",
+      "clean espresso machine",
+      "cleaning espresso machine",
+      "scrub espresso machine",
+      "scrubbing espresso machine",
+      "clean the espresso machine",
+      "cleaning the espresso machine",
+      "scrub the espresso machine",
+      "scrubbing the espresso machine"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Washing machine seal",
+     "aliases": [
+      "washing machine",
+      "washer",
+      "washer gasket",
+      "washer seal",
+      "front loader seal",
+      "washing machine gasket",
+      "detergent drawer",
+      "washing machine door seal",
+      "clean washing machine seal",
+      "cleaning washing machine seal",
+      "scrub washing machine seal",
+      "scrubbing washing machine seal",
+      "clean the washing machine seal",
+      "cleaning the washing machine seal",
+      "scrub the washing machine seal",
+      "scrubbing the washing machine seal",
+      "clean washing machine",
+      "cleaning washing machine",
+      "scrub washing machine",
+      "scrubbing washing machine",
+      "clean the washing machine",
+      "cleaning the washing machine",
+      "scrub the washing machine",
+      "scrubbing the washing machine",
+      "clean washer",
+      "cleaning washer",
+      "scrub washer",
+      "scrubbing washer",
+      "clean the washer",
+      "cleaning the washer",
+      "scrub the washer",
+      "scrubbing the washer"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Remote control",
+     "aliases": [
+      "remote",
+      "tv remote",
+      "controller",
+      "game controller",
+      "xbox controller",
+      "ps5 controller",
+      "video game controller",
+      "clean remote control",
+      "cleaning remote control",
+      "scrub remote control",
+      "scrubbing remote control",
+      "clean the remote control",
+      "cleaning the remote control",
+      "scrub the remote control",
+      "scrubbing the remote control",
+      "clean remote",
+      "cleaning remote",
+      "scrub remote",
+      "scrubbing remote",
+      "clean the remote",
+      "cleaning the remote",
+      "scrub the remote",
+      "scrubbing the remote",
+      "clean tv remote",
+      "cleaning tv remote",
+      "scrub tv remote",
+      "scrubbing tv remote",
+      "clean the tv remote",
+      "cleaning the tv remote",
+      "scrub the tv remote",
+      "scrubbing the tv remote"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Silver",
+     "aliases": [
+      "silverware",
+      "polish silver",
+      "silver polishing",
+      "tarnish",
+      "cutlery",
+      "flatware",
+      "sterling silver",
+      "silver jewelry",
+      "tarnished silver",
+      "clean silver",
+      "cleaning silver",
+      "scrub silver",
+      "scrubbing silver",
+      "clean the silver",
+      "cleaning the silver",
+      "scrub the silver",
+      "scrubbing the silver",
+      "clean silverware",
+      "cleaning silverware",
+      "scrub silverware",
+      "scrubbing silverware",
+      "clean the silverware",
+      "cleaning the silverware",
+      "scrub the silverware",
+      "scrubbing the silverware",
+      "clean polish silver",
+      "cleaning polish silver",
+      "scrub polish silver",
+      "scrubbing polish silver",
+      "clean the polish silver",
+      "cleaning the polish silver",
+      "scrub the polish silver",
+      "scrubbing the polish silver"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Shower",
+     "aliases": [
+      "shower walls",
+      "shower floor",
+      "shower stall",
+      "shower corners",
+      "shower glass",
+      "clean shower",
+      "cleaning shower",
+      "scrub shower",
+      "scrubbing shower",
+      "clean the shower",
+      "cleaning the shower",
+      "scrub the shower",
+      "scrubbing the shower",
+      "clean shower walls",
+      "cleaning shower walls",
+      "scrub shower walls",
+      "scrubbing shower walls",
+      "clean the shower walls",
+      "cleaning the shower walls",
+      "scrub the shower walls",
+      "scrubbing the shower walls",
+      "clean shower floor",
+      "cleaning shower floor",
+      "scrub shower floor",
+      "scrubbing shower floor",
+      "clean the shower floor",
+      "cleaning the shower floor",
+      "scrub the shower floor",
+      "scrubbing the shower floor"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Fridge door seal",
+     "aliases": [
+      "fridge seal",
+      "refrigerator seal",
+      "fridge gasket",
+      "refrigerator gasket",
+      "fridge door",
+      "fridge",
+      "refrigerator",
+      "fridge shelves",
+      "clean fridge door seal",
+      "cleaning fridge door seal",
+      "scrub fridge door seal",
+      "scrubbing fridge door seal",
+      "clean the fridge door seal",
+      "cleaning the fridge door seal",
+      "scrub the fridge door seal",
+      "scrubbing the fridge door seal",
+      "clean fridge seal",
+      "cleaning fridge seal",
+      "scrub fridge seal",
+      "scrubbing fridge seal",
+      "clean the fridge seal",
+      "cleaning the fridge seal",
+      "scrub the fridge seal",
+      "scrubbing the fridge seal",
+      "clean refrigerator seal",
+      "cleaning refrigerator seal",
+      "scrub refrigerator seal",
+      "scrubbing refrigerator seal",
+      "clean the refrigerator seal",
+      "cleaning the refrigerator seal",
+      "scrub the refrigerator seal",
+      "scrubbing the refrigerator seal"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Oven",
+     "aliases": [
+      "oven door",
+      "oven racks",
+      "oven seal",
+      "inside the oven",
+      "oven window",
+      "oven door glass",
+      "stove door",
+      "clean oven",
+      "cleaning oven",
+      "scrub oven",
+      "scrubbing oven",
+      "clean the oven",
+      "cleaning the oven",
+      "scrub the oven",
+      "scrubbing the oven",
+      "clean oven door",
+      "cleaning oven door",
+      "scrub oven door",
+      "scrubbing oven door",
+      "clean the oven door",
+      "cleaning the oven door",
+      "scrub the oven door",
+      "scrubbing the oven door",
+      "clean oven racks",
+      "cleaning oven racks",
+      "scrub oven racks",
+      "scrubbing oven racks",
+      "clean the oven racks",
+      "cleaning the oven racks",
+      "scrub the oven racks",
+      "scrubbing the oven racks"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Knobs and handles",
+     "aliases": [
+      "knobs",
+      "handles",
+      "door knobs",
+      "doorknobs",
+      "door handles",
+      "cabinet handles",
+      "drawer pulls",
+      "oven knobs",
+      "stove knobs",
+      "cabinet knobs",
+      "clean knobs and handles",
+      "cleaning knobs and handles",
+      "scrub knobs and handles",
+      "scrubbing knobs and handles",
+      "clean the knobs and handles",
+      "cleaning the knobs and handles",
+      "scrub the knobs and handles",
+      "scrubbing the knobs and handles",
+      "clean knobs",
+      "cleaning knobs",
+      "scrub knobs",
+      "scrubbing knobs",
+      "clean the knobs",
+      "cleaning the knobs",
+      "scrub the knobs",
+      "scrubbing the knobs",
+      "clean handles",
+      "cleaning handles",
+      "scrub handles",
+      "scrubbing handles",
+      "clean the handles",
+      "cleaning the handles",
+      "scrub the handles",
+      "scrubbing the handles"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Blender",
+     "aliases": [
+      "blender blades",
+      "blender gasket",
+      "blender seal",
+      "blender base",
+      "clean blender",
+      "cleaning blender",
+      "scrub blender",
+      "scrubbing blender",
+      "clean the blender",
+      "cleaning the blender",
+      "scrub the blender",
+      "scrubbing the blender",
+      "clean blender blades",
+      "cleaning blender blades",
+      "scrub blender blades",
+      "scrubbing blender blades",
+      "clean the blender blades",
+      "cleaning the blender blades",
+      "scrub the blender blades",
+      "scrubbing the blender blades",
+      "clean blender gasket",
+      "cleaning blender gasket",
+      "scrub blender gasket",
+      "scrubbing blender gasket",
+      "clean the blender gasket",
+      "cleaning the blender gasket",
+      "scrub the blender gasket",
+      "scrubbing the blender gasket"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Dishwasher",
+     "aliases": [
+      "dishwasher filter",
+      "dishwasher seal",
+      "dishwasher gasket",
+      "dishwasher spray arm",
+      "dishwasher door",
+      "clean dishwasher",
+      "cleaning dishwasher",
+      "scrub dishwasher",
+      "scrubbing dishwasher",
+      "clean the dishwasher",
+      "cleaning the dishwasher",
+      "scrub the dishwasher",
+      "scrubbing the dishwasher",
+      "clean dishwasher filter",
+      "cleaning dishwasher filter",
+      "scrub dishwasher filter",
+      "scrubbing dishwasher filter",
+      "clean the dishwasher filter",
+      "cleaning the dishwasher filter",
+      "scrub the dishwasher filter",
+      "scrubbing the dishwasher filter",
+      "clean dishwasher seal",
+      "cleaning dishwasher seal",
+      "scrub dishwasher seal",
+      "scrubbing dishwasher seal",
+      "clean the dishwasher seal",
+      "cleaning the dishwasher seal",
+      "scrub the dishwasher seal",
+      "scrubbing the dishwasher seal"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Air vents",
+     "aliases": [
+      "vents",
+      "vent covers",
+      "heating vents",
+      "registers",
+      "air registers",
+      "ac vents",
+      "air conditioner vents",
+      "return vents",
+      "floor vents",
+      "clean air vents",
+      "cleaning air vents",
+      "scrub air vents",
+      "scrubbing air vents",
+      "clean the air vents",
+      "cleaning the air vents",
+      "scrub the air vents",
+      "scrubbing the air vents",
+      "clean vents",
+      "cleaning vents",
+      "scrub vents",
+      "scrubbing vents",
+      "clean the vents",
+      "cleaning the vents",
+      "scrub the vents",
+      "scrubbing the vents",
+      "clean vent covers",
+      "cleaning vent covers",
+      "scrub vent covers",
+      "scrubbing vent covers",
+      "clean the vent covers",
+      "cleaning the vent covers",
+      "scrub the vent covers",
+      "scrubbing the vent covers"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Crevices",
+     "aliases": [
+      "cracks",
+      "small spaces",
+      "nooks and crannies",
+      "tight spots",
+      "hard to reach places",
+      "corners",
+      "hard to reach spots",
+      "tight corners",
+      "small cracks",
+      "nooks",
+      "clean crevices",
+      "cleaning crevices",
+      "scrub crevices",
+      "scrubbing crevices",
+      "clean the crevices",
+      "cleaning the crevices",
+      "scrub the crevices",
+      "scrubbing the crevices",
+      "clean cracks",
+      "cleaning cracks",
+      "scrub cracks",
+      "scrubbing cracks",
+      "clean the cracks",
+      "cleaning the cracks",
+      "scrub the cracks",
+      "scrubbing the cracks"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Car air vents",
+     "aliases": [
+      "car vents",
+      "car interior",
+      "car dashboard",
+      "dashboard",
+      "car cup holders",
+      "cup holders",
+      "car console",
+      "car seats",
+      "car mats",
+      "car",
+      "clean car air vents",
+      "cleaning car air vents",
+      "scrub car air vents",
+      "scrubbing car air vents",
+      "clean the car air vents",
+      "cleaning the car air vents",
+      "scrub the car air vents",
+      "scrubbing the car air vents",
+      "clean car vents",
+      "cleaning car vents",
+      "scrub car vents",
+      "scrubbing car vents",
+      "clean the car vents",
+      "cleaning the car vents",
+      "scrub the car vents",
+      "scrubbing the car vents",
+      "clean car interior",
+      "cleaning car interior",
+      "scrub car interior",
+      "scrubbing car interior",
+      "clean the car interior",
+      "cleaning the car interior",
+      "scrub the car interior",
+      "scrubbing the car interior"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Car wheels",
+     "aliases": [
+      "rims",
+      "wheels",
+      "hubcaps",
+      "tire rims",
+      "wheel rims",
+      "tires",
+      "car rims",
+      "tyres",
+      "hub caps",
+      "clean car wheels",
+      "cleaning car wheels",
+      "scrub car wheels",
+      "scrubbing car wheels",
+      "clean the car wheels",
+      "cleaning the car wheels",
+      "scrub the car wheels",
+      "scrubbing the car wheels",
+      "clean rims",
+      "cleaning rims",
+      "scrub rims",
+      "scrubbing rims",
+      "clean the rims",
+      "cleaning the rims",
+      "scrub the rims",
+      "scrubbing the rims",
+      "clean wheels",
+      "cleaning wheels",
+      "scrub wheels",
+      "scrubbing wheels",
+      "clean the wheels",
+      "cleaning the wheels",
+      "scrub the wheels",
+      "scrubbing the wheels"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Light switches",
+     "aliases": [
+      "switch plates",
+      "switches",
+      "outlet covers",
+      "light switch plates",
+      "clean light switches",
+      "cleaning light switches",
+      "scrub light switches",
+      "scrubbing light switches",
+      "clean the light switches",
+      "cleaning the light switches",
+      "scrub the light switches",
+      "scrubbing the light switches",
+      "clean switch plates",
+      "cleaning switch plates",
+      "scrub switch plates",
+      "scrubbing switch plates",
+      "clean the switch plates",
+      "cleaning the switch plates",
+      "scrub the switch plates",
+      "scrubbing the switch plates"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Phone",
+     "aliases": [
+      "phone case",
+      "cell phone",
+      "phone charging port",
+      "charging port",
+      "phone speaker",
+      "iphone",
+      "phone ports",
+      "speaker grill",
+      "clean phone",
+      "cleaning phone",
+      "scrub phone",
+      "scrubbing phone",
+      "clean the phone",
+      "cleaning the phone",
+      "scrub the phone",
+      "scrubbing the phone",
+      "clean phone case",
+      "cleaning phone case",
+      "scrub phone case",
+      "scrubbing phone case",
+      "clean the phone case",
+      "cleaning the phone case",
+      "scrub the phone case",
+      "scrubbing the phone case",
+      "clean cell phone",
+      "cleaning cell phone",
+      "scrub cell phone",
+      "scrubbing cell phone",
+      "clean the cell phone",
+      "cleaning the cell phone",
+      "scrub the cell phone",
+      "scrubbing the cell phone"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Garbage disposal",
+     "aliases": [
+      "disposal",
+      "garbage disposal splash guard",
+      "disposal flaps",
+      "insinkerator",
+      "disposal gasket",
+      "sink disposal",
+      "clean garbage disposal",
+      "cleaning garbage disposal",
+      "scrub garbage disposal",
+      "scrubbing garbage disposal",
+      "clean the garbage disposal",
+      "cleaning the garbage disposal",
+      "scrub the garbage disposal",
+      "scrubbing the garbage disposal",
+      "clean disposal",
+      "cleaning disposal",
+      "scrub disposal",
+      "scrubbing disposal",
+      "clean the disposal",
+      "cleaning the disposal",
+      "scrub the disposal",
+      "scrubbing the disposal",
+      "clean garbage disposal splash guard",
+      "cleaning garbage disposal splash guard",
+      "scrub garbage disposal splash guard",
+      "scrubbing garbage disposal splash guard",
+      "clean the garbage disposal splash guard",
+      "cleaning the garbage disposal splash guard",
+      "scrub the garbage disposal splash guard",
+      "scrubbing the garbage disposal splash guard"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Soap dish",
+     "aliases": [
+      "soap dispenser",
+      "soap holder",
+      "soap pump",
+      "soap tray",
+      "clean soap dish",
+      "cleaning soap dish",
+      "scrub soap dish",
+      "scrubbing soap dish",
+      "clean the soap dish",
+      "cleaning the soap dish",
+      "scrub the soap dish",
+      "scrubbing the soap dish",
+      "clean soap dispenser",
+      "cleaning soap dispenser",
+      "scrub soap dispenser",
+      "scrubbing soap dispenser",
+      "clean the soap dispenser",
+      "cleaning the soap dispenser",
+      "scrub the soap dispenser",
+      "scrubbing the soap dispenser",
+      "clean soap holder",
+      "cleaning soap holder",
+      "scrub soap holder",
+      "scrubbing soap holder",
+      "clean the soap holder",
+      "cleaning the soap holder",
+      "scrub the soap holder",
+      "scrubbing the soap holder"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Toothbrush holder",
+     "aliases": [
+      "toothbrush cup",
+      "tooth brush holder",
+      "clean toothbrush holder",
+      "cleaning toothbrush holder",
+      "scrub toothbrush holder",
+      "scrubbing toothbrush holder",
+      "clean the toothbrush holder",
+      "cleaning the toothbrush holder",
+      "scrub the toothbrush holder",
+      "scrubbing the toothbrush holder",
+      "clean toothbrush cup",
+      "cleaning toothbrush cup",
+      "scrub toothbrush cup",
+      "scrubbing toothbrush cup",
+      "clean the toothbrush cup",
+      "cleaning the toothbrush cup",
+      "scrub the toothbrush cup",
+      "scrubbing the toothbrush cup",
+      "clean tooth brush holder",
+      "cleaning tooth brush holder",
+      "scrub tooth brush holder",
+      "scrubbing tooth brush holder",
+      "clean the tooth brush holder",
+      "cleaning the tooth brush holder",
+      "scrub the tooth brush holder",
+      "scrubbing the tooth brush holder"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Glasses",
+     "aliases": [
+      "eyeglasses",
+      "glasses frames",
+      "eyeglass frames",
+      "sunglasses",
+      "glasses hinges",
+      "nose pads",
+      "spectacles",
+      "clean glasses",
+      "cleaning glasses",
+      "scrub glasses",
+      "scrubbing glasses",
+      "clean the glasses",
+      "cleaning the glasses",
+      "scrub the glasses",
+      "scrubbing the glasses",
+      "clean eyeglasses",
+      "cleaning eyeglasses",
+      "scrub eyeglasses",
+      "scrubbing eyeglasses",
+      "clean the eyeglasses",
+      "cleaning the eyeglasses",
+      "scrub the eyeglasses",
+      "scrubbing the eyeglasses",
+      "clean glasses frames",
+      "cleaning glasses frames",
+      "scrub glasses frames",
+      "scrubbing glasses frames",
+      "clean the glasses frames",
+      "cleaning the glasses frames",
+      "scrub the glasses frames",
+      "scrubbing the glasses frames"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Water bottle lid",
+     "aliases": [
+      "water bottle",
+      "bottle lid",
+      "thermos lid",
+      "travel mug lid",
+      "tumbler lid",
+      "bottle cap",
+      "sippy cup",
+      "sippy cup valve",
+      "straw lid",
+      "yeti lid",
+      "stanley lid",
+      "hydro flask",
+      "thermos",
+      "clean water bottle lid",
+      "cleaning water bottle lid",
+      "scrub water bottle lid",
+      "scrubbing water bottle lid",
+      "clean the water bottle lid",
+      "cleaning the water bottle lid",
+      "scrub the water bottle lid",
+      "scrubbing the water bottle lid",
+      "clean water bottle",
+      "cleaning water bottle",
+      "scrub water bottle",
+      "scrubbing water bottle",
+      "clean the water bottle",
+      "cleaning the water bottle",
+      "scrub the water bottle",
+      "scrubbing the water bottle",
+      "clean bottle lid",
+      "cleaning bottle lid",
+      "scrub bottle lid",
+      "scrubbing bottle lid",
+      "clean the bottle lid",
+      "cleaning the bottle lid",
+      "scrub the bottle lid",
+      "scrubbing the bottle lid"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Soap scum",
+     "aliases": [
+      "soap scum buildup",
+      "clean soap scum",
+      "cleaning soap scum",
+      "scrub soap scum",
+      "scrubbing soap scum",
+      "clean the soap scum",
+      "cleaning the soap scum",
+      "scrub the soap scum",
+      "scrubbing the soap scum",
+      "clean soap scum buildup",
+      "cleaning soap scum buildup",
+      "scrub soap scum buildup",
+      "scrubbing soap scum buildup",
+      "clean the soap scum buildup",
+      "cleaning the soap scum buildup",
+      "scrub the soap scum buildup",
+      "scrubbing the soap scum buildup"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Limescale",
+     "aliases": [
+      "lime scale",
+      "calcium buildup",
+      "mineral deposits",
+      "hard water",
+      "hard water stains",
+      "hard water buildup",
+      "calcium deposits",
+      "lime",
+      "clean limescale",
+      "cleaning limescale",
+      "scrub limescale",
+      "scrubbing limescale",
+      "clean the limescale",
+      "cleaning the limescale",
+      "scrub the limescale",
+      "scrubbing the limescale",
+      "clean lime scale",
+      "cleaning lime scale",
+      "scrub lime scale",
+      "scrubbing lime scale",
+      "clean the lime scale",
+      "cleaning the lime scale",
+      "scrub the lime scale",
+      "scrubbing the lime scale",
+      "clean calcium buildup",
+      "cleaning calcium buildup",
+      "scrub calcium buildup",
+      "scrubbing calcium buildup",
+      "clean the calcium buildup",
+      "cleaning the calcium buildup",
+      "scrub the calcium buildup",
+      "scrubbing the calcium buildup"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Floor corners",
+     "aliases": [
+      "floor edges",
+      "floors",
+      "hardwood",
+      "floor cracks",
+      "floorboards",
+      "linoleum",
+      "floor seams",
+      "vinyl floor",
+      "clean floor corners",
+      "cleaning floor corners",
+      "scrub floor corners",
+      "scrubbing floor corners",
+      "clean the floor corners",
+      "cleaning the floor corners",
+      "scrub the floor corners",
+      "scrubbing the floor corners",
+      "clean floor edges",
+      "cleaning floor edges",
+      "scrub floor edges",
+      "scrubbing floor edges",
+      "clean the floor edges",
+      "cleaning the floor edges",
+      "scrub the floor edges",
+      "scrubbing the floor edges",
+      "clean floors",
+      "cleaning floors",
+      "scrub floors",
+      "scrubbing floors",
+      "clean the floors",
+      "cleaning the floors",
+      "scrub the floors",
+      "scrubbing the floors"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Countertop edges",
+     "aliases": [
+      "counter",
+      "countertops",
+      "countertop seams",
+      "kitchen counter",
+      "counter edges",
+      "clean countertop edges",
+      "cleaning countertop edges",
+      "scrub countertop edges",
+      "scrubbing countertop edges",
+      "clean the countertop edges",
+      "cleaning the countertop edges",
+      "scrub the countertop edges",
+      "scrubbing the countertop edges",
+      "clean counter",
+      "cleaning counter",
+      "scrub counter",
+      "scrubbing counter",
+      "clean the counter",
+      "cleaning the counter",
+      "scrub the counter",
+      "scrubbing the counter"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Golf clubs",
+     "aliases": [
+      "golf club grooves",
+      "golf clubs grooves",
+      "golf irons",
+      "golf balls",
+      "golf club heads",
+      "clean golf clubs",
+      "cleaning golf clubs",
+      "scrub golf clubs",
+      "scrubbing golf clubs",
+      "clean the golf clubs",
+      "cleaning the golf clubs",
+      "scrub the golf clubs",
+      "scrubbing the golf clubs",
+      "clean golf club grooves",
+      "cleaning golf club grooves",
+      "scrub golf club grooves",
+      "scrubbing golf club grooves",
+      "clean the golf club grooves",
+      "cleaning the golf club grooves",
+      "scrub the golf club grooves",
+      "scrubbing the golf club grooves"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Battery terminals",
+     "aliases": [
+      "battery corrosion",
+      "car battery",
+      "corrosion",
+      "battery contacts",
+      "car battery terminals",
+      "battery",
+      "clean battery terminals",
+      "cleaning battery terminals",
+      "scrub battery terminals",
+      "scrubbing battery terminals",
+      "clean the battery terminals",
+      "cleaning the battery terminals",
+      "scrub the battery terminals",
+      "scrubbing the battery terminals",
+      "clean battery corrosion",
+      "cleaning battery corrosion",
+      "scrub battery corrosion",
+      "scrubbing battery corrosion",
+      "clean the battery corrosion",
+      "cleaning the battery corrosion",
+      "scrub the battery corrosion",
+      "scrubbing the battery corrosion",
+      "clean car battery",
+      "cleaning car battery",
+      "scrub car battery",
+      "scrubbing car battery",
+      "clean the car battery",
+      "cleaning the car battery",
+      "scrub the car battery",
+      "scrubbing the car battery"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Bike chain",
+     "aliases": [
+      "bicycle chain",
+      "bike",
+      "bike gears",
+      "chain",
+      "derailleur",
+      "bicycle gears",
+      "cassette",
+      "bicycle",
+      "bike parts",
+      "clean bike chain",
+      "cleaning bike chain",
+      "scrub bike chain",
+      "scrubbing bike chain",
+      "clean the bike chain",
+      "cleaning the bike chain",
+      "scrub the bike chain",
+      "scrubbing the bike chain",
+      "clean bicycle chain",
+      "cleaning bicycle chain",
+      "scrub bicycle chain",
+      "scrubbing bicycle chain",
+      "clean the bicycle chain",
+      "cleaning the bicycle chain",
+      "scrub the bicycle chain",
+      "scrubbing the bicycle chain",
+      "clean bike",
+      "cleaning bike",
+      "scrub bike",
+      "scrubbing bike",
+      "clean the bike",
+      "cleaning the bike",
+      "scrub the bike",
+      "scrubbing the bike"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Tools",
+     "aliases": [
+      "rusty tools",
+      "garden tools",
+      "hand tools",
+      "clean tools",
+      "cleaning tools",
+      "scrub tools",
+      "scrubbing tools",
+      "clean the tools",
+      "cleaning the tools",
+      "scrub the tools",
+      "scrubbing the tools",
+      "clean rusty tools",
+      "cleaning rusty tools",
+      "scrub rusty tools",
+      "scrubbing rusty tools",
+      "clean the rusty tools",
+      "cleaning the rusty tools",
+      "scrub the rusty tools",
+      "scrubbing the rusty tools",
+      "clean garden tools",
+      "cleaning garden tools",
+      "scrub garden tools",
+      "scrubbing garden tools",
+      "clean the garden tools",
+      "cleaning the garden tools",
+      "scrub the garden tools",
+      "scrubbing the garden tools"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Grill",
+     "aliases": [
+      "bbq",
+      "barbecue",
+      "grill grates",
+      "bbq grill",
+      "barbeque",
+      "clean grill",
+      "cleaning grill",
+      "scrub grill",
+      "scrubbing grill",
+      "clean the grill",
+      "cleaning the grill",
+      "scrub the grill",
+      "scrubbing the grill",
+      "clean bbq",
+      "cleaning bbq",
+      "scrub bbq",
+      "scrubbing bbq",
+      "clean the bbq",
+      "cleaning the bbq",
+      "scrub the bbq",
+      "scrubbing the bbq",
+      "clean barbecue",
+      "cleaning barbecue",
+      "scrub barbecue",
+      "scrubbing barbecue",
+      "clean the barbecue",
+      "cleaning the barbecue",
+      "scrub the barbecue",
+      "scrubbing the barbecue"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Window screens",
+     "aliases": [
+      "screens",
+      "bug screens",
+      "screen door",
+      "clean window screens",
+      "cleaning window screens",
+      "scrub window screens",
+      "scrubbing window screens",
+      "clean the window screens",
+      "cleaning the window screens",
+      "scrub the window screens",
+      "scrubbing the window screens",
+      "clean screens",
+      "cleaning screens",
+      "scrub screens",
+      "scrubbing screens",
+      "clean the screens",
+      "cleaning the screens",
+      "scrub the screens",
+      "scrubbing the screens"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Blinds",
+     "aliases": [
+      "window blinds",
+      "shutters",
+      "venetian blinds",
+      "mini blinds",
+      "clean blinds",
+      "cleaning blinds",
+      "scrub blinds",
+      "scrubbing blinds",
+      "clean the blinds",
+      "cleaning the blinds",
+      "scrub the blinds",
+      "scrubbing the blinds",
+      "clean window blinds",
+      "cleaning window blinds",
+      "scrub window blinds",
+      "scrubbing window blinds",
+      "clean the window blinds",
+      "cleaning the window blinds",
+      "scrub the window blinds",
+      "scrubbing the window blinds",
+      "clean shutters",
+      "cleaning shutters",
+      "scrub shutters",
+      "scrubbing shutters",
+      "clean the shutters",
+      "cleaning the shutters",
+      "scrub the shutters",
+      "scrubbing the shutters"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Microwave",
+     "aliases": [
+      "microwave door",
+      "microwave keypad",
+      "microwave buttons",
+      "microwave vent",
+      "clean microwave",
+      "cleaning microwave",
+      "scrub microwave",
+      "scrubbing microwave",
+      "clean the microwave",
+      "cleaning the microwave",
+      "scrub the microwave",
+      "scrubbing the microwave",
+      "clean microwave door",
+      "cleaning microwave door",
+      "scrub microwave door",
+      "scrubbing microwave door",
+      "clean the microwave door",
+      "cleaning the microwave door",
+      "scrub the microwave door",
+      "scrubbing the microwave door",
+      "clean microwave keypad",
+      "cleaning microwave keypad",
+      "scrub microwave keypad",
+      "scrubbing microwave keypad",
+      "clean the microwave keypad",
+      "cleaning the microwave keypad",
+      "scrub the microwave keypad",
+      "scrubbing the microwave keypad"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hinges",
+     "aliases": [
+      "door hinges",
+      "cabinet hinges",
+      "clean hinges",
+      "cleaning hinges",
+      "scrub hinges",
+      "scrubbing hinges",
+      "clean the hinges",
+      "cleaning the hinges",
+      "scrub the hinges",
+      "scrubbing the hinges",
+      "clean door hinges",
+      "cleaning door hinges",
+      "scrub door hinges",
+      "scrubbing door hinges",
+      "clean the door hinges",
+      "cleaning the door hinges",
+      "scrub the door hinges",
+      "scrubbing the door hinges",
+      "clean cabinet hinges",
+      "cleaning cabinet hinges",
+      "scrub cabinet hinges",
+      "scrubbing cabinet hinges",
+      "clean the cabinet hinges",
+      "cleaning the cabinet hinges",
+      "scrub the cabinet hinges",
+      "scrubbing the cabinet hinges"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Range hood filter",
+     "aliases": [
+      "range hood",
+      "hood filter",
+      "exhaust fan filter",
+      "vent hood",
+      "stove hood",
+      "extractor fan",
+      "clean range hood filter",
+      "cleaning range hood filter",
+      "scrub range hood filter",
+      "scrubbing range hood filter",
+      "clean the range hood filter",
+      "cleaning the range hood filter",
+      "scrub the range hood filter",
+      "scrubbing the range hood filter",
+      "clean range hood",
+      "cleaning range hood",
+      "scrub range hood",
+      "scrubbing range hood",
+      "clean the range hood",
+      "cleaning the range hood",
+      "scrub the range hood",
+      "scrubbing the range hood",
+      "clean hood filter",
+      "cleaning hood filter",
+      "scrub hood filter",
+      "scrubbing hood filter",
+      "clean the hood filter",
+      "cleaning the hood filter",
+      "scrub the hood filter",
+      "scrubbing the hood filter"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Rust",
+     "aliases": [
+      "rust stains",
+      "rust spots",
+      "rusty spots",
+      "clean rust",
+      "cleaning rust",
+      "scrub rust",
+      "scrubbing rust",
+      "clean the rust",
+      "cleaning the rust",
+      "scrub the rust",
+      "scrubbing the rust",
+      "clean rust stains",
+      "cleaning rust stains",
+      "scrub rust stains",
+      "scrubbing rust stains",
+      "clean the rust stains",
+      "cleaning the rust stains",
+      "scrub the rust stains",
+      "scrubbing the rust stains",
+      "clean rust spots",
+      "cleaning rust spots",
+      "scrub rust spots",
+      "scrubbing rust spots",
+      "clean the rust spots",
+      "cleaning the rust spots",
+      "scrub the rust spots",
+      "scrubbing the rust spots"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Retainer",
+     "aliases": [
+      "mouthguard",
+      "mouth guard",
+      "night guard",
+      "invisalign",
+      "aligners",
+      "dentures",
+      "clear aligners",
+      "clean retainer",
+      "cleaning retainer",
+      "scrub retainer",
+      "scrubbing retainer",
+      "clean the retainer",
+      "cleaning the retainer",
+      "scrub the retainer",
+      "scrubbing the retainer",
+      "clean mouthguard",
+      "cleaning mouthguard",
+      "scrub mouthguard",
+      "scrubbing mouthguard",
+      "clean the mouthguard",
+      "cleaning the mouthguard",
+      "scrub the mouthguard",
+      "scrubbing the mouthguard"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Earbuds",
+     "aliases": [
+      "airpods",
+      "headphones",
+      "ear buds",
+      "earphones",
+      "headphone jack",
+      "clean earbuds",
+      "cleaning earbuds",
+      "scrub earbuds",
+      "scrubbing earbuds",
+      "clean the earbuds",
+      "cleaning the earbuds",
+      "scrub the earbuds",
+      "scrubbing the earbuds",
+      "clean airpods",
+      "cleaning airpods",
+      "scrub airpods",
+      "scrubbing airpods",
+      "clean the airpods",
+      "cleaning the airpods",
+      "scrub the airpods",
+      "scrubbing the airpods",
+      "clean headphones",
+      "cleaning headphones",
+      "scrub headphones",
+      "scrubbing headphones",
+      "clean the headphones",
+      "cleaning the headphones",
+      "scrub the headphones",
+      "scrubbing the headphones"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Cabinets",
+     "aliases": [
+      "kitchen cabinets",
+      "cabinet doors",
+      "cupboards",
+      "cabinet corners",
+      "clean cabinets",
+      "cleaning cabinets",
+      "scrub cabinets",
+      "scrubbing cabinets",
+      "clean the cabinets",
+      "cleaning the cabinets",
+      "scrub the cabinets",
+      "scrubbing the cabinets",
+      "clean kitchen cabinets",
+      "cleaning kitchen cabinets",
+      "scrub kitchen cabinets",
+      "scrubbing kitchen cabinets",
+      "clean the kitchen cabinets",
+      "cleaning the kitchen cabinets",
+      "scrub the kitchen cabinets",
+      "scrubbing the kitchen cabinets"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Toys",
+     "aliases": [
+      "legos",
+      "kids toys",
+      "action figures",
+      "bath toys",
+      "clean toys",
+      "cleaning toys",
+      "scrub toys",
+      "scrubbing toys",
+      "clean the toys",
+      "cleaning the toys",
+      "scrub the toys",
+      "scrubbing the toys",
+      "clean legos",
+      "cleaning legos",
+      "scrub legos",
+      "scrubbing legos",
+      "clean the legos",
+      "cleaning the legos",
+      "scrub the legos",
+      "scrubbing the legos"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Fish tank",
+     "aliases": [
+      "aquarium",
+      "aquarium decorations",
+      "tank decorations",
+      "fish tank decorations",
+      "aquarium gravel",
+      "fish tank gravel",
+      "fish tank filter",
+      "clean fish tank",
+      "cleaning fish tank",
+      "scrub fish tank",
+      "scrubbing fish tank",
+      "clean the fish tank",
+      "cleaning the fish tank",
+      "scrub the fish tank",
+      "scrubbing the fish tank",
+      "clean aquarium",
+      "cleaning aquarium",
+      "scrub aquarium",
+      "scrubbing aquarium",
+      "clean the aquarium",
+      "cleaning the aquarium",
+      "scrub the aquarium",
+      "scrubbing the aquarium",
+      "clean aquarium decorations",
+      "cleaning aquarium decorations",
+      "scrub aquarium decorations",
+      "scrubbing aquarium decorations",
+      "clean the aquarium decorations",
+      "cleaning the aquarium decorations",
+      "scrub the aquarium decorations",
+      "scrubbing the aquarium decorations"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pet bowls",
+     "aliases": [
+      "dog bowl",
+      "cat bowl",
+      "pet dish",
+      "water bowl",
+      "food bowl",
+      "clean pet bowls",
+      "cleaning pet bowls",
+      "scrub pet bowls",
+      "scrubbing pet bowls",
+      "clean the pet bowls",
+      "cleaning the pet bowls",
+      "scrub the pet bowls",
+      "scrubbing the pet bowls",
+      "clean dog bowl",
+      "cleaning dog bowl",
+      "scrub dog bowl",
+      "scrubbing dog bowl",
+      "clean the dog bowl",
+      "cleaning the dog bowl",
+      "scrub the dog bowl",
+      "scrubbing the dog bowl"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pet cage",
+     "aliases": [
+      "bird cage",
+      "hamster cage",
+      "litter box",
+      "cage",
+      "birdcage",
+      "rabbit hutch",
+      "clean pet cage",
+      "cleaning pet cage",
+      "scrub pet cage",
+      "scrubbing pet cage",
+      "clean the pet cage",
+      "cleaning the pet cage",
+      "scrub the pet cage",
+      "scrubbing the pet cage",
+      "clean bird cage",
+      "cleaning bird cage",
+      "scrub bird cage",
+      "scrubbing bird cage",
+      "clean the bird cage",
+      "cleaning the bird cage",
+      "scrub the bird cage",
+      "scrubbing the bird cage",
+      "clean hamster cage",
+      "cleaning hamster cage",
+      "scrub hamster cage",
+      "scrubbing hamster cage",
+      "clean the hamster cage",
+      "cleaning the hamster cage",
+      "scrub the hamster cage",
+      "scrubbing the hamster cage"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Toaster",
+     "aliases": [
+      "toaster oven",
+      "toaster crumbs",
+      "clean toaster",
+      "cleaning toaster",
+      "scrub toaster",
+      "scrubbing toaster",
+      "clean the toaster",
+      "cleaning the toaster",
+      "scrub the toaster",
+      "scrubbing the toaster",
+      "clean toaster oven",
+      "cleaning toaster oven",
+      "scrub toaster oven",
+      "scrubbing toaster oven",
+      "clean the toaster oven",
+      "cleaning the toaster oven",
+      "scrub the toaster oven",
+      "scrubbing the toaster oven",
+      "clean toaster crumbs",
+      "cleaning toaster crumbs",
+      "scrub toaster crumbs",
+      "scrubbing toaster crumbs",
+      "clean the toaster crumbs",
+      "cleaning the toaster crumbs",
+      "scrub the toaster crumbs",
+      "scrubbing the toaster crumbs"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Coins",
+     "aliases": [
+      "old coins",
+      "pennies",
+      "clean coins",
+      "cleaning coins",
+      "scrub coins",
+      "scrubbing coins",
+      "clean the coins",
+      "cleaning the coins",
+      "scrub the coins",
+      "scrubbing the coins",
+      "clean old coins",
+      "cleaning old coins",
+      "scrub old coins",
+      "scrubbing old coins",
+      "clean the old coins",
+      "cleaning the old coins",
+      "scrub the old coins",
+      "scrubbing the old coins",
+      "clean pennies",
+      "cleaning pennies",
+      "scrub pennies",
+      "scrubbing pennies",
+      "clean the pennies",
+      "cleaning the pennies",
+      "scrub the pennies",
+      "scrubbing the pennies"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Dryer lint trap",
+     "aliases": [
+      "lint trap",
+      "lint screen",
+      "dryer",
+      "lint filter",
+      "dryer filter",
+      "clean dryer lint trap",
+      "cleaning dryer lint trap",
+      "scrub dryer lint trap",
+      "scrubbing dryer lint trap",
+      "clean the dryer lint trap",
+      "cleaning the dryer lint trap",
+      "scrub the dryer lint trap",
+      "scrubbing the dryer lint trap",
+      "clean lint trap",
+      "cleaning lint trap",
+      "scrub lint trap",
+      "scrubbing lint trap",
+      "clean the lint trap",
+      "cleaning the lint trap",
+      "scrub the lint trap",
+      "scrubbing the lint trap",
+      "clean lint screen",
+      "cleaning lint screen",
+      "scrub lint screen",
+      "scrubbing lint screen",
+      "clean the lint screen",
+      "cleaning the lint screen",
+      "scrub the lint screen",
+      "scrubbing the lint screen"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Watch band",
+     "aliases": [
+      "watch strap",
+      "watches",
+      "wristwatch",
+      "watch bracelet",
+      "clean watch band",
+      "cleaning watch band",
+      "scrub watch band",
+      "scrubbing watch band",
+      "clean the watch band",
+      "cleaning the watch band",
+      "scrub the watch band",
+      "scrubbing the watch band",
+      "clean watch strap",
+      "cleaning watch strap",
+      "scrub watch strap",
+      "scrubbing watch strap",
+      "clean the watch strap",
+      "cleaning the watch strap",
+      "scrub the watch strap",
+      "scrubbing the watch strap",
+      "clean watches",
+      "cleaning watches",
+      "scrub watches",
+      "scrubbing watches",
+      "clean the watches",
+      "cleaning the watches",
+      "scrub the watches",
+      "scrubbing the watches"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Zippers",
+     "aliases": [
+      "stuck zipper",
+      "zips",
+      "clean zippers",
+      "cleaning zippers",
+      "scrub zippers",
+      "scrubbing zippers",
+      "clean the zippers",
+      "cleaning the zippers",
+      "scrub the zippers",
+      "scrubbing the zippers",
+      "clean stuck zipper",
+      "cleaning stuck zipper",
+      "scrub stuck zipper",
+      "scrubbing stuck zipper",
+      "clean the stuck zipper",
+      "cleaning the stuck zipper",
+      "scrub the stuck zipper",
+      "scrubbing the stuck zipper"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Bathroom",
+     "aliases": [
+      "bathroom corners",
+      "whole bathroom",
+      "clean bathroom",
+      "cleaning bathroom",
+      "scrub bathroom",
+      "scrubbing bathroom",
+      "clean the bathroom",
+      "cleaning the bathroom",
+      "scrub the bathroom",
+      "scrubbing the bathroom",
+      "clean bathroom corners",
+      "cleaning bathroom corners",
+      "scrub bathroom corners",
+      "scrubbing bathroom corners",
+      "clean the bathroom corners",
+      "cleaning the bathroom corners",
+      "scrub the bathroom corners",
+      "scrubbing the bathroom corners"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Kitchen",
+     "aliases": [
+      "kitchen corners",
+      "kitchen appliances",
+      "appliances",
+      "clean kitchen",
+      "cleaning kitchen",
+      "scrub kitchen",
+      "scrubbing kitchen",
+      "clean the kitchen",
+      "cleaning the kitchen",
+      "scrub the kitchen",
+      "scrubbing the kitchen",
+      "clean kitchen corners",
+      "cleaning kitchen corners",
+      "scrub kitchen corners",
+      "scrubbing kitchen corners",
+      "clean the kitchen corners",
+      "cleaning the kitchen corners",
+      "scrub the kitchen corners",
+      "scrubbing the kitchen corners",
+      "clean kitchen appliances",
+      "cleaning kitchen appliances",
+      "scrub kitchen appliances",
+      "scrubbing kitchen appliances",
+      "clean the kitchen appliances",
+      "cleaning the kitchen appliances",
+      "scrub the kitchen appliances",
+      "scrubbing the kitchen appliances"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Can opener",
+     "aliases": [
+      "tin opener",
+      "clean can opener",
+      "cleaning can opener",
+      "scrub can opener",
+      "scrubbing can opener",
+      "clean the can opener",
+      "cleaning the can opener",
+      "scrub the can opener",
+      "scrubbing the can opener",
+      "clean tin opener",
+      "cleaning tin opener",
+      "scrub tin opener",
+      "scrubbing tin opener",
+      "clean the tin opener",
+      "cleaning the tin opener",
+      "scrub the tin opener",
+      "scrubbing the tin opener"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pots and pans",
+     "aliases": [
+      "pots",
+      "pans",
+      "cookware",
+      "pan handles",
+      "burnt pans",
+      "cast iron",
+      "cast iron pan",
+      "baking sheets",
+      "clean pots and pans",
+      "clean the pots and pans",
+      "cleaning pots and pans",
+      "cleaning the pots and pans",
+      "scrub pots and pans",
+      "scrub the pots and pans",
+      "scrubbing pots and pans",
+      "scrubbing the pots and pans",
+      "clean pots",
+      "clean the pots",
+      "cleaning pots",
+      "cleaning the pots",
+      "scrub pots",
+      "scrub the pots",
+      "scrubbing pots",
+      "scrubbing the pots",
+      "clean pans",
+      "clean the pans",
+      "cleaning pans",
+      "cleaning the pans",
+      "scrub pans",
+      "scrub the pans",
+      "scrubbing pans",
+      "scrubbing the pans",
+      "clean cookware",
+      "clean the cookware",
+      "cleaning cookware",
+      "cleaning the cookware",
+      "scrub cookware",
+      "scrub the cookware",
+      "scrubbing cookware",
+      "scrubbing the cookware",
+      "clean pan handles",
+      "clean the pan handles",
+      "cleaning pan handles",
+      "cleaning the pan handles",
+      "scrub pan handles",
+      "scrub the pan handles",
+      "scrubbing pan handles",
+      "scrubbing the pan handles",
+      "clean burnt pans",
+      "clean the burnt pans",
+      "cleaning burnt pans",
+      "cleaning the burnt pans",
+      "scrub burnt pans",
+      "scrub the burnt pans",
+      "scrubbing burnt pans",
+      "scrubbing the burnt pans",
+      "clean cast iron",
+      "clean the cast iron",
+      "cleaning cast iron",
+      "cleaning the cast iron",
+      "scrub cast iron",
+      "scrub the cast iron",
+      "scrubbing cast iron",
+      "scrubbing the cast iron",
+      "clean cast iron pan",
+      "clean the cast iron pan",
+      "cleaning cast iron pan",
+      "cleaning the cast iron pan",
+      "scrub cast iron pan",
+      "scrub the cast iron pan",
+      "scrubbing cast iron pan",
+      "scrubbing the cast iron pan",
+      "clean baking sheets",
+      "clean the baking sheets",
+      "cleaning baking sheets",
+      "cleaning the baking sheets",
+      "scrub baking sheets",
+      "scrub the baking sheets",
+      "scrubbing baking sheets",
+      "scrubbing the baking sheets"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Air fryer",
+     "aliases": [
+      "air fryer basket",
+      "airfryer",
+      "clean air fryer",
+      "clean the air fryer",
+      "cleaning air fryer",
+      "cleaning the air fryer",
+      "scrub air fryer",
+      "scrub the air fryer",
+      "scrubbing air fryer",
+      "scrubbing the air fryer",
+      "clean air fryer basket",
+      "clean the air fryer basket",
+      "cleaning air fryer basket",
+      "cleaning the air fryer basket",
+      "scrub air fryer basket",
+      "scrub the air fryer basket",
+      "scrubbing air fryer basket",
+      "scrubbing the air fryer basket",
+      "clean airfryer",
+      "clean the airfryer",
+      "cleaning airfryer",
+      "cleaning the airfryer",
+      "scrub airfryer",
+      "scrub the airfryer",
+      "scrubbing airfryer",
+      "scrubbing the airfryer"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Fingernails",
+     "aliases": [
+      "nails",
+      "under fingernails",
+      "under your nails",
+      "nail brush",
+      "clean fingernails",
+      "clean the fingernails",
+      "cleaning fingernails",
+      "cleaning the fingernails",
+      "scrub fingernails",
+      "scrub the fingernails",
+      "scrubbing fingernails",
+      "scrubbing the fingernails",
+      "clean nails",
+      "clean the nails",
+      "cleaning nails",
+      "cleaning the nails",
+      "scrub nails",
+      "scrub the nails",
+      "scrubbing nails",
+      "scrubbing the nails",
+      "clean under fingernails",
+      "clean the under fingernails",
+      "cleaning under fingernails",
+      "cleaning the under fingernails",
+      "scrub under fingernails",
+      "scrub the under fingernails",
+      "scrubbing under fingernails",
+      "scrubbing the under fingernails",
+      "clean under your nails",
+      "clean the under your nails",
+      "cleaning under your nails",
+      "cleaning the under your nails",
+      "scrub under your nails",
+      "scrub the under your nails",
+      "scrubbing under your nails",
+      "scrubbing the under your nails",
+      "clean nail brush",
+      "clean the nail brush",
+      "cleaning nail brush",
+      "cleaning the nail brush",
+      "scrub nail brush",
+      "scrub the nail brush",
+      "scrubbing nail brush",
+      "scrubbing the nail brush",
+      "under my nails",
+      "clean under my nails",
+      "clean the under my nails",
+      "cleaning under my nails",
+      "cleaning the under my nails",
+      "scrub under my nails",
+      "scrub the under my nails",
+      "scrubbing under my nails",
+      "scrubbing the under my nails"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Computer vents",
+     "aliases": [
+      "laptop vents",
+      "computer fan",
+      "fan vents",
+      "pc fan",
+      "computer case",
+      "clean computer vents",
+      "cleaning computer vents",
+      "scrub computer vents",
+      "scrubbing computer vents",
+      "clean the computer vents",
+      "cleaning the computer vents",
+      "scrub the computer vents",
+      "scrubbing the computer vents",
+      "clean laptop vents",
+      "cleaning laptop vents",
+      "scrub laptop vents",
+      "scrubbing laptop vents",
+      "clean the laptop vents",
+      "cleaning the laptop vents",
+      "scrub the laptop vents",
+      "scrubbing the laptop vents",
+      "clean computer fan",
+      "cleaning computer fan",
+      "scrub computer fan",
+      "scrubbing computer fan",
+      "clean the computer fan",
+      "cleaning the computer fan",
+      "scrub the computer fan",
+      "scrubbing the computer fan"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Stroller wheels",
+     "aliases": [
+      "stroller",
+      "pram",
+      "car seat buckles",
+      "high chair",
+      "highchair",
+      "clean stroller wheels",
+      "cleaning stroller wheels",
+      "scrub stroller wheels",
+      "scrubbing stroller wheels",
+      "clean the stroller wheels",
+      "cleaning the stroller wheels",
+      "scrub the stroller wheels",
+      "scrubbing the stroller wheels",
+      "clean stroller",
+      "cleaning stroller",
+      "scrub stroller",
+      "scrubbing stroller",
+      "clean the stroller",
+      "cleaning the stroller",
+      "scrub the stroller",
+      "scrubbing the stroller",
+      "clean pram",
+      "cleaning pram",
+      "scrub pram",
+      "scrubbing pram",
+      "clean the pram",
+      "cleaning the pram",
+      "scrub the pram",
+      "scrubbing the pram"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lamp",
+     "aliases": [
+      "lamp base",
+      "lampshade",
+      "clean lamp",
+      "cleaning lamp",
+      "scrub lamp",
+      "scrubbing lamp",
+      "clean the lamp",
+      "cleaning the lamp",
+      "scrub the lamp",
+      "scrubbing the lamp",
+      "clean lamp base",
+      "cleaning lamp base",
+      "scrub lamp base",
+      "scrubbing lamp base",
+      "clean the lamp base",
+      "cleaning the lamp base",
+      "scrub the lamp base",
+      "scrubbing the lamp base"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ice maker",
+     "aliases": [
+      "ice tray",
+      "ice cube tray",
+      "ice dispenser",
+      "clean ice maker",
+      "cleaning ice maker",
+      "scrub ice maker",
+      "scrubbing ice maker",
+      "clean the ice maker",
+      "cleaning the ice maker",
+      "scrub the ice maker",
+      "scrubbing the ice maker",
+      "clean ice tray",
+      "cleaning ice tray",
+      "scrub ice tray",
+      "scrubbing ice tray",
+      "clean the ice tray",
+      "cleaning the ice tray",
+      "scrub the ice tray",
+      "scrubbing the ice tray",
+      "clean ice cube tray",
+      "cleaning ice cube tray",
+      "scrub ice cube tray",
+      "scrubbing ice cube tray",
+      "clean the ice cube tray",
+      "cleaning the ice cube tray",
+      "scrub the ice cube tray",
+      "scrubbing the ice cube tray"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Juicer",
+     "aliases": [
+      "juicer screen",
+      "juicer mesh",
+      "citrus juicer",
+      "clean juicer",
+      "cleaning juicer",
+      "scrub juicer",
+      "scrubbing juicer",
+      "clean the juicer",
+      "cleaning the juicer",
+      "scrub the juicer",
+      "scrubbing the juicer",
+      "clean juicer screen",
+      "cleaning juicer screen",
+      "scrub juicer screen",
+      "scrubbing juicer screen",
+      "clean the juicer screen",
+      "cleaning the juicer screen",
+      "scrub the juicer screen",
+      "scrubbing the juicer screen",
+      "clean juicer mesh",
+      "cleaning juicer mesh",
+      "scrub juicer mesh",
+      "scrubbing juicer mesh",
+      "clean the juicer mesh",
+      "cleaning the juicer mesh",
+      "scrub the juicer mesh",
+      "scrubbing the juicer mesh"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pasta maker",
+     "aliases": [
+      "pasta machine",
+      "waffle iron",
+      "waffle maker",
+      "clean pasta maker",
+      "cleaning pasta maker",
+      "scrub pasta maker",
+      "scrubbing pasta maker",
+      "clean the pasta maker",
+      "cleaning the pasta maker",
+      "scrub the pasta maker",
+      "scrubbing the pasta maker",
+      "clean pasta machine",
+      "cleaning pasta machine",
+      "scrub pasta machine",
+      "scrubbing pasta machine",
+      "clean the pasta machine",
+      "cleaning the pasta machine",
+      "scrub the pasta machine",
+      "scrubbing the pasta machine",
+      "clean waffle iron",
+      "cleaning waffle iron",
+      "scrub waffle iron",
+      "scrubbing waffle iron",
+      "clean the waffle iron",
+      "cleaning the waffle iron",
+      "scrub the waffle iron",
+      "scrubbing the waffle iron"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mixer",
+     "aliases": [
+      "stand mixer",
+      "kitchenaid",
+      "mixer attachments",
+      "hand mixer",
+      "clean mixer",
+      "cleaning mixer",
+      "scrub mixer",
+      "scrubbing mixer",
+      "clean the mixer",
+      "cleaning the mixer",
+      "scrub the mixer",
+      "scrubbing the mixer",
+      "clean stand mixer",
+      "cleaning stand mixer",
+      "scrub stand mixer",
+      "scrubbing stand mixer",
+      "clean the stand mixer",
+      "cleaning the stand mixer",
+      "scrub the stand mixer",
+      "scrubbing the stand mixer",
+      "clean kitchenaid",
+      "cleaning kitchenaid",
+      "scrub kitchenaid",
+      "scrubbing kitchenaid",
+      "clean the kitchenaid",
+      "cleaning the kitchenaid",
+      "scrub the kitchenaid",
+      "scrubbing the kitchenaid"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Trash can",
+     "aliases": [
+      "trash can lid",
+      "garbage can",
+      "bin",
+      "trash bin",
+      "garbage bin",
+      "clean trash can",
+      "cleaning trash can",
+      "scrub trash can",
+      "scrubbing trash can",
+      "clean the trash can",
+      "cleaning the trash can",
+      "scrub the trash can",
+      "scrubbing the trash can",
+      "clean trash can lid",
+      "cleaning trash can lid",
+      "scrub trash can lid",
+      "scrubbing trash can lid",
+      "clean the trash can lid",
+      "cleaning the trash can lid",
+      "scrub the trash can lid",
+      "scrubbing the trash can lid",
+      "clean garbage can",
+      "cleaning garbage can",
+      "scrub garbage can",
+      "scrubbing garbage can",
+      "clean the garbage can",
+      "cleaning the garbage can",
+      "scrub the garbage can",
+      "scrubbing the garbage can"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Skateboard",
+     "aliases": [
+      "skateboard bearings",
+      "skate wheels",
+      "roller skates",
+      "clean skateboard",
+      "cleaning skateboard",
+      "scrub skateboard",
+      "scrubbing skateboard",
+      "clean the skateboard",
+      "cleaning the skateboard",
+      "scrub the skateboard",
+      "scrubbing the skateboard",
+      "clean skateboard bearings",
+      "cleaning skateboard bearings",
+      "scrub skateboard bearings",
+      "scrubbing skateboard bearings",
+      "clean the skateboard bearings",
+      "cleaning the skateboard bearings",
+      "scrub the skateboard bearings",
+      "scrubbing the skateboard bearings",
+      "clean skate wheels",
+      "cleaning skate wheels",
+      "scrub skate wheels",
+      "scrubbing skate wheels",
+      "clean the skate wheels",
+      "cleaning the skate wheels",
+      "scrub the skate wheels",
+      "scrubbing the skate wheels"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Shower curtain",
+     "aliases": [
+      "shower curtain rings",
+      "curtain rings",
+      "shower curtain liner",
+      "clean shower curtain",
+      "cleaning shower curtain",
+      "scrub shower curtain",
+      "scrubbing shower curtain",
+      "clean the shower curtain",
+      "cleaning the shower curtain",
+      "scrub the shower curtain",
+      "scrubbing the shower curtain",
+      "clean shower curtain rings",
+      "cleaning shower curtain rings",
+      "scrub shower curtain rings",
+      "scrubbing shower curtain rings",
+      "clean the shower curtain rings",
+      "cleaning the shower curtain rings",
+      "scrub the shower curtain rings",
+      "scrubbing the shower curtain rings",
+      "clean curtain rings",
+      "cleaning curtain rings",
+      "scrub curtain rings",
+      "scrubbing curtain rings",
+      "clean the curtain rings",
+      "cleaning the curtain rings",
+      "scrub the curtain rings",
+      "scrubbing the curtain rings"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mirror frame",
+     "aliases": [
+      "mirror edges",
+      "mirror frame edges",
+      "picture frames",
+      "clean mirror frame",
+      "cleaning mirror frame",
+      "scrub mirror frame",
+      "scrubbing mirror frame",
+      "clean the mirror frame",
+      "cleaning the mirror frame",
+      "scrub the mirror frame",
+      "scrubbing the mirror frame",
+      "clean mirror edges",
+      "cleaning mirror edges",
+      "scrub mirror edges",
+      "scrubbing mirror edges",
+      "clean the mirror edges",
+      "cleaning the mirror edges",
+      "scrub the mirror edges",
+      "scrubbing the mirror edges",
+      "clean mirror frame edges",
+      "cleaning mirror frame edges",
+      "scrub mirror frame edges",
+      "scrubbing mirror frame edges",
+      "clean the mirror frame edges",
+      "cleaning the mirror frame edges",
+      "scrub the mirror frame edges",
+      "scrubbing the mirror frame edges",
+      "mirror",
+      "clean mirror",
+      "clean the mirror",
+      "cleaning mirror",
+      "cleaning the mirror",
+      "scrub mirror",
+      "scrub the mirror",
+      "scrubbing mirror",
+      "scrubbing the mirror"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Door tracks",
+     "aliases": [
+      "sliding door track",
+      "patio door track",
+      "sliding door",
+      "patio door",
+      "clean door tracks",
+      "cleaning door tracks",
+      "scrub door tracks",
+      "scrubbing door tracks",
+      "clean the door tracks",
+      "cleaning the door tracks",
+      "scrub the door tracks",
+      "scrubbing the door tracks",
+      "clean sliding door track",
+      "cleaning sliding door track",
+      "scrub sliding door track",
+      "scrubbing sliding door track",
+      "clean the sliding door track",
+      "cleaning the sliding door track",
+      "scrub the sliding door track",
+      "scrubbing the sliding door track"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Leather",
+     "aliases": [
+      "leather shoes",
+      "leather bag",
+      "purse",
+      "handbag",
+      "leather couch",
+      "clean leather",
+      "cleaning leather",
+      "scrub leather",
+      "scrubbing leather",
+      "clean the leather",
+      "cleaning the leather",
+      "scrub the leather",
+      "scrubbing the leather",
+      "clean leather shoes",
+      "cleaning leather shoes",
+      "scrub leather shoes",
+      "scrubbing leather shoes",
+      "clean the leather shoes",
+      "cleaning the leather shoes",
+      "scrub the leather shoes",
+      "scrubbing the leather shoes",
+      "clean leather bag",
+      "cleaning leather bag",
+      "scrub leather bag",
+      "scrubbing leather bag",
+      "clean the leather bag",
+      "cleaning the leather bag",
+      "scrub the leather bag",
+      "scrubbing the leather bag"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Musical instrument",
+     "aliases": [
+      "instrument",
+      "guitar",
+      "trumpet valves",
+      "clarinet keys",
+      "clean musical instrument",
+      "cleaning musical instrument",
+      "scrub musical instrument",
+      "scrubbing musical instrument",
+      "clean the musical instrument",
+      "cleaning the musical instrument",
+      "scrub the musical instrument",
+      "scrubbing the musical instrument",
+      "clean instrument",
+      "cleaning instrument",
+      "scrub instrument",
+      "scrubbing instrument",
+      "clean the instrument",
+      "cleaning the instrument",
+      "scrub the instrument",
+      "scrubbing the instrument",
+      "clean guitar",
+      "cleaning guitar",
+      "scrub guitar",
+      "scrubbing guitar",
+      "clean the guitar",
+      "cleaning the guitar",
+      "scrub the guitar",
+      "scrubbing the guitar"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Colander",
+     "aliases": [
+      "strainer",
+      "sieve",
+      "mesh strainer",
+      "sifter",
+      "clean colander",
+      "clean the colander",
+      "cleaning colander",
+      "cleaning the colander",
+      "scrub colander",
+      "scrub the colander",
+      "scrubbing colander",
+      "scrubbing the colander",
+      "clean strainer",
+      "clean the strainer",
+      "cleaning strainer",
+      "cleaning the strainer",
+      "scrub strainer",
+      "scrub the strainer",
+      "scrubbing strainer",
+      "scrubbing the strainer",
+      "clean sieve",
+      "clean the sieve",
+      "cleaning sieve",
+      "cleaning the sieve",
+      "scrub sieve",
+      "scrub the sieve",
+      "scrubbing sieve",
+      "scrubbing the sieve",
+      "clean mesh strainer",
+      "clean the mesh strainer",
+      "cleaning mesh strainer",
+      "cleaning the mesh strainer",
+      "scrub mesh strainer",
+      "scrub the mesh strainer",
+      "scrubbing mesh strainer",
+      "scrubbing the mesh strainer",
+      "clean sifter",
+      "clean the sifter",
+      "cleaning sifter",
+      "cleaning the sifter",
+      "scrub sifter",
+      "scrub the sifter",
+      "scrubbing sifter",
+      "scrubbing the sifter"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cutting board",
+     "aliases": [
+      "chopping board",
+      "clean cutting board",
+      "clean the cutting board",
+      "cleaning cutting board",
+      "cleaning the cutting board",
+      "scrub cutting board",
+      "scrub the cutting board",
+      "scrubbing cutting board",
+      "scrubbing the cutting board",
+      "clean chopping board",
+      "clean the chopping board",
+      "cleaning chopping board",
+      "cleaning the chopping board",
+      "scrub chopping board",
+      "scrub the chopping board",
+      "scrubbing chopping board",
+      "scrubbing the chopping board"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dish rack",
+     "aliases": [
+      "dish drainer",
+      "drying rack",
+      "dish drying rack",
+      "clean dish rack",
+      "clean the dish rack",
+      "cleaning dish rack",
+      "cleaning the dish rack",
+      "scrub dish rack",
+      "scrub the dish rack",
+      "scrubbing dish rack",
+      "scrubbing the dish rack",
+      "clean dish drainer",
+      "clean the dish drainer",
+      "cleaning dish drainer",
+      "cleaning the dish drainer",
+      "scrub dish drainer",
+      "scrub the dish drainer",
+      "scrubbing dish drainer",
+      "scrubbing the dish drainer",
+      "clean drying rack",
+      "clean the drying rack",
+      "cleaning drying rack",
+      "cleaning the drying rack",
+      "scrub drying rack",
+      "scrub the drying rack",
+      "scrubbing drying rack",
+      "scrubbing the drying rack",
+      "clean dish drying rack",
+      "clean the dish drying rack",
+      "cleaning dish drying rack",
+      "cleaning the dish drying rack",
+      "scrub dish drying rack",
+      "scrub the dish drying rack",
+      "scrubbing dish drying rack",
+      "scrubbing the dish drying rack"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kettle",
+     "aliases": [
+      "tea kettle",
+      "electric kettle",
+      "clean kettle",
+      "clean the kettle",
+      "cleaning kettle",
+      "cleaning the kettle",
+      "scrub kettle",
+      "scrub the kettle",
+      "scrubbing kettle",
+      "scrubbing the kettle",
+      "clean tea kettle",
+      "clean the tea kettle",
+      "cleaning tea kettle",
+      "cleaning the tea kettle",
+      "scrub tea kettle",
+      "scrub the tea kettle",
+      "scrubbing tea kettle",
+      "scrubbing the tea kettle",
+      "clean electric kettle",
+      "clean the electric kettle",
+      "cleaning electric kettle",
+      "cleaning the electric kettle",
+      "scrub electric kettle",
+      "scrub the electric kettle",
+      "scrubbing electric kettle",
+      "scrubbing the electric kettle"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Makeup brushes",
+     "aliases": [
+      "make up brushes",
+      "beauty blender",
+      "clean makeup brushes",
+      "clean the makeup brushes",
+      "cleaning makeup brushes",
+      "cleaning the makeup brushes",
+      "scrub makeup brushes",
+      "scrub the makeup brushes",
+      "scrubbing makeup brushes",
+      "scrubbing the makeup brushes",
+      "clean make up brushes",
+      "clean the make up brushes",
+      "cleaning make up brushes",
+      "cleaning the make up brushes",
+      "scrub make up brushes",
+      "scrub the make up brushes",
+      "scrubbing make up brushes",
+      "scrubbing the make up brushes",
+      "clean beauty blender",
+      "clean the beauty blender",
+      "cleaning beauty blender",
+      "cleaning the beauty blender",
+      "scrub beauty blender",
+      "scrub the beauty blender",
+      "scrubbing beauty blender",
+      "scrubbing the beauty blender"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Electric razor",
+     "aliases": [
+      "razor",
+      "shaver",
+      "electric shaver",
+      "beard trimmer",
+      "hair clippers",
+      "clippers",
+      "trimmer",
+      "clean electric razor",
+      "clean the electric razor",
+      "cleaning electric razor",
+      "cleaning the electric razor",
+      "scrub electric razor",
+      "scrub the electric razor",
+      "scrubbing electric razor",
+      "scrubbing the electric razor",
+      "clean razor",
+      "clean the razor",
+      "cleaning razor",
+      "cleaning the razor",
+      "scrub razor",
+      "scrub the razor",
+      "scrubbing razor",
+      "scrubbing the razor",
+      "clean shaver",
+      "clean the shaver",
+      "cleaning shaver",
+      "cleaning the shaver",
+      "scrub shaver",
+      "scrub the shaver",
+      "scrubbing shaver",
+      "scrubbing the shaver",
+      "clean electric shaver",
+      "clean the electric shaver",
+      "cleaning electric shaver",
+      "cleaning the electric shaver",
+      "scrub electric shaver",
+      "scrub the electric shaver",
+      "scrubbing electric shaver",
+      "scrubbing the electric shaver",
+      "clean beard trimmer",
+      "clean the beard trimmer",
+      "cleaning beard trimmer",
+      "cleaning the beard trimmer",
+      "scrub beard trimmer",
+      "scrub the beard trimmer",
+      "scrubbing beard trimmer",
+      "scrubbing the beard trimmer",
+      "clean hair clippers",
+      "clean the hair clippers",
+      "cleaning hair clippers",
+      "cleaning the hair clippers",
+      "scrub hair clippers",
+      "scrub the hair clippers",
+      "scrubbing hair clippers",
+      "scrubbing the hair clippers",
+      "clean clippers",
+      "clean the clippers",
+      "cleaning clippers",
+      "cleaning the clippers",
+      "scrub clippers",
+      "scrub the clippers",
+      "scrubbing clippers",
+      "scrubbing the clippers",
+      "clean trimmer",
+      "clean the trimmer",
+      "cleaning trimmer",
+      "cleaning the trimmer",
+      "scrub trimmer",
+      "scrub the trimmer",
+      "scrubbing trimmer",
+      "scrubbing the trimmer"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Humidifier",
+     "aliases": [
+      "humidifier tank",
+      "diffuser",
+      "oil diffuser",
+      "clean humidifier",
+      "clean the humidifier",
+      "cleaning humidifier",
+      "cleaning the humidifier",
+      "scrub humidifier",
+      "scrub the humidifier",
+      "scrubbing humidifier",
+      "scrubbing the humidifier",
+      "clean humidifier tank",
+      "clean the humidifier tank",
+      "cleaning humidifier tank",
+      "cleaning the humidifier tank",
+      "scrub humidifier tank",
+      "scrub the humidifier tank",
+      "scrubbing humidifier tank",
+      "scrubbing the humidifier tank",
+      "clean diffuser",
+      "clean the diffuser",
+      "cleaning diffuser",
+      "cleaning the diffuser",
+      "scrub diffuser",
+      "scrub the diffuser",
+      "scrubbing diffuser",
+      "scrubbing the diffuser",
+      "clean oil diffuser",
+      "clean the oil diffuser",
+      "cleaning oil diffuser",
+      "cleaning the oil diffuser",
+      "scrub oil diffuser",
+      "scrub the oil diffuser",
+      "scrubbing oil diffuser",
+      "scrubbing the oil diffuser"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vacuum",
+     "aliases": [
+      "vacuum cleaner",
+      "vacuum brush roll",
+      "vacuum attachments",
+      "roomba",
+      "clean vacuum",
+      "clean the vacuum",
+      "cleaning vacuum",
+      "cleaning the vacuum",
+      "scrub vacuum",
+      "scrub the vacuum",
+      "scrubbing vacuum",
+      "scrubbing the vacuum",
+      "clean vacuum cleaner",
+      "clean the vacuum cleaner",
+      "cleaning vacuum cleaner",
+      "cleaning the vacuum cleaner",
+      "scrub vacuum cleaner",
+      "scrub the vacuum cleaner",
+      "scrubbing vacuum cleaner",
+      "scrubbing the vacuum cleaner",
+      "clean vacuum brush roll",
+      "clean the vacuum brush roll",
+      "cleaning vacuum brush roll",
+      "cleaning the vacuum brush roll",
+      "scrub vacuum brush roll",
+      "scrub the vacuum brush roll",
+      "scrubbing vacuum brush roll",
+      "scrubbing the vacuum brush roll",
+      "clean vacuum attachments",
+      "clean the vacuum attachments",
+      "cleaning vacuum attachments",
+      "cleaning the vacuum attachments",
+      "scrub vacuum attachments",
+      "scrub the vacuum attachments",
+      "scrubbing vacuum attachments",
+      "scrubbing the vacuum attachments",
+      "clean roomba",
+      "clean the roomba",
+      "cleaning roomba",
+      "cleaning the roomba",
+      "scrub roomba",
+      "scrub the roomba",
+      "scrubbing roomba",
+      "scrubbing the roomba"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Baby bottles",
+     "aliases": [
+      "bottle nipples",
+      "pacifier",
+      "breast pump parts",
+      "clean baby bottles",
+      "clean the baby bottles",
+      "cleaning baby bottles",
+      "cleaning the baby bottles",
+      "scrub baby bottles",
+      "scrub the baby bottles",
+      "scrubbing baby bottles",
+      "scrubbing the baby bottles",
+      "clean bottle nipples",
+      "clean the bottle nipples",
+      "cleaning bottle nipples",
+      "cleaning the bottle nipples",
+      "scrub bottle nipples",
+      "scrub the bottle nipples",
+      "scrubbing bottle nipples",
+      "scrubbing the bottle nipples",
+      "clean pacifier",
+      "clean the pacifier",
+      "cleaning pacifier",
+      "cleaning the pacifier",
+      "scrub pacifier",
+      "scrub the pacifier",
+      "scrubbing pacifier",
+      "scrubbing the pacifier",
+      "clean breast pump parts",
+      "clean the breast pump parts",
+      "cleaning breast pump parts",
+      "cleaning the breast pump parts",
+      "scrub breast pump parts",
+      "scrub the breast pump parts",
+      "scrubbing breast pump parts",
+      "scrubbing the breast pump parts"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Outdoor furniture",
+     "aliases": [
+      "patio furniture",
+      "lawn chairs",
+      "deck",
+      "patio",
+      "clean outdoor furniture",
+      "clean the outdoor furniture",
+      "cleaning outdoor furniture",
+      "cleaning the outdoor furniture",
+      "scrub outdoor furniture",
+      "scrub the outdoor furniture",
+      "scrubbing outdoor furniture",
+      "scrubbing the outdoor furniture",
+      "clean patio furniture",
+      "clean the patio furniture",
+      "cleaning patio furniture",
+      "cleaning the patio furniture",
+      "scrub patio furniture",
+      "scrub the patio furniture",
+      "scrubbing patio furniture",
+      "scrubbing the patio furniture",
+      "clean lawn chairs",
+      "clean the lawn chairs",
+      "cleaning lawn chairs",
+      "cleaning the lawn chairs",
+      "scrub lawn chairs",
+      "scrub the lawn chairs",
+      "scrubbing lawn chairs",
+      "scrubbing the lawn chairs",
+      "clean deck",
+      "clean the deck",
+      "cleaning deck",
+      "cleaning the deck",
+      "scrub deck",
+      "scrub the deck",
+      "scrubbing deck",
+      "scrubbing the deck",
+      "clean patio",
+      "clean the patio",
+      "cleaning patio",
+      "cleaning the patio",
+      "scrub patio",
+      "scrub the patio",
+      "scrubbing patio",
+      "scrubbing the patio"
+     ],
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

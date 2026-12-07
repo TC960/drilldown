@@ -1,0 +1,4062 @@
+{
+  "day": 13,
+  "prompts": [
+    {
+      "id": "d13p1",
+      "prompt": "Name a coffee drink you could order at a café",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Latte",
+          "aliases": [
+            "cafe latte",
+            "caffe latte",
+            "lattee"
+          ],
+          "count": 193
+        },
+        {
+          "text": "Cappuccino",
+          "aliases": [
+            "cappucino",
+            "capuccino",
+            "cappuchino",
+            "cappacino",
+            "cappuccio",
+            "iced cappuccino",
+            "cafe cappuccino"
+          ],
+          "count": 150
+        },
+        {
+          "text": "Espresso",
+          "aliases": [
+            "expresso",
+            "espresso shot",
+            "shot of espresso",
+            "single shot",
+            "short black",
+            "solo espresso"
+          ],
+          "count": 105
+        },
+        {
+          "text": "Americano",
+          "aliases": [
+            "caffe americano",
+            "cafe americano",
+            "amerikano",
+            "americano coffee",
+            "hot americano"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Mocha",
+          "aliases": [
+            "cafe mocha",
+            "caffe mocha",
+            "mochaccino",
+            "iced mocha",
+            "moca",
+            "mocha coffee",
+            "chocolate coffee"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Macchiato",
+          "aliases": [
+            "espresso macchiato",
+            "machiato",
+            "caffe macchiato",
+            "macciato"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Iced coffee",
+          "aliases": [
+            "ice coffee",
+            "iced black coffee"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Flat white",
+          "aliases": [
+            "flatwhite",
+            "iced flat white"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Cold brew",
+          "aliases": [
+            "cold brew coffee",
+            "coldbrew",
+            "vanilla sweet cream cold brew",
+            "sweet cream cold brew",
+            "cold foam cold brew",
+            "salted caramel cream cold brew"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Caramel macchiato",
+          "aliases": [
+            "iced caramel macchiato",
+            "caramel machiato",
+            "carmel macchiato"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Frappuccino",
+          "aliases": [
+            "frappucino",
+            "frapuccino",
+            "frappachino",
+            "frap",
+            "frapp",
+            "mocha frappuccino",
+            "caramel frappuccino",
+            "java chip frappuccino",
+            "blended coffee",
+            "ice blended",
+            "coffee frappuccino"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Cortado",
+          "count": 18,
+          "aliases": [
+            "cafe cortado",
+            "gibraltar cortado"
+          ]
+        },
+        {
+          "text": "Drip coffee",
+          "aliases": [
+            "brewed coffee",
+            "filter coffee",
+            "house coffee",
+            "regular coffee",
+            "black coffee",
+            "drip",
+            "plain coffee",
+            "coffee",
+            "cup of coffee",
+            "hot coffee"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Pumpkin spice latte",
+          "aliases": [
+            "PSL",
+            "pumpkin latte",
+            "pumpkin spice"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Iced latte",
+          "aliases": [
+            "ice latte"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Café au lait",
+          "aliases": [
+            "au lait",
+            "cafe misto",
+            "caffe misto",
+            "misto",
+            "coffee with milk"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Affogato",
+          "aliases": [
+            "affogatto",
+            "afogato"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Vanilla latte",
+          "aliases": [
+            "iced vanilla latte"
+          ],
+          "count": 8
+        },
+        {
+          "text": "White mocha",
+          "aliases": [
+            "white chocolate mocha",
+            "iced white mocha"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Irish coffee",
+          "count": 6,
+          "aliases": [
+            "irish cream coffee"
+          ]
+        },
+        {
+          "text": "Red eye",
+          "aliases": [
+            "redeye",
+            "shot in the dark"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pour-over",
+          "aliases": [
+            "pour over coffee",
+            "pourover"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Doppio",
+          "aliases": [
+            "double espresso",
+            "double shot"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ristretto",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Decaf",
+          "aliases": [
+            "decaf coffee",
+            "decaffeinated coffee",
+            "decaf latte"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Dirty chai",
+          "aliases": [
+            "dirty chai latte"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Turkish coffee",
+          "aliases": [
+            "greek coffee",
+            "turk kahvesi",
+            "turkish"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nitro cold brew",
+          "aliases": [
+            "nitro coffee",
+            "nitro"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Vietnamese iced coffee",
+          "aliases": [
+            "vietnamese coffee",
+            "ca phe sua da",
+            "ca phe"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Peppermint mocha",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Lungo",
+          "aliases": [
+            "caffe lungo"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cuban coffee",
+          "aliases": [
+            "cafecito",
+            "cafe cubano",
+            "cuban espresso",
+            "colada",
+            "cubano"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Breve",
+          "aliases": [
+            "cafe breve",
+            "breve latte"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Long black",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Frappé",
+          "aliases": [
+            "greek frappe",
+            "frape",
+            "coffee frappe",
+            "frappe coffee"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Latte macchiato",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "French press",
+          "aliases": [
+            "french press coffee",
+            "cafetiere"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Shaken espresso",
+          "aliases": [
+            "iced shaken espresso",
+            "shakerato",
+            "brown sugar oat milk shaken espresso",
+            "brown sugar shaken espresso"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Café con leche",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Iced americano",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Caramel latte",
+          "count": 2,
+          "aliases": [
+            "salted caramel latte",
+            "iced caramel latte"
+          ]
+        },
+        {
+          "text": "Oat milk latte",
+          "aliases": [
+            "oat latte",
+            "oatmilk latte"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Black eye",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Dalgona coffee",
+          "aliases": [
+            "dalgona",
+            "whipped coffee"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Piccolo",
+          "aliases": [
+            "piccolo latte"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gibraltar",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Espresso con panna",
+          "aliases": [
+            "con panna"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vienna coffee",
+          "aliases": [
+            "einspanner",
+            "wiener melange",
+            "melange"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Espresso tonic",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Spanish latte",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Egg coffee",
+          "aliases": [
+            "ca phe trung"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lavender latte",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Bulletproof coffee",
+          "aliases": [
+            "butter coffee"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Espresso martini",
+          "aliases": [
+            "espresso martinis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Café bombón",
+          "aliases": [
+            "bombon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dead eye",
+          "aliases": [
+            "green eye",
+            "triple shot in the dark"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Café de olla",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Carajillo",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Cortadito",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Galão",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Freddo espresso",
+          "aliases": [
+            "freddo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Freddo cappuccino",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Arabic coffee",
+          "aliases": [
+            "qahwa",
+            "gahwa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mazagran",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Kopi luwak",
+          "aliases": [
+            "civet coffee"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yuanyang",
+          "aliases": [
+            "yuenyeung",
+            "coffee with tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Café crème",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Hazelnut latte",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Mexican mocha",
+          "aliases": [
+            "mexican coffee"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Honey latte",
+          "aliases": [
+            "honey oat latte",
+            "honey oatmilk latte"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cinnamon dolce latte",
+          "aliases": [
+            "cinnamon dolce",
+            "cinnamon latte"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Toffee nut latte",
+          "aliases": [
+            "toffee nut"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gingerbread latte",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pistachio latte",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Chestnut praline latte",
+          "aliases": [
+            "chestnut praline"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eggnog latte",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Maple latte",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Caffè corretto",
+          "aliases": [
+            "corretto",
+            "cafe corretto"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Marocchino",
+          "aliases": [
+            "caffe marocchino"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bicerin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Espresso romano",
+          "aliases": [
+            "romano"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Indian filter coffee",
+          "aliases": [
+            "filter kaapi",
+            "south indian filter coffee",
+            "kaapi",
+            "madras coffee"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kopi",
+          "aliases": [
+            "kopi o",
+            "kopi c",
+            "kopi susu"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coconut coffee",
+          "aliases": [
+            "ca phe dua"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Salt coffee",
+          "aliases": [
+            "ca phe muoi",
+            "salted coffee"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Café noisette",
+          "aliases": [
+            "noisette"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Magic",
+          "aliases": [
+            "magic coffee"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p2",
+      "prompt": "Name a job title in a dental office or dental lab",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Dentist",
+          "aliases": [
+            "general dentist",
+            "DDS",
+            "DMD",
+            "dental surgeon",
+            "family dentist",
+            "doctor",
+            "dr",
+            "doc"
+          ],
+          "count": 249
+        },
+        {
+          "text": "Dental hygienist",
+          "aliases": [
+            "hygienist",
+            "RDH",
+            "hygiene",
+            "registered dental hygienist",
+            "hygentist",
+            "higienist",
+            "hygenist",
+            "dental hygenist"
+          ],
+          "count": 220
+        },
+        {
+          "text": "Dental assistant",
+          "aliases": [
+            "assistant",
+            "DA",
+            "CDA",
+            "RDA",
+            "certified dental assistant",
+            "registered dental assistant",
+            "chairside assistant",
+            "dental asst",
+            "lead assistant",
+            "lead dental assistant",
+            "dental nurse assistant"
+          ],
+          "count": 115
+        },
+        {
+          "text": "Receptionist",
+          "aliases": [
+            "front desk",
+            "front desk receptionist",
+            "front office",
+            "front desk coordinator",
+            "dental receptionist",
+            "secretary",
+            "front office coordinator",
+            "front desk person",
+            "administrative assistant",
+            "office assistant",
+            "patient concierge",
+            "concierge",
+            "front desk assistant"
+          ],
+          "count": 95
+        },
+        {
+          "text": "Dental lab technician",
+          "aliases": [
+            "lab tech",
+            "lab technician",
+            "dental technician",
+            "dental tech",
+            "CDT",
+            "dental lab tech",
+            "laboratory technician",
+            "certified dental technician",
+            "technician",
+            "dental laboratory technician"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Orthodontist",
+          "aliases": [
+            "ortho",
+            "orthodontics",
+            "orthodontic specialist"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Office manager",
+          "aliases": [
+            "practice manager",
+            "dental office manager",
+            "manager",
+            "business manager",
+            "practice administrator",
+            "office administrator",
+            "administrator",
+            "front office manager",
+            "office coordinator",
+            "operations manager",
+            "practice coordinator"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Oral surgeon",
+          "aliases": [
+            "oral and maxillofacial surgeon",
+            "maxillofacial surgeon",
+            "OMFS",
+            "oral maxillofacial surgeon",
+            "surgeon",
+            "oral surgery"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Periodontist",
+          "aliases": [
+            "perio",
+            "periodontics",
+            "gum specialist"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Endodontist",
+          "aliases": [
+            "endo",
+            "root canal specialist",
+            "endodontics"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Pediatric dentist",
+          "aliases": [
+            "pedodontist",
+            "kids dentist",
+            "childrens dentist",
+            "pediatric dentistry",
+            "pedo",
+            "paediatric dentist"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Billing coordinator",
+          "aliases": [
+            "billing specialist",
+            "biller",
+            "insurance coordinator",
+            "insurance specialist",
+            "billing",
+            "insurance billing",
+            "claims specialist",
+            "billing manager",
+            "collections specialist",
+            "collections coordinator",
+            "insurance verification specialist",
+            "insurance verifier"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Prosthodontist",
+          "aliases": [
+            "prosthodontics",
+            "prostho"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Treatment coordinator",
+          "aliases": [
+            "TC",
+            "treatment plan coordinator"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Sterilization technician",
+          "aliases": [
+            "sterilization tech",
+            "sterilization assistant",
+            "instrument technician",
+            "sterilization coordinator",
+            "sterilisation technician"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Dental ceramist",
+          "aliases": [
+            "ceramist",
+            "porcelain technician",
+            "ceramicist"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Denturist",
+          "aliases": [
+            "denture specialist",
+            "clinical dental technician"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Scheduler",
+          "aliases": [
+            "scheduling coordinator",
+            "appointment coordinator",
+            "appointment scheduler"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Associate dentist",
+          "aliases": [
+            "associate"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Expanded function dental assistant",
+          "aliases": [
+            "EFDA",
+            "expanded duties dental assistant",
+            "EDDA",
+            "expanded function assistant"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dental therapist",
+          "aliases": [
+            "oral health therapist",
+            "dental health therapist"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Orthodontic assistant",
+          "aliases": [
+            "ortho assistant",
+            "ortho tech",
+            "orthodontic tech"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dental nurse",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Nurse",
+          "aliases": [
+            "registered nurse",
+            "RN",
+            "surgical nurse"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Practice owner",
+          "aliases": [
+            "owner",
+            "owner dentist",
+            "dentist owner"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Surgical assistant",
+          "aliases": [
+            "oral surgery assistant"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dental anesthesiologist",
+          "aliases": [
+            "anesthesiologist",
+            "dentist anesthesiologist",
+            "anaesthetist"
+          ],
+          "count": 3
+        },
+        {
+          "text": "CAD/CAM designer",
+          "aliases": [
+            "CAD designer",
+            "dental designer",
+            "digital designer",
+            "CAD technician"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lab manager",
+          "aliases": [
+            "laboratory manager",
+            "dental lab manager",
+            "lab owner",
+            "lab director"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Financial coordinator",
+          "aliases": [
+            "financial manager"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hygiene coordinator",
+          "count": 2,
+          "aliases": [
+            "lead hygienist",
+            "head hygienist"
+          ]
+        },
+        {
+          "text": "Patient coordinator",
+          "aliases": [
+            "patient care coordinator",
+            "new patient coordinator"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dental director",
+          "aliases": [
+            "clinical director",
+            "chief dental officer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Marketing coordinator",
+          "aliases": [
+            "marketing manager",
+            "marketing director",
+            "marketing"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Custodian",
+          "aliases": [
+            "janitor",
+            "cleaner"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Courier",
+          "aliases": [
+            "delivery driver",
+            "lab courier",
+            "driver"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Denture technician",
+          "aliases": [
+            "denture tech"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cosmetic dentist",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Oral pathologist",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Oral radiologist",
+          "aliases": [
+            "dental radiologist",
+            "radiologist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Locum dentist",
+          "aliases": [
+            "locum",
+            "locum tenens"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Implant coordinator",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Model technician",
+          "aliases": [
+            "model tech",
+            "model maker"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nurse anesthetist",
+          "aliases": [
+            "CRNA"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bookkeeper",
+          "aliases": [
+            "accountant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hygiene assistant",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Crown and bridge technician",
+          "aliases": [
+            "crown and bridge tech"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Implant dentist",
+          "aliases": [
+            "implantologist",
+            "implant surgeon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sedation dentist",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Oral medicine specialist",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Orofacial pain specialist",
+          "aliases": [
+            "tmj specialist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dental resident",
+          "aliases": [
+            "resident"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lab assistant",
+          "aliases": [
+            "dental lab assistant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Orthodontic lab technician",
+          "aliases": [
+            "ortho lab tech",
+            "orthodontic technician"
+          ],
+          "count": 1
+        },
+        {
+          "text": "IT technician",
+          "aliases": [
+            "it",
+            "it manager",
+            "it specialist",
+            "it support"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Infection control coordinator",
+          "aliases": [
+            "infection control officer",
+            "osha coordinator",
+            "compliance officer",
+            "safety coordinator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wax-up technician",
+          "aliases": [
+            "waxer",
+            "wax up tech"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Metal technician",
+          "aliases": [
+            "casting technician",
+            "framework technician",
+            "metal finisher"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Case coordinator",
+          "aliases": [
+            "case manager",
+            "lab case manager"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Customer service representative",
+          "aliases": [
+            "customer service",
+            "csr"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dental photographer",
+          "aliases": [
+            "clinical photographer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "X-ray technician",
+          "aliases": [
+            "radiographer",
+            "radiology tech",
+            "x-ray tech",
+            "dental radiographer",
+            "radiology technician"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral health educator",
+          "aliases": [
+            "dental health educator",
+            "oral health promoter"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Human resources manager",
+          "aliases": [
+            "hr manager",
+            "hr",
+            "human resources"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Maxillofacial prosthetist",
+          "aliases": [
+            "anaplastologist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Orthodontic therapist",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Shipping clerk",
+          "aliases": [
+            "shipping and receiving",
+            "shipping coordinator"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p3",
+      "prompt": "Name an acidic food or drink",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Lemon",
+          "aliases": [
+            "lemon juice",
+            "lemon water",
+            "lemonjuice"
+          ],
+          "count": 201
+        },
+        {
+          "text": "Soda",
+          "aliases": [
+            "pop",
+            "soft drink",
+            "soda pop",
+            "fizzy drink",
+            "sprite",
+            "mountain dew",
+            "dr pepper",
+            "diet soda",
+            "fanta",
+            "ginger ale",
+            "root beer",
+            "tonic water",
+            "tonic",
+            "7up",
+            "seven up",
+            "lemon lime soda",
+            "orange soda",
+            "cream soda",
+            "pepper soda"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Orange juice",
+          "aliases": [
+            "OJ"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Lime",
+          "aliases": [
+            "lime juice",
+            "key lime"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Vinegar",
+          "aliases": [
+            "white vinegar",
+            "apple cider vinegar",
+            "ACV",
+            "balsamic vinegar",
+            "balsamic",
+            "red wine vinegar",
+            "rice vinegar",
+            "malt vinegar",
+            "wine vinegar"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Orange",
+          "count": 45,
+          "aliases": [
+            "blood orange",
+            "navel orange"
+          ]
+        },
+        {
+          "text": "Grapefruit",
+          "aliases": [
+            "grapefruit juice"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Tomato",
+          "aliases": [
+            "tomatoes",
+            "tomato juice"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Cola",
+          "aliases": [
+            "coke",
+            "coca cola",
+            "pepsi",
+            "diet coke",
+            "cocacola",
+            "diet pepsi",
+            "coke zero"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Coffee",
+          "aliases": [
+            "black coffee",
+            "espresso"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Wine",
+          "aliases": [
+            "red wine",
+            "white wine",
+            "rose",
+            "champagne",
+            "prosecco",
+            "sparkling wine"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Pickles",
+          "aliases": [
+            "pickled vegetables",
+            "pickled foods",
+            "dill pickle",
+            "pickled onions",
+            "pickle juice",
+            "pickled ginger",
+            "pepperoncini"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Lemonade",
+          "count": 18,
+          "aliases": []
+        },
+        {
+          "text": "Pineapple",
+          "aliases": [
+            "pineapple juice"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Sour candy",
+          "aliases": [
+            "sour patch kids",
+            "warheads",
+            "sour gummies",
+            "sour skittles",
+            "toxic waste",
+            "sour belts",
+            "sweetarts",
+            "sweet tarts"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Kombucha",
+          "count": 12,
+          "aliases": []
+        },
+        {
+          "text": "Citrus",
+          "aliases": [
+            "citrus fruit"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cranberry",
+          "aliases": [
+            "cranberry juice",
+            "cranberry sauce"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Fruit juice",
+          "aliases": [
+            "juice"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Sauerkraut",
+          "count": 7,
+          "aliases": []
+        },
+        {
+          "text": "Yogurt",
+          "aliases": [
+            "yoghurt",
+            "greek yogurt"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Apple",
+          "aliases": [
+            "green apple",
+            "granny smith",
+            "sour apple"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Tomato sauce",
+          "aliases": [
+            "marinara",
+            "pasta sauce",
+            "spaghetti sauce",
+            "tomato paste",
+            "pizza sauce"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Energy drink",
+          "aliases": [
+            "red bull",
+            "monster"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sparkling water",
+          "aliases": [
+            "seltzer",
+            "carbonated water",
+            "club soda",
+            "la croix",
+            "soda water",
+            "fizzy water",
+            "hard seltzer",
+            "white claw",
+            "sparkling mineral water"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Kimchi",
+          "aliases": [
+            "kimchee"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ketchup",
+          "aliases": [
+            "catsup"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Kiwi",
+          "aliases": [
+            "kiwifruit",
+            "kiwi fruit"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Apple juice",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Sports drink",
+          "aliases": [
+            "gatorade",
+            "powerade"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Beer",
+          "count": 4,
+          "aliases": [
+            "sour beer",
+            "lager"
+          ]
+        },
+        {
+          "text": "Hot sauce",
+          "aliases": [
+            "tabasco",
+            "sriracha"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Strawberry",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Rhubarb",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Iced tea",
+          "aliases": [
+            "ice tea",
+            "sweet tea",
+            "bottled iced tea"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Tamarind",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Grapes",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Salsa",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Tangerine",
+          "aliases": [
+            "clementine",
+            "mandarin",
+            "mandarin orange",
+            "satsuma"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cherries",
+          "aliases": [
+            "sour cherries",
+            "cherry juice",
+            "tart cherry"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Salad dressing",
+          "aliases": [
+            "vinaigrette",
+            "italian dressing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Raspberries",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Passion fruit",
+          "aliases": [
+            "passionfruit",
+            "maracuya"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pomegranate",
+          "count": 2,
+          "aliases": [
+            "pomegranate juice"
+          ]
+        },
+        {
+          "text": "Buttermilk",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Sourdough",
+          "aliases": [
+            "sourdough bread"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mustard",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Sour cream",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Kefir",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Plum",
+          "count": 2,
+          "aliases": [
+            "prune",
+            "prune juice"
+          ]
+        },
+        {
+          "text": "Blueberries",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Peach",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Mango",
+          "aliases": [
+            "mangoes",
+            "green mango"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ceviche",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Cider",
+          "aliases": [
+            "hard cider",
+            "apple cider"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Grape juice",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Salt and vinegar chips",
+          "aliases": [
+            "salt and vinegar crisps"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Tea",
+          "aliases": [
+            "black tea",
+            "hot tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fruit punch",
+          "aliases": [
+            "kool aid",
+            "koolaid",
+            "hawaiian punch",
+            "capri sun",
+            "punch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Olives",
+          "aliases": [
+            "green olives",
+            "kalamata olives",
+            "black olives"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blackberries",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Kumquat",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Yuzu",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Gooseberry",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Umeboshi",
+          "aliases": [
+            "pickled plum",
+            "ume"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vitamin C",
+          "aliases": [
+            "vitamin c tablets",
+            "ascorbic acid",
+            "vitamin c gummies"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lingonberry",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "BBQ sauce",
+          "aliases": [
+            "barbecue sauce"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Starfruit",
+          "aliases": [
+            "carambola"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tomatillo",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Sumac",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Margarita",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Limeade",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pomelo",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Sake",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Sangria",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capers",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Worcestershire sauce",
+          "aliases": [
+            "worcestershire",
+            "worcester sauce"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Soy sauce",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mayonnaise",
+          "aliases": [
+            "mayo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hard candy",
+          "aliases": [
+            "jolly rancher"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Apricot",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Nectarine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pear",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Blackcurrant",
+          "aliases": [
+            "black currant",
+            "currant",
+            "ribena",
+            "red currant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Calamansi",
+          "aliases": [
+            "kalamansi",
+            "calamondin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sorrel",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Citric acid",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Smoothie",
+          "aliases": [
+            "fruit smoothie",
+            "smoothies"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Berries",
+          "aliases": [
+            "mixed berries"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chamoy",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Tajín",
+          "aliases": [
+            "chili lime seasoning"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p4",
+      "prompt": "Name a medical emergency that could happen in the dental chair",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Fainting",
+          "aliases": [
+            "syncope",
+            "faint",
+            "passing out",
+            "pass out",
+            "passed out",
+            "vasovagal syncope",
+            "vasovagal",
+            "loss of consciousness",
+            "unconscious",
+            "unconsciousness",
+            "blacking out",
+            "blackout",
+            "lightheadedness",
+            "dizziness",
+            "dizzy",
+            "presyncope",
+            "fainted"
+          ],
+          "count": 233
+        },
+        {
+          "text": "Allergic reaction",
+          "aliases": [
+            "allergy",
+            "allergic",
+            "allergic reaction to anesthetic",
+            "drug allergy",
+            "hives",
+            "urticaria",
+            "penicillin allergy",
+            "allergic rash"
+          ],
+          "count": 130
+        },
+        {
+          "text": "Heart attack",
+          "aliases": [
+            "myocardial infarction",
+            "MI",
+            "cardiac event",
+            "heartattack"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Seizure",
+          "aliases": [
+            "epileptic seizure",
+            "convulsion",
+            "epilepsy",
+            "fit",
+            "status epilepticus",
+            "grand mal",
+            "febrile seizure"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Anaphylaxis",
+          "aliases": [
+            "anaphylactic shock",
+            "anaphylactic reaction",
+            "anaphylactic"
+          ],
+          "count": 75
+        },
+        {
+          "text": "Asthma attack",
+          "aliases": [
+            "asthma",
+            "bronchospasm",
+            "acute asthma",
+            "asthmatic attack",
+            "status asthmaticus"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Choking",
+          "aliases": [
+            "airway obstruction",
+            "obstructed airway",
+            "choke"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Hypoglycemia",
+          "aliases": [
+            "low blood sugar",
+            "insulin shock",
+            "diabetic emergency",
+            "hypoglycaemia",
+            "diabetic shock",
+            "hypoglycemic episode"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Stroke",
+          "aliases": [
+            "CVA",
+            "cerebrovascular accident",
+            "brain attack"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Cardiac arrest",
+          "aliases": [
+            "sudden cardiac arrest",
+            "heart stopped",
+            "cardiopulmonary arrest",
+            "SCA",
+            "ventricular fibrillation",
+            "v fib",
+            "vfib",
+            "no pulse"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Panic attack",
+          "aliases": [
+            "anxiety attack",
+            "anxiety"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Angina",
+          "aliases": [
+            "chest pain",
+            "angina pectoris"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Hyperventilation",
+          "aliases": [
+            "hyperventilating",
+            "hyperventilation syndrome"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Bleeding",
+          "aliases": [
+            "hemorrhage",
+            "uncontrolled bleeding",
+            "excessive bleeding",
+            "haemorrhage",
+            "hemorrhaging"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Swallowed object",
+          "aliases": [
+            "swallowed instrument",
+            "swallowed crown",
+            "ingestion",
+            "ingested object",
+            "swallowing an instrument",
+            "swallowed tooth",
+            "foreign body ingestion"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Local anesthetic toxicity",
+          "aliases": [
+            "LAST",
+            "anesthetic overdose",
+            "local anesthetic overdose",
+            "lidocaine toxicity",
+            "anesthetic toxicity",
+            "LA toxicity",
+            "local anaesthetic toxicity"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hypertensive crisis",
+          "aliases": [
+            "high blood pressure",
+            "hypertensive emergency",
+            "hypertension",
+            "hypertensive urgency"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hypotension",
+          "aliases": [
+            "low blood pressure",
+            "orthostatic hypotension",
+            "postural hypotension"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Arrhythmia",
+          "aliases": [
+            "irregular heartbeat",
+            "atrial fibrillation",
+            "afib",
+            "a fib",
+            "tachycardia",
+            "bradycardia",
+            "dysrhythmia",
+            "palpitations",
+            "heart palpitations",
+            "svt",
+            "supraventricular tachycardia",
+            "heart block"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Latex allergy",
+          "aliases": [
+            "latex reaction"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Oversedation",
+          "aliases": [
+            "over sedation",
+            "sedation overdose",
+            "respiratory depression",
+            "benzodiazepine overdose",
+            "benzo overdose"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hyperglycemia",
+          "aliases": [
+            "high blood sugar",
+            "diabetic ketoacidosis",
+            "DKA",
+            "diabetic coma"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Aspiration",
+          "aliases": [
+            "aspirated object",
+            "aspirated tooth",
+            "inhaled object",
+            "foreign body aspiration",
+            "inhaled tooth",
+            "aspirated crown",
+            "aspirated instrument",
+            "inhaled crown"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Adrenal crisis",
+          "aliases": [
+            "addisonian crisis",
+            "acute adrenal insufficiency"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Epinephrine reaction",
+          "aliases": [
+            "adrenaline reaction",
+            "epi reaction",
+            "epinephrine overdose",
+            "intravascular injection"
+          ],
+          "count": 3
+        },
+        {
+          "text": "TIA",
+          "aliases": [
+            "transient ischemic attack",
+            "mini stroke",
+            "ministroke"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Respiratory arrest",
+          "aliases": [
+            "stopped breathing",
+            "not breathing",
+            "apnea",
+            "respiratory failure"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dislocated jaw",
+          "aliases": [
+            "jaw dislocation",
+            "tmj dislocation",
+            "open lock",
+            "locked jaw"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Angioedema",
+          "aliases": [
+            "swollen tongue",
+            "swollen lips",
+            "hereditary angioedema",
+            "swollen airway"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vomiting",
+          "aliases": [
+            "nausea",
+            "throwing up",
+            "emesis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Methemoglobinemia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Malignant hyperthermia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Thyroid storm",
+          "aliases": [
+            "thyrotoxic crisis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Laryngospasm",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Subcutaneous emphysema",
+          "aliases": [
+            "tissue emphysema",
+            "air emphysema",
+            "emphysema"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Eye injury",
+          "aliases": [
+            "chemical in the eye",
+            "something in the eye",
+            "eye splash"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Heart failure",
+          "aliases": [
+            "acute heart failure",
+            "pulmonary edema",
+            "congestive heart failure",
+            "CHF"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hypoxia",
+          "aliases": [
+            "oxygen deprivation",
+            "low oxygen",
+            "desaturation",
+            "cyanosis",
+            "turning blue"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Adverse drug reaction",
+          "aliases": [
+            "drug reaction",
+            "medication reaction",
+            "bad reaction to medication"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hematoma",
+          "aliases": [
+            "haematoma"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pulmonary embolism",
+          "aliases": [
+            "PE",
+            "blood clot"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sickle cell crisis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Drug overdose",
+          "aliases": [
+            "opioid overdose",
+            "overdose"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Air embolism",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Shock",
+          "aliases": [
+            "circulatory shock"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nosebleed",
+          "aliases": [
+            "epistaxis",
+            "nose bleed"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Supine hypotensive syndrome",
+          "aliases": [
+            "vena cava syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "COPD exacerbation",
+          "aliases": [
+            "copd attack",
+            "emphysema attack",
+            "copd"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Facial nerve paralysis",
+          "aliases": [
+            "bells palsy",
+            "facial paralysis",
+            "transient facial paralysis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jaw fracture",
+          "aliases": [
+            "fractured jaw",
+            "broken jaw",
+            "mandible fracture",
+            "mandibular fracture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Going into labor",
+          "aliases": [
+            "labor",
+            "preterm labor",
+            "labour",
+            "pregnancy emergency"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p5",
+      "prompt": "Name a body part people get pierced",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Ear",
+          "aliases": [
+            "earlobe",
+            "ear lobe",
+            "lobe",
+            "gauges",
+            "stretched ears",
+            "stretched lobes",
+            "upper lobe",
+            "double lobe",
+            "second hole"
+          ],
+          "count": 223
+        },
+        {
+          "text": "Nose",
+          "aliases": [
+            "nostril",
+            "nose piercing",
+            "nose ring",
+            "nose stud"
+          ],
+          "count": 190
+        },
+        {
+          "text": "Belly button",
+          "aliases": [
+            "navel",
+            "belly",
+            "bellybutton",
+            "stomach",
+            "tummy",
+            "belly piercing",
+            "naval",
+            "inverse navel",
+            "lower navel",
+            "navel piercing"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Tongue",
+          "aliases": [
+            "tounge",
+            "tongue piercing",
+            "tongue ring"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Lip",
+          "aliases": [
+            "lip piercing",
+            "lower lip",
+            "upper lip",
+            "lip ring"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Eyebrow",
+          "aliases": [
+            "brow",
+            "eye brow"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Nipple",
+          "count": 45,
+          "aliases": [
+            "nipple piercing"
+          ]
+        },
+        {
+          "text": "Cartilage",
+          "aliases": [
+            "ear cartilage",
+            "upper ear"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Septum",
+          "count": 30,
+          "aliases": []
+        },
+        {
+          "text": "Helix",
+          "count": 18,
+          "aliases": [
+            "double helix",
+            "mid helix",
+            "outer helix"
+          ]
+        },
+        {
+          "text": "Tragus",
+          "count": 16,
+          "aliases": []
+        },
+        {
+          "text": "Daith",
+          "count": 15,
+          "aliases": []
+        },
+        {
+          "text": "Genitals",
+          "aliases": [
+            "private parts",
+            "genital piercing",
+            "prince albert",
+            "clitoral hood",
+            "hood",
+            "VCH",
+            "frenum",
+            "guiche",
+            "ampallang",
+            "apadravya",
+            "penis",
+            "vulva",
+            "labia",
+            "scrotum",
+            "clit",
+            "christina",
+            "clitoris",
+            "fourchette",
+            "dydoe",
+            "hafada",
+            "pubic"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Industrial",
+          "aliases": [
+            "industrial bar",
+            "scaffold"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Labret",
+          "aliases": [
+            "vertical labret",
+            "under lip"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Rook",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Conch",
+          "count": 5,
+          "aliases": [
+            "inner conch",
+            "outer conch"
+          ]
+        },
+        {
+          "text": "Monroe",
+          "aliases": [
+            "madonna",
+            "marilyn",
+            "beauty mark"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Cheek",
+          "aliases": [
+            "dimple"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Smiley",
+          "aliases": [
+            "upper lip frenulum",
+            "lip frenulum",
+            "scrumper",
+            "frenulum",
+            "frenulum piercing"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dermal",
+          "aliases": [
+            "microdermal",
+            "dermal anchor",
+            "surface piercing",
+            "surface"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Medusa",
+          "aliases": [
+            "philtrum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Snake bites",
+          "aliases": [
+            "snakebites",
+            "spider bites",
+            "angel bites",
+            "cyber bites",
+            "canine bites",
+            "shark bites",
+            "dolphin bites"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bridge",
+          "aliases": [
+            "nose bridge",
+            "earl"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chin",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Hip",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Collarbone",
+          "aliases": [
+            "clavicle"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nape",
+          "aliases": [
+            "back of the neck",
+            "neck"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Snug",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Anti-tragus",
+          "aliases": [
+            "antitragus"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Forward helix",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Tongue web",
+          "aliases": [
+            "under the tongue",
+            "lingual frenulum",
+            "tongue frenulum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Finger",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Wrist",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Uvula",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Third eye",
+          "aliases": [
+            "forehead",
+            "between the eyes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Orbital",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Frowny",
+          "aliases": [
+            "lower lip frenulum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Anti-eyebrow",
+          "aliases": [
+            "teardrop"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Back dimples",
+          "aliases": [
+            "lower back",
+            "back"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Flat",
+          "aliases": [
+            "ear flat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Austin bar",
+          "aliases": [
+            "nose tip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "High nostril",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Corset",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Eyelid",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Chest",
+          "aliases": [
+            "sternum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Venom bites",
+          "aliases": [
+            "venom tongue",
+            "double tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ashley",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Dahlia",
+          "aliases": [
+            "dahlia bites"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jestrum",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Rhino",
+          "aliases": [
+            "vertical nose tip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nasallang",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Auricle",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Transverse lobe",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Snake eyes",
+          "aliases": [
+            "horizontal tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Septril",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mantis",
+          "aliases": [
+            "double high nostril"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hand",
+          "aliases": [
+            "hand web",
+            "palm"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ankle",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Foot",
+          "aliases": [
+            "top of foot"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p6",
+      "prompt": "Name a bony landmark of the mandible or maxilla",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Mental foramen",
+          "aliases": [
+            "mental foramina"
+          ],
+          "count": 145
+        },
+        {
+          "text": "Condyle",
+          "aliases": [
+            "condylar process",
+            "mandibular condyle",
+            "condylar head",
+            "head of condyle",
+            "head of mandible"
+          ],
+          "count": 115
+        },
+        {
+          "text": "Coronoid process",
+          "aliases": [
+            "coronoid"
+          ],
+          "count": 95
+        },
+        {
+          "text": "Ramus",
+          "aliases": [
+            "mandibular ramus",
+            "ramus of mandible",
+            "rami"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Maxillary tuberosity",
+          "aliases": [
+            "tuberosity"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Angle of mandible",
+          "aliases": [
+            "gonial angle",
+            "mandibular angle",
+            "jaw angle",
+            "angle of the jaw",
+            "angle",
+            "angle of the mandible",
+            "mandible angle"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Mandibular foramen",
+          "count": 40,
+          "aliases": [
+            "inferior alveolar foramen"
+          ]
+        },
+        {
+          "text": "Maxillary sinus",
+          "aliases": [
+            "antrum",
+            "maxillary antrum",
+            "antrum of highmore",
+            "sinus floor"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Alveolar process",
+          "aliases": [
+            "alveolar ridge",
+            "alveolar bone",
+            "ridge"
+          ],
+          "count": 35
+        },
+        {
+          "text": "External oblique ridge",
+          "aliases": [
+            "external oblique line",
+            "oblique line",
+            "external oblique",
+            "oblique ridge"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Mylohyoid ridge",
+          "aliases": [
+            "mylohyoid line"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Genial tubercles",
+          "aliases": [
+            "mental spines",
+            "genial spines"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Mandibular symphysis",
+          "aliases": [
+            "symphysis",
+            "symphysis menti",
+            "mental symphysis"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Incisive foramen",
+          "aliases": [
+            "nasopalatine foramen",
+            "incisive canal",
+            "nasopalatine canal",
+            "anterior palatine foramen"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Mental protuberance",
+          "aliases": [
+            "chin",
+            "mental eminence"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Lingula",
+          "aliases": [
+            "lingula of mandible",
+            "mandibular lingula"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Infraorbital foramen",
+          "count": 15,
+          "aliases": []
+        },
+        {
+          "text": "Mandibular notch",
+          "aliases": [
+            "sigmoid notch"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Retromolar triangle",
+          "aliases": [
+            "retromolar trigone",
+            "retromolar area"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Hard palate",
+          "aliases": [
+            "palate",
+            "bony palate"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Internal oblique ridge",
+          "aliases": [
+            "internal oblique line",
+            "internal oblique"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Anterior nasal spine",
+          "aliases": [
+            "ANS",
+            "nasal spine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Canine eminence",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Zygomatic process",
+          "aliases": [
+            "zygomatic process of maxilla"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Palatine process",
+          "aliases": [
+            "palatine process of maxilla",
+            "palatal process"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Torus palatinus",
+          "aliases": [
+            "palatal torus",
+            "palatine torus",
+            "torus"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Torus mandibularis",
+          "aliases": [
+            "mandibular torus",
+            "mandibular tori",
+            "lingual torus",
+            "tori"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Body of mandible",
+          "aliases": [
+            "mandibular body",
+            "body"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Mandibular canal",
+          "aliases": [
+            "inferior alveolar canal",
+            "IAN canal"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Frontal process",
+          "aliases": [
+            "frontal process of maxilla"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Canine fossa",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Median palatine suture",
+          "aliases": [
+            "midpalatal suture",
+            "intermaxillary suture",
+            "median palatal suture",
+            "midpalatine suture",
+            "palatal suture"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mental tubercle",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Submandibular fossa",
+          "aliases": [
+            "submandibular gland fossa",
+            "submaxillary fossa"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Digastric fossa",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Sublingual fossa",
+          "aliases": [
+            "sublingual gland fossa"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pterygoid fovea",
+          "count": 4,
+          "aliases": [
+            "lateral pterygoid fovea"
+          ]
+        },
+        {
+          "text": "Mylohyoid groove",
+          "aliases": [
+            "mylohyoid sulcus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Neck of condyle",
+          "aliases": [
+            "condylar neck",
+            "neck of mandible"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Coronoid notch",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Hamular notch",
+          "aliases": [
+            "pterygomaxillary notch"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Key ridge",
+          "aliases": [
+            "zygomatic buttress",
+            "zygomaticoalveolar crest",
+            "zygomatic ridge"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Infraorbital margin",
+          "aliases": [
+            "infraorbital rim",
+            "orbital rim"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Incisive fossa",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Greater palatine foramen",
+          "aliases": [
+            "greater palatine canal"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Alveolar crest",
+          "aliases": [
+            "crestal bone",
+            "alveolar crest bone"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Alveolus",
+          "aliases": [
+            "tooth socket",
+            "socket",
+            "alveoli",
+            "dental alveolus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Infraorbital groove",
+          "aliases": [
+            "infraorbital canal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nasolacrimal canal",
+          "aliases": [
+            "nasolacrimal groove",
+            "lacrimal groove"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lamina dura",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Interdental septum",
+          "aliases": [
+            "interradicular septum",
+            "interdental bone",
+            "septum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cortical plate",
+          "aliases": [
+            "buccal plate",
+            "lingual plate",
+            "facial plate",
+            "cortical bone",
+            "labial plate",
+            "palatal plate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gonion",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Menton",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Pogonion",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Gnathion",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "B point",
+          "aliases": [
+            "supramentale",
+            "point b"
+          ],
+          "count": 2
+        },
+        {
+          "text": "A point (subspinale)",
+          "aliases": [
+            "subspinale",
+            "point a",
+            "a point"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Premaxilla",
+          "aliases": [
+            "incisive bone"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lingual foramen",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Body of maxilla",
+          "aliases": [
+            "maxillary body"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Prosthion",
+          "count": 1,
+          "aliases": [
+            "supradentale"
+          ]
+        },
+        {
+          "text": "Temporal crest",
+          "aliases": [
+            "temporal crest of mandible"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Posterior superior alveolar foramina",
+          "aliases": [
+            "PSA foramina",
+            "alveolar foramina",
+            "alveolar canals"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Maxillary hiatus",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Antegonial notch",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Nasal notch",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Infratemporal surface",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Retromolar fossa",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Buccal exostosis",
+          "aliases": [
+            "exostosis",
+            "buccal exostoses"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inferior border of mandible",
+          "aliases": [
+            "inferior border",
+            "lower border of mandible",
+            "base of mandible"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Posterior border of ramus",
+          "aliases": [
+            "posterior border"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zygomaticomaxillary suture",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Nutrient canals",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Mandibular incisive canal",
+          "aliases": [
+            "incisive canal of mandible"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mental ridge",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mental fossa",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Masseteric tuberosity",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pterygoid tuberosity",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Orbital surface",
+          "aliases": [
+            "orbital surface of maxilla"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Anterior lacrimal crest",
+          "aliases": [
+            "lacrimal crest"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Transverse palatine suture",
+          "aliases": [
+            "palatomaxillary suture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Incisive suture",
+          "aliases": [
+            "premaxillary suture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pterygomaxillary fissure",
+          "aliases": [
+            "ptm fissure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nasal crest",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Nasal floor",
+          "aliases": [
+            "floor of nasal cavity",
+            "floor of the nose"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inverted Y",
+          "aliases": [
+            "y line of ennis",
+            "inverted y line"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Infradentale",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Condylion",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d13p7",
+      "prompt": "Name something with bristles",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Toothbrush",
+          "aliases": [
+            "tooth brush",
+            "electric toothbrush",
+            "manual toothbrush",
+            "toothbrsh",
+            "sonicare",
+            "oral-b"
+          ],
+          "count": 322
+        },
+        {
+          "text": "Hairbrush",
+          "aliases": [
+            "hair brush",
+            "paddle brush",
+            "round brush",
+            "boar bristle brush",
+            "detangling brush",
+            "detangler"
+          ],
+          "count": 130
+        },
+        {
+          "text": "Broom",
+          "aliases": [
+            "push broom",
+            "whisk broom",
+            "hand broom",
+            "besom",
+            "witchs broom",
+            "broomstick",
+            "dustpan and brush",
+            "dustpan brush"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Paintbrush",
+          "aliases": [
+            "paint brush",
+            "artist brush",
+            "art brush",
+            "calligraphy brush",
+            "stencil brush"
+          ],
+          "count": 90
+        },
+        {
+          "text": "Pig",
+          "aliases": [
+            "hog",
+            "boar",
+            "wild boar"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Brush",
+          "count": 35,
+          "aliases": []
+        },
+        {
+          "text": "Scrub brush",
+          "aliases": [
+            "scrubbing brush",
+            "deck brush",
+            "scrubber",
+            "floor brush",
+            "cleaning brush",
+            "grout brush"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Makeup brush",
+          "aliases": [
+            "make up brush",
+            "blush brush",
+            "foundation brush",
+            "powder brush",
+            "eyeshadow brush",
+            "lip brush",
+            "kabuki brush"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Toilet brush",
+          "aliases": [
+            "toilet bowl brush",
+            "loo brush"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Mascara",
+          "aliases": [
+            "mascara wand",
+            "mascara brush",
+            "lash wand"
+          ],
+          "count": 17
+        },
+        {
+          "text": "Shaving brush",
+          "count": 16,
+          "aliases": []
+        },
+        {
+          "text": "Dish brush",
+          "aliases": [
+            "dish scrubber",
+            "dishwashing brush",
+            "washing up brush",
+            "pot brush"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Doormat",
+          "aliases": [
+            "door mat",
+            "welcome mat",
+            "coir mat"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Bottle brush",
+          "aliases": [
+            "baby bottle brush",
+            "bottlebrush",
+            "bottlebrush tree",
+            "callistemon",
+            "bottlebrush plant"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Grill brush",
+          "aliases": [
+            "bbq brush",
+            "barbecue brush",
+            "grill cleaner"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Beard",
+          "aliases": [
+            "stubble",
+            "mustache",
+            "moustache"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Caterpillar",
+          "aliases": [
+            "woolly bear"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Interdental brush",
+          "aliases": [
+            "proxabrush",
+            "proxy brush",
+            "interproximal brush"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Wire brush",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Car wash",
+          "aliases": [
+            "carwash"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Porcupine",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Street sweeper",
+          "aliases": [
+            "road sweeper",
+            "sweeper",
+            "street sweeping truck"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Nail brush",
+          "aliases": [
+            "fingernail brush"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Pet brush",
+          "aliases": [
+            "dog brush",
+            "cat brush",
+            "slicker brush",
+            "grooming brush",
+            "deshedding brush"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Pastry brush",
+          "aliases": [
+            "basting brush"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Vacuum cleaner",
+          "aliases": [
+            "vacuum",
+            "beater bar",
+            "brush roll",
+            "roomba"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hedgehog",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Shoe brush",
+          "aliases": [
+            "shoe shine brush",
+            "boot brush"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dartboard",
+          "aliases": [
+            "dart board",
+            "bristle dartboard"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pipe cleaner",
+          "aliases": [
+            "chenille stem"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bath brush",
+          "aliases": [
+            "back scrubber",
+            "body brush",
+            "back brush",
+            "shower brush"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Chimney brush",
+          "aliases": [
+            "chimney sweep brush",
+            "chimney sweep"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Eyebrow brush",
+          "aliases": [
+            "spoolie",
+            "brow brush",
+            "spoolies"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Facial cleansing brush",
+          "aliases": [
+            "face brush",
+            "clarisonic",
+            "face scrubber",
+            "exfoliating brush"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tarantula",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Clothes brush",
+          "aliases": [
+            "lint brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Horse brush",
+          "aliases": [
+            "dandy brush",
+            "horse grooming brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gun cleaning brush",
+          "aliases": [
+            "bore brush",
+            "gun brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Drum brushes",
+          "aliases": [
+            "jazz brushes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bristle Blocks",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Bristlecone pine",
+          "aliases": [
+            "bristlecone"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Snow brush",
+          "aliases": [
+            "car snow brush",
+            "ice scraper brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Denture brush",
+          "aliases": [
+            "retainer brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Prophy brush",
+          "aliases": [
+            "polishing brush",
+            "prophylaxis brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chewing stick",
+          "aliases": [
+            "miswak",
+            "siwak",
+            "neem stick"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vegetable brush",
+          "aliases": [
+            "veggie brush",
+            "mushroom brush",
+            "potato brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nail polish",
+          "aliases": [
+            "nail polish brush",
+            "nail varnish"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Curling broom",
+          "aliases": [
+            "curling brush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Whiskers",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Gutter brush",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Test tube brush",
+          "count": 1,
+          "aliases": [
+            "straw brush",
+            "straw cleaner",
+            "straw cleaning brush"
+          ]
+        },
+        {
+          "text": "Tongue brush",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Single-tuft brush",
+          "aliases": [
+            "end-tufted brush",
+            "end tuft brush"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Brush rollers",
+          "aliases": [
+            "hair rollers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Drill brush",
+          "aliases": [
+            "power scrubber"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Escalator",
+          "aliases": [
+            "escalator brushes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Warthog",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Bristle worm",
+          "aliases": [
+            "polychaete"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bristletail",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Door sweep",
+          "aliases": [
+            "draft stopper",
+            "brush strip",
+            "weather stripping"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Badger",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Echidna",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

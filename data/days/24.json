@@ -1,0 +1,5315 @@
+{
+  "day": 24,
+  "prompts": [
+    {
+      "id": "d24p1",
+      "prompt": "Name something you can buy in the oral care aisle",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Toothpaste",
+          "count": 152,
+          "aliases": [
+            "tooth paste",
+            "toothpast",
+            "dentifrice",
+            "tube of toothpaste",
+            "whitening toothpaste",
+            "charcoal toothpaste",
+            "kids toothpaste",
+            "sensitive toothpaste",
+            "sensitivity toothpaste",
+            "fluoride toothpaste"
+          ]
+        },
+        {
+          "text": "Toothbrush",
+          "count": 139,
+          "aliases": [
+            "tooth brush",
+            "manual toothbrush",
+            "brush",
+            "toothbrsh"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 118,
+          "aliases": [
+            "dental floss",
+            "flossing",
+            "dental tape",
+            "waxed floss",
+            "flos",
+            "unwaxed floss"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 106,
+          "aliases": [
+            "mouth wash",
+            "mouthrinse",
+            "mouth rinse",
+            "oral rinse",
+            "rinse",
+            "mouthwah"
+          ]
+        },
+        {
+          "text": "Electric toothbrush",
+          "count": 60,
+          "aliases": [
+            "electric tooth brush",
+            "power toothbrush",
+            "electric brush",
+            "sonic toothbrush",
+            "spin brush",
+            "spinbrush",
+            "battery toothbrush",
+            "battery powered toothbrush"
+          ]
+        },
+        {
+          "text": "Floss picks",
+          "count": 40,
+          "aliases": [
+            "flossers",
+            "floss sticks",
+            "floss holder",
+            "kids flossers"
+          ]
+        },
+        {
+          "text": "Whitening strips",
+          "count": 35,
+          "aliases": [
+            "white strips",
+            "whitestrips",
+            "crest whitestrips",
+            "teeth whitening strips",
+            "crest white strips"
+          ]
+        },
+        {
+          "text": "Water flosser",
+          "count": 30,
+          "aliases": [
+            "water pick",
+            "oral irrigator",
+            "water floss",
+            "water jet",
+            "air flosser",
+            "airfloss",
+            "waterflosser",
+            "electric flosser",
+            "cordless water flosser"
+          ]
+        },
+        {
+          "text": "Tongue scraper",
+          "count": 20,
+          "aliases": [
+            "tongue cleaner",
+            "tongue scrapper",
+            "tongue brush"
+          ]
+        },
+        {
+          "text": "Teeth whitening kit",
+          "count": 16,
+          "aliases": [
+            "whitening kit",
+            "teeth whitening",
+            "whitening",
+            "whitening trays",
+            "whitening gel",
+            "bleaching kit",
+            "led whitening kit",
+            "whitening products",
+            "whitener",
+            "teeth whitener"
+          ]
+        },
+        {
+          "text": "Denture adhesive",
+          "count": 15,
+          "aliases": [
+            "denture glue",
+            "denture cream",
+            "denture paste",
+            "denture powder",
+            "denture adhesive strips"
+          ]
+        },
+        {
+          "text": "Toothpicks",
+          "count": 15,
+          "aliases": [
+            "tooth picks"
+          ]
+        },
+        {
+          "text": "Denture cleaner",
+          "count": 12,
+          "aliases": [
+            "denture tablets",
+            "denture cleaning tablets",
+            "denture cleanser",
+            "denture cleaning",
+            "denture soak"
+          ]
+        },
+        {
+          "text": "Colgate",
+          "count": 10,
+          "aliases": [
+            "colgate toothpaste",
+            "colgate total"
+          ]
+        },
+        {
+          "text": "Crest",
+          "count": 10,
+          "aliases": [
+            "crest toothpaste",
+            "crest pro health"
+          ]
+        },
+        {
+          "text": "Listerine",
+          "count": 10,
+          "aliases": [
+            "listerine mouthwash"
+          ]
+        },
+        {
+          "text": "Interdental brushes",
+          "count": 10,
+          "aliases": [
+            "proxabrush",
+            "proxy brush",
+            "between teeth brush",
+            "tepe",
+            "christmas tree brush",
+            "go-betweens",
+            "gum go betweens"
+          ]
+        },
+        {
+          "text": "Orajel",
+          "count": 10,
+          "aliases": [
+            "oragel",
+            "ora gel",
+            "oral pain gel",
+            "numbing gel",
+            "benzocaine",
+            "toothache gel",
+            "tooth pain gel",
+            "oral anesthetic gel",
+            "oral pain relief"
+          ]
+        },
+        {
+          "text": "Brush heads",
+          "count": 8,
+          "aliases": [
+            "replacement brush heads",
+            "replacement heads",
+            "toothbrush heads",
+            "refills",
+            "toothbrush refills"
+          ]
+        },
+        {
+          "text": "Night guard",
+          "count": 8,
+          "aliases": [
+            "nightguard",
+            "bite guard",
+            "grinding guard",
+            "dental guard",
+            "boil and bite night guard",
+            "teeth grinding guard"
+          ]
+        },
+        {
+          "text": "Oral-B",
+          "count": 6,
+          "aliases": [
+            "oralb",
+            "oral-b toothbrush",
+            "oral b io"
+          ]
+        },
+        {
+          "text": "Waterpik",
+          "count": 6,
+          "aliases": [
+            "water pik",
+            "waterpick"
+          ]
+        },
+        {
+          "text": "Orthodontic wax",
+          "count": 6,
+          "aliases": [
+            "dental wax",
+            "braces wax",
+            "ortho wax",
+            "wax"
+          ]
+        },
+        {
+          "text": "Mouthguard",
+          "count": 6,
+          "aliases": [
+            "mouth guard",
+            "sports mouthguard",
+            "boil and bite",
+            "mouthpiece",
+            "sports guard"
+          ]
+        },
+        {
+          "text": "Mints",
+          "count": 6,
+          "aliases": [
+            "breath mints",
+            "altoids",
+            "tic tacs"
+          ]
+        },
+        {
+          "text": "Soft picks",
+          "count": 5,
+          "aliases": [
+            "gum soft picks",
+            "rubber picks",
+            "interdental picks",
+            "flexible picks",
+            "softpicks"
+          ]
+        },
+        {
+          "text": "Kids toothbrush",
+          "count": 5,
+          "aliases": [
+            "childrens toothbrush",
+            "baby toothbrush",
+            "child toothbrush",
+            "character toothbrush",
+            "kid toothbrush"
+          ]
+        },
+        {
+          "text": "Breath spray",
+          "count": 5,
+          "aliases": [
+            "mouth spray",
+            "breath freshener spray",
+            "binaca",
+            "breath freshener"
+          ]
+        },
+        {
+          "text": "Fluoride rinse",
+          "count": 5,
+          "aliases": [
+            "fluoride mouthwash",
+            "anticavity rinse",
+            "fluoride mouth rinse",
+            "fluoride",
+            "anticavity mouthwash"
+          ]
+        },
+        {
+          "text": "Sensodyne",
+          "count": 5,
+          "aliases": [
+            "sensodine",
+            "sensadyne"
+          ]
+        },
+        {
+          "text": "Toothbrush holder",
+          "count": 4,
+          "aliases": [
+            "toothbrush stand",
+            "toothbrush cup"
+          ]
+        },
+        {
+          "text": "Retainer cleaner",
+          "count": 4,
+          "aliases": [
+            "retainer cleaning tablets",
+            "retainer tablets",
+            "retainer brite",
+            "aligner cleaner",
+            "invisalign cleaner",
+            "mouthguard cleaner"
+          ]
+        },
+        {
+          "text": "Canker sore treatment",
+          "count": 4,
+          "aliases": [
+            "canker sore gel",
+            "canker sore patches",
+            "canker sore medicine",
+            "mouth ulcer gel",
+            "kanka",
+            "mouth sore rinse",
+            "canker sore rinse"
+          ]
+        },
+        {
+          "text": "Dry mouth spray",
+          "count": 4,
+          "aliases": [
+            "dry mouth rinse",
+            "dry mouth products",
+            "xylitol melts",
+            "xylimelts",
+            "dry mouth gel",
+            "dry mouth lozenges",
+            "saliva substitute"
+          ]
+        },
+        {
+          "text": "Gum",
+          "count": 4,
+          "aliases": [
+            "chewing gum",
+            "sugar free gum",
+            "xylitol gum",
+            "trident",
+            "xylitol"
+          ]
+        },
+        {
+          "text": "Sonicare",
+          "count": 4,
+          "aliases": [
+            "philips sonicare",
+            "philips"
+          ]
+        },
+        {
+          "text": "Whitening pen",
+          "count": 4,
+          "aliases": [
+            "teeth whitening pen",
+            "whitening wand"
+          ]
+        },
+        {
+          "text": "Toothbrush cover",
+          "count": 3,
+          "aliases": [
+            "toothbrush caps",
+            "brush cover",
+            "travel toothbrush cover",
+            "toothbrush case"
+          ]
+        },
+        {
+          "text": "Travel toothbrush",
+          "count": 3,
+          "aliases": [
+            "folding toothbrush",
+            "travel kit",
+            "travel size toothpaste",
+            "travel size"
+          ]
+        },
+        {
+          "text": "Floss threaders",
+          "count": 3,
+          "aliases": [
+            "bridge threader",
+            "superfloss",
+            "super floss",
+            "threaders"
+          ]
+        },
+        {
+          "text": "Cold sore cream",
+          "count": 3,
+          "aliases": [
+            "abreva",
+            "cold sore treatment",
+            "cold sore medicine",
+            "cold sore patches"
+          ]
+        },
+        {
+          "text": "Breath strips",
+          "count": 3,
+          "aliases": [
+            "listerine strips",
+            "pocketpaks",
+            "breath film"
+          ]
+        },
+        {
+          "text": "Temporary filling kit",
+          "count": 3,
+          "aliases": [
+            "dentemp",
+            "temporary filling",
+            "dental cement",
+            "lost filling repair",
+            "filling repair kit",
+            "temparin",
+            "lost crown repair"
+          ]
+        },
+        {
+          "text": "Scope",
+          "count": 3,
+          "aliases": [
+            "scope mouthwash"
+          ]
+        },
+        {
+          "text": "Disposable toothbrush",
+          "count": 2,
+          "aliases": [
+            "wisp",
+            "colgate wisp",
+            "disposable brushes"
+          ]
+        },
+        {
+          "text": "Denture brush",
+          "count": 2,
+          "aliases": [
+            "denture toothbrush"
+          ]
+        },
+        {
+          "text": "Denture case",
+          "count": 2,
+          "aliases": [
+            "denture cup",
+            "denture box",
+            "denture bath",
+            "denture container"
+          ]
+        },
+        {
+          "text": "Retainer case",
+          "count": 2,
+          "aliases": [
+            "retainer box",
+            "aligner case",
+            "mouthguard case"
+          ]
+        },
+        {
+          "text": "Teething gel",
+          "count": 2,
+          "aliases": [
+            "teething tablets",
+            "baby orajel",
+            "teething relief"
+          ]
+        },
+        {
+          "text": "Anbesol",
+          "count": 2,
+          "aliases": [
+            "anbesol gel"
+          ]
+        },
+        {
+          "text": "Dental mirror",
+          "count": 2,
+          "aliases": [
+            "mouth mirror",
+            "dental mirror kit"
+          ]
+        },
+        {
+          "text": "Toothpaste tablets",
+          "count": 2,
+          "aliases": [
+            "toothpaste bits",
+            "bite toothpaste bits",
+            "tooth tabs",
+            "toothpaste tabs"
+          ]
+        },
+        {
+          "text": "Arm & Hammer",
+          "count": 2
+        },
+        {
+          "text": "Tom's of Maine",
+          "count": 2,
+          "aliases": [
+            "toms"
+          ]
+        },
+        {
+          "text": "Aquafresh",
+          "count": 2,
+          "aliases": [
+            "aqua fresh"
+          ]
+        },
+        {
+          "text": "Biotene",
+          "count": 2
+        },
+        {
+          "text": "ACT",
+          "count": 2,
+          "aliases": [
+            "act mouthwash",
+            "act fluoride rinse",
+            "act rinse"
+          ]
+        },
+        {
+          "text": "Fixodent",
+          "count": 2,
+          "aliases": [
+            "fixadent"
+          ]
+        },
+        {
+          "text": "Polident",
+          "count": 2,
+          "aliases": [
+            "polydent"
+          ]
+        },
+        {
+          "text": "Plackers",
+          "count": 2,
+          "aliases": [
+            "plackers flossers"
+          ]
+        },
+        {
+          "text": "Quip",
+          "count": 2,
+          "aliases": [
+            "quip toothbrush"
+          ]
+        },
+        {
+          "text": "Glide",
+          "count": 2,
+          "aliases": [
+            "glide floss",
+            "oral-b glide"
+          ]
+        },
+        {
+          "text": "Finger brush",
+          "count": 1,
+          "aliases": [
+            "finger toothbrush",
+            "baby finger brush",
+            "teething brush"
+          ]
+        },
+        {
+          "text": "Rubber tip stimulator",
+          "count": 1,
+          "aliases": [
+            "rubber tip",
+            "gum stimulator",
+            "stimudent",
+            "stim-u-dent",
+            "perio aid"
+          ]
+        },
+        {
+          "text": "End-tuft brush",
+          "count": 1,
+          "aliases": [
+            "single tuft brush",
+            "tuft brush",
+            "interspace brush"
+          ]
+        },
+        {
+          "text": "Denture repair kit",
+          "count": 1,
+          "aliases": [
+            "denture repair",
+            "denture reliner",
+            "denture liner"
+          ]
+        },
+        {
+          "text": "Dental scaler",
+          "count": 1,
+          "aliases": [
+            "tartar scraper",
+            "plaque scraper",
+            "dental pick kit",
+            "dental tool kit",
+            "scaler",
+            "dental pick"
+          ]
+        },
+        {
+          "text": "Disclosing tablets",
+          "count": 1,
+          "aliases": [
+            "plaque disclosing tablets",
+            "disclosing solution",
+            "plaque revealer"
+          ]
+        },
+        {
+          "text": "Poligrip",
+          "count": 1,
+          "aliases": [
+            "super poligrip",
+            "polygrip"
+          ]
+        },
+        {
+          "text": "Efferdent",
+          "count": 1,
+          "aliases": [
+            "efferdent tablets"
+          ]
+        },
+        {
+          "text": "DenTek",
+          "count": 1,
+          "aliases": [
+            "dentek floss"
+          ]
+        },
+        {
+          "text": "Reach",
+          "count": 1,
+          "aliases": [
+            "reach floss",
+            "reach toothbrush"
+          ]
+        },
+        {
+          "text": "Firefly",
+          "count": 1,
+          "aliases": [
+            "firefly toothbrush"
+          ]
+        },
+        {
+          "text": "Hello",
+          "count": 1,
+          "aliases": [
+            "hello toothpaste",
+            "hello products"
+          ]
+        },
+        {
+          "text": "Close-Up",
+          "count": 1,
+          "aliases": [
+            "closeup"
+          ]
+        },
+        {
+          "text": "Pepsodent",
+          "count": 1,
+          "aliases": [
+            "pepsodent toothpaste"
+          ]
+        },
+        {
+          "text": "Snow",
+          "count": 1,
+          "aliases": [
+            "snow teeth whitening",
+            "snow whitening"
+          ]
+        },
+        {
+          "text": "Hismile",
+          "count": 1,
+          "aliases": [
+            "hi smile",
+            "hismile v34"
+          ]
+        },
+        {
+          "text": "Cocofloss",
+          "count": 1,
+          "aliases": [
+            "coco floss"
+          ]
+        },
+        {
+          "text": "Davids",
+          "count": 1,
+          "aliases": [
+            "davids toothpaste",
+            "davids natural toothpaste"
+          ]
+        },
+        {
+          "text": "Marvis",
+          "count": 1,
+          "aliases": [
+            "marvis toothpaste"
+          ]
+        },
+        {
+          "text": "Parodontax",
+          "count": 1,
+          "aliases": [
+            "paradontax"
+          ]
+        },
+        {
+          "text": "Rembrandt",
+          "count": 1,
+          "aliases": [
+            "rembrandt whitening"
+          ]
+        },
+        {
+          "text": "Opalescence",
+          "count": 1,
+          "aliases": [
+            "opalescence go"
+          ]
+        },
+        {
+          "text": "Lumineux",
+          "count": 1
+        },
+        {
+          "text": "Spry",
+          "count": 1,
+          "aliases": [
+            "spry gum",
+            "spry mints",
+            "xylitol mints"
+          ]
+        },
+        {
+          "text": "TheraBreath",
+          "count": 1,
+          "aliases": [
+            "thera breath"
+          ]
+        },
+        {
+          "text": "CloSYS",
+          "count": 1,
+          "aliases": [
+            "closys mouthwash"
+          ]
+        },
+        {
+          "text": "Peroxyl",
+          "count": 1,
+          "aliases": [
+            "colgate peroxyl",
+            "peroxide rinse",
+            "hydrogen peroxide rinse"
+          ]
+        },
+        {
+          "text": "Gly-Oxide",
+          "count": 1,
+          "aliases": [
+            "glyoxide"
+          ]
+        },
+        {
+          "text": "Zilactin",
+          "count": 1
+        },
+        {
+          "text": "Orabase",
+          "count": 1
+        },
+        {
+          "text": "Burst",
+          "count": 1,
+          "aliases": [
+            "burst toothbrush",
+            "burst oral care"
+          ]
+        },
+        {
+          "text": "Toothbrush sanitizer",
+          "count": 1,
+          "aliases": [
+            "uv sanitizer",
+            "toothbrush sterilizer",
+            "uv toothbrush sanitizer"
+          ]
+        },
+        {
+          "text": "Oil pulling oil",
+          "count": 1,
+          "aliases": [
+            "oil pulling",
+            "coconut oil pulling"
+          ]
+        },
+        {
+          "text": "Tooth powder",
+          "count": 1,
+          "aliases": [
+            "charcoal powder",
+            "charcoal tooth powder",
+            "activated charcoal"
+          ]
+        },
+        {
+          "text": "Orthodontic toothbrush",
+          "count": 1,
+          "aliases": [
+            "braces toothbrush",
+            "ortho toothbrush",
+            "v trim toothbrush"
+          ]
+        },
+        {
+          "text": "Clove oil",
+          "count": 1,
+          "aliases": [
+            "oil of cloves",
+            "toothache drops",
+            "red cross toothache",
+            "clove"
+          ]
+        },
+        {
+          "text": "Fluoride gel",
+          "count": 1,
+          "aliases": [
+            "gel kam",
+            "gelkam",
+            "stannous fluoride gel"
+          ]
+        },
+        {
+          "text": "Temporary veneers",
+          "count": 1,
+          "aliases": [
+            "press on veneers",
+            "snap on veneers",
+            "instant smile",
+            "clip on veneers",
+            "temporary tooth kit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p2",
+      "prompt": "Name something you'd find or do in a pediatric dental clinic",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Treasure chest",
+          "count": 160,
+          "aliases": [
+            "prize box",
+            "treasure box",
+            "prize chest",
+            "toy chest",
+            "prize",
+            "prizes",
+            "treasure",
+            "reward box",
+            "toy box",
+            "prize closet"
+          ]
+        },
+        {
+          "text": "Stickers",
+          "count": 104,
+          "aliases": [
+            "sticker chart",
+            "sticker sheet"
+          ]
+        },
+        {
+          "text": "Toys",
+          "count": 80,
+          "aliases": [
+            "play area",
+            "play room",
+            "playroom",
+            "toy area",
+            "kids play area",
+            "legos",
+            "blocks",
+            "train table"
+          ]
+        },
+        {
+          "text": "Fluoride varnish",
+          "count": 61,
+          "aliases": [
+            "fluoride",
+            "fluoride treatment",
+            "varnish",
+            "flouride",
+            "fluoride paint",
+            "topical fluoride",
+            "fluoride varnish application",
+            "fluoride rinse"
+          ]
+        },
+        {
+          "text": "Sealants",
+          "count": 55,
+          "aliases": [
+            "dental sealants",
+            "pit and fissure sealants",
+            "fissure sealant",
+            "tooth sealants"
+          ]
+        },
+        {
+          "text": "Laughing gas",
+          "count": 49,
+          "aliases": [
+            "nitrous",
+            "nitrous oxide",
+            "happy gas",
+            "gas",
+            "nitrous mask",
+            "n2o",
+            "giggle gas",
+            "silly air",
+            "happy air",
+            "nose mask",
+            "nose piece",
+            "scented mask",
+            "flavored mask"
+          ]
+        },
+        {
+          "text": "TV on the ceiling",
+          "count": 43,
+          "aliases": [
+            "tv",
+            "ceiling tv",
+            "cartoons",
+            "television",
+            "tvs on the ceiling",
+            "movies",
+            "netflix",
+            "ceiling television",
+            "cartoons on the ceiling",
+            "screens",
+            "movie"
+          ]
+        },
+        {
+          "text": "Cleaning",
+          "count": 37,
+          "aliases": [
+            "teeth cleaning",
+            "dental cleaning",
+            "prophy",
+            "prophylaxis",
+            "polishing",
+            "tooth polishing",
+            "tickle brush",
+            "tooth tickler"
+          ]
+        },
+        {
+          "text": "X-rays",
+          "count": 31,
+          "aliases": [
+            "xray",
+            "radiographs",
+            "bitewings",
+            "bitewing x-rays",
+            "dental x-rays"
+          ]
+        },
+        {
+          "text": "Balloons",
+          "count": 24,
+          "aliases": [
+            "glove balloon",
+            "rubber glove balloon",
+            "balloon animals"
+          ]
+        },
+        {
+          "text": "Tooth Fairy",
+          "count": 18,
+          "aliases": [
+            "tooth fairy pictures",
+            "tooth fairy decorations"
+          ]
+        },
+        {
+          "text": "Video games",
+          "count": 18,
+          "aliases": [
+            "xbox",
+            "playstation",
+            "nintendo",
+            "game console",
+            "arcade",
+            "arcade games",
+            "games"
+          ]
+        },
+        {
+          "text": "Goodie bag",
+          "count": 18,
+          "aliases": [
+            "goody bag",
+            "new toothbrush",
+            "free toothbrush",
+            "toothbrush",
+            "take home bag",
+            "gift bag",
+            "toothbrush bag",
+            "toothpaste",
+            "free toothpaste"
+          ]
+        },
+        {
+          "text": "Crying kids",
+          "count": 18,
+          "aliases": [
+            "crying",
+            "screaming kids",
+            "crying children",
+            "tantrum",
+            "screaming",
+            "scared kids",
+            "scared children",
+            "nervous kids",
+            "crying babies"
+          ]
+        },
+        {
+          "text": "Fillings",
+          "count": 18,
+          "aliases": [
+            "tooth colored fillings",
+            "white fillings",
+            "silver fillings",
+            "composite fillings",
+            "cavities filled"
+          ]
+        },
+        {
+          "text": "Cavities",
+          "count": 12,
+          "aliases": [
+            "tooth decay",
+            "decay",
+            "caries",
+            "rotten teeth"
+          ]
+        },
+        {
+          "text": "Small chairs",
+          "count": 10,
+          "aliases": [
+            "kid sized chair",
+            "tiny chair",
+            "little chairs",
+            "kid chair",
+            "small dental chair",
+            "kids chairs"
+          ]
+        },
+        {
+          "text": "Coloring books",
+          "count": 10,
+          "aliases": [
+            "coloring",
+            "crayons",
+            "coloring pages",
+            "coloring sheets",
+            "colouring"
+          ]
+        },
+        {
+          "text": "Baby teeth",
+          "count": 10,
+          "aliases": [
+            "primary teeth",
+            "milk teeth",
+            "deciduous teeth",
+            "primary dentition"
+          ]
+        },
+        {
+          "text": "Stainless steel crowns",
+          "count": 10,
+          "aliases": [
+            "steel crowns",
+            "silver crowns",
+            "ssc",
+            "kids crowns",
+            "baby crowns",
+            "pediatric crowns",
+            "zirconia crowns",
+            "white crowns",
+            "strip crowns",
+            "crowns",
+            "hall crown",
+            "hall technique"
+          ]
+        },
+        {
+          "text": "Extractions",
+          "count": 10,
+          "aliases": [
+            "pulling teeth",
+            "tooth extraction",
+            "pull a tooth",
+            "pulling baby teeth",
+            "pulled teeth"
+          ]
+        },
+        {
+          "text": "Parents",
+          "count": 8,
+          "aliases": [
+            "moms",
+            "dads",
+            "parents in the room",
+            "parent in the room"
+          ]
+        },
+        {
+          "text": "Sedation",
+          "count": 8,
+          "aliases": [
+            "oral sedation",
+            "conscious sedation",
+            "iv sedation",
+            "sedation dentistry",
+            "sleepy medicine",
+            "happy juice"
+          ]
+        },
+        {
+          "text": "Pediatric dentist",
+          "count": 8,
+          "aliases": [
+            "pedodontist",
+            "kids dentist",
+            "childrens dentist",
+            "pedo",
+            "peds dentist",
+            "pediatric dentistry",
+            "dentist",
+            "doctor",
+            "tooth doctor"
+          ]
+        },
+        {
+          "text": "Numbing",
+          "count": 8,
+          "aliases": [
+            "sleepy juice",
+            "sleepy water",
+            "numbing medicine",
+            "local anesthesia",
+            "local anesthetic",
+            "anesthesia",
+            "novocaine",
+            "lidocaine",
+            "shot",
+            "injection",
+            "topical anesthetic",
+            "numbing gel"
+          ]
+        },
+        {
+          "text": "Flavored prophy paste",
+          "count": 6,
+          "aliases": [
+            "flavored toothpaste",
+            "bubblegum toothpaste",
+            "bubble gum toothpaste",
+            "prophy paste",
+            "flavored polish",
+            "bubblegum flavor",
+            "cotton candy fluoride",
+            "flavored fluoride",
+            "bubblegum"
+          ]
+        },
+        {
+          "text": "Space maintainer",
+          "count": 6,
+          "aliases": [
+            "spacer",
+            "band and loop"
+          ]
+        },
+        {
+          "text": "Brushing lesson",
+          "count": 6,
+          "aliases": [
+            "oral hygiene instruction",
+            "brushing demonstration",
+            "how to brush",
+            "brushing instructions",
+            "toothbrushing lesson",
+            "ohi",
+            "brushing demo",
+            "brushing station",
+            "toothbrushing station"
+          ]
+        },
+        {
+          "text": "Drill",
+          "count": 6,
+          "aliases": [
+            "mr whistle",
+            "mister whistle",
+            "whistle",
+            "handpiece",
+            "high speed handpiece",
+            "tooth drill",
+            "mr bumpy",
+            "slow speed handpiece",
+            "slow speed"
+          ]
+        },
+        {
+          "text": "Pulpotomy",
+          "count": 5,
+          "aliases": [
+            "baby root canal",
+            "pulpectomy",
+            "nerve treatment",
+            "kids root canal"
+          ]
+        },
+        {
+          "text": "Sunglasses",
+          "count": 5,
+          "aliases": [
+            "patient sunglasses",
+            "cool shades",
+            "shades",
+            "safety glasses",
+            "protective glasses",
+            "goggles"
+          ]
+        },
+        {
+          "text": "Murals",
+          "count": 5,
+          "aliases": [
+            "bright colors",
+            "colorful walls",
+            "cartoon murals",
+            "painted walls",
+            "jungle mural",
+            "decorations",
+            "themed rooms",
+            "jungle theme",
+            "space theme"
+          ]
+        },
+        {
+          "text": "Fish tank",
+          "count": 5,
+          "aliases": [
+            "aquarium",
+            "fish"
+          ]
+        },
+        {
+          "text": "Silver diamine fluoride",
+          "count": 4,
+          "aliases": [
+            "sdf",
+            "silver diamine",
+            "advantage arrest"
+          ]
+        },
+        {
+          "text": "Tell-show-do",
+          "count": 4,
+          "aliases": [
+            "show tell do"
+          ]
+        },
+        {
+          "text": "Mr. Thirsty",
+          "count": 4,
+          "aliases": [
+            "mister thirsty",
+            "suction",
+            "saliva ejector",
+            "straw",
+            "vacuum",
+            "tooth vacuum",
+            "slurpy straw"
+          ]
+        },
+        {
+          "text": "Lead apron",
+          "count": 4,
+          "aliases": [
+            "x-ray apron",
+            "lead vest",
+            "xray vest",
+            "heavy blanket",
+            "lead blanket",
+            "thyroid collar"
+          ]
+        },
+        {
+          "text": "General anesthesia",
+          "count": 4,
+          "aliases": [
+            "ga",
+            "general anaesthesia",
+            "hospital dentistry",
+            "or cases",
+            "put to sleep",
+            "going to sleep"
+          ]
+        },
+        {
+          "text": "Hygienist",
+          "count": 4,
+          "aliases": [
+            "dental hygienist"
+          ]
+        },
+        {
+          "text": "Sugar bugs",
+          "count": 4,
+          "aliases": [
+            "sugarbugs",
+            "cavity bugs",
+            "germs",
+            "plaque monsters"
+          ]
+        },
+        {
+          "text": "Giant toothbrush",
+          "count": 4,
+          "aliases": [
+            "big toothbrush",
+            "giant teeth",
+            "big teeth",
+            "tooth model",
+            "typodont",
+            "giant mouth model",
+            "jaw model",
+            "teeth model"
+          ]
+        },
+        {
+          "text": "Token machine",
+          "count": 4,
+          "aliases": [
+            "tokens",
+            "prize tokens",
+            "vending machine",
+            "prize machine",
+            "toy vending machine",
+            "gumball machine",
+            "claw machine"
+          ]
+        },
+        {
+          "text": "Loose teeth",
+          "count": 4,
+          "aliases": [
+            "wiggly tooth"
+          ]
+        },
+        {
+          "text": "Waiting room",
+          "count": 4,
+          "aliases": [
+            "waiting area",
+            "lobby"
+          ]
+        },
+        {
+          "text": "Papoose board",
+          "count": 3,
+          "aliases": [
+            "papoose",
+            "protective stabilization",
+            "restraint",
+            "medical stabilization board",
+            "rainbow wrap"
+          ]
+        },
+        {
+          "text": "Mouth prop",
+          "count": 3,
+          "aliases": [
+            "bite block",
+            "molt mouth prop"
+          ]
+        },
+        {
+          "text": "Tooth counting",
+          "count": 3,
+          "aliases": [
+            "counting teeth",
+            "count teeth",
+            "tooth count",
+            "exam",
+            "checkup",
+            "check up",
+            "dental exam"
+          ]
+        },
+        {
+          "text": "Puppets",
+          "count": 3,
+          "aliases": [
+            "tooth puppet",
+            "alligator puppet",
+            "hand puppet",
+            "dinosaur puppet"
+          ]
+        },
+        {
+          "text": "Tablets",
+          "count": 3,
+          "aliases": [
+            "ipads",
+            "tablets on chairs"
+          ]
+        },
+        {
+          "text": "Frenectomy",
+          "count": 3,
+          "aliases": [
+            "tongue tie release",
+            "tongue tie",
+            "lip tie release",
+            "lip tie",
+            "frenotomy",
+            "laser frenectomy",
+            "lip ties"
+          ]
+        },
+        {
+          "text": "Thumb sucking",
+          "count": 3,
+          "aliases": [
+            "pacifier",
+            "binky",
+            "paci",
+            "thumbsucking",
+            "pacifier habit",
+            "finger sucking"
+          ]
+        },
+        {
+          "text": "First visit",
+          "count": 3,
+          "aliases": [
+            "first dental visit",
+            "age one visit",
+            "first birthday visit",
+            "infant oral exam",
+            "lift the lip"
+          ]
+        },
+        {
+          "text": "Stuffed animals",
+          "count": 3,
+          "aliases": [
+            "teddy bear",
+            "plush",
+            "plushies",
+            "stuffed toy",
+            "plushie"
+          ]
+        },
+        {
+          "text": "Gloves and masks",
+          "count": 3,
+          "aliases": [
+            "gloves",
+            "masks",
+            "ppe",
+            "face mask"
+          ]
+        },
+        {
+          "text": "Dental chair",
+          "count": 3,
+          "aliases": [
+            "chair",
+            "dentist chair"
+          ]
+        },
+        {
+          "text": "Books",
+          "count": 3,
+          "aliases": [
+            "storybooks",
+            "story books",
+            "picture books",
+            "reading nook",
+            "magazines"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 3,
+          "aliases": [
+            "flossing",
+            "floss picks",
+            "kids flossers"
+          ]
+        },
+        {
+          "text": "Mirror",
+          "count": 3,
+          "aliases": [
+            "dental mirror",
+            "mouth mirror",
+            "hand mirror"
+          ]
+        },
+        {
+          "text": "Kids",
+          "count": 3,
+          "aliases": [
+            "children",
+            "patients",
+            "toddlers",
+            "babies",
+            "child",
+            "little kids"
+          ]
+        },
+        {
+          "text": "Disclosing tablets",
+          "count": 2,
+          "aliases": [
+            "plaque disclosing",
+            "disclosing solution",
+            "purple plaque",
+            "plaque dye"
+          ]
+        },
+        {
+          "text": "Knee-to-knee exam",
+          "count": 2,
+          "aliases": [
+            "knee to knee",
+            "lap exam",
+            "lap to lap exam"
+          ]
+        },
+        {
+          "text": "Bouncy balls",
+          "count": 2,
+          "aliases": [
+            "super ball"
+          ]
+        },
+        {
+          "text": "Temporary tattoos",
+          "count": 2,
+          "aliases": [
+            "tattoos"
+          ]
+        },
+        {
+          "text": "Tooth keeper",
+          "count": 2,
+          "aliases": [
+            "tooth container",
+            "tooth box",
+            "baby tooth holder",
+            "tooth envelope",
+            "tooth holder",
+            "tooth fairy box",
+            "save my tooth",
+            "tooth necklace"
+          ]
+        },
+        {
+          "text": "Certificates",
+          "count": 2,
+          "aliases": [
+            "bravery certificate",
+            "cavity free club",
+            "no cavity club",
+            "cavity free certificate",
+            "no cavity wall",
+            "cavity free wall",
+            "award certificate",
+            "brave certificate",
+            "photo wall",
+            "wall of fame"
+          ]
+        },
+        {
+          "text": "Sugar-free lollipop",
+          "count": 2,
+          "aliases": [
+            "lollipop",
+            "suckers",
+            "dr johns"
+          ]
+        },
+        {
+          "text": "Habit appliance",
+          "count": 2,
+          "aliases": [
+            "thumb sucking appliance",
+            "thumb crib",
+            "tongue crib",
+            "habit breaker",
+            "thumb guard"
+          ]
+        },
+        {
+          "text": "Teething",
+          "count": 2,
+          "aliases": [
+            "teething baby",
+            "first tooth"
+          ]
+        },
+        {
+          "text": "Baby bottle tooth decay",
+          "count": 2,
+          "aliases": [
+            "bottle rot",
+            "nursing caries",
+            "early childhood caries",
+            "ecc",
+            "baby bottle caries",
+            "nursing bottle caries",
+            "bottle decay"
+          ]
+        },
+        {
+          "text": "Ortho evaluation",
+          "count": 2,
+          "aliases": [
+            "orthodontic evaluation",
+            "braces check",
+            "braces consult",
+            "early ortho",
+            "interceptive orthodontics",
+            "phase 1 ortho",
+            "braces",
+            "orthodontist"
+          ]
+        },
+        {
+          "text": "Mouthguard",
+          "count": 2,
+          "aliases": [
+            "mouth guard",
+            "sports guard",
+            "sports mouthguard"
+          ]
+        },
+        {
+          "text": "Open bay",
+          "count": 2,
+          "aliases": [
+            "open bay operatory",
+            "open treatment area",
+            "open floor",
+            "rows of chairs"
+          ]
+        },
+        {
+          "text": "Weighted blanket",
+          "count": 2,
+          "aliases": [
+            "weighted vest",
+            "blanket"
+          ]
+        },
+        {
+          "text": "Noise-canceling headphones",
+          "count": 2,
+          "aliases": [
+            "headphones",
+            "earmuffs",
+            "ear defenders",
+            "noise cancelling headphones"
+          ]
+        },
+        {
+          "text": "Rubber dam",
+          "count": 2,
+          "aliases": [
+            "raincoat",
+            "tooth raincoat",
+            "dental dam",
+            "dam"
+          ]
+        },
+        {
+          "text": "Water squirter",
+          "count": 2,
+          "aliases": [
+            "air water syringe",
+            "magic wind",
+            "tooth dryer",
+            "wind and water",
+            "3 way syringe",
+            "three way syringe",
+            "air syringe"
+          ]
+        },
+        {
+          "text": "Dental assistant",
+          "count": 2,
+          "aliases": [
+            "assistant"
+          ]
+        },
+        {
+          "text": "Bib",
+          "count": 2,
+          "aliases": [
+            "dental bib",
+            "napkin"
+          ]
+        },
+        {
+          "text": "Behavior management",
+          "count": 2,
+          "aliases": [
+            "behavior guidance",
+            "distraction",
+            "positive reinforcement",
+            "voice control"
+          ]
+        },
+        {
+          "text": "Dental light",
+          "count": 2,
+          "aliases": [
+            "overhead light",
+            "bright light",
+            "operatory light",
+            "lamp",
+            "light"
+          ]
+        },
+        {
+          "text": "Dental tools",
+          "count": 2,
+          "aliases": [
+            "tools",
+            "instruments",
+            "dental instruments",
+            "explorer",
+            "probe",
+            "scaler",
+            "dental pick"
+          ]
+        },
+        {
+          "text": "Dental trauma",
+          "count": 2,
+          "aliases": [
+            "knocked out tooth",
+            "chipped tooth",
+            "broken tooth",
+            "avulsion",
+            "dental emergency",
+            "emergency"
+          ]
+        },
+        {
+          "text": "Quiet room",
+          "count": 1,
+          "aliases": [
+            "private room",
+            "quiet operatory",
+            "sensory room",
+            "sensory friendly room"
+          ]
+        },
+        {
+          "text": "Diet counseling",
+          "count": 1,
+          "aliases": [
+            "nutrition counseling",
+            "diet advice",
+            "sugar talk",
+            "juice talk"
+          ]
+        },
+        {
+          "text": "Receptionist",
+          "count": 1,
+          "aliases": [
+            "front desk",
+            "front office",
+            "front desk staff"
+          ]
+        },
+        {
+          "text": "Spit sink",
+          "count": 1,
+          "aliases": [
+            "spitting",
+            "spittoon",
+            "cuspidor",
+            "rinse and spit",
+            "spit"
+          ]
+        },
+        {
+          "text": "Music",
+          "count": 1,
+          "aliases": [
+            "songs",
+            "kids music",
+            "brushing song",
+            "toothbrushing song"
+          ]
+        },
+        {
+          "text": "Bubbles",
+          "count": 1,
+          "aliases": [
+            "bubble machine",
+            "bubble wand"
+          ]
+        },
+        {
+          "text": "Paperwork",
+          "count": 1,
+          "aliases": [
+            "intake forms",
+            "clipboard",
+            "forms",
+            "health history",
+            "medical history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p3",
+      "prompt": "Name a nut or seed people snack on",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Almonds",
+          "count": 194,
+          "aliases": [
+            "marcona almonds",
+            "marcona",
+            "jordan almonds",
+            "amonds",
+            "almands",
+            "roasted almonds"
+          ]
+        },
+        {
+          "text": "Peanuts",
+          "count": 190,
+          "aliases": [
+            "goober",
+            "boiled peanuts",
+            "honey roasted peanuts",
+            "roasted peanuts",
+            "ground nut",
+            "groundnut",
+            "monkey nuts",
+            "peanuts in shell",
+            "penuts"
+          ]
+        },
+        {
+          "text": "Sunflower seeds",
+          "count": 150,
+          "aliases": [
+            "sunflower",
+            "david seeds",
+            "sunflower kernels",
+            "sunflower seed kernels"
+          ]
+        },
+        {
+          "text": "Cashews",
+          "count": 110,
+          "aliases": [
+            "cashew nuts",
+            "cashue"
+          ]
+        },
+        {
+          "text": "Pistachios",
+          "count": 100,
+          "aliases": [
+            "pistacios",
+            "pistachio nuts",
+            "pistashio",
+            "pistachoes"
+          ]
+        },
+        {
+          "text": "Pumpkin seeds",
+          "count": 50,
+          "aliases": [
+            "pepitas",
+            "pumpkin",
+            "roasted pumpkin seeds"
+          ]
+        },
+        {
+          "text": "Walnuts",
+          "count": 45,
+          "aliases": [
+            "english walnut",
+            "persian walnut"
+          ]
+        },
+        {
+          "text": "Pecans",
+          "count": 32,
+          "aliases": [
+            "pecan nuts",
+            "candied pecans"
+          ]
+        },
+        {
+          "text": "Macadamia",
+          "count": 25,
+          "aliases": [
+            "macadamia nuts",
+            "mac nuts",
+            "macademia"
+          ]
+        },
+        {
+          "text": "Hazelnuts",
+          "count": 18,
+          "aliases": [
+            "filberts",
+            "cobnut",
+            "hazel nut"
+          ]
+        },
+        {
+          "text": "Brazil nuts",
+          "count": 16,
+          "aliases": [
+            "brazil"
+          ]
+        },
+        {
+          "text": "Pine nuts",
+          "count": 8,
+          "aliases": [
+            "pignoli",
+            "pinon",
+            "pine kernels",
+            "pinyon nuts",
+            "pignolia"
+          ]
+        },
+        {
+          "text": "Chia seeds",
+          "count": 6,
+          "aliases": [
+            "chia"
+          ]
+        },
+        {
+          "text": "Chestnuts",
+          "count": 6,
+          "aliases": [
+            "roasted chestnuts"
+          ]
+        },
+        {
+          "text": "Corn nuts",
+          "count": 6,
+          "aliases": [
+            "cornnuts",
+            "toasted corn",
+            "roasted corn kernels"
+          ]
+        },
+        {
+          "text": "Flaxseed",
+          "count": 4,
+          "aliases": [
+            "flax",
+            "flax seeds",
+            "linseed"
+          ]
+        },
+        {
+          "text": "Sesame seeds",
+          "count": 4,
+          "aliases": [
+            "sesame",
+            "sesame sticks",
+            "til"
+          ]
+        },
+        {
+          "text": "Watermelon seeds",
+          "count": 4,
+          "aliases": [
+            "melon seeds",
+            "roasted watermelon seeds",
+            "egusi",
+            "guazi"
+          ]
+        },
+        {
+          "text": "Hemp seeds",
+          "count": 3,
+          "aliases": [
+            "hemp hearts",
+            "hemp"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 3,
+          "aliases": [
+            "coconut chips",
+            "toasted coconut"
+          ]
+        },
+        {
+          "text": "Edamame",
+          "count": 3,
+          "aliases": [
+            "soybeans",
+            "soy beans"
+          ]
+        },
+        {
+          "text": "Soy nuts",
+          "count": 2,
+          "aliases": [
+            "soynuts",
+            "roasted soybeans"
+          ]
+        },
+        {
+          "text": "Roasted chickpeas",
+          "count": 2,
+          "aliases": [
+            "chickpeas",
+            "garbanzo",
+            "crunchy chickpeas",
+            "garbanzo beans"
+          ]
+        },
+        {
+          "text": "Popcorn",
+          "count": 2,
+          "aliases": [
+            "popcorn kernels",
+            "popped corn"
+          ]
+        },
+        {
+          "text": "Pomegranate seeds",
+          "count": 2,
+          "aliases": [
+            "pomegranate",
+            "pomegranate arils",
+            "arils"
+          ]
+        },
+        {
+          "text": "Cacao nibs",
+          "count": 2,
+          "aliases": [
+            "cocoa nibs",
+            "cacao beans",
+            "cocoa beans",
+            "cacao"
+          ]
+        },
+        {
+          "text": "Makhana",
+          "count": 2,
+          "aliases": [
+            "fox nuts",
+            "lotus seeds",
+            "puffed lotus seeds",
+            "phool makhana"
+          ]
+        },
+        {
+          "text": "Mixed nuts",
+          "count": 2,
+          "aliases": [
+            "nut mix",
+            "deluxe mixed nuts"
+          ]
+        },
+        {
+          "text": "Coffee beans",
+          "count": 1,
+          "aliases": [
+            "chocolate covered coffee beans",
+            "espresso beans",
+            "chocolate covered espresso beans"
+          ]
+        },
+        {
+          "text": "Hickory nuts",
+          "count": 1,
+          "aliases": [
+            "shagbark hickory"
+          ]
+        },
+        {
+          "text": "Black walnuts",
+          "count": 1
+        },
+        {
+          "text": "Butternuts",
+          "count": 1,
+          "aliases": [
+            "white walnut"
+          ]
+        },
+        {
+          "text": "Beechnuts",
+          "count": 1,
+          "aliases": [
+            "beech nut"
+          ]
+        },
+        {
+          "text": "Acorns",
+          "count": 1
+        },
+        {
+          "text": "Pili nuts",
+          "count": 1,
+          "aliases": [
+            "pili"
+          ]
+        },
+        {
+          "text": "Kola nut",
+          "count": 1,
+          "aliases": [
+            "cola nut",
+            "kola"
+          ]
+        },
+        {
+          "text": "Ginkgo nuts",
+          "count": 1,
+          "aliases": [
+            "ginkgo",
+            "gingko",
+            "ginkgo seeds"
+          ]
+        },
+        {
+          "text": "Sacha inchi",
+          "count": 1,
+          "aliases": [
+            "inca peanut",
+            "sacha inchi seeds"
+          ]
+        },
+        {
+          "text": "Baru nuts",
+          "count": 1,
+          "aliases": [
+            "baru"
+          ]
+        },
+        {
+          "text": "Squash seeds",
+          "count": 1,
+          "aliases": [
+            "butternut squash seeds"
+          ]
+        },
+        {
+          "text": "Lupini beans",
+          "count": 1,
+          "aliases": [
+            "lupini",
+            "lupin beans",
+            "lupins"
+          ]
+        },
+        {
+          "text": "Jackfruit seeds",
+          "count": 1
+        },
+        {
+          "text": "Fennel seeds",
+          "count": 1,
+          "aliases": [
+            "fennel",
+            "saunf",
+            "mukhwas",
+            "candied fennel"
+          ]
+        },
+        {
+          "text": "Torreya nuts",
+          "count": 1,
+          "aliases": [
+            "torreya",
+            "chinese nutmeg yew"
+          ]
+        },
+        {
+          "text": "Bunya nuts",
+          "count": 1,
+          "aliases": [
+            "bunya"
+          ]
+        },
+        {
+          "text": "Tiger nuts",
+          "count": 1,
+          "aliases": [
+            "tigernuts",
+            "chufa",
+            "chufa nuts"
+          ]
+        },
+        {
+          "text": "Betel nut",
+          "count": 1,
+          "aliases": [
+            "areca nut",
+            "areca",
+            "supari"
+          ]
+        },
+        {
+          "text": "Heartnut",
+          "count": 1,
+          "aliases": [
+            "japanese walnut"
+          ]
+        },
+        {
+          "text": "Fava beans",
+          "count": 1,
+          "aliases": [
+            "broad beans",
+            "habas",
+            "roasted fava beans",
+            "fava"
+          ]
+        },
+        {
+          "text": "Wasabi peas",
+          "count": 1,
+          "aliases": [
+            "roasted peas",
+            "crunchy peas",
+            "green peas"
+          ]
+        },
+        {
+          "text": "Apricot kernels",
+          "count": 1,
+          "aliases": [
+            "apricot seeds",
+            "apricot pits"
+          ]
+        },
+        {
+          "text": "Cardamom",
+          "count": 1,
+          "aliases": [
+            "cardamom pods",
+            "elaichi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p4",
+      "prompt": "Name something that can dull or change your sense of taste",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Cold",
+          "count": 137,
+          "aliases": [
+            "common cold",
+            "having a cold",
+            "head cold"
+          ]
+        },
+        {
+          "text": "COVID",
+          "count": 137,
+          "aliases": [
+            "covid-19",
+            "coronavirus",
+            "covid19",
+            "long covid",
+            "corona",
+            "sars-cov-2"
+          ]
+        },
+        {
+          "text": "Smoking",
+          "count": 120,
+          "aliases": [
+            "cigarettes",
+            "smoking cigarettes",
+            "tobacco",
+            "cigars",
+            "smoke",
+            "hookah",
+            "pipe"
+          ]
+        },
+        {
+          "text": "Toothpaste",
+          "count": 80,
+          "aliases": [
+            "brushing teeth",
+            "brushing your teeth",
+            "brushing",
+            "toothpaste before orange juice",
+            "sodium lauryl sulfate",
+            "sls",
+            "toothpaste and orange juice",
+            "orange juice after brushing",
+            "brushing my teeth"
+          ]
+        },
+        {
+          "text": "Stuffy nose",
+          "count": 71,
+          "aliases": [
+            "congestion",
+            "nasal congestion",
+            "stuffed nose",
+            "blocked nose",
+            "plugged nose",
+            "holding your nose",
+            "pinching your nose",
+            "stuffy",
+            "holding my nose",
+            "pinching my nose"
+          ]
+        },
+        {
+          "text": "Aging",
+          "count": 46,
+          "aliases": [
+            "age",
+            "old age",
+            "getting older",
+            "elderly",
+            "growing old",
+            "getting old"
+          ]
+        },
+        {
+          "text": "Flu",
+          "count": 34,
+          "aliases": [
+            "influenza"
+          ]
+        },
+        {
+          "text": "Medications",
+          "count": 34,
+          "aliases": [
+            "medicine",
+            "drugs",
+            "meds",
+            "pills",
+            "prescription drugs",
+            "side effects"
+          ]
+        },
+        {
+          "text": "Burning your tongue",
+          "count": 23,
+          "aliases": [
+            "burnt tongue",
+            "burned tongue",
+            "hot food",
+            "hot coffee",
+            "tongue burn",
+            "burning tongue",
+            "scalded tongue",
+            "pizza burn",
+            "hot drinks",
+            "burning my tongue"
+          ]
+        },
+        {
+          "text": "Chemotherapy",
+          "count": 21,
+          "aliases": [
+            "chemo",
+            "cancer treatment",
+            "cancer"
+          ]
+        },
+        {
+          "text": "Being sick",
+          "count": 17,
+          "aliases": [
+            "sick",
+            "illness",
+            "sickness",
+            "fever",
+            "being ill",
+            "virus",
+            "viral infection",
+            "respiratory infection"
+          ]
+        },
+        {
+          "text": "Sinus infection",
+          "count": 17,
+          "aliases": [
+            "sinusitis",
+            "sinus problems",
+            "sinuses",
+            "sinus congestion"
+          ]
+        },
+        {
+          "text": "Allergies",
+          "count": 15,
+          "aliases": [
+            "hay fever",
+            "seasonal allergies",
+            "allergic rhinitis"
+          ]
+        },
+        {
+          "text": "Loss of smell",
+          "count": 15,
+          "aliases": [
+            "anosmia",
+            "smell loss",
+            "no sense of smell",
+            "losing smell",
+            "hyposmia",
+            "losing your sense of smell",
+            "losing my sense of smell"
+          ]
+        },
+        {
+          "text": "Spicy food",
+          "count": 15,
+          "aliases": [
+            "spicy",
+            "hot sauce",
+            "chili",
+            "chili peppers",
+            "capsaicin",
+            "hot peppers",
+            "peppers",
+            "spice"
+          ]
+        },
+        {
+          "text": "Alcohol",
+          "count": 10,
+          "aliases": [
+            "drinking",
+            "booze",
+            "alcoholism",
+            "beer",
+            "wine",
+            "liquor"
+          ]
+        },
+        {
+          "text": "Local anesthesia",
+          "count": 10,
+          "aliases": [
+            "novocaine",
+            "novacaine",
+            "numbing shot",
+            "dental anesthesia",
+            "numbing",
+            "lidocaine",
+            "anesthetic",
+            "anesthesia",
+            "dentist numbing",
+            "being numb"
+          ]
+        },
+        {
+          "text": "Radiation therapy",
+          "count": 8,
+          "aliases": [
+            "radiation",
+            "radiotherapy",
+            "head and neck radiation",
+            "radiation treatment"
+          ]
+        },
+        {
+          "text": "Dry mouth",
+          "count": 8,
+          "aliases": [
+            "xerostomia",
+            "cotton mouth",
+            "cottonmouth",
+            "lack of saliva",
+            "low saliva",
+            "mouth breathing"
+          ]
+        },
+        {
+          "text": "Vaping",
+          "count": 8,
+          "aliases": [
+            "vape",
+            "e-cigarettes",
+            "ecigs",
+            "juul",
+            "nicotine"
+          ]
+        },
+        {
+          "text": "Pregnancy",
+          "count": 6,
+          "aliases": [
+            "pregnant",
+            "morning sickness"
+          ]
+        },
+        {
+          "text": "Miracle berry",
+          "count": 6,
+          "aliases": [
+            "miracle fruit",
+            "synsepalum",
+            "mberry"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 6,
+          "aliases": [
+            "chlorhexidine",
+            "peridex",
+            "listerine",
+            "mouth rinse"
+          ]
+        },
+        {
+          "text": "Zinc deficiency",
+          "count": 6,
+          "aliases": [
+            "low zinc",
+            "zinc"
+          ]
+        },
+        {
+          "text": "Antibiotics",
+          "count": 6,
+          "aliases": [
+            "clarithromycin",
+            "biaxin"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 5,
+          "aliases": [
+            "false teeth",
+            "upper denture",
+            "palate coverage"
+          ]
+        },
+        {
+          "text": "Cold food",
+          "count": 5,
+          "aliases": [
+            "ice cream",
+            "cold drinks",
+            "ice",
+            "cold temperature",
+            "temperature",
+            "frozen food",
+            "ice water",
+            "eating ice"
+          ]
+        },
+        {
+          "text": "Chewing tobacco",
+          "count": 4,
+          "aliases": [
+            "dip",
+            "snuff",
+            "chew",
+            "smokeless tobacco",
+            "snus"
+          ]
+        },
+        {
+          "text": "Vitamin deficiency",
+          "count": 4,
+          "aliases": [
+            "b12 deficiency",
+            "vitamin b12 deficiency",
+            "vitamin b deficiency",
+            "nutritional deficiency",
+            "malnutrition"
+          ]
+        },
+        {
+          "text": "Diabetes",
+          "count": 4,
+          "aliases": [
+            "diabetic",
+            "high blood sugar"
+          ]
+        },
+        {
+          "text": "Head injury",
+          "count": 4,
+          "aliases": [
+            "head trauma",
+            "concussion",
+            "traumatic brain injury",
+            "tbi",
+            "brain injury"
+          ]
+        },
+        {
+          "text": "Nerve damage",
+          "count": 4,
+          "aliases": [
+            "chorda tympani",
+            "chorda tympani damage",
+            "lingual nerve damage",
+            "nerve injury",
+            "damaged taste nerve",
+            "facial nerve damage",
+            "glossopharyngeal nerve damage"
+          ]
+        },
+        {
+          "text": "Poor oral hygiene",
+          "count": 4,
+          "aliases": [
+            "bad oral hygiene",
+            "not brushing",
+            "dirty mouth",
+            "plaque",
+            "coated tongue",
+            "tongue coating",
+            "furry tongue",
+            "hairy tongue"
+          ]
+        },
+        {
+          "text": "Gum disease",
+          "count": 4,
+          "aliases": [
+            "periodontitis",
+            "periodontal disease",
+            "gingivitis"
+          ]
+        },
+        {
+          "text": "Oral thrush",
+          "count": 4,
+          "aliases": [
+            "thrush",
+            "yeast infection",
+            "candida",
+            "candidiasis",
+            "oral candidiasis"
+          ]
+        },
+        {
+          "text": "Dehydration",
+          "count": 4,
+          "aliases": [
+            "dehydrated",
+            "not drinking water"
+          ]
+        },
+        {
+          "text": "Numbing gel",
+          "count": 3,
+          "aliases": [
+            "orajel",
+            "benzocaine",
+            "anbesol",
+            "topical anesthetic",
+            "chloraseptic",
+            "throat spray",
+            "cepacol",
+            "numbing spray",
+            "sore throat spray",
+            "lozenges",
+            "cough drops",
+            "throat lozenges"
+          ]
+        },
+        {
+          "text": "Stroke",
+          "count": 3
+        },
+        {
+          "text": "Bell's palsy",
+          "count": 3,
+          "aliases": [
+            "facial paralysis",
+            "facial nerve palsy"
+          ]
+        },
+        {
+          "text": "Ear infection",
+          "count": 3,
+          "aliases": [
+            "middle ear infection",
+            "otitis media"
+          ]
+        },
+        {
+          "text": "Tonsillectomy",
+          "count": 3,
+          "aliases": [
+            "tonsils removed",
+            "tonsil surgery",
+            "throat surgery"
+          ]
+        },
+        {
+          "text": "Wisdom teeth removal",
+          "count": 3,
+          "aliases": [
+            "wisdom tooth extraction",
+            "tooth extraction",
+            "oral surgery",
+            "extraction"
+          ]
+        },
+        {
+          "text": "Tooth infection",
+          "count": 3,
+          "aliases": [
+            "abscess",
+            "tooth abscess",
+            "dental abscess",
+            "infected tooth"
+          ]
+        },
+        {
+          "text": "Antihistamines",
+          "count": 3,
+          "aliases": [
+            "benadryl",
+            "allergy medicine",
+            "allergy medication"
+          ]
+        },
+        {
+          "text": "Acid reflux",
+          "count": 3,
+          "aliases": [
+            "gerd",
+            "heartburn",
+            "reflux"
+          ]
+        },
+        {
+          "text": "Sweet foods",
+          "count": 3,
+          "aliases": [
+            "sugar",
+            "candy",
+            "sweets",
+            "eating sweets",
+            "artificial sweeteners",
+            "sweetener"
+          ]
+        },
+        {
+          "text": "Coffee",
+          "count": 3,
+          "aliases": [
+            "espresso",
+            "drinking coffee"
+          ]
+        },
+        {
+          "text": "Mint",
+          "count": 3,
+          "aliases": [
+            "peppermint",
+            "menthol",
+            "chewing gum",
+            "breath mints"
+          ]
+        },
+        {
+          "text": "Menopause",
+          "count": 2,
+          "aliases": [
+            "perimenopause"
+          ]
+        },
+        {
+          "text": "Hypothyroidism",
+          "count": 2,
+          "aliases": [
+            "thyroid",
+            "underactive thyroid",
+            "thyroid problems"
+          ]
+        },
+        {
+          "text": "Parkinson's",
+          "count": 2,
+          "aliases": [
+            "parkinsons disease"
+          ]
+        },
+        {
+          "text": "Alzheimer's",
+          "count": 2,
+          "aliases": [
+            "dementia"
+          ]
+        },
+        {
+          "text": "Multiple sclerosis",
+          "count": 2,
+          "aliases": [
+            "ms"
+          ]
+        },
+        {
+          "text": "Ear surgery",
+          "count": 2,
+          "aliases": [
+            "middle ear surgery",
+            "tympanoplasty",
+            "stapedectomy",
+            "cochlear implant"
+          ]
+        },
+        {
+          "text": "Braces",
+          "count": 2,
+          "aliases": [
+            "retainer",
+            "metal braces"
+          ]
+        },
+        {
+          "text": "Sjogren's",
+          "count": 2,
+          "aliases": [
+            "sjögren's syndrome",
+            "sjogren syndrome"
+          ]
+        },
+        {
+          "text": "Burning mouth syndrome",
+          "count": 2,
+          "aliases": [
+            "burning mouth",
+            "bms"
+          ]
+        },
+        {
+          "text": "Metformin",
+          "count": 2,
+          "aliases": [
+            "metformin metallic taste"
+          ]
+        },
+        {
+          "text": "Metronidazole",
+          "count": 2,
+          "aliases": [
+            "flagyl"
+          ]
+        },
+        {
+          "text": "Paxlovid",
+          "count": 2,
+          "aliases": [
+            "paxlovid mouth",
+            "nirmatrelvir"
+          ]
+        },
+        {
+          "text": "Antidepressants",
+          "count": 2,
+          "aliases": [
+            "ssri",
+            "ssris"
+          ]
+        },
+        {
+          "text": "Depression",
+          "count": 2,
+          "aliases": [
+            "being depressed",
+            "depressed"
+          ]
+        },
+        {
+          "text": "Stress",
+          "count": 2,
+          "aliases": [
+            "anxiety",
+            "stressed",
+            "nervousness"
+          ]
+        },
+        {
+          "text": "Kidney disease",
+          "count": 2,
+          "aliases": [
+            "kidney failure",
+            "uremia",
+            "dialysis",
+            "renal failure"
+          ]
+        },
+        {
+          "text": "Pine nuts",
+          "count": 2,
+          "aliases": [
+            "pine mouth",
+            "pine nut syndrome"
+          ]
+        },
+        {
+          "text": "Artichoke",
+          "count": 2
+        },
+        {
+          "text": "Lack of sleep",
+          "count": 2,
+          "aliases": [
+            "sleep deprivation",
+            "tiredness",
+            "fatigue",
+            "being tired",
+            "no sleep"
+          ]
+        },
+        {
+          "text": "Flying",
+          "count": 2,
+          "aliases": [
+            "airplane",
+            "airplane food",
+            "altitude",
+            "high altitude",
+            "being on a plane",
+            "cabin pressure",
+            "plane"
+          ]
+        },
+        {
+          "text": "Genetics",
+          "count": 2,
+          "aliases": [
+            "genes",
+            "supertaster",
+            "non taster",
+            "ptc",
+            "prop",
+            "taste genes"
+          ]
+        },
+        {
+          "text": "Cannabis",
+          "count": 2,
+          "aliases": [
+            "marijuana",
+            "weed",
+            "pot",
+            "edibles"
+          ]
+        },
+        {
+          "text": "Metal fillings",
+          "count": 2,
+          "aliases": [
+            "amalgam",
+            "silver fillings",
+            "galvanic shock",
+            "metallic taste"
+          ]
+        },
+        {
+          "text": "Strep throat",
+          "count": 2,
+          "aliases": [
+            "sore throat",
+            "strep",
+            "tonsillitis",
+            "throat infection"
+          ]
+        },
+        {
+          "text": "Brain tumor",
+          "count": 1,
+          "aliases": [
+            "brain tumour"
+          ]
+        },
+        {
+          "text": "ACE inhibitors",
+          "count": 1,
+          "aliases": [
+            "captopril",
+            "lisinopril",
+            "enalapril",
+            "blood pressure medication",
+            "blood pressure meds"
+          ]
+        },
+        {
+          "text": "Lithium",
+          "count": 1,
+          "aliases": [
+            "lithium carbonate"
+          ]
+        },
+        {
+          "text": "Terbinafine",
+          "count": 1,
+          "aliases": [
+            "lamisil"
+          ]
+        },
+        {
+          "text": "Liver disease",
+          "count": 1,
+          "aliases": [
+            "cirrhosis",
+            "liver failure",
+            "hepatitis"
+          ]
+        },
+        {
+          "text": "Gymnema",
+          "count": 1,
+          "aliases": [
+            "gymnema sylvestre",
+            "gurmar",
+            "sugar destroyer"
+          ]
+        },
+        {
+          "text": "Loud noise",
+          "count": 1,
+          "aliases": [
+            "noise",
+            "loud music",
+            "background noise"
+          ]
+        },
+        {
+          "text": "Hunger",
+          "count": 1,
+          "aliases": [
+            "being hungry",
+            "starving"
+          ]
+        },
+        {
+          "text": "Food color",
+          "count": 1,
+          "aliases": [
+            "color",
+            "colour",
+            "plate color",
+            "lighting",
+            "visual cues",
+            "food dye"
+          ]
+        },
+        {
+          "text": "Cocaine",
+          "count": 1,
+          "aliases": [
+            "crack cocaine"
+          ]
+        },
+        {
+          "text": "Heavy metal poisoning",
+          "count": 1,
+          "aliases": [
+            "lead poisoning",
+            "mercury poisoning",
+            "metal poisoning",
+            "arsenic"
+          ]
+        },
+        {
+          "text": "Hormones",
+          "count": 1,
+          "aliases": [
+            "hormonal changes",
+            "birth control",
+            "hormone changes",
+            "puberty",
+            "period",
+            "menstrual cycle",
+            "menstruation"
+          ]
+        },
+        {
+          "text": "Tongue piercing",
+          "count": 1,
+          "aliases": [
+            "piercing",
+            "tongue ring"
+          ]
+        },
+        {
+          "text": "Nausea",
+          "count": 1,
+          "aliases": [
+            "nauseous",
+            "nauseated"
+          ]
+        },
+        {
+          "text": "Nasal polyps",
+          "count": 1,
+          "aliases": [
+            "polyps"
+          ]
+        },
+        {
+          "text": "Deviated septum",
+          "count": 1
+        },
+        {
+          "text": "Nasal spray",
+          "count": 1,
+          "aliases": [
+            "zicam",
+            "zinc nasal spray",
+            "decongestant spray"
+          ]
+        },
+        {
+          "text": "Taste fatigue",
+          "count": 1,
+          "aliases": [
+            "sensory adaptation",
+            "sensory specific satiety",
+            "adaptation",
+            "eating the same thing"
+          ]
+        },
+        {
+          "text": "Tongue injury",
+          "count": 1,
+          "aliases": [
+            "bit tongue",
+            "bitten tongue",
+            "biting your tongue",
+            "tongue cut",
+            "bit your tongue",
+            "biting my tongue",
+            "bit my tongue"
+          ]
+        },
+        {
+          "text": "Canker sores",
+          "count": 1,
+          "aliases": [
+            "mouth ulcers",
+            "mouth sores",
+            "ulcers"
+          ]
+        },
+        {
+          "text": "Geographic tongue",
+          "count": 1
+        },
+        {
+          "text": "Glossitis",
+          "count": 1,
+          "aliases": [
+            "swollen tongue",
+            "inflamed tongue"
+          ]
+        },
+        {
+          "text": "Oral cancer",
+          "count": 1,
+          "aliases": [
+            "mouth cancer",
+            "tongue cancer",
+            "head and neck cancer"
+          ]
+        },
+        {
+          "text": "Bariatric surgery",
+          "count": 1,
+          "aliases": [
+            "gastric bypass",
+            "weight loss surgery",
+            "gastric sleeve"
+          ]
+        },
+        {
+          "text": "GLP-1 drugs",
+          "count": 1,
+          "aliases": [
+            "ozempic",
+            "semaglutide",
+            "wegovy",
+            "glp 1",
+            "glp1",
+            "mounjaro",
+            "tirzepatide",
+            "zepbound"
+          ]
+        },
+        {
+          "text": "Anemia",
+          "count": 1,
+          "aliases": [
+            "iron deficiency",
+            "low iron",
+            "anaemia"
+          ]
+        },
+        {
+          "text": "Space travel",
+          "count": 1,
+          "aliases": [
+            "being in space",
+            "astronauts",
+            "microgravity",
+            "outer space"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p5",
+      "prompt": "Name a brand of juice or juice drink",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Tropicana",
+          "count": 192,
+          "aliases": [
+            "tropicanna",
+            "tropicana pure premium",
+            "trop50",
+            "trop 50",
+            "tropicana twister"
+          ]
+        },
+        {
+          "text": "Minute Maid",
+          "count": 145,
+          "aliases": [
+            "minutemaid",
+            "minute made"
+          ]
+        },
+        {
+          "text": "Capri Sun",
+          "count": 100,
+          "aliases": [
+            "caprisun",
+            "capri-sonne",
+            "capri son",
+            "capri sunn"
+          ]
+        },
+        {
+          "text": "Simply",
+          "count": 90,
+          "aliases": [
+            "simply orange",
+            "simply lemonade",
+            "simply apple",
+            "simply juice",
+            "simply beverages"
+          ]
+        },
+        {
+          "text": "Ocean Spray",
+          "count": 70,
+          "aliases": [
+            "oceanspray",
+            "ocean spary"
+          ]
+        },
+        {
+          "text": "Mott's",
+          "count": 45,
+          "aliases": [
+            "motts apple juice"
+          ]
+        },
+        {
+          "text": "Welch's",
+          "count": 45
+        },
+        {
+          "text": "V8",
+          "count": 35,
+          "aliases": [
+            "v-8",
+            "v8 splash",
+            "v8 juice",
+            "v eight"
+          ]
+        },
+        {
+          "text": "SunnyD",
+          "count": 30,
+          "aliases": [
+            "sunny d",
+            "sunny delight"
+          ]
+        },
+        {
+          "text": "Naked",
+          "count": 30,
+          "aliases": [
+            "naked juice",
+            "naked smoothie"
+          ]
+        },
+        {
+          "text": "Juicy Juice",
+          "count": 25,
+          "aliases": [
+            "juicyjuice"
+          ]
+        },
+        {
+          "text": "Hi-C",
+          "count": 25,
+          "aliases": [
+            "hic",
+            "ecto cooler",
+            "hi-c ecto cooler"
+          ]
+        },
+        {
+          "text": "Hawaiian Punch",
+          "count": 20,
+          "aliases": [
+            "hawaiin punch",
+            "hawaiian punsh"
+          ]
+        },
+        {
+          "text": "Florida's Natural",
+          "count": 12,
+          "aliases": [
+            "florida natural"
+          ]
+        },
+        {
+          "text": "Kool-Aid",
+          "count": 10,
+          "aliases": [
+            "koolaid",
+            "kool-aid jammers",
+            "jammers",
+            "kool-aid bursts",
+            "cool aid"
+          ]
+        },
+        {
+          "text": "Dole",
+          "count": 10,
+          "aliases": [
+            "dole juice"
+          ]
+        },
+        {
+          "text": "Apple & Eve",
+          "count": 6
+        },
+        {
+          "text": "Martinelli's",
+          "count": 6,
+          "aliases": [
+            "martinelli",
+            "martinellis sparkling cider"
+          ]
+        },
+        {
+          "text": "Bolthouse Farms",
+          "count": 5,
+          "aliases": [
+            "bolthouse"
+          ]
+        },
+        {
+          "text": "Odwalla",
+          "count": 5,
+          "aliases": [
+            "odwala"
+          ]
+        },
+        {
+          "text": "Snapple",
+          "count": 5,
+          "aliases": [
+            "snapple juice"
+          ]
+        },
+        {
+          "text": "POM Wonderful",
+          "count": 4,
+          "aliases": [
+            "pom"
+          ]
+        },
+        {
+          "text": "Tampico",
+          "count": 4,
+          "aliases": [
+            "tampico punch"
+          ]
+        },
+        {
+          "text": "Jamba",
+          "count": 4,
+          "aliases": [
+            "jamba juice"
+          ]
+        },
+        {
+          "text": "Suja",
+          "count": 3,
+          "aliases": [
+            "suja juice"
+          ]
+        },
+        {
+          "text": "Tree Top",
+          "count": 3,
+          "aliases": [
+            "treetop"
+          ]
+        },
+        {
+          "text": "Del Monte",
+          "count": 3,
+          "aliases": [
+            "delmonte"
+          ]
+        },
+        {
+          "text": "Jumex",
+          "count": 3,
+          "aliases": [
+            "jumex nectar"
+          ]
+        },
+        {
+          "text": "Tang",
+          "count": 3,
+          "aliases": [
+            "tang drink"
+          ]
+        },
+        {
+          "text": "Honest Kids",
+          "count": 3,
+          "aliases": [
+            "honest",
+            "honest juice"
+          ]
+        },
+        {
+          "text": "Evolution Fresh",
+          "count": 2,
+          "aliases": [
+            "evolution juice"
+          ]
+        },
+        {
+          "text": "Langers",
+          "count": 2,
+          "aliases": [
+            "langers juice"
+          ]
+        },
+        {
+          "text": "Little Hug",
+          "count": 2,
+          "aliases": [
+            "little hug fruit barrels",
+            "fruit barrels",
+            "hugs"
+          ]
+        },
+        {
+          "text": "Kern's",
+          "count": 2,
+          "aliases": [
+            "kerns nectar"
+          ]
+        },
+        {
+          "text": "Goya",
+          "count": 2,
+          "aliases": [
+            "goya nectar",
+            "goya juice"
+          ]
+        },
+        {
+          "text": "Fruitopia",
+          "count": 2,
+          "aliases": [
+            "fruitopia juice"
+          ]
+        },
+        {
+          "text": "Sunkist",
+          "count": 2,
+          "aliases": [
+            "sunkist juice"
+          ]
+        },
+        {
+          "text": "AriZona",
+          "count": 2,
+          "aliases": [
+            "arizona fruit punch",
+            "arizona juice"
+          ]
+        },
+        {
+          "text": "Calypso",
+          "count": 2,
+          "aliases": [
+            "calypso lemonade"
+          ]
+        },
+        {
+          "text": "Ribena",
+          "count": 2,
+          "aliases": [
+            "ribina"
+          ]
+        },
+        {
+          "text": "Libby's",
+          "count": 1
+        },
+        {
+          "text": "Del Valle",
+          "count": 1,
+          "aliases": [
+            "delvalle"
+          ]
+        },
+        {
+          "text": "R.W. Knudsen",
+          "count": 1,
+          "aliases": [
+            "knudsen",
+            "rw knudsen"
+          ]
+        },
+        {
+          "text": "Lakewood",
+          "count": 1,
+          "aliases": [
+            "lakewood organic"
+          ]
+        },
+        {
+          "text": "Santa Cruz Organic",
+          "count": 1,
+          "aliases": [
+            "santa cruz"
+          ]
+        },
+        {
+          "text": "Sunsweet",
+          "count": 1,
+          "aliases": [
+            "sunsweet prune juice"
+          ]
+        },
+        {
+          "text": "Northland",
+          "count": 1,
+          "aliases": [
+            "northland cranberry"
+          ]
+        },
+        {
+          "text": "Old Orchard",
+          "count": 1,
+          "aliases": [
+            "old orchard juice"
+          ]
+        },
+        {
+          "text": "Uncle Matt's",
+          "count": 1
+        },
+        {
+          "text": "Natalie's",
+          "count": 1,
+          "aliases": [
+            "natalies orchid island"
+          ]
+        },
+        {
+          "text": "Mistic",
+          "count": 1,
+          "aliases": [
+            "mystic"
+          ]
+        },
+        {
+          "text": "Nantucket Nectars",
+          "count": 1,
+          "aliases": [
+            "nantucket"
+          ]
+        },
+        {
+          "text": "SoBe",
+          "count": 1
+        },
+        {
+          "text": "Innocent",
+          "count": 1,
+          "aliases": [
+            "innocent smoothies",
+            "innocent drinks"
+          ]
+        },
+        {
+          "text": "Robinsons",
+          "count": 1,
+          "aliases": [
+            "robinsons squash"
+          ]
+        },
+        {
+          "text": "Oasis",
+          "count": 1,
+          "aliases": [
+            "oasis juice"
+          ]
+        },
+        {
+          "text": "Rubicon",
+          "count": 1,
+          "aliases": [
+            "rubicon exotic"
+          ]
+        },
+        {
+          "text": "Um Bongo",
+          "count": 1,
+          "aliases": [
+            "umbongo"
+          ]
+        },
+        {
+          "text": "Fruit Shoot",
+          "count": 1
+        },
+        {
+          "text": "Five Alive",
+          "count": 1,
+          "aliases": [
+            "5 alive"
+          ]
+        },
+        {
+          "text": "Allen's",
+          "count": 1,
+          "aliases": [
+            "allens apple juice"
+          ]
+        },
+        {
+          "text": "Ceres",
+          "count": 1,
+          "aliases": [
+            "ceres juice"
+          ]
+        },
+        {
+          "text": "Granini",
+          "count": 1,
+          "aliases": [
+            "granini juice"
+          ]
+        },
+        {
+          "text": "Rauch",
+          "count": 1,
+          "aliases": [
+            "rauch juice"
+          ]
+        },
+        {
+          "text": "Hohes C",
+          "count": 1,
+          "aliases": [
+            "hohes c juice"
+          ]
+        },
+        {
+          "text": "Pfanner",
+          "count": 1,
+          "aliases": [
+            "pfanner juice"
+          ]
+        },
+        {
+          "text": "Pressed",
+          "count": 1,
+          "aliases": [
+            "pressed juicery"
+          ]
+        },
+        {
+          "text": "Blueprint",
+          "count": 1,
+          "aliases": [
+            "blueprint juice"
+          ]
+        },
+        {
+          "text": "Country Time",
+          "count": 1,
+          "aliases": [
+            "country time lemonade",
+            "countrytime"
+          ]
+        },
+        {
+          "text": "Mondo",
+          "count": 1,
+          "aliases": [
+            "mondo fruit squeezers",
+            "mondo squeezers"
+          ]
+        },
+        {
+          "text": "Squeezit",
+          "count": 1,
+          "aliases": [
+            "squeezits",
+            "squeeze it"
+          ]
+        },
+        {
+          "text": "Tum-E Yummies",
+          "count": 1,
+          "aliases": [
+            "tummy yummies",
+            "tumeyummies"
+          ]
+        },
+        {
+          "text": "Boing!",
+          "count": 1
+        },
+        {
+          "text": "Copella",
+          "count": 1
+        },
+        {
+          "text": "J2O",
+          "count": 1,
+          "aliases": [
+            "j 2 o",
+            "j20"
+          ]
+        },
+        {
+          "text": "Frooti",
+          "count": 1
+        },
+        {
+          "text": "Maaza",
+          "count": 1,
+          "aliases": [
+            "maza"
+          ]
+        },
+        {
+          "text": "Real",
+          "count": 1,
+          "aliases": [
+            "dabur real"
+          ]
+        },
+        {
+          "text": "Newman's Own",
+          "count": 1,
+          "aliases": [
+            "newmans own lemonade"
+          ]
+        },
+        {
+          "text": "Hansen's",
+          "count": 1,
+          "aliases": [
+            "hansens juice",
+            "hansens natural"
+          ]
+        },
+        {
+          "text": "Hawaiian Sun",
+          "count": 1
+        },
+        {
+          "text": "Fuze",
+          "count": 1,
+          "aliases": [
+            "fuze juice"
+          ]
+        },
+        {
+          "text": "Clamato",
+          "count": 1
+        },
+        {
+          "text": "Campbell's",
+          "count": 1,
+          "aliases": [
+            "campbells tomato juice",
+            "campbell tomato juice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p6",
+      "prompt": "Name a word with \"bit\" in it (those three letters in a row)",
+      "category": "general",
+      "mustContain": "bit",
+      "answers": [
+        {
+          "text": "Bite",
+          "count": 165,
+          "aliases": [
+            "bitee"
+          ]
+        },
+        {
+          "text": "Rabbit",
+          "count": 158,
+          "aliases": [
+            "rabit",
+            "rabbitt"
+          ]
+        },
+        {
+          "text": "Habit",
+          "count": 107,
+          "aliases": [
+            "habbit"
+          ]
+        },
+        {
+          "text": "Orbit",
+          "count": 82,
+          "aliases": [
+            "orbitt",
+            "orbiting",
+            "orbited"
+          ]
+        },
+        {
+          "text": "Bit",
+          "count": 49,
+          "aliases": [
+            "bitt"
+          ]
+        },
+        {
+          "text": "Bitter",
+          "count": 49,
+          "aliases": [
+            "bittr"
+          ]
+        },
+        {
+          "text": "Exhibit",
+          "count": 34,
+          "aliases": [
+            "exibit",
+            "exhibbit",
+            "exhibited",
+            "exhibiting"
+          ]
+        },
+        {
+          "text": "Ambition",
+          "count": 31,
+          "aliases": []
+        },
+        {
+          "text": "Hobbit",
+          "count": 29,
+          "aliases": [
+            "hobit"
+          ]
+        },
+        {
+          "text": "Debit",
+          "count": 27,
+          "aliases": [
+            "debit card",
+            "debbit",
+            "debited"
+          ]
+        },
+        {
+          "text": "Habitat",
+          "count": 19,
+          "aliases": [
+            "habbitat",
+            "habitet"
+          ]
+        },
+        {
+          "text": "Bitten",
+          "count": 15,
+          "aliases": [
+            "bitton",
+            "bittin"
+          ]
+        },
+        {
+          "text": "Biting",
+          "count": 15,
+          "aliases": [
+            "bitting"
+          ]
+        },
+        {
+          "text": "Bitcoin",
+          "count": 15,
+          "aliases": [
+            "bit coin"
+          ]
+        },
+        {
+          "text": "Ambitious",
+          "count": 12,
+          "aliases": [
+            "ambitous",
+            "ambitios",
+            "ambitiously"
+          ]
+        },
+        {
+          "text": "Prohibit",
+          "count": 12,
+          "aliases": [
+            "prohibited",
+            "prohibiting"
+          ]
+        },
+        {
+          "text": "Exhibition",
+          "count": 10,
+          "aliases": [
+            "exibition"
+          ]
+        },
+        {
+          "text": "Inhibit",
+          "count": 10,
+          "aliases": [
+            "inhibited",
+            "inhibiting"
+          ]
+        },
+        {
+          "text": "Arbitrary",
+          "count": 8,
+          "aliases": [
+            "arbitary",
+            "arbitrarily"
+          ]
+        },
+        {
+          "text": "Obituary",
+          "count": 8,
+          "aliases": [
+            "obit",
+            "obituarie",
+            "obituery"
+          ]
+        },
+        {
+          "text": "Prohibition",
+          "count": 8,
+          "aliases": [
+            "prohibitionist"
+          ]
+        },
+        {
+          "text": "Inhibition",
+          "count": 6
+        },
+        {
+          "text": "Inhabit",
+          "count": 6,
+          "aliases": [
+            "inhabited",
+            "inhabiting",
+            "uninhabited"
+          ]
+        },
+        {
+          "text": "Orbital",
+          "count": 6
+        },
+        {
+          "text": "Gambit",
+          "count": 6,
+          "aliases": [
+            "queens gambit"
+          ]
+        },
+        {
+          "text": "Frostbite",
+          "count": 6,
+          "aliases": [
+            "frost bite",
+            "frostbitten"
+          ]
+        },
+        {
+          "text": "Tidbit",
+          "count": 5,
+          "aliases": [
+            "titbit",
+            "tid bit"
+          ]
+        },
+        {
+          "text": "Bitch",
+          "count": 5,
+          "aliases": [
+            "bitchy"
+          ]
+        },
+        {
+          "text": "Inhabitant",
+          "count": 4
+        },
+        {
+          "text": "Exorbitant",
+          "count": 4,
+          "aliases": [
+            "exhorbitant",
+            "exorbitent",
+            "exorbitantly"
+          ]
+        },
+        {
+          "text": "Fitbit",
+          "count": 4,
+          "aliases": [
+            "fit bit"
+          ]
+        },
+        {
+          "text": "Bittersweet",
+          "count": 4,
+          "aliases": [
+            "bitter sweet"
+          ]
+        },
+        {
+          "text": "Habitual",
+          "count": 4,
+          "aliases": [
+            "habitually"
+          ]
+        },
+        {
+          "text": "Cubit",
+          "count": 3
+        },
+        {
+          "text": "Bitty",
+          "count": 3,
+          "aliases": [
+            "itty bitty",
+            "bitsy",
+            "itsy bitsy"
+          ]
+        },
+        {
+          "text": "Inhibitor",
+          "count": 3,
+          "aliases": [
+            "inhibitory"
+          ]
+        },
+        {
+          "text": "Arbitration",
+          "count": 3,
+          "aliases": [
+            "arbitrate",
+            "arbitrator"
+          ]
+        },
+        {
+          "text": "Overbite",
+          "count": 3,
+          "aliases": [
+            "over bite"
+          ]
+        },
+        {
+          "text": "Bitmoji",
+          "count": 3,
+          "aliases": [
+            "bit moji"
+          ]
+        },
+        {
+          "text": "Arbiter",
+          "count": 2,
+          "aliases": [
+            "arbitor"
+          ]
+        },
+        {
+          "text": "Orbiter",
+          "count": 2
+        },
+        {
+          "text": "Snakebite",
+          "count": 2,
+          "aliases": [
+            "snake bite",
+            "snakebit"
+          ]
+        },
+        {
+          "text": "Underbite",
+          "count": 2,
+          "aliases": [
+            "under bite"
+          ]
+        },
+        {
+          "text": "Bitewing",
+          "count": 2,
+          "aliases": [
+            "bite wing",
+            "bitewing x-ray"
+          ]
+        },
+        {
+          "text": "Sound bite",
+          "count": 2,
+          "aliases": [
+            "soundbite"
+          ]
+        },
+        {
+          "text": "Bitmap",
+          "count": 2,
+          "aliases": [
+            "bit map"
+          ]
+        },
+        {
+          "text": "Gigabit",
+          "count": 2,
+          "aliases": [
+            "gbit"
+          ]
+        },
+        {
+          "text": "8-bit",
+          "count": 2,
+          "aliases": [
+            "eight bit",
+            "16-bit",
+            "32 bit",
+            "64 bit"
+          ]
+        },
+        {
+          "text": "Bitumen",
+          "count": 2,
+          "aliases": [
+            "bitumin",
+            "bituminous"
+          ]
+        },
+        {
+          "text": "Habitable",
+          "count": 2,
+          "aliases": [
+            "uninhabitable",
+            "inhabitable",
+            "habitability"
+          ]
+        },
+        {
+          "text": "Uninhibited",
+          "count": 2,
+          "aliases": [
+            "uninhibitedly"
+          ]
+        },
+        {
+          "text": "Jackrabbit",
+          "count": 2,
+          "aliases": [
+            "jack rabbit"
+          ]
+        },
+        {
+          "text": "Rabbit hole",
+          "count": 2,
+          "aliases": [
+            "rabbithole"
+          ]
+        },
+        {
+          "text": "Bite-sized",
+          "count": 2,
+          "aliases": [
+            "bite size",
+            "bitesize"
+          ]
+        },
+        {
+          "text": "Ribbit",
+          "count": 2
+        },
+        {
+          "text": "Sorbitol",
+          "count": 2
+        },
+        {
+          "text": "Arbitrage",
+          "count": 1,
+          "aliases": [
+            "arbitraging",
+            "arbitrageur"
+          ]
+        },
+        {
+          "text": "Crossbite",
+          "count": 1,
+          "aliases": [
+            "cross bite"
+          ]
+        },
+        {
+          "text": "Love bite",
+          "count": 1,
+          "aliases": [
+            "lovebite"
+          ]
+        },
+        {
+          "text": "Backbite",
+          "count": 1,
+          "aliases": [
+            "backbiting"
+          ]
+        },
+        {
+          "text": "Bitrate",
+          "count": 1,
+          "aliases": [
+            "bit rate"
+          ]
+        },
+        {
+          "text": "Megabit",
+          "count": 1,
+          "aliases": [
+            "mbit"
+          ]
+        },
+        {
+          "text": "Kilobit",
+          "count": 1,
+          "aliases": [
+            "kbit"
+          ]
+        },
+        {
+          "text": "Qubit",
+          "count": 1,
+          "aliases": [
+            "qbit",
+            "quantum bit"
+          ]
+        },
+        {
+          "text": "Bittern",
+          "count": 1
+        },
+        {
+          "text": "Biter",
+          "count": 1
+        },
+        {
+          "text": "Bitwise",
+          "count": 1,
+          "aliases": [
+            "bit wise"
+          ]
+        },
+        {
+          "text": "Habitation",
+          "count": 1
+        },
+        {
+          "text": "Cohabit",
+          "count": 1,
+          "aliases": [
+            "cohabiting",
+            "cohabitation"
+          ]
+        },
+        {
+          "text": "Exhibitor",
+          "count": 1
+        },
+        {
+          "text": "Exhibitionist",
+          "count": 1,
+          "aliases": [
+            "exhibitionism"
+          ]
+        },
+        {
+          "text": "Prohibitive",
+          "count": 1,
+          "aliases": [
+            "prohibitively"
+          ]
+        },
+        {
+          "text": "Ambit",
+          "count": 1
+        },
+        {
+          "text": "Habit-forming",
+          "count": 1
+        },
+        {
+          "text": "Bit part",
+          "count": 1,
+          "aliases": [
+            "bit player",
+            "bit role"
+          ]
+        },
+        {
+          "text": "Bitterness",
+          "count": 1,
+          "aliases": [
+            "bitterly"
+          ]
+        },
+        {
+          "text": "Bitstream",
+          "count": 1,
+          "aliases": [
+            "bit stream"
+          ]
+        },
+        {
+          "text": "Habitué",
+          "count": 1
+        },
+        {
+          "text": "Habituate",
+          "count": 1,
+          "aliases": [
+            "habituation",
+            "habituated"
+          ]
+        },
+        {
+          "text": "Bitterroot",
+          "count": 1,
+          "aliases": [
+            "bitter root"
+          ]
+        },
+        {
+          "text": "Mosquito bite",
+          "count": 1,
+          "aliases": [
+            "bug bite",
+            "insect bite",
+            "spider bite",
+            "dog bite",
+            "tick bite"
+          ]
+        },
+        {
+          "text": "Obiter dictum",
+          "count": 1,
+          "aliases": [
+            "obiter"
+          ]
+        },
+        {
+          "text": "Open bite",
+          "count": 1,
+          "aliases": [
+            "openbite"
+          ]
+        },
+        {
+          "text": "Deep bite",
+          "count": 1,
+          "aliases": [
+            "deepbite"
+          ]
+        },
+        {
+          "text": "Bite guard",
+          "count": 1,
+          "aliases": [
+            "biteguard"
+          ]
+        },
+        {
+          "text": "Bite mark",
+          "count": 1,
+          "aliases": [
+            "bitemark"
+          ]
+        },
+        {
+          "text": "Terabit",
+          "count": 1,
+          "aliases": [
+            "tbit"
+          ]
+        },
+        {
+          "text": "Bitmask",
+          "count": 1,
+          "aliases": [
+            "bit mask"
+          ]
+        },
+        {
+          "text": "Disinhibition",
+          "count": 1,
+          "aliases": [
+            "disinhibited"
+          ]
+        },
+        {
+          "text": "Orbitofrontal",
+          "count": 1
+        },
+        {
+          "text": "Suborbital",
+          "count": 1
+        },
+        {
+          "text": "Hard-bitten",
+          "count": 1,
+          "aliases": [
+            "hardbitten"
+          ]
+        },
+        {
+          "text": "Flea-bitten",
+          "count": 1,
+          "aliases": [
+            "fleabitten"
+          ]
+        },
+        {
+          "text": "Bitartrate",
+          "count": 1,
+          "aliases": [
+            "potassium bitartrate"
+          ]
+        },
+        {
+          "text": "Barbiturate",
+          "count": 1
+        },
+        {
+          "text": "Cubital",
+          "count": 1,
+          "aliases": [
+            "antecubital",
+            "cubital fossa"
+          ]
+        },
+        {
+          "text": "Habitus",
+          "count": 1
+        },
+        {
+          "text": "EBITDA",
+          "count": 1,
+          "aliases": [
+            "ebit"
+          ]
+        },
+        {
+          "text": "Babbitt",
+          "count": 1,
+          "aliases": [
+            "babbitt metal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d24p7",
+      "prompt": "Name a dental organization or dental exam acronym",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "ADA",
+          "count": 360,
+          "aliases": [
+            "american dental association",
+            "a.d.a."
+          ]
+        },
+        {
+          "text": "DAT",
+          "count": 125,
+          "aliases": [
+            "dental admission test",
+            "dental admissions test"
+          ]
+        },
+        {
+          "text": "ADHA",
+          "count": 78,
+          "aliases": [
+            "american dental hygienists association"
+          ]
+        },
+        {
+          "text": "NBDE",
+          "count": 64,
+          "aliases": [
+            "national board dental examination",
+            "national boards",
+            "nbde part 1",
+            "nbde part 2",
+            "nbde part i",
+            "nbde part ii",
+            "boards",
+            "dental boards",
+            "national board dental exam"
+          ]
+        },
+        {
+          "text": "INBDE",
+          "count": 50,
+          "aliases": [
+            "integrated national board dental examination",
+            "integrated national board",
+            "integrated national board dental exam"
+          ]
+        },
+        {
+          "text": "AAO",
+          "count": 40,
+          "aliases": [
+            "american association of orthodontists"
+          ]
+        },
+        {
+          "text": "AAPD",
+          "count": 32,
+          "aliases": [
+            "american academy of pediatric dentistry"
+          ]
+        },
+        {
+          "text": "ADEA",
+          "count": 22,
+          "aliases": [
+            "american dental education association"
+          ]
+        },
+        {
+          "text": "AGD",
+          "count": 17,
+          "aliases": [
+            "academy of general dentistry"
+          ]
+        },
+        {
+          "text": "AAP",
+          "count": 16,
+          "aliases": [
+            "american academy of periodontology"
+          ]
+        },
+        {
+          "text": "NBDHE",
+          "count": 10,
+          "aliases": [
+            "national board dental hygiene examination",
+            "hygiene boards",
+            "national board dental hygiene exam"
+          ]
+        },
+        {
+          "text": "AAE",
+          "count": 10,
+          "aliases": [
+            "american association of endodontists"
+          ]
+        },
+        {
+          "text": "AAOMS",
+          "count": 10,
+          "aliases": [
+            "american association of oral and maxillofacial surgeons"
+          ]
+        },
+        {
+          "text": "DANB",
+          "count": 8,
+          "aliases": [
+            "dental assisting national board"
+          ]
+        },
+        {
+          "text": "CDA",
+          "count": 8,
+          "aliases": [
+            "california dental association",
+            "canadian dental association",
+            "certified dental assistant"
+          ]
+        },
+        {
+          "text": "ASDA",
+          "count": 8,
+          "aliases": [
+            "american student dental association"
+          ]
+        },
+        {
+          "text": "CODA",
+          "count": 6,
+          "aliases": [
+            "commission on dental accreditation"
+          ]
+        },
+        {
+          "text": "FDI",
+          "count": 6,
+          "aliases": [
+            "fdi world dental federation",
+            "world dental federation",
+            "federation dentaire internationale"
+          ]
+        },
+        {
+          "text": "ADEX",
+          "count": 6,
+          "aliases": [
+            "american board of dental examiners",
+            "adex exam"
+          ]
+        },
+        {
+          "text": "AACD",
+          "count": 5,
+          "aliases": [
+            "american academy of cosmetic dentistry"
+          ]
+        },
+        {
+          "text": "ACP",
+          "count": 4,
+          "aliases": [
+            "american college of prosthodontists"
+          ]
+        },
+        {
+          "text": "ADAA",
+          "count": 4,
+          "aliases": [
+            "american dental assistants association"
+          ]
+        },
+        {
+          "text": "NIDCR",
+          "count": 4,
+          "aliases": [
+            "national institute of dental and craniofacial research"
+          ]
+        },
+        {
+          "text": "CDCA",
+          "count": 4,
+          "aliases": [
+            "cdca-wreb-cita",
+            "commission on dental competency assessments"
+          ]
+        },
+        {
+          "text": "WREB",
+          "count": 4,
+          "aliases": [
+            "western regional examining board"
+          ]
+        },
+        {
+          "text": "BDA",
+          "count": 4,
+          "aliases": [
+            "british dental association"
+          ]
+        },
+        {
+          "text": "JCNDE",
+          "count": 3,
+          "aliases": [
+            "joint commission on national dental examinations"
+          ]
+        },
+        {
+          "text": "IADR",
+          "count": 3,
+          "aliases": [
+            "international association for dental research",
+            "international association for dental oral and craniofacial research"
+          ]
+        },
+        {
+          "text": "CRDTS",
+          "count": 3,
+          "aliases": [
+            "central regional dental testing service"
+          ]
+        },
+        {
+          "text": "NERB",
+          "count": 3,
+          "aliases": [
+            "northeast regional board",
+            "north east regional board"
+          ]
+        },
+        {
+          "text": "OSCE",
+          "count": 3,
+          "aliases": [
+            "objective structured clinical examination",
+            "objective structured clinical exam"
+          ]
+        },
+        {
+          "text": "AADSAS",
+          "count": 3,
+          "aliases": [
+            "adea aadsas",
+            "associated american dental schools application service"
+          ]
+        },
+        {
+          "text": "NDA",
+          "count": 3,
+          "aliases": [
+            "national dental association"
+          ]
+        },
+        {
+          "text": "ABO",
+          "count": 3,
+          "aliases": [
+            "american board of orthodontics"
+          ]
+        },
+        {
+          "text": "NDEB",
+          "count": 3,
+          "aliases": [
+            "national dental examining board of canada",
+            "national dental examining board"
+          ]
+        },
+        {
+          "text": "DSO",
+          "count": 3,
+          "aliases": [
+            "dental service organization",
+            "dental support organization"
+          ]
+        },
+        {
+          "text": "RDA",
+          "count": 3,
+          "aliases": [
+            "registered dental assistant",
+            "rda exam"
+          ]
+        },
+        {
+          "text": "AAOMR",
+          "count": 2,
+          "aliases": [
+            "american academy of oral and maxillofacial radiology"
+          ]
+        },
+        {
+          "text": "AAOMP",
+          "count": 2,
+          "aliases": [
+            "american academy of oral and maxillofacial pathology"
+          ]
+        },
+        {
+          "text": "AADOCR",
+          "count": 2,
+          "aliases": [
+            "aadr",
+            "american association for dental oral and craniofacial research",
+            "american association for dental research"
+          ]
+        },
+        {
+          "text": "SRTA",
+          "count": 2,
+          "aliases": [
+            "southern regional testing agency"
+          ]
+        },
+        {
+          "text": "CITA",
+          "count": 2,
+          "aliases": [
+            "council of interstate testing agencies"
+          ]
+        },
+        {
+          "text": "DLOSCE",
+          "count": 2,
+          "aliases": [
+            "dental licensure objective structured clinical examination",
+            "dental licensure osce"
+          ]
+        },
+        {
+          "text": "ADAT",
+          "count": 2,
+          "aliases": [
+            "advanced dental admission test"
+          ]
+        },
+        {
+          "text": "SNDA",
+          "count": 2,
+          "aliases": [
+            "student national dental association"
+          ]
+        },
+        {
+          "text": "HDA",
+          "count": 2,
+          "aliases": [
+            "hispanic dental association"
+          ]
+        },
+        {
+          "text": "ICOI",
+          "count": 2,
+          "aliases": [
+            "international congress of oral implantologists"
+          ]
+        },
+        {
+          "text": "AAID",
+          "count": 2,
+          "aliases": [
+            "american academy of implant dentistry"
+          ]
+        },
+        {
+          "text": "AADSM",
+          "count": 2,
+          "aliases": [
+            "american academy of dental sleep medicine"
+          ]
+        },
+        {
+          "text": "GDC",
+          "count": 2,
+          "aliases": [
+            "general dental council"
+          ]
+        },
+        {
+          "text": "ADC",
+          "count": 2,
+          "aliases": [
+            "australian dental council"
+          ]
+        },
+        {
+          "text": "DCI",
+          "count": 2,
+          "aliases": [
+            "dental council of india"
+          ]
+        },
+        {
+          "text": "NEET MDS",
+          "count": 2,
+          "aliases": [
+            "neet mds exam"
+          ]
+        },
+        {
+          "text": "AAPHD",
+          "count": 1,
+          "aliases": [
+            "american association of public health dentistry"
+          ]
+        },
+        {
+          "text": "AAWD",
+          "count": 1,
+          "aliases": [
+            "american association of women dentists"
+          ]
+        },
+        {
+          "text": "SCDA",
+          "count": 1,
+          "aliases": [
+            "special care dentistry association"
+          ]
+        },
+        {
+          "text": "AO",
+          "count": 1,
+          "aliases": [
+            "academy of osseointegration"
+          ]
+        },
+        {
+          "text": "ITI",
+          "count": 1,
+          "aliases": [
+            "international team for implantology"
+          ]
+        },
+        {
+          "text": "AAOP",
+          "count": 1,
+          "aliases": [
+            "american academy of orofacial pain"
+          ]
+        },
+        {
+          "text": "ACD",
+          "count": 1,
+          "aliases": [
+            "american college of dentists"
+          ]
+        },
+        {
+          "text": "ICD",
+          "count": 1,
+          "aliases": [
+            "international college of dentists"
+          ]
+        },
+        {
+          "text": "PFA",
+          "count": 1,
+          "aliases": [
+            "pierre fauchard academy"
+          ]
+        },
+        {
+          "text": "OKU",
+          "count": 1,
+          "aliases": [
+            "omicron kappa upsilon"
+          ]
+        },
+        {
+          "text": "ABPD",
+          "count": 1,
+          "aliases": [
+            "american board of pediatric dentistry"
+          ]
+        },
+        {
+          "text": "ABE",
+          "count": 1,
+          "aliases": [
+            "american board of endodontics"
+          ]
+        },
+        {
+          "text": "ABOMS",
+          "count": 1,
+          "aliases": [
+            "american board of oral and maxillofacial surgery"
+          ]
+        },
+        {
+          "text": "ABGD",
+          "count": 1,
+          "aliases": [
+            "american board of general dentistry"
+          ]
+        },
+        {
+          "text": "AADB",
+          "count": 1,
+          "aliases": [
+            "american association of dental boards"
+          ]
+        },
+        {
+          "text": "ORE",
+          "count": 1,
+          "aliases": [
+            "overseas registration exam",
+            "overseas registration examination"
+          ]
+        },
+        {
+          "text": "MFDS",
+          "count": 1,
+          "aliases": [
+            "membership of the faculty of dental surgery"
+          ]
+        },
+        {
+          "text": "MJDF",
+          "count": 1,
+          "aliases": [
+            "membership of the joint dental faculties"
+          ]
+        },
+        {
+          "text": "OSAP",
+          "count": 1,
+          "aliases": [
+            "organization for safety asepsis and prevention"
+          ]
+        },
+        {
+          "text": "ADSO",
+          "count": 1,
+          "aliases": [
+            "association of dental support organizations"
+          ]
+        },
+        {
+          "text": "NADL",
+          "count": 1,
+          "aliases": [
+            "national association of dental laboratories"
+          ]
+        },
+        {
+          "text": "TDA",
+          "count": 1,
+          "aliases": [
+            "texas dental association"
+          ]
+        },
+        {
+          "text": "NYSDA",
+          "count": 1,
+          "aliases": [
+            "new york state dental association"
+          ]
+        },
+        {
+          "text": "CAAPID",
+          "count": 1,
+          "aliases": [
+            "adea caapid"
+          ]
+        },
+        {
+          "text": "PASS",
+          "count": 1,
+          "aliases": [
+            "adea pass",
+            "postdoctoral application support service"
+          ]
+        },
+        {
+          "text": "ADA CERP",
+          "count": 1,
+          "aliases": [
+            "cerp"
+          ]
+        },
+        {
+          "text": "AGD PACE",
+          "count": 1,
+          "aliases": [
+            "pace",
+            "program approval for continuing education"
+          ]
+        },
+        {
+          "text": "FAGD",
+          "count": 1,
+          "aliases": [
+            "fellowship in the academy of general dentistry",
+            "magd"
+          ]
+        },
+        {
+          "text": "IDA",
+          "count": 1,
+          "aliases": [
+            "indian dental association"
+          ]
+        },
+        {
+          "text": "ODA",
+          "count": 1,
+          "aliases": [
+            "ohio dental association",
+            "ontario dental association",
+            "oregon dental association"
+          ]
+        },
+        {
+          "text": "MDA",
+          "count": 1,
+          "aliases": [
+            "michigan dental association",
+            "minnesota dental association"
+          ]
+        },
+        {
+          "text": "PDA",
+          "count": 1,
+          "aliases": [
+            "pennsylvania dental association"
+          ]
+        },
+        {
+          "text": "ABP",
+          "count": 1,
+          "aliases": [
+            "american board of periodontology"
+          ]
+        },
+        {
+          "text": "EFP",
+          "count": 1,
+          "aliases": [
+            "european federation of periodontology"
+          ]
+        },
+        {
+          "text": "CDT",
+          "count": 1,
+          "aliases": [
+            "certified dental technician"
+          ]
+        },
+        {
+          "text": "PAT",
+          "count": 1,
+          "aliases": [
+            "perceptual ability test"
+          ]
+        },
+        {
+          "text": "AFK",
+          "count": 1,
+          "aliases": [
+            "assessment of fundamental knowledge"
+          ]
+        },
+        {
+          "text": "DOCS",
+          "count": 1,
+          "aliases": [
+            "dental organization for conscious sedation",
+            "docs education"
+          ]
+        },
+        {
+          "text": "JDA",
+          "count": 1,
+          "aliases": [
+            "japan dental association"
+          ]
+        }
+      ]
+    }
+  ]
+}

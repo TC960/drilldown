@@ -1,0 +1,994 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "prompts": [
+        {
+          "prompt": "Name a food or drink that stains teeth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental instrument",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name an excuse people give for skipping the dentist",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a muscle of the head or neck",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something people chew on that isn't food",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a bacterium or other microbe that lives in the mouth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that contains the letters \"dent\"",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "prompts": [
+        {
+          "prompt": "Name a chocolate bar",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a structure you can see when you look inside someone's mouth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a famous bridge (the kind you drive or walk across)",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a nerve or nerve branch of the head and neck",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that describes a kind of pain",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a word or phrase with \"tooth\" or \"teeth\" in it",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an abbreviation you'd see in a dental chart",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "prompts": [
+        {
+          "prompt": "Name something you'd find in a dentist's waiting room",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental procedure",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a sour candy",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a blood vessel of the head or neck",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a musical instrument you play with your mouth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a syndrome with dental or craniofacial features",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something that has teeth but isn't an animal",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "prompts": [
+        {
+          "prompt": "Name a toothpaste brand",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a painkiller (over-the-counter or prescription)",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a habit that's bad for your teeth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a soft-tissue lesion or condition of the mouth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a famous fairy from stories, movies, or folklore",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a word that rhymes with \"drill\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical term ending in \"-itis\" that affects the head, neck, or mouth",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "prompts": [
+        {
+          "prompt": "Name an ice cream flavor",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part or landmark of a tooth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a food that could crack or chip a tooth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something people used to clean their teeth before modern toothbrushes",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that means scared or nervous",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medication that can cause dry mouth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something that has a crown, besides a tooth",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "prompts": [
+        {
+          "prompt": "Name a breakfast cereal",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an antibiotic",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a sport where athletes wear mouthguards",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something you'd find in a dental lab",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a slang word for teeth or the mouth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a fictional candy from a book, movie, or TV show",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental or oral anatomy term named after a person",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "prompts": [
+        {
+          "prompt": "Name something you'd find in a bathroom cabinet",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental material",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a cause of bad breath",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of a denture, bridge, or dental implant",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a famous fictional rabbit",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a foramen, canal, or fissure of the skull",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name an idiom or expression that mentions the mouth, lips, or tongue",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "prompts": [
+        {
+          "prompt": "Name a soda brand or flavor",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cause of a toothache",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a lip product",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a structure in the neck",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that describes the texture of food",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a word that rhymes with \"smile\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a classification system or index used in dentistry",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "prompts": [
+        {
+          "prompt": "Name a brand of chewing gum",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental emergency",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a way people try to whiten their teeth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cavity or hollow space in the human body",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a piece of protective gear",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a developmental anomaly of the teeth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something besides a tooth that can get chipped",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "prompts": [
+        {
+          "prompt": "Name a crunchy snack",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something used for infection control in a dental office",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a home remedy for a toothache",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a course or subject taught in dental school",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a famous boxer or MMA fighter",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dance craze or viral dance move",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a surgical procedure ending in \"-ectomy\"",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "prompts": [
+        {
+          "prompt": "Name a type of cheese",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something a hygienist does during a cleaning appointment",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a toothpaste flavor",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a diagnostic test a dentist might perform",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a nervous habit",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cell, layer, or structure you'd study in oral histology",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something made of porcelain",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "prompts": [
+        {
+          "prompt": "Name a crunchy raw fruit or vegetable",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical or dental specialty",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a food that tends to get stuck in your teeth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an ingredient in toothpaste or mouthwash",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a snack sold at a movie theater concession stand",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a sound word like \"crunch\" or \"buzz\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical or dental term that starts with \"peri-\"",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "prompts": [
+        {
+          "prompt": "Name a coffee drink you could order at a café",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a job title in a dental office or dental lab",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name an acidic food or drink",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical emergency that could happen in the dental chair",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a body part people get pierced",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a bony landmark of the mandible or maxilla",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something with bristles",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "prompts": [
+        {
+          "prompt": "Name a type of tea",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of a dental chair or the equipment attached to it",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a brand of breath mints",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a piece of technology in a modern dental office",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a Muppet or Sesame Street character",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a systemic disease that can show signs in the mouth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that contains the letters \"lip\"",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "prompts": [
+        {
+          "prompt": "Name a sweetener or sugar substitute",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an orthodontic appliance or a part of braces",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a prize a kid might pick from a dental office treasure chest",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a sign or symptom of a dental infection",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a facial expression",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a fictional doctor from TV or film",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental supply company or manufacturer",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "prompts": [
+        {
+          "prompt": "Name an energy drink or sports drink",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something a patient shouldn't do right after a tooth extraction",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a hard candy",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of the eye",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a job where people usually wear scrubs",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cyst or tumor of the jaws",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a household cleaning job you could do with an old toothbrush",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "prompts": [
+        {
+          "prompt": "Name a vampire from books, movies, or TV",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something that helps prevent cavities",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a product that comes in a sugar-free version",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of the ear",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a verb for something you do with your teeth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a word that rhymes with \"floss\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical term ending in \"-osis\"",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "prompts": [
+        {
+          "prompt": "Name a type of cookie",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a type of dental restoration",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something people are afraid of at the dentist",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a gland or lymph node group of the head and neck",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a bubbly drink that isn't soda",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cause of tooth discoloration other than food or drink",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a movie, TV, or cartoon character known for their teeth (no vampires)",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "prompts": [
+        {
+          "prompt": "Name something that's mint-flavored",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something a dentist might spot on a dental X-ray",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a baby milestone",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a cause of jaw pain",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a hot food or drink that can burn the roof of your mouth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something that comes in a tube",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical sign named after a person",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "prompts": [
+        {
+          "prompt": "Name a power tool",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical condition a dentist should know about before treatment",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a packaged snack cake or pastry",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a surface landmark of the face",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a magazine you might find in a waiting room",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something found in saliva",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that contains the letters \"cap\"",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "prompts": [
+        {
+          "prompt": "Name a type of chair",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something used during a root canal",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a way someone might lose a tooth",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a reflex in the human body",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something dogs like to chew on",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a food that has a filling",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medical term ending in \"-oma\"",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "prompts": [
+        {
+          "prompt": "Name a berry",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental insurance term",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a breakfast cereal mascot",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an appliance a dentist might make that isn't for straightening teeth",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a candy company",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a physical or mechanical property used to describe dental materials",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a shade or word for white",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "prompts": [
+        {
+          "prompt": "Name a store where you can buy toothpaste",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a complication that can happen during or after a dental procedure",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a fast-food dessert",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of the nose or sinuses",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a cosmetic or beauty procedure",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a jaw movement or occlusion term",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something you could use dental floss for besides flossing",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "prompts": [
+        {
+          "prompt": "Name something you can buy in the oral care aisle",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something you'd find or do in a pediatric dental clinic",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a nut or seed people snack on",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something that can dull or change your sense of taste",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a brand of juice or juice drink",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a word that contains the letters \"bit\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental organization or dental exam acronym",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "prompts": [
+        {
+          "prompt": "Name a soft food you could eat after dental work",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a way a tooth can be worn down, cracked, or injured",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name an apple variety",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an anatomical direction or plane term",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something you'd find in a doctor's exam room",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a medication or drug class that matters before dental surgery",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that rhymes with \"gum\"",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "prompts": [
+        {
+          "prompt": "Name a dinosaur",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a type of dental or medical imaging",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a sweet treat sold at fairs or carnivals",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a plant or herb used in oral care products or remedies",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something people wear on their face",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something that fizzes",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a famous dentist, real or fictional",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "prompts": [
+        {
+          "prompt": "Name something you do in the bathroom to get ready in the morning",
+          "category": "general"
+        },
+        {
+          "prompt": "Name something in a dental office medical emergency kit",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a food commonly served on a toothpick",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an infectious disease a dental team could be exposed to",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a candy mostly sold around a holiday",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a term used to describe how a mouth or skin lesion looks",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something people spit out",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "prompts": [
+        {
+          "prompt": "Name something you can do with your mouth besides eating",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a suture type or suture material",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something in a first aid kit",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a vital sign or lab value a dentist might check before treatment",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name an autoimmune disease",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that comes before \"paste\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a brand-name product a dentist uses chairside",
+          "category": "clinical"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "prompts": [
+        {
+          "prompt": "Name a rodent",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a local anesthetic drug or injection technique used in dentistry",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a type of doughnut",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a dental cement, liner, or base",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something you can do with baking soda",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a bone or bony feature of the skull, not counting the jaws",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something besides a tooth that has enamel",
+          "category": "general"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "prompts": [
+        {
+          "prompt": "Name something people dip in chocolate",
+          "category": "general"
+        },
+        {
+          "prompt": "Name an invention or discovery that changed dentistry",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name something besides teeth that people polish",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a part of the brain",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a word that comes before \"pick\"",
+          "category": "general"
+        },
+        {
+          "prompt": "Name a university with a dental school",
+          "category": "clinical"
+        },
+        {
+          "prompt": "Name a cephalometric landmark",
+          "category": "clinical"
+        }
+      ]
+    }
+  ]
+}

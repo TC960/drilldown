@@ -1,0 +1,4844 @@
+{
+  "day": 25,
+  "prompts": [
+    {
+      "id": "d25p1",
+      "prompt": "Name a soft food you could eat after dental work",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Mashed potatoes",
+          "aliases": [
+            "mashed potato",
+            "mash",
+            "mashed spuds",
+            "potato mash",
+            "mashed taters",
+            "mash potatoes",
+            "potato",
+            "potatoes"
+          ],
+          "count": 129
+        },
+        {
+          "text": "Ice cream",
+          "aliases": [
+            "icecream",
+            "soft serve",
+            "ice cream cone",
+            "mcflurry",
+            "blizzard",
+            "sundae",
+            "vanilla ice cream"
+          ],
+          "count": 92
+        },
+        {
+          "text": "Yogurt",
+          "aliases": [
+            "yoghurt",
+            "yogourt",
+            "greek yogurt",
+            "yogurt cup",
+            "yogart",
+            "yougurt",
+            "yoghourt",
+            "gogurt",
+            "go-gurt",
+            "yoplait"
+          ],
+          "count": 83
+        },
+        {
+          "text": "Pudding",
+          "aliases": [
+            "pudding cup",
+            "chocolate pudding",
+            "vanilla pudding",
+            "puddin",
+            "snack pack"
+          ],
+          "count": 78
+        },
+        {
+          "text": "Jell-O",
+          "aliases": [
+            "jello",
+            "jelo",
+            "gelatin",
+            "gelatine",
+            "jelly",
+            "gelatin dessert"
+          ],
+          "count": 69
+        },
+        {
+          "text": "Soup",
+          "aliases": [
+            "tomato soup",
+            "chicken soup",
+            "chicken noodle soup",
+            "potato soup",
+            "pureed soup",
+            "cream soup",
+            "creamy soup",
+            "lentil soup",
+            "split pea soup",
+            "miso soup",
+            "butternut squash soup",
+            "matzo ball soup",
+            "egg drop soup",
+            "bisque",
+            "chowder",
+            "blended soup",
+            "gazpacho",
+            "minestrone",
+            "clam chowder",
+            "pumpkin soup",
+            "vegetable soup",
+            "cream of mushroom"
+          ],
+          "count": 56
+        },
+        {
+          "text": "Applesauce",
+          "aliases": [
+            "apple sauce",
+            "apple puree",
+            "mott's",
+            "gogo squeez",
+            "applesauce pouch"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Smoothie",
+          "aliases": [
+            "smoothies",
+            "fruit smoothie"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Oatmeal",
+          "aliases": [
+            "oats",
+            "porridge",
+            "oat meal",
+            "overnight oats",
+            "oatmeal porridge",
+            "quaker oats",
+            "instant oatmeal"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Scrambled eggs",
+          "aliases": [
+            "eggs",
+            "soft scrambled eggs"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Mac and cheese",
+          "aliases": [
+            "macaroni and cheese",
+            "mac n cheese",
+            "macaroni cheese",
+            "kraft dinner",
+            "mac and chese",
+            "mac n chese"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Milkshake",
+          "aliases": [
+            "milk shake",
+            "shake",
+            "malt",
+            "malted",
+            "frappe",
+            "frosty"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Popsicle",
+          "aliases": [
+            "ice pop",
+            "ice lolly",
+            "freezie",
+            "freeze pop",
+            "paleta",
+            "freezies"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Cottage cheese",
+          "count": 15
+        },
+        {
+          "text": "Broth",
+          "aliases": [
+            "bone broth",
+            "chicken broth",
+            "beef broth",
+            "stock",
+            "consomme",
+            "vegetable broth"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Banana",
+          "aliases": [
+            "mashed banana"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Pasta",
+          "aliases": [
+            "noodles",
+            "spaghetti",
+            "macaroni",
+            "soft pasta",
+            "penne",
+            "orzo",
+            "pastina",
+            "egg noodles",
+            "udon",
+            "spaghettios"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Protein shake",
+          "aliases": [
+            "ensure",
+            "boost",
+            "meal replacement shake",
+            "meal replacement",
+            "slimfast",
+            "slim fast",
+            "nutrition shake",
+            "nutritional shake"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Custard",
+          "aliases": [
+            "egg custard"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Baby food",
+          "aliases": [
+            "puree",
+            "pureed food",
+            "blended food",
+            "pureed fruit",
+            "fruit puree"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Frozen yogurt",
+          "aliases": [
+            "froyo",
+            "frozen yoghurt"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Avocado",
+          "aliases": [
+            "mashed avocado"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hummus",
+          "aliases": [
+            "humus",
+            "houmous",
+            "hummous",
+            "houmus"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Sorbet",
+          "aliases": [
+            "sherbet",
+            "sherbert"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Refried beans",
+          "aliases": [
+            "frijoles refritos",
+            "refritos"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Grits",
+          "aliases": [
+            "hominy grits",
+            "cheese grits"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tofu",
+          "aliases": [
+            "silken tofu",
+            "soft tofu",
+            "beancurd",
+            "bean curd"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Pancakes",
+          "aliases": [
+            "hotcakes",
+            "flapjacks"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Congee",
+          "aliases": [
+            "jook",
+            "rice porridge",
+            "juk",
+            "zhou",
+            "arroz caldo",
+            "kanji"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Cream of Wheat",
+          "aliases": [
+            "farina",
+            "cream of rice",
+            "semolina porridge",
+            "malt-o-meal",
+            "hot cereal"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Rice pudding",
+          "count": 5
+        },
+        {
+          "text": "Mousse",
+          "aliases": [
+            "chocolate mousse"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mashed sweet potatoes",
+          "aliases": [
+            "sweet potatoes",
+            "sweet potato",
+            "mashed sweet potato",
+            "mashed yams",
+            "yams"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Gelato",
+          "count": 4
+        },
+        {
+          "text": "Flan",
+          "aliases": [
+            "creme caramel"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Omelet",
+          "aliases": [
+            "omelette",
+            "omlet",
+            "omelete"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ramen",
+          "aliases": [
+            "instant noodles",
+            "cup noodles",
+            "ramen noodles",
+            "cup of noodles"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Rice",
+          "aliases": [
+            "white rice",
+            "soft rice"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Steamed vegetables",
+          "aliases": [
+            "steamed veggies",
+            "soft vegetables",
+            "cooked vegetables",
+            "cooked carrots",
+            "steamed carrots",
+            "mashed carrots",
+            "cooked spinach",
+            "creamed spinach",
+            "cooked zucchini"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Canned fruit",
+          "aliases": [
+            "canned peaches",
+            "peaches",
+            "fruit cup",
+            "canned pears"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Tapioca",
+          "aliases": [
+            "tapioca pudding"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Peanut butter",
+          "aliases": [
+            "smooth peanut butter",
+            "creamy peanut butter"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Soft-boiled egg",
+          "count": 3
+        },
+        {
+          "text": "Polenta",
+          "count": 3
+        },
+        {
+          "text": "Risotto",
+          "count": 3
+        },
+        {
+          "text": "Fish",
+          "aliases": [
+            "baked fish",
+            "flaky fish",
+            "salmon",
+            "cod",
+            "tilapia",
+            "steamed fish"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Baked potato",
+          "aliases": [
+            "jacket potato",
+            "baked potatoes",
+            "loaded baked potato"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Soft cheese",
+          "aliases": [
+            "cheese",
+            "brie",
+            "cream cheese",
+            "string cheese",
+            "camembert",
+            "mozzarella"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Watermelon",
+          "count": 2
+        },
+        {
+          "text": "Poached eggs",
+          "count": 2
+        },
+        {
+          "text": "Creme brulee",
+          "count": 2
+        },
+        {
+          "text": "Cake",
+          "aliases": [
+            "sponge cake",
+            "soft cake"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cheesecake",
+          "count": 2
+        },
+        {
+          "text": "Lasagna",
+          "aliases": [
+            "lasagne"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Meatloaf",
+          "count": 2
+        },
+        {
+          "text": "Mashed cauliflower",
+          "aliases": [
+            "cauliflower mash",
+            "cauliflower puree"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Italian ice",
+          "aliases": [
+            "water ice"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Slushie",
+          "aliases": [
+            "slushy",
+            "slushee",
+            "slurpee",
+            "icee",
+            "slush"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Guacamole",
+          "aliases": [
+            "guac"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stew",
+          "aliases": [
+            "beef stew"
+          ],
+          "count": 2
+        },
+        {
+          "text": "French toast",
+          "count": 2
+        },
+        {
+          "text": "Dal",
+          "aliases": [
+            "daal",
+            "dhal",
+            "lentils",
+            "lentil curry",
+            "dal tadka"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ricotta",
+          "aliases": [
+            "ricotta cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tuna salad",
+          "count": 1
+        },
+        {
+          "text": "Egg salad",
+          "count": 1
+        },
+        {
+          "text": "Kefir",
+          "count": 1
+        },
+        {
+          "text": "Milk",
+          "count": 1
+        },
+        {
+          "text": "Panna cotta",
+          "count": 1
+        },
+        {
+          "text": "Souffle",
+          "count": 1
+        },
+        {
+          "text": "Bread pudding",
+          "count": 1
+        },
+        {
+          "text": "Gnocchi",
+          "count": 1
+        },
+        {
+          "text": "Ravioli",
+          "count": 1
+        },
+        {
+          "text": "Couscous",
+          "count": 1
+        },
+        {
+          "text": "Baked beans",
+          "count": 1
+        },
+        {
+          "text": "Chia pudding",
+          "aliases": [
+            "chia seed pudding"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tiramisu",
+          "count": 1
+        },
+        {
+          "text": "Whipped cream",
+          "aliases": [
+            "cool whip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Muffin",
+          "aliases": [
+            "soft muffin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shepherd's pie",
+          "aliases": [
+            "cottage pie"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pho",
+          "count": 1
+        },
+        {
+          "text": "Squash",
+          "aliases": [
+            "butternut squash",
+            "mashed squash",
+            "pumpkin puree",
+            "mashed pumpkin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baba ganoush",
+          "aliases": [
+            "baba ghanoush",
+            "baba ghanouj",
+            "eggplant dip",
+            "mashed eggplant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Steamed egg",
+          "aliases": [
+            "chawanmushi",
+            "gyeranjjim",
+            "steamed egg custard",
+            "korean steamed egg"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Khichdi",
+          "aliases": [
+            "khichri",
+            "kitchari",
+            "khichuri"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mango",
+          "aliases": [
+            "ripe mango",
+            "mango puree"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crepes",
+          "count": 1
+        },
+        {
+          "text": "Soft bread",
+          "aliases": [
+            "bread",
+            "white bread"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chicken salad",
+          "count": 1
+        },
+        {
+          "text": "Ground meat",
+          "aliases": [
+            "ground beef",
+            "ground turkey",
+            "minced meat",
+            "mince"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pâté",
+          "aliases": [
+            "liver pate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Meatballs",
+          "aliases": [
+            "soft meatballs"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mushy peas",
+          "aliases": [
+            "pea puree",
+            "mashed peas"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pumpkin pie",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d25p2",
+      "prompt": "Name a way a tooth can get worn down, cracked, or damaged",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Grinding",
+          "aliases": [
+            "bruxism",
+            "tooth grinding",
+            "teeth grinding",
+            "grinding teeth",
+            "grind",
+            "bruxing",
+            "sleep bruxism",
+            "nocturnal bruxism",
+            "grinding your teeth",
+            "night grinding",
+            "grinding my teeth"
+          ],
+          "count": 150
+        },
+        {
+          "text": "Erosion",
+          "aliases": [
+            "acid erosion",
+            "dental erosion",
+            "acid wear",
+            "tooth erosion",
+            "chemical erosion",
+            "acid",
+            "acid attack",
+            "demineralization",
+            "demineralisation"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Chewing ice",
+          "aliases": [
+            "ice",
+            "biting ice",
+            "eating ice",
+            "crunching ice",
+            "chomping ice",
+            "ice chewing"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Getting punched",
+          "aliases": [
+            "punch",
+            "punched",
+            "fight",
+            "fighting",
+            "fist fight",
+            "fistfight",
+            "punched in the mouth",
+            "being punched",
+            "assault",
+            "getting hit",
+            "hit in the mouth",
+            "blow to the face",
+            "punched in the face",
+            "bar fight",
+            "abuse",
+            "violence"
+          ],
+          "count": 42
+        },
+        {
+          "text": "Sports injury",
+          "aliases": [
+            "sports",
+            "sport injury",
+            "playing sports",
+            "contact sports",
+            "sports accident",
+            "football",
+            "basketball",
+            "soccer",
+            "rugby",
+            "lacrosse",
+            "wrestling",
+            "elbow",
+            "elbow to the mouth",
+            "no mouthguard",
+            "not wearing a mouthguard"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Falling",
+          "aliases": [
+            "fall",
+            "falling down",
+            "trip and fall",
+            "slip and fall",
+            "tripping",
+            "fell",
+            "playground fall",
+            "playground accident",
+            "falling on your face",
+            "falling on my face"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Brushing too hard",
+          "aliases": [
+            "overbrushing",
+            "over brushing",
+            "hard brushing",
+            "aggressive brushing",
+            "brushing hard",
+            "hard toothbrush",
+            "hard bristles",
+            "scrubbing too hard"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Decay",
+          "aliases": [
+            "cavities",
+            "caries",
+            "tooth decay",
+            "dental caries",
+            "rot",
+            "rotting"
+          ],
+          "count": 27
+        },
+        {
+          "text": "Clenching",
+          "aliases": [
+            "jaw clenching",
+            "clench",
+            "clenching teeth"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Soda",
+          "aliases": [
+            "pop",
+            "soft drinks",
+            "soda pop",
+            "coke",
+            "drinking soda",
+            "fizzy drinks",
+            "carbonated drinks",
+            "sugary drinks",
+            "sparkling water",
+            "seltzer",
+            "carbonated water",
+            "cola"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Attrition",
+          "count": 22,
+          "aliases": [
+            "tooth wear",
+            "wear",
+            "wearing down",
+            "worn teeth",
+            "mechanical wear"
+          ]
+        },
+        {
+          "text": "Abrasion",
+          "aliases": [
+            "toothbrush abrasion",
+            "abrasian"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Bulimia",
+          "aliases": [
+            "bulimia nervosa",
+            "purging",
+            "eating disorder",
+            "anorexia"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Fracture",
+          "aliases": [
+            "fractured tooth",
+            "broken tooth",
+            "tooth fracture",
+            "break",
+            "broken",
+            "breaking",
+            "breaking a tooth",
+            "broke a tooth",
+            "snapped tooth"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Chipping",
+          "aliases": [
+            "chip",
+            "chipped tooth",
+            "chipped",
+            "chipping a tooth"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Trauma",
+          "aliases": [
+            "dental trauma",
+            "injury",
+            "tooth injury",
+            "accident",
+            "facial trauma",
+            "blunt trauma"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Acid reflux",
+          "aliases": [
+            "gerd",
+            "reflux",
+            "heartburn",
+            "gastric reflux",
+            "acid reflux disease",
+            "gord",
+            "gastroesophageal reflux"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Nail biting",
+          "aliases": [
+            "biting nails",
+            "fingernail biting",
+            "onychophagia",
+            "biting fingernails"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Abfraction",
+          "count": 18
+        },
+        {
+          "text": "Hard candy",
+          "aliases": [
+            "jawbreaker",
+            "lollipop",
+            "biting hard candy",
+            "candy"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Avulsion",
+          "aliases": [
+            "knocked out",
+            "knocked-out tooth",
+            "avulsed",
+            "avulsed tooth",
+            "tooth knocked out",
+            "knocking out a tooth",
+            "tooth avulsion"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Hard food",
+          "aliases": [
+            "biting hard food",
+            "eating hard food",
+            "crunchy food",
+            "biting something hard",
+            "pretzels",
+            "jerky",
+            "corn nuts",
+            "hard bread",
+            "biting down hard"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Opening bottles with teeth",
+          "aliases": [
+            "opening bottles",
+            "bottle opening",
+            "bottle caps",
+            "opening a bottle",
+            "beer bottle",
+            "bottle opener",
+            "opening beer bottles"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Popcorn kernels",
+          "aliases": [
+            "popcorn",
+            "unpopped kernels",
+            "kernel"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Using teeth as tools",
+          "aliases": [
+            "teeth as tools",
+            "tools",
+            "opening packages",
+            "opening packages with teeth",
+            "tearing tape",
+            "biting tags",
+            "biting thread",
+            "ripping packages"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Tongue piercing",
+          "aliases": [
+            "tongue ring",
+            "oral piercing",
+            "piercing",
+            "tongue stud",
+            "lip ring",
+            "lip piercing"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Acidic foods",
+          "aliases": [
+            "acidic drinks",
+            "citrus",
+            "lemons",
+            "sucking lemons",
+            "sour candy",
+            "vinegar",
+            "apple cider vinegar",
+            "citrus fruit",
+            "lemon water",
+            "kombucha",
+            "sour foods"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Chewing pens",
+          "aliases": [
+            "pen chewing",
+            "pencil chewing",
+            "chewing pencils",
+            "biting pens",
+            "chewing on pens",
+            "biting pencils"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Age",
+          "aliases": [
+            "aging",
+            "old age",
+            "wear and tear",
+            "normal wear",
+            "getting older",
+            "time"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Malocclusion",
+          "aliases": [
+            "bad bite",
+            "misaligned teeth",
+            "crooked teeth",
+            "uneven bite",
+            "misaligned bite",
+            "overbite",
+            "underbite",
+            "deep bite",
+            "jaw misalignment",
+            "misalignment"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Hit by a ball",
+          "aliases": [
+            "ball to the face",
+            "baseball",
+            "softball",
+            "hit with a ball",
+            "hit by ball"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Abrasive toothpaste",
+          "aliases": [
+            "whitening toothpaste",
+            "harsh toothpaste",
+            "gritty toothpaste"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Vomiting",
+          "aliases": [
+            "throwing up",
+            "vomit",
+            "morning sickness",
+            "hyperemesis",
+            "puking",
+            "pregnancy"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cracked tooth syndrome",
+          "aliases": [
+            "cracked tooth",
+            "cts",
+            "crack",
+            "cracking",
+            "cracked"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bike accident",
+          "aliases": [
+            "bicycle accident",
+            "biking accident",
+            "skateboarding",
+            "scooter accident",
+            "bike crash",
+            "fall off bike",
+            "falling off a bike",
+            "scooter"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Occlusal trauma",
+          "aliases": [
+            "traumatic occlusion",
+            "trauma from occlusion",
+            "high bite",
+            "high filling",
+            "high spot"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Luxation",
+          "aliases": [
+            "luxated tooth",
+            "luxated",
+            "lateral luxation",
+            "displaced tooth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Craze lines",
+          "aliases": [
+            "crazing",
+            "hairline cracks",
+            "hairline fracture"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nuts",
+          "aliases": [
+            "biting nuts",
+            "cracking nuts",
+            "nutshells",
+            "cracking nuts with teeth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Car accident",
+          "aliases": [
+            "car crash",
+            "motor vehicle accident",
+            "mva",
+            "auto accident",
+            "crash"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Bones",
+          "aliases": [
+            "chicken bone",
+            "biting bone",
+            "chewing bones"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Vertical root fracture",
+          "aliases": [
+            "vrf",
+            "root fracture",
+            "split root"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Large fillings",
+          "aliases": [
+            "big filling",
+            "old fillings",
+            "weak fillings",
+            "large restoration"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Fruit pits",
+          "aliases": [
+            "olive pit",
+            "cherry pit",
+            "pit",
+            "biting a pit",
+            "peach pit"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Chewing tobacco",
+          "aliases": [
+            "dip",
+            "snuff",
+            "chew",
+            "dipping",
+            "smokeless tobacco"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hockey",
+          "aliases": [
+            "hockey stick",
+            "hockey puck",
+            "ice hockey"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Meth mouth",
+          "aliases": [
+            "meth",
+            "methamphetamine",
+            "drugs",
+            "drug use",
+            "cocaine"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Martial arts",
+          "aliases": [
+            "boxing",
+            "mma",
+            "karate",
+            "kickboxing",
+            "taekwondo"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Intrusion",
+          "aliases": [
+            "intruded tooth",
+            "intrusive luxation"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sports drinks",
+          "aliases": [
+            "energy drinks",
+            "gatorade"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Seizure",
+          "aliases": [
+            "epilepsy",
+            "epileptic fit"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dry mouth",
+          "aliases": [
+            "xerostomia",
+            "lack of saliva"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Root resorption",
+          "aliases": [
+            "resorption",
+            "external resorption",
+            "internal resorption"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Fruit juice",
+          "aliases": [
+            "juice",
+            "orange juice",
+            "apple juice",
+            "citrus juice",
+            "lemon juice"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sugar",
+          "aliases": [
+            "sweets",
+            "sugary foods",
+            "eating sugar",
+            "sugary snacks",
+            "too much sugar"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Charcoal toothpaste",
+          "aliases": [
+            "charcoal",
+            "activated charcoal"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Extrusion",
+          "aliases": [
+            "extruded tooth",
+            "extrusive luxation"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Subluxation",
+          "aliases": [
+            "subluxated"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Concussion",
+          "aliases": [
+            "dental concussion",
+            "tooth concussion"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ellis fracture",
+          "aliases": [
+            "ellis class",
+            "ellis classification"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Split tooth",
+          "count": 3
+        },
+        {
+          "text": "Cusp fracture",
+          "aliases": [
+            "fractured cusp",
+            "broken cusp"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Stress",
+          "aliases": [
+            "anxiety"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bobby pins",
+          "aliases": [
+            "hair pins",
+            "hairpins",
+            "opening bobby pins"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Porcelain crowns",
+          "aliases": [
+            "opposing porcelain",
+            "ceramic crown wear"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pipe smoking",
+          "aliases": [
+            "pipe",
+            "pipe stem",
+            "smoking a pipe"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Swimming pool chlorine",
+          "aliases": [
+            "chlorinated water",
+            "swimming",
+            "pool water",
+            "chlorine",
+            "swimmers erosion"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Poor oral hygiene",
+          "aliases": [
+            "not brushing",
+            "poor hygiene",
+            "bad hygiene",
+            "not flossing",
+            "bad oral hygiene"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Betel nut",
+          "aliases": [
+            "areca nut",
+            "paan",
+            "betel",
+            "betel quid"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Intubation",
+          "aliases": [
+            "laryngoscope",
+            "intubation injury",
+            "general anesthesia"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Holding nails in mouth",
+          "aliases": [
+            "holding nails",
+            "holding pins",
+            "pins in mouth",
+            "nails in mouth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ecstasy",
+          "aliases": [
+            "mdma",
+            "molly"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Crown-root fracture",
+          "count": 2
+        },
+        {
+          "text": "Enamel infraction",
+          "aliases": [
+            "infraction",
+            "enamel crack"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Crossbite",
+          "aliases": [
+            "cross bite"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gritty food",
+          "aliases": [
+            "sand",
+            "grit",
+            "stone ground",
+            "dietary attrition"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Thermal stress",
+          "aliases": [
+            "hot and cold",
+            "temperature changes",
+            "thermal shock"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orthodontic treatment",
+          "aliases": [
+            "braces",
+            "orthodontics",
+            "orthodontic forces"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Root canal treatment",
+          "aliases": [
+            "root canal",
+            "endodontic treatment",
+            "brittle tooth",
+            "after a root canal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Alcohol",
+          "aliases": [
+            "alcoholism",
+            "drinking alcohol",
+            "alcohol abuse",
+            "binge drinking"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Impacted wisdom tooth",
+          "aliases": [
+            "wisdom teeth",
+            "impacted tooth",
+            "impacted third molar"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Biting a fork",
+          "aliases": [
+            "biting forks",
+            "biting utensils",
+            "scraping fork"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Iatrogenic damage",
+          "aliases": [
+            "iatrogenic",
+            "dentist mistake",
+            "dental drill",
+            "dental work",
+            "dental procedure",
+            "dentist error"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wine",
+          "count": 1
+        },
+        {
+          "text": "Chewable vitamin C",
+          "aliases": [
+            "vitamin c tablets",
+            "chewable vitamins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Radiation therapy",
+          "aliases": [
+            "radiation",
+            "radiotherapy",
+            "radiation caries",
+            "head and neck radiation"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amelogenesis imperfecta",
+          "count": 1
+        },
+        {
+          "text": "Dentinogenesis imperfecta",
+          "count": 1
+        },
+        {
+          "text": "Enamel hypoplasia",
+          "aliases": [
+            "hypoplasia",
+            "weak enamel",
+            "molar incisor hypomineralization",
+            "mih"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baby bottle",
+          "aliases": [
+            "bottle rot",
+            "baby bottle tooth decay",
+            "nursing caries",
+            "bottle feeding"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d25p3",
+      "prompt": "Name an apple variety",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Granny Smith",
+          "aliases": [
+            "granny smith apple",
+            "granny",
+            "grannie smith"
+          ],
+          "count": 200
+        },
+        {
+          "text": "Honeycrisp",
+          "aliases": [
+            "honey crisp",
+            "honeycrisp apple",
+            "honeycrunch"
+          ],
+          "count": 159
+        },
+        {
+          "text": "Gala",
+          "aliases": [
+            "royal gala",
+            "gala apple"
+          ],
+          "count": 116
+        },
+        {
+          "text": "Fuji",
+          "aliases": [
+            "fuji apple",
+            "red fuji"
+          ],
+          "count": 97
+        },
+        {
+          "text": "Red Delicious",
+          "aliases": [
+            "red delish",
+            "red delicious apple"
+          ],
+          "count": 91
+        },
+        {
+          "text": "Golden Delicious",
+          "aliases": [
+            "yellow delicious",
+            "golden delish",
+            "golden",
+            "Golden Delicious apple"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Pink Lady",
+          "aliases": [
+            "cripps pink",
+            "Pink Lady apple"
+          ],
+          "count": 50
+        },
+        {
+          "text": "McIntosh",
+          "aliases": [
+            "macintosh",
+            "mackintosh",
+            "mac",
+            "mcintosh apple"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Braeburn",
+          "aliases": [
+            "brayburn",
+            "Braeburn apple"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Cosmic Crisp",
+          "aliases": [
+            "cosmic",
+            "Cosmic Crisp apple"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ambrosia",
+          "count": 15,
+          "aliases": [
+            "Ambrosia apple"
+          ]
+        },
+        {
+          "text": "Jazz",
+          "aliases": [
+            "scifresh",
+            "Jazz apple"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Envy",
+          "aliases": [
+            "scilate",
+            "Envy apple"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Empire",
+          "count": 8,
+          "aliases": [
+            "Empire apple"
+          ]
+        },
+        {
+          "text": "Jonagold",
+          "count": 6,
+          "aliases": [
+            "jona gold",
+            "Jonagold apple"
+          ]
+        },
+        {
+          "text": "Cortland",
+          "aliases": [
+            "courtland",
+            "Cortland apple"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Jonathan",
+          "count": 4,
+          "aliases": [
+            "Jonathan apple"
+          ]
+        },
+        {
+          "text": "Rome",
+          "aliases": [
+            "rome beauty",
+            "red rome",
+            "Rome apple"
+          ],
+          "count": 4
+        },
+        {
+          "text": "SweeTango",
+          "aliases": [
+            "sweet tango",
+            "SweeTango apple"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Macoun",
+          "count": 3,
+          "aliases": [
+            "Macoun apple"
+          ]
+        },
+        {
+          "text": "Opal",
+          "count": 3,
+          "aliases": [
+            "Opal apple"
+          ]
+        },
+        {
+          "text": "Winesap",
+          "count": 3,
+          "aliases": [
+            "Winesap apple"
+          ]
+        },
+        {
+          "text": "Crispin",
+          "aliases": [
+            "mutsu",
+            "Crispin apple"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cox's Orange Pippin",
+          "aliases": [
+            "cox",
+            "cox orange pippin",
+            "coxs orange",
+            "cox apple",
+            "Cox's Orange Pippin apple"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bramley",
+          "aliases": [
+            "bramley seedling",
+            "bramley apple"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Crab apple",
+          "aliases": [
+            "crabapple",
+            "crab"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Northern Spy",
+          "aliases": [
+            "spy",
+            "Northern Spy apple"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Kanzi",
+          "count": 2,
+          "aliases": [
+            "Kanzi apple"
+          ]
+        },
+        {
+          "text": "Snapdragon",
+          "count": 2,
+          "aliases": [
+            "Snapdragon apple"
+          ]
+        },
+        {
+          "text": "Pippin",
+          "aliases": [
+            "newtown pippin",
+            "albemarle pippin",
+            "Pippin apple"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gravenstein",
+          "count": 2,
+          "aliases": [
+            "Gravenstein apple"
+          ]
+        },
+        {
+          "text": "Paula Red",
+          "count": 2,
+          "aliases": [
+            "Paula Red apple"
+          ]
+        },
+        {
+          "text": "Ginger Gold",
+          "count": 2,
+          "aliases": [
+            "Ginger Gold apple"
+          ]
+        },
+        {
+          "text": "Idared",
+          "aliases": [
+            "ida red",
+            "Idared apple"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spartan",
+          "count": 2,
+          "aliases": [
+            "Spartan apple"
+          ]
+        },
+        {
+          "text": "Russet",
+          "aliases": [
+            "golden russet",
+            "egremont russet",
+            "roxbury russet",
+            "Russet apple"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pazazz",
+          "count": 1,
+          "aliases": [
+            "Pazazz apple"
+          ]
+        },
+        {
+          "text": "Zestar",
+          "count": 1,
+          "aliases": [
+            "Zestar apple"
+          ]
+        },
+        {
+          "text": "Rave",
+          "count": 1,
+          "aliases": [
+            "first kiss",
+            "Rave apple"
+          ]
+        },
+        {
+          "text": "SnowSweet",
+          "aliases": [
+            "snow sweet",
+            "SnowSweet apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stayman",
+          "aliases": [
+            "stayman winesap",
+            "Stayman apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baldwin",
+          "count": 1,
+          "aliases": [
+            "Baldwin apple"
+          ]
+        },
+        {
+          "text": "Arkansas Black",
+          "count": 1,
+          "aliases": [
+            "Arkansas Black apple"
+          ]
+        },
+        {
+          "text": "Lady apple",
+          "aliases": [
+            "api"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Liberty",
+          "count": 1,
+          "aliases": [
+            "Liberty apple"
+          ]
+        },
+        {
+          "text": "Melrose",
+          "count": 1,
+          "aliases": [
+            "Melrose apple"
+          ]
+        },
+        {
+          "text": "Elstar",
+          "count": 1,
+          "aliases": [
+            "Elstar apple"
+          ]
+        },
+        {
+          "text": "Boskoop",
+          "aliases": [
+            "belle de boskoop",
+            "Boskoop apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Autumn Glory",
+          "count": 1,
+          "aliases": [
+            "Autumn Glory apple"
+          ]
+        },
+        {
+          "text": "SugarBee",
+          "aliases": [
+            "sugar bee",
+            "SugarBee apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Smitten",
+          "count": 1,
+          "aliases": [
+            "Smitten apple"
+          ]
+        },
+        {
+          "text": "EverCrisp",
+          "aliases": [
+            "ever crisp",
+            "EverCrisp apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wealthy",
+          "count": 1,
+          "aliases": [
+            "Wealthy apple"
+          ]
+        },
+        {
+          "text": "Discovery",
+          "count": 1,
+          "aliases": [
+            "Discovery apple"
+          ]
+        },
+        {
+          "text": "Calville Blanc",
+          "count": 1,
+          "aliases": [
+            "Calville Blanc apple"
+          ]
+        },
+        {
+          "text": "Pink Pearl",
+          "count": 1,
+          "aliases": [
+            "Pink Pearl apple"
+          ]
+        },
+        {
+          "text": "RubyFrost",
+          "aliases": [
+            "ruby frost",
+            "RubyFrost apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Akane",
+          "count": 1,
+          "aliases": [
+            "Akane apple"
+          ]
+        },
+        {
+          "text": "Sekai Ichi",
+          "count": 1,
+          "aliases": [
+            "Sekai Ichi apple"
+          ]
+        },
+        {
+          "text": "Orin",
+          "count": 1,
+          "aliases": [
+            "Orin apple"
+          ]
+        },
+        {
+          "text": "Pacific Rose",
+          "count": 1,
+          "aliases": [
+            "Pacific Rose apple"
+          ]
+        },
+        {
+          "text": "Candy Crisp",
+          "aliases": [
+            "candycrisp",
+            "Candy Crisp apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fameuse",
+          "aliases": [
+            "snow apple",
+            "Fameuse apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lodi",
+          "count": 1,
+          "aliases": [
+            "Lodi apple"
+          ]
+        },
+        {
+          "text": "Yellow Transparent",
+          "count": 1,
+          "aliases": [
+            "Yellow Transparent apple"
+          ]
+        },
+        {
+          "text": "Esopus Spitzenburg",
+          "aliases": [
+            "spitzenburg",
+            "Esopus Spitzenburg apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rhode Island Greening",
+          "count": 1,
+          "aliases": [
+            "Rhode Island Greening apple"
+          ]
+        },
+        {
+          "text": "York",
+          "aliases": [
+            "york imperial",
+            "York apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Honeygold",
+          "count": 1,
+          "aliases": [
+            "Honeygold apple"
+          ]
+        },
+        {
+          "text": "Haralson",
+          "count": 1,
+          "aliases": [
+            "Haralson apple"
+          ]
+        },
+        {
+          "text": "Sundowner",
+          "count": 1,
+          "aliases": [
+            "cripps red",
+            "Sundowner apple"
+          ]
+        },
+        {
+          "text": "Golden Supreme",
+          "count": 1,
+          "aliases": [
+            "Golden Supreme apple"
+          ]
+        },
+        {
+          "text": "Fortune",
+          "count": 1,
+          "aliases": [
+            "Fortune apple"
+          ]
+        },
+        {
+          "text": "Jonamac",
+          "count": 1,
+          "aliases": [
+            "Jonamac apple"
+          ]
+        },
+        {
+          "text": "Topaz",
+          "count": 1,
+          "aliases": [
+            "Topaz apple"
+          ]
+        },
+        {
+          "text": "GoldRush",
+          "aliases": [
+            "gold rush",
+            "GoldRush apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Enterprise",
+          "count": 1,
+          "aliases": [
+            "Enterprise apple"
+          ]
+        },
+        {
+          "text": "Pristine",
+          "count": 1,
+          "aliases": [
+            "Pristine apple"
+          ]
+        },
+        {
+          "text": "Ashmead's Kernel",
+          "aliases": [
+            "ashmead kernel",
+            "Ashmead's Kernel apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blenheim Orange",
+          "aliases": [
+            "blenheim",
+            "Blenheim Orange apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Worcester Pearmain",
+          "aliases": [
+            "worcester",
+            "Worcester Pearmain apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "James Grieve",
+          "count": 1,
+          "aliases": [
+            "James Grieve apple"
+          ]
+        },
+        {
+          "text": "Shizuka",
+          "count": 1,
+          "aliases": [
+            "Shizuka apple"
+          ]
+        },
+        {
+          "text": "Tsugaru",
+          "count": 1,
+          "aliases": [
+            "Tsugaru apple"
+          ]
+        },
+        {
+          "text": "Kiku",
+          "count": 1,
+          "aliases": [
+            "Kiku apple"
+          ]
+        },
+        {
+          "text": "Cameo",
+          "count": 1,
+          "aliases": [
+            "Cameo apple"
+          ]
+        },
+        {
+          "text": "Red Prince",
+          "count": 1,
+          "aliases": [
+            "Red Prince apple"
+          ]
+        },
+        {
+          "text": "Duchess of Oldenburg",
+          "aliases": [
+            "oldenburg",
+            "duchess",
+            "Duchess of Oldenburg apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wolf River",
+          "count": 1,
+          "aliases": [
+            "Wolf River apple"
+          ]
+        },
+        {
+          "text": "Hidden Rose",
+          "count": 1,
+          "aliases": [
+            "Hidden Rose apple"
+          ]
+        },
+        {
+          "text": "Lady Alice",
+          "count": 1,
+          "aliases": [
+            "Lady Alice apple"
+          ]
+        },
+        {
+          "text": "Sweet Sixteen",
+          "aliases": [
+            "sweet 16",
+            "Sweet Sixteen apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Freedom",
+          "count": 1,
+          "aliases": [
+            "Freedom apple"
+          ]
+        },
+        {
+          "text": "Red Astrachan",
+          "aliases": [
+            "astrachan",
+            "Red Astrachan apple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Koru",
+          "count": 1,
+          "aliases": [
+            "Koru apple"
+          ]
+        },
+        {
+          "text": "Crimson Crisp",
+          "count": 1,
+          "aliases": [
+            "Crimson Crisp apple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d25p4",
+      "prompt": "Name an anatomical direction or plane term",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Anterior",
+          "aliases": [
+            "ant",
+            "anteriorly"
+          ],
+          "count": 125
+        },
+        {
+          "text": "Posterior",
+          "aliases": [
+            "post",
+            "posteriorly"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Mesial",
+          "aliases": [
+            "mesially"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Medial",
+          "aliases": [
+            "medially"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Lateral",
+          "aliases": [
+            "laterally",
+            "lat"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Distal",
+          "aliases": [
+            "distally"
+          ],
+          "count": 61
+        },
+        {
+          "text": "Superior",
+          "count": 55,
+          "aliases": [
+            "sup",
+            "superiorly"
+          ]
+        },
+        {
+          "text": "Sagittal",
+          "aliases": [
+            "sagittal plane"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Inferior",
+          "count": 36,
+          "aliases": [
+            "inf",
+            "inferiorly"
+          ]
+        },
+        {
+          "text": "Buccal",
+          "aliases": [
+            "buccally"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Lingual",
+          "aliases": [
+            "lingually"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Coronal",
+          "aliases": [
+            "coronal plane"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Proximal",
+          "count": 23,
+          "aliases": [
+            "proximally"
+          ]
+        },
+        {
+          "text": "Transverse",
+          "aliases": [
+            "transverse plane",
+            "cross sectional"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Dorsal",
+          "count": 16,
+          "aliases": [
+            "dorsally"
+          ]
+        },
+        {
+          "text": "Midsagittal",
+          "aliases": [
+            "mid sagittal",
+            "midsagittal plane"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Frontal",
+          "aliases": [
+            "frontal plane"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ventral",
+          "count": 14,
+          "aliases": [
+            "ventrally"
+          ]
+        },
+        {
+          "text": "Occlusal",
+          "aliases": [
+            "occlusally"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Facial",
+          "count": 10
+        },
+        {
+          "text": "Labial",
+          "count": 10
+        },
+        {
+          "text": "Apical",
+          "aliases": [
+            "apically"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Superficial",
+          "count": 10
+        },
+        {
+          "text": "Palatal",
+          "count": 8
+        },
+        {
+          "text": "Cranial",
+          "count": 8
+        },
+        {
+          "text": "Caudal",
+          "aliases": [
+            "caudad"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Deep",
+          "count": 7
+        },
+        {
+          "text": "Ipsilateral",
+          "count": 6
+        },
+        {
+          "text": "Contralateral",
+          "count": 6
+        },
+        {
+          "text": "Axial",
+          "aliases": [
+            "axial plane"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bilateral",
+          "count": 4
+        },
+        {
+          "text": "Horizontal",
+          "aliases": [
+            "horizontal plane"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Median",
+          "aliases": [
+            "median plane"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Incisal",
+          "count": 4
+        },
+        {
+          "text": "Rostral",
+          "count": 4
+        },
+        {
+          "text": "Internal",
+          "count": 4,
+          "aliases": [
+            "interior",
+            "inner"
+          ]
+        },
+        {
+          "text": "External",
+          "count": 4,
+          "aliases": [
+            "exterior",
+            "outer"
+          ]
+        },
+        {
+          "text": "Frankfort horizontal",
+          "aliases": [
+            "frankfort plane",
+            "frankfort horizontal plane",
+            "fh plane"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cephalic",
+          "aliases": [
+            "cephalad"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Parasagittal",
+          "count": 3
+        },
+        {
+          "text": "Oblique",
+          "aliases": [
+            "oblique plane"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cervical",
+          "count": 3
+        },
+        {
+          "text": "Midline",
+          "count": 3
+        },
+        {
+          "text": "Occlusal plane",
+          "count": 3
+        },
+        {
+          "text": "Unilateral",
+          "count": 2
+        },
+        {
+          "text": "Peripheral",
+          "count": 2
+        },
+        {
+          "text": "Central",
+          "count": 2
+        },
+        {
+          "text": "Palmar",
+          "count": 2
+        },
+        {
+          "text": "Plantar",
+          "count": 2
+        },
+        {
+          "text": "Gingival",
+          "count": 2
+        },
+        {
+          "text": "Interproximal",
+          "count": 2
+        },
+        {
+          "text": "Vestibular",
+          "count": 2
+        },
+        {
+          "text": "Longitudinal",
+          "aliases": [
+            "longitudinal plane"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Intermediate",
+          "count": 2
+        },
+        {
+          "text": "Camper's plane",
+          "aliases": [
+            "ala tragus line"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Anteroposterior",
+          "aliases": [
+            "ap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Left or right",
+          "aliases": [
+            "left",
+            "right",
+            "sinistral",
+            "dextral"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Volar",
+          "count": 1
+        },
+        {
+          "text": "Radial",
+          "count": 1
+        },
+        {
+          "text": "Ulnar",
+          "count": 1
+        },
+        {
+          "text": "Mediolateral",
+          "count": 1
+        },
+        {
+          "text": "Posteroanterior",
+          "aliases": [
+            "pa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral",
+          "count": 1
+        },
+        {
+          "text": "Approximal",
+          "count": 1
+        },
+        {
+          "text": "Vertical",
+          "aliases": [
+            "vertical plane"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inferolateral",
+          "count": 1
+        },
+        {
+          "text": "Superolateral",
+          "count": 1
+        },
+        {
+          "text": "Anterosuperior",
+          "count": 1
+        },
+        {
+          "text": "Posteroinferior",
+          "count": 1
+        },
+        {
+          "text": "Mesiodistal",
+          "aliases": [
+            "mesio-distal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buccolingual",
+          "aliases": [
+            "bucco-lingual",
+            "faciolingual",
+            "labiolingual"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mesiobuccal",
+          "count": 1
+        },
+        {
+          "text": "Distobuccal",
+          "count": 1
+        },
+        {
+          "text": "Mesiolingual",
+          "count": 1
+        },
+        {
+          "text": "Distolingual",
+          "count": 1
+        },
+        {
+          "text": "Craniocaudal",
+          "aliases": [
+            "cephalocaudal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dorsoventral",
+          "count": 1
+        },
+        {
+          "text": "Proximodistal",
+          "count": 1
+        },
+        {
+          "text": "Anterolateral",
+          "count": 1
+        },
+        {
+          "text": "Posterolateral",
+          "count": 1
+        },
+        {
+          "text": "Anteromedial",
+          "count": 1
+        },
+        {
+          "text": "Posteromedial",
+          "count": 1
+        },
+        {
+          "text": "Inferomedial",
+          "count": 1
+        },
+        {
+          "text": "Superomedial",
+          "count": 1
+        },
+        {
+          "text": "Basal",
+          "count": 1
+        },
+        {
+          "text": "Pulpal",
+          "count": 1
+        },
+        {
+          "text": "Occlusogingival",
+          "aliases": [
+            "incisogingival",
+            "cervico occlusal"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d25p5",
+      "prompt": "Name something you'd find in a doctor's exam room",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Stethoscope",
+          "aliases": [
+            "stethescope",
+            "stethoscop",
+            "steth"
+          ],
+          "count": 142
+        },
+        {
+          "text": "Exam table",
+          "aliases": [
+            "examination table",
+            "exam bed",
+            "table",
+            "examining table",
+            "bed",
+            "doctors table",
+            "patient table"
+          ],
+          "count": 104
+        },
+        {
+          "text": "Blood pressure cuff",
+          "aliases": [
+            "bp cuff",
+            "sphygmomanometer",
+            "blood pressure monitor",
+            "blood pressure machine",
+            "cuff",
+            "blood pressure"
+          ],
+          "count": 61
+        },
+        {
+          "text": "Tongue depressor",
+          "aliases": [
+            "popsicle stick",
+            "tongue blade",
+            "tongue suppressor",
+            "tongue stick",
+            "tongue depresser"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Otoscope",
+          "aliases": [
+            "ear scope",
+            "ear light",
+            "otoscope light"
+          ],
+          "count": 38
+        },
+        {
+          "text": "Gloves",
+          "aliases": [
+            "latex gloves",
+            "nitrile gloves",
+            "exam gloves",
+            "rubber gloves",
+            "glove box",
+            "glove dispenser"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Thermometer",
+          "count": 32,
+          "aliases": [
+            "ear thermometer",
+            "temporal thermometer",
+            "forehead thermometer",
+            "digital thermometer"
+          ]
+        },
+        {
+          "text": "Scale",
+          "aliases": [
+            "weight scale",
+            "weighing scale",
+            "baby scale",
+            "infant scale"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Reflex hammer",
+          "aliases": [
+            "hammer",
+            "percussion hammer",
+            "knee hammer",
+            "tendon hammer"
+          ],
+          "count": 28
+        },
+        {
+          "text": "Gown",
+          "aliases": [
+            "hospital gown",
+            "patient gown",
+            "paper gown",
+            "exam gown"
+          ],
+          "count": 28
+        },
+        {
+          "text": "Paper sheet",
+          "aliases": [
+            "exam table paper",
+            "paper",
+            "table paper",
+            "paper roll",
+            "crinkly paper",
+            "paper liner",
+            "paper cover",
+            "drape",
+            "paper drape",
+            "sheet"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Eye chart",
+          "aliases": [
+            "snellen chart",
+            "vision chart",
+            "eye test chart"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Needles",
+          "aliases": [
+            "syringe"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Poster",
+          "aliases": [
+            "anatomy poster",
+            "anatomy chart",
+            "skeleton poster",
+            "diagrams"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Bandages",
+          "aliases": [
+            "band-aids",
+            "bandaid"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cotton balls",
+          "aliases": [
+            "cotton"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Hand sanitizer",
+          "aliases": [
+            "sanitizer",
+            "purell",
+            "hand sanitiser",
+            "sanitiser"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Sharps container",
+          "aliases": [
+            "sharps",
+            "needle disposal",
+            "sharps bin",
+            "sharps box"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Alcohol swabs",
+          "aliases": [
+            "alcohol wipes",
+            "alcohol pads",
+            "alcohol prep pads",
+            "rubbing alcohol",
+            "alcohol"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Cotton swabs",
+          "aliases": [
+            "q-tips",
+            "qtips",
+            "swab"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Sink",
+          "aliases": [
+            "hand sink"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Computer",
+          "aliases": [
+            "laptop",
+            "computer screen",
+            "desktop",
+            "ipad"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Chair",
+          "aliases": [
+            "guest chair",
+            "visitor chair"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Doctor",
+          "aliases": [
+            "physician",
+            "doc"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Rolling stool",
+          "aliases": [
+            "stool",
+            "doctors stool",
+            "rolling chair",
+            "wheeled stool"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Gauze",
+          "aliases": [
+            "gauze pads",
+            "gauzes"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Pulse oximeter",
+          "aliases": [
+            "pulse ox",
+            "oximeter",
+            "finger clip"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Ophthalmoscope",
+          "aliases": [
+            "eye scope"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Penlight",
+          "aliases": [
+            "pen light",
+            "flashlight"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Skeleton",
+          "aliases": [
+            "model skeleton",
+            "skeleton model"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Height chart",
+          "aliases": [
+            "stadiometer",
+            "height rod",
+            "height measurer",
+            "height measure",
+            "growth chart"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Mask",
+          "aliases": [
+            "face mask",
+            "surgical mask"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nurse",
+          "count": 6
+        },
+        {
+          "text": "Medical chart",
+          "aliases": [
+            "chart",
+            "patient chart",
+            "medical records",
+            "file",
+            "folder"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pamphlets",
+          "aliases": [
+            "brochures",
+            "flyers",
+            "leaflets"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lollipops",
+          "aliases": [
+            "suckers",
+            "candy",
+            "dum dums"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cabinet",
+          "aliases": [
+            "drawers",
+            "cupboards"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Biohazard bin",
+          "aliases": [
+            "biohazard",
+            "biohazard bag",
+            "red bag",
+            "medical waste bin",
+            "biohazard container"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Trash can",
+          "aliases": [
+            "trash",
+            "garbage can",
+            "bin",
+            "wastebasket",
+            "garbage"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Exam light",
+          "aliases": [
+            "light",
+            "overhead light",
+            "lamp",
+            "exam lamp",
+            "headlamp",
+            "head lamp",
+            "gooseneck lamp"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tissues",
+          "aliases": [
+            "kleenex",
+            "tissue box"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Clipboard",
+          "count": 5
+        },
+        {
+          "text": "Speculum",
+          "count": 5,
+          "aliases": [
+            "nasal speculum",
+            "vaginal speculum"
+          ]
+        },
+        {
+          "text": "Specimen cups",
+          "aliases": [
+            "urine cup",
+            "pee cup",
+            "sample cup",
+            "urine sample cup"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tuning fork",
+          "count": 5
+        },
+        {
+          "text": "Anatomical model",
+          "aliases": [
+            "model of heart",
+            "ear model",
+            "spine model",
+            "heart model",
+            "anatomy model"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Paperwork",
+          "aliases": [
+            "forms",
+            "medical forms",
+            "paper work"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Paper towels",
+          "aliases": [
+            "towel dispenser"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Curtain",
+          "aliases": [
+            "privacy curtain",
+            "privacy screen"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Lab coat",
+          "aliases": [
+            "white coat"
+          ],
+          "count": 5
+        },
+        {
+          "text": "X-rays",
+          "aliases": [
+            "xray",
+            "x-ray viewer",
+            "light box",
+            "lightbox"
+          ],
+          "count": 5
+        },
+        {
+          "text": "EKG machine",
+          "aliases": [
+            "ecg",
+            "electrocardiogram",
+            "ekg",
+            "ecg machine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Tape measure",
+          "aliases": [
+            "measuring tape"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Prescription pad",
+          "aliases": [
+            "rx pad",
+            "prescription"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Diploma",
+          "aliases": [
+            "degree",
+            "certificates"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Soap",
+          "aliases": [
+            "hand soap",
+            "soap dispenser"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Stickers",
+          "count": 4
+        },
+        {
+          "text": "Vaccines",
+          "aliases": [
+            "shot",
+            "flu shot"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Patient",
+          "count": 3
+        },
+        {
+          "text": "Magazines",
+          "count": 3
+        },
+        {
+          "text": "Lubricant",
+          "aliases": [
+            "lube",
+            "ky jelly"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tourniquet",
+          "count": 3
+        },
+        {
+          "text": "Blood tubes",
+          "aliases": [
+            "vacutainer tubes",
+            "test tubes",
+            "vials",
+            "vacutainers"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scissors",
+          "count": 3
+        },
+        {
+          "text": "Tweezers",
+          "aliases": [
+            "forceps"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Glucose meter",
+          "aliases": [
+            "glucometer",
+            "blood sugar monitor",
+            "glucose monitor"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Coat hook",
+          "aliases": [
+            "hook",
+            "coat rack"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Stirrups",
+          "count": 3
+        },
+        {
+          "text": "Step stool",
+          "aliases": [
+            "step"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Disinfectant wipes",
+          "aliases": [
+            "wipes",
+            "sanitizing wipes",
+            "clorox wipes",
+            "sani cloth",
+            "cavi wipes",
+            "disinfecting wipes"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scalpel",
+          "count": 2
+        },
+        {
+          "text": "Sutures",
+          "aliases": [
+            "stitches",
+            "suture kit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Splint",
+          "count": 2
+        },
+        {
+          "text": "Crutches",
+          "count": 2
+        },
+        {
+          "text": "Wheelchair",
+          "count": 2
+        },
+        {
+          "text": "Oxygen tank",
+          "aliases": [
+            "oxygen"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Defibrillator",
+          "aliases": [
+            "aed",
+            "defib"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Toys",
+          "count": 2
+        },
+        {
+          "text": "Mirror",
+          "count": 2,
+          "aliases": [
+            "head mirror",
+            "hand mirror"
+          ]
+        },
+        {
+          "text": "Clock",
+          "count": 2,
+          "aliases": [
+            "wall clock"
+          ]
+        },
+        {
+          "text": "Counter",
+          "aliases": [
+            "countertop"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ice pack",
+          "aliases": [
+            "cold pack"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nebulizer",
+          "count": 2
+        },
+        {
+          "text": "Microscope",
+          "count": 2
+        },
+        {
+          "text": "Ultrasound machine",
+          "aliases": [
+            "ultrasound"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wall diagnostic set",
+          "aliases": [
+            "diagnostic set",
+            "wall unit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vital signs monitor",
+          "aliases": [
+            "vitals monitor",
+            "vitals machine",
+            "patient monitor",
+            "monitor"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Peak flow meter",
+          "count": 1
+        },
+        {
+          "text": "Urine test strips",
+          "aliases": [
+            "dipstick",
+            "test strips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Probe covers",
+          "aliases": [
+            "thermometer covers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ear curette",
+          "count": 1
+        },
+        {
+          "text": "Doppler",
+          "aliases": [
+            "fetal doppler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spirometer",
+          "count": 1
+        },
+        {
+          "text": "Pillow",
+          "count": 1
+        },
+        {
+          "text": "Artwork",
+          "aliases": [
+            "pictures",
+            "paintings",
+            "art",
+            "framed pictures"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dermatoscope",
+          "aliases": [
+            "dermoscope"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Monofilament",
+          "aliases": [
+            "foot monofilament"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ear irrigation kit",
+          "aliases": [
+            "ear syringe",
+            "ear irrigator",
+            "ear wash"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Liquid nitrogen",
+          "aliases": [
+            "cryo",
+            "cryotherapy",
+            "cryo gun"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rapid test kits",
+          "aliases": [
+            "strep test",
+            "covid test",
+            "flu test",
+            "rapid test"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pen",
+          "count": 1
+        },
+        {
+          "text": "Audiometer",
+          "aliases": [
+            "hearing test",
+            "hearing screener"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Goniometer",
+          "count": 1
+        },
+        {
+          "text": "Sling",
+          "aliases": [
+            "arm sling"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eyewash station",
+          "aliases": [
+            "eye wash",
+            "eyewash"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blanket",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d25p6",
+      "prompt": "Name a medication or drug class that matters before dental surgery",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Blood thinners",
+          "aliases": [
+            "anticoagulants",
+            "anti coagulants"
+          ],
+          "count": 142
+        },
+        {
+          "text": "Warfarin",
+          "aliases": [
+            "coumadin",
+            "jantoven"
+          ],
+          "count": 102
+        },
+        {
+          "text": "Aspirin",
+          "aliases": [
+            "asa",
+            "acetylsalicylic acid",
+            "baby aspirin",
+            "low dose aspirin"
+          ],
+          "count": 79
+        },
+        {
+          "text": "Bisphosphonates",
+          "aliases": [
+            "bis phosphonates",
+            "biphosphonates"
+          ],
+          "count": 66
+        },
+        {
+          "text": "Antibiotics",
+          "aliases": [
+            "prophylactic antibiotics",
+            "premedication",
+            "premed",
+            "antibiotic prophylaxis",
+            "antibiotic premedication"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Clopidogrel",
+          "aliases": [
+            "plavix"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Amoxicillin",
+          "aliases": [
+            "amox",
+            "amoxil",
+            "amoxicilin"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Steroids",
+          "aliases": [
+            "corticosteroids",
+            "methylprednisolone",
+            "medrol"
+          ],
+          "count": 28
+        },
+        {
+          "text": "Apixaban",
+          "aliases": [
+            "eliquis"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Heparin",
+          "count": 20
+        },
+        {
+          "text": "Alendronate",
+          "aliases": [
+            "fosamax"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Rivaroxaban",
+          "aliases": [
+            "xarelto"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Insulin",
+          "count": 15
+        },
+        {
+          "text": "Antiplatelets",
+          "aliases": [
+            "antiplatelet drugs",
+            "antiplatelet agents"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Penicillin",
+          "aliases": [
+            "pcn"
+          ],
+          "count": 15
+        },
+        {
+          "text": "NSAIDs",
+          "aliases": [
+            "anti inflammatories",
+            "anti-inflammatory drugs"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Ibuprofen",
+          "aliases": [
+            "advil",
+            "motrin"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Denosumab",
+          "aliases": [
+            "prolia",
+            "xgeva"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Prednisone",
+          "aliases": [
+            "prednisolone"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Beta blockers",
+          "aliases": [
+            "metoprolol",
+            "atenolol"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Antihypertensives",
+          "aliases": [
+            "blood pressure meds",
+            "blood pressure medication",
+            "bp meds",
+            "blood pressure medicine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Chemotherapy",
+          "aliases": [
+            "chemo"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Zoledronic acid",
+          "aliases": [
+            "zometa",
+            "reclast",
+            "zoledronate"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Epinephrine",
+          "aliases": [
+            "epi",
+            "adrenaline"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dabigatran",
+          "aliases": [
+            "pradaxa"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Enoxaparin",
+          "aliases": [
+            "lovenox",
+            "lmwh",
+            "low molecular weight heparin"
+          ],
+          "count": 8
+        },
+        {
+          "text": "DOACs",
+          "aliases": [
+            "noac",
+            "direct oral anticoagulants",
+            "novel oral anticoagulants"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Immunosuppressants",
+          "aliases": [
+            "immunosuppressive drugs"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Benzodiazepines",
+          "aliases": [
+            "benzos",
+            "diazepam",
+            "valium",
+            "xanax",
+            "alprazolam",
+            "lorazepam",
+            "ativan",
+            "triazolam",
+            "halcion",
+            "midazolam",
+            "versed"
+          ],
+          "count": 8
+        },
+        {
+          "text": "GLP-1 agonists",
+          "aliases": [
+            "ozempic",
+            "semaglutide",
+            "wegovy",
+            "mounjaro",
+            "tirzepatide",
+            "glp-1",
+            "glp1",
+            "zepbound"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Metformin",
+          "aliases": [
+            "glucophage"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Diabetes medication",
+          "aliases": [
+            "diabetic meds",
+            "diabetes meds",
+            "hypoglycemics",
+            "oral hypoglycemics",
+            "diabetes drugs"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Opioids",
+          "aliases": [
+            "narcotics",
+            "opiates"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lidocaine",
+          "aliases": [
+            "xylocaine",
+            "lignocaine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Clindamycin",
+          "aliases": [
+            "cleocin"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Birth control",
+          "aliases": [
+            "oral contraceptives",
+            "birth control pills",
+            "the pill",
+            "contraceptives"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Antidepressants",
+          "count": 6
+        },
+        {
+          "text": "Albuterol",
+          "aliases": [
+            "inhaler",
+            "ventolin",
+            "salbutamol",
+            "rescue inhaler"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tricyclic antidepressants",
+          "aliases": [
+            "tca",
+            "tricyclics",
+            "amitriptyline",
+            "nortriptyline"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ibandronate",
+          "aliases": [
+            "boniva"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Risedronate",
+          "aliases": [
+            "actonel"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Antiresorptives",
+          "aliases": [
+            "antiresorptive drugs"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ticagrelor",
+          "aliases": [
+            "brilinta"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Methotrexate",
+          "count": 4
+        },
+        {
+          "text": "MAOIs",
+          "aliases": [
+            "maoi",
+            "monoamine oxidase inhibitors",
+            "phenelzine",
+            "tranylcypromine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nitroglycerin",
+          "aliases": [
+            "nitro",
+            "ntg",
+            "nitrostat"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Anticonvulsants",
+          "aliases": [
+            "antiepileptics",
+            "seizure meds",
+            "seizure medication"
+          ],
+          "count": 4
+        },
+        {
+          "text": "SSRIs",
+          "aliases": [
+            "ssri",
+            "sertraline",
+            "zoloft",
+            "fluoxetine",
+            "prozac",
+            "escitalopram",
+            "lexapro"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Acetaminophen",
+          "aliases": [
+            "tylenol",
+            "paracetamol",
+            "apap"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Edoxaban",
+          "aliases": [
+            "savaysa"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dexamethasone",
+          "aliases": [
+            "decadron"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Propranolol",
+          "aliases": [
+            "inderal"
+          ],
+          "count": 3
+        },
+        {
+          "text": "ACE inhibitors",
+          "aliases": [
+            "lisinopril",
+            "enalapril"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Phenytoin",
+          "aliases": [
+            "dilantin"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cephalexin",
+          "aliases": [
+            "keflex"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Naproxen",
+          "aliases": [
+            "aleve"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fish oil",
+          "aliases": [
+            "omega-3",
+            "omega 3 fatty acids"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ginkgo",
+          "aliases": [
+            "ginkgo biloba",
+            "gingko"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Herbal supplements",
+          "aliases": [
+            "supplements",
+            "herbal",
+            "herbs"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Antiangiogenic drugs",
+          "aliases": [
+            "antiangiogenics",
+            "angiogenesis inhibitors"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Local anesthetics",
+          "aliases": [
+            "local anesthesia",
+            "anesthetic",
+            "anaesthetic",
+            "local anaesthetic",
+            "numbing",
+            "novocaine",
+            "novocain",
+            "procaine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Prasugrel",
+          "aliases": [
+            "effient"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pamidronate",
+          "aliases": [
+            "aredia"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hydrocortisone",
+          "aliases": [
+            "solu-cortef"
+          ],
+          "count": 2
+        },
+        {
+          "text": "SGLT2 inhibitors",
+          "aliases": [
+            "sglt2",
+            "jardiance",
+            "empagliflozin",
+            "farxiga",
+            "dapagliflozin",
+            "gliflozins"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cyclosporine",
+          "aliases": [
+            "ciclosporin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Calcium channel blockers",
+          "aliases": [
+            "amlodipine",
+            "nifedipine",
+            "ccb"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Azithromycin",
+          "aliases": [
+            "zithromax",
+            "z-pack",
+            "zpak",
+            "z pak"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Metronidazole",
+          "aliases": [
+            "flagyl"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vitamin E",
+          "count": 2
+        },
+        {
+          "text": "Digoxin",
+          "aliases": [
+            "digitalis",
+            "lanoxin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cocaine",
+          "count": 2
+        },
+        {
+          "text": "Bevacizumab",
+          "aliases": [
+            "avastin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Biologics",
+          "aliases": [
+            "humira",
+            "adalimumab",
+            "tnf inhibitors",
+            "tnf blockers"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sedatives",
+          "aliases": [
+            "sedation"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Articaine",
+          "aliases": [
+            "septocaine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cannabis",
+          "aliases": [
+            "marijuana",
+            "weed",
+            "thc",
+            "cbd",
+            "pot"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stimulants",
+          "aliases": [
+            "adderall",
+            "amphetamines",
+            "ritalin",
+            "methylphenidate",
+            "vyvanse",
+            "adhd medication",
+            "adhd meds"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Tranexamic acid",
+          "aliases": [
+            "txa",
+            "cyklokapron",
+            "lysteda"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chlorhexidine",
+          "aliases": [
+            "peridex",
+            "chx",
+            "chlorhexidine rinse"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dipyridamole",
+          "aliases": [
+            "aggrenox",
+            "persantine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cilostazol",
+          "aliases": [
+            "pletal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tacrolimus",
+          "count": 1
+        },
+        {
+          "text": "Sunitinib",
+          "aliases": [
+            "sutent"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Romosozumab",
+          "aliases": [
+            "evenity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Garlic supplements",
+          "aliases": [
+            "garlic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ginseng",
+          "count": 1
+        },
+        {
+          "text": "St. John's wort",
+          "aliases": [
+            "saint johns wort"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Erythromycin",
+          "count": 1
+        },
+        {
+          "text": "Prilocaine",
+          "aliases": [
+            "citanest"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Antiretrovirals",
+          "aliases": [
+            "hiv medication",
+            "hiv meds",
+            "antiretroviral therapy",
+            "haart",
+            "protease inhibitors"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thyroid medication",
+          "aliases": [
+            "levothyroxine",
+            "synthroid",
+            "thyroid hormone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fondaparinux",
+          "aliases": [
+            "arixtra"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Alcohol",
+          "aliases": [
+            "ethanol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nicotine",
+          "aliases": [
+            "smoking",
+            "tobacco",
+            "cigarettes",
+            "vaping"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Methamphetamine",
+          "aliases": [
+            "meth",
+            "crystal meth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nitrous oxide",
+          "aliases": [
+            "laughing gas",
+            "n2o"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bupivacaine",
+          "aliases": [
+            "marcaine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mepivacaine",
+          "aliases": [
+            "carbocaine",
+            "polocaine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vitamin K",
+          "aliases": [
+            "phytonadione"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Turmeric",
+          "aliases": [
+            "curcumin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ketorolac",
+          "aliases": [
+            "toradol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sulfonylureas",
+          "aliases": [
+            "glipizide",
+            "glyburide",
+            "glimepiride"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Azole antifungals",
+          "aliases": [
+            "antifungals",
+            "ketoconazole",
+            "fluconazole",
+            "diflucan",
+            "itraconazole"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d25p7",
+      "prompt": "Name a word that rhymes with \"gum\"",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Drum",
+          "count": 124
+        },
+        {
+          "text": "Hum",
+          "aliases": [],
+          "count": 94
+        },
+        {
+          "text": "Dumb",
+          "count": 80
+        },
+        {
+          "text": "Thumb",
+          "count": 80
+        },
+        {
+          "text": "Come",
+          "count": 75
+        },
+        {
+          "text": "Some",
+          "count": 59
+        },
+        {
+          "text": "Plum",
+          "count": 55
+        },
+        {
+          "text": "Rum",
+          "count": 50
+        },
+        {
+          "text": "Bum",
+          "count": 50
+        },
+        {
+          "text": "Sum",
+          "count": 45
+        },
+        {
+          "text": "Yum",
+          "aliases": [
+            "yum yum"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Numb",
+          "count": 30
+        },
+        {
+          "text": "Crumb",
+          "count": 30
+        },
+        {
+          "text": "Mum",
+          "count": 25
+        },
+        {
+          "text": "Chum",
+          "count": 20
+        },
+        {
+          "text": "Glum",
+          "count": 15
+        },
+        {
+          "text": "Slum",
+          "count": 12
+        },
+        {
+          "text": "Strum",
+          "count": 12
+        },
+        {
+          "text": "Scum",
+          "count": 10
+        },
+        {
+          "text": "From",
+          "count": 10
+        },
+        {
+          "text": "Become",
+          "count": 10
+        },
+        {
+          "text": "Succumb",
+          "count": 8
+        },
+        {
+          "text": "Plumb",
+          "count": 6
+        },
+        {
+          "text": "Um",
+          "aliases": [
+            "umm"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Swum",
+          "count": 4
+        },
+        {
+          "text": "Tum",
+          "count": 4
+        },
+        {
+          "text": "Overcome",
+          "count": 4
+        },
+        {
+          "text": "Eardrum",
+          "aliases": [
+            "ear drum"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Scrum",
+          "count": 3
+        },
+        {
+          "text": "Fum",
+          "aliases": [
+            "fee fi fo fum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Income",
+          "count": 3
+        },
+        {
+          "text": "Outcome",
+          "count": 3
+        },
+        {
+          "text": "Humdrum",
+          "count": 3
+        },
+        {
+          "text": "Sugarplum",
+          "aliases": [
+            "sugar plum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dim sum",
+          "count": 3
+        },
+        {
+          "text": "Thrum",
+          "count": 2
+        },
+        {
+          "text": "Ho-hum",
+          "count": 2
+        },
+        {
+          "text": "Tweedledum",
+          "count": 2
+        },
+        {
+          "text": "Dum",
+          "aliases": [
+            "dum dum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Kettledrum",
+          "aliases": [
+            "kettle drum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Snare drum",
+          "count": 1
+        },
+        {
+          "text": "Bass drum",
+          "count": 1
+        },
+        {
+          "text": "Rhumb",
+          "aliases": [
+            "rhumb line"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Brum",
+          "count": 1
+        },
+        {
+          "text": "Aplomb",
+          "count": 1
+        },
+        {
+          "text": "Lum",
+          "count": 1
+        },
+        {
+          "text": "Stum",
+          "count": 1
+        },
+        {
+          "text": "Steel drum",
+          "count": 1
+        },
+        {
+          "text": "Chrysanthemum",
+          "count": 1,
+          "aliases": [
+            "chrysanthemums",
+            "mum flower"
+          ]
+        }
+      ]
+    }
+  ]
+}

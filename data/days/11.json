@@ -1,0 +1,5855 @@
+{
+  "day": 11,
+  "prompts": [
+    {
+      "id": "d11p1",
+      "prompt": "Name a type of cheese",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Cheddar",
+          "count": 190,
+          "aliases": [
+            "cheddar cheese",
+            "sharp cheddar",
+            "white cheddar",
+            "mild cheddar",
+            "chedder",
+            "aged cheddar",
+            "extra sharp cheddar",
+            "cheddar jack",
+            "vermont cheddar",
+            "english cheddar",
+            "cabot",
+            "tillamook"
+          ]
+        },
+        {
+          "text": "Mozzarella",
+          "count": 105,
+          "aliases": [
+            "mozz",
+            "mozarella",
+            "fresh mozzarella",
+            "buffalo mozzarella",
+            "mozzarella di bufala",
+            "mozzerella",
+            "mozza",
+            "mozzarela",
+            "smoked mozzarella",
+            "low moisture mozzarella",
+            "Mozzarella cheese"
+          ]
+        },
+        {
+          "text": "Parmesan",
+          "count": 65,
+          "aliases": [
+            "parm",
+            "parmigiano",
+            "parmigiano reggiano",
+            "parmesean",
+            "parmesan reggiano",
+            "parmasan",
+            "parmesan cheese"
+          ]
+        },
+        {
+          "text": "Swiss",
+          "count": 63,
+          "aliases": [
+            "swiss cheese",
+            "baby swiss"
+          ]
+        },
+        {
+          "text": "American",
+          "count": 45,
+          "aliases": [
+            "american cheese",
+            "kraft singles",
+            "processed cheese",
+            "cheese singles",
+            "singles",
+            "kraft",
+            "government cheese",
+            "cooper sharp",
+            "american slices"
+          ]
+        },
+        {
+          "text": "Brie",
+          "count": 45,
+          "aliases": [
+            "brie de meaux",
+            "Brie cheese"
+          ]
+        },
+        {
+          "text": "Gouda",
+          "count": 35,
+          "aliases": [
+            "smoked gouda",
+            "aged gouda",
+            "Gouda cheese"
+          ]
+        },
+        {
+          "text": "Pepper Jack",
+          "count": 28,
+          "aliases": [
+            "pepperjack",
+            "jalapeno jack",
+            "pepper jack cheese"
+          ]
+        },
+        {
+          "text": "Feta",
+          "count": 28,
+          "aliases": [
+            "fetta",
+            "feta cheese"
+          ]
+        },
+        {
+          "text": "Provolone",
+          "count": 25,
+          "aliases": [
+            "smoked provolone",
+            "provolone piccante",
+            "provolone dolce",
+            "Provolone cheese"
+          ]
+        },
+        {
+          "text": "Blue cheese",
+          "count": 22,
+          "aliases": [
+            "bleu cheese",
+            "blue",
+            "bleu"
+          ]
+        },
+        {
+          "text": "Monterey Jack",
+          "count": 18,
+          "aliases": [
+            "jack",
+            "jack cheese",
+            "monterey",
+            "monterrey jack",
+            "dry jack",
+            "Monterey Jack cheese"
+          ]
+        },
+        {
+          "text": "Cream cheese",
+          "count": 18,
+          "aliases": [
+            "philadelphia",
+            "philly cream cheese",
+            "philly"
+          ]
+        },
+        {
+          "text": "Colby Jack",
+          "count": 14,
+          "aliases": [
+            "cojack",
+            "co-jack",
+            "colby monterey jack",
+            "Colby Jack cheese"
+          ]
+        },
+        {
+          "text": "Cottage cheese",
+          "count": 14,
+          "aliases": [
+            "cottage"
+          ]
+        },
+        {
+          "text": "Goat cheese",
+          "count": 14,
+          "aliases": [
+            "chevre",
+            "goats cheese",
+            "goat",
+            "goat milk cheese",
+            "goats milk cheese"
+          ]
+        },
+        {
+          "text": "Ricotta",
+          "count": 14,
+          "aliases": [
+            "ricotta cheese"
+          ]
+        },
+        {
+          "text": "Gorgonzola",
+          "count": 9,
+          "aliases": [
+            "gorgonzola dolce",
+            "Gorgonzola cheese"
+          ]
+        },
+        {
+          "text": "Havarti",
+          "count": 9,
+          "aliases": [
+            "dill havarti",
+            "Havarti cheese"
+          ]
+        },
+        {
+          "text": "Camembert",
+          "count": 9,
+          "aliases": [
+            "camembert cheese"
+          ]
+        },
+        {
+          "text": "Gruyere",
+          "count": 9,
+          "aliases": [
+            "gruyere cheese"
+          ]
+        },
+        {
+          "text": "Muenster",
+          "count": 8,
+          "aliases": [
+            "munster",
+            "muenster cheese"
+          ]
+        },
+        {
+          "text": "String cheese",
+          "count": 8,
+          "aliases": [
+            "cheese sticks",
+            "cheese strings"
+          ]
+        },
+        {
+          "text": "Colby",
+          "count": 7,
+          "aliases": [
+            "colby cheese"
+          ]
+        },
+        {
+          "text": "Manchego",
+          "count": 6,
+          "aliases": [
+            "manchego cheese"
+          ]
+        },
+        {
+          "text": "Halloumi",
+          "count": 6,
+          "aliases": [
+            "haloumi",
+            "hellim",
+            "halloumi cheese"
+          ]
+        },
+        {
+          "text": "Burrata",
+          "count": 6,
+          "aliases": [
+            "burata",
+            "Burrata cheese"
+          ]
+        },
+        {
+          "text": "Velveeta",
+          "count": 6,
+          "aliases": [
+            "velveeta cheese"
+          ]
+        },
+        {
+          "text": "Roquefort",
+          "count": 5,
+          "aliases": [
+            "roquefort cheese"
+          ]
+        },
+        {
+          "text": "Stilton",
+          "count": 5,
+          "aliases": [
+            "blue stilton",
+            "Stilton cheese"
+          ]
+        },
+        {
+          "text": "Asiago",
+          "count": 5,
+          "aliases": [
+            "asiago cheese"
+          ]
+        },
+        {
+          "text": "Paneer",
+          "count": 5,
+          "aliases": [
+            "panir",
+            "Paneer cheese"
+          ]
+        },
+        {
+          "text": "Mascarpone",
+          "count": 5,
+          "aliases": [
+            "marscapone",
+            "mascarpone cheese"
+          ]
+        },
+        {
+          "text": "Queso fresco",
+          "count": 5,
+          "aliases": [
+            "fresh cheese",
+            "Queso fresco cheese"
+          ]
+        },
+        {
+          "text": "Romano",
+          "count": 4,
+          "aliases": [
+            "pecorino romano",
+            "locatelli",
+            "Romano cheese"
+          ]
+        },
+        {
+          "text": "Edam",
+          "count": 4,
+          "aliases": [
+            "edam cheese",
+            "queso de bola"
+          ]
+        },
+        {
+          "text": "Cotija",
+          "count": 4,
+          "aliases": [
+            "queso cotija",
+            "Cotija cheese"
+          ]
+        },
+        {
+          "text": "Cheese curds",
+          "count": 4,
+          "aliases": [
+            "curds",
+            "squeaky cheese"
+          ]
+        },
+        {
+          "text": "Pecorino",
+          "count": 3,
+          "aliases": [
+            "pecorino toscano",
+            "pecorino sardo",
+            "Pecorino cheese"
+          ]
+        },
+        {
+          "text": "Emmental",
+          "count": 3,
+          "aliases": [
+            "emmentaler",
+            "emmenthal",
+            "emmenthaler",
+            "Emmental cheese"
+          ]
+        },
+        {
+          "text": "Jarlsberg",
+          "count": 3,
+          "aliases": [
+            "jarlsburg",
+            "Jarlsberg cheese"
+          ]
+        },
+        {
+          "text": "Fontina",
+          "count": 3,
+          "aliases": [
+            "fontina val daosta",
+            "Fontina cheese"
+          ]
+        },
+        {
+          "text": "Oaxaca",
+          "count": 3,
+          "aliases": [
+            "quesillo",
+            "oaxaca cheese",
+            "queso oaxaca"
+          ]
+        },
+        {
+          "text": "Limburger",
+          "count": 3,
+          "aliases": [
+            "limburger cheese"
+          ]
+        },
+        {
+          "text": "Queso",
+          "count": 3,
+          "aliases": [
+            "queso dip",
+            "nacho cheese",
+            "Queso cheese"
+          ]
+        },
+        {
+          "text": "Queso blanco",
+          "count": 2,
+          "aliases": [
+            "white cheese",
+            "Queso blanco cheese"
+          ]
+        },
+        {
+          "text": "Cheez Whiz",
+          "count": 2,
+          "aliases": [
+            "cheese whiz",
+            "easy cheese",
+            "spray cheese",
+            "canned cheese",
+            "Cheez Whiz cheese"
+          ]
+        },
+        {
+          "text": "Raclette",
+          "count": 2,
+          "aliases": [
+            "raclette cheese"
+          ]
+        },
+        {
+          "text": "Taleggio",
+          "count": 2,
+          "aliases": [
+            "taleggio cheese"
+          ]
+        },
+        {
+          "text": "Comté",
+          "count": 2,
+          "aliases": [
+            "comte cheese"
+          ]
+        },
+        {
+          "text": "Boursin",
+          "count": 2,
+          "aliases": [
+            "boursin cheese"
+          ]
+        },
+        {
+          "text": "Babybel",
+          "count": 2,
+          "aliases": [
+            "mini babybel",
+            "Babybel cheese"
+          ]
+        },
+        {
+          "text": "Wensleydale",
+          "count": 2,
+          "aliases": [
+            "wensleydale cheese"
+          ]
+        },
+        {
+          "text": "Red Leicester",
+          "count": 2,
+          "aliases": [
+            "leicester",
+            "Red Leicester cheese"
+          ]
+        },
+        {
+          "text": "Neufchâtel",
+          "count": 2,
+          "aliases": [
+            "neufchatel cheese"
+          ]
+        },
+        {
+          "text": "Grana Padano",
+          "count": 2,
+          "aliases": [
+            "grana",
+            "Grana Padano cheese"
+          ]
+        },
+        {
+          "text": "Pimento cheese",
+          "count": 2,
+          "aliases": [
+            "pimiento cheese"
+          ]
+        },
+        {
+          "text": "Vegan cheese",
+          "count": 2,
+          "aliases": [
+            "dairy free cheese",
+            "nut cheese",
+            "cashew cheese"
+          ]
+        },
+        {
+          "text": "Laughing Cow",
+          "count": 1,
+          "aliases": [
+            "la vache qui rit",
+            "Laughing Cow cheese"
+          ]
+        },
+        {
+          "text": "Double Gloucester",
+          "count": 1,
+          "aliases": [
+            "gloucester",
+            "Double Gloucester cheese"
+          ]
+        },
+        {
+          "text": "Cheshire",
+          "count": 1,
+          "aliases": [
+            "cheshire cheese"
+          ]
+        },
+        {
+          "text": "Caerphilly",
+          "count": 1,
+          "aliases": [
+            "caerphilly cheese"
+          ]
+        },
+        {
+          "text": "Port Salut",
+          "count": 1,
+          "aliases": [
+            "port du salut",
+            "Port Salut cheese"
+          ]
+        },
+        {
+          "text": "Reblochon",
+          "count": 1,
+          "aliases": [
+            "reblochon cheese"
+          ]
+        },
+        {
+          "text": "Époisses",
+          "count": 1,
+          "aliases": [
+            "Époisses cheese"
+          ]
+        },
+        {
+          "text": "Quark",
+          "count": 1,
+          "aliases": [
+            "quark cheese"
+          ]
+        },
+        {
+          "text": "Labneh",
+          "count": 1,
+          "aliases": [
+            "labne",
+            "labna",
+            "Labneh cheese"
+          ]
+        },
+        {
+          "text": "Brunost",
+          "count": 1,
+          "aliases": [
+            "gjetost",
+            "brown cheese",
+            "geitost",
+            "Brunost cheese"
+          ]
+        },
+        {
+          "text": "Bocconcini",
+          "count": 1,
+          "aliases": [
+            "bocconcini cheese"
+          ]
+        },
+        {
+          "text": "Stracciatella",
+          "count": 1,
+          "aliases": [
+            "stracciatella cheese"
+          ]
+        },
+        {
+          "text": "Scamorza",
+          "count": 1,
+          "aliases": [
+            "scamorza cheese"
+          ]
+        },
+        {
+          "text": "Caciocavallo",
+          "count": 1,
+          "aliases": [
+            "caciocavallo cheese"
+          ]
+        },
+        {
+          "text": "Morbier",
+          "count": 1,
+          "aliases": [
+            "morbier cheese"
+          ]
+        },
+        {
+          "text": "Butterkäse",
+          "count": 1,
+          "aliases": [
+            "butter cheese",
+            "Butterkäse cheese"
+          ]
+        },
+        {
+          "text": "Tilsit",
+          "count": 1,
+          "aliases": [
+            "tilsiter",
+            "Tilsit cheese"
+          ]
+        },
+        {
+          "text": "Appenzeller",
+          "count": 1,
+          "aliases": [
+            "appenzell",
+            "Appenzeller cheese"
+          ]
+        },
+        {
+          "text": "Leerdammer",
+          "count": 1,
+          "aliases": [
+            "leerdam",
+            "Leerdammer cheese"
+          ]
+        },
+        {
+          "text": "Danish blue",
+          "count": 1,
+          "aliases": [
+            "danablu",
+            "Danish blue cheese"
+          ]
+        },
+        {
+          "text": "Cambozola",
+          "count": 1,
+          "aliases": [
+            "cambazola",
+            "Cambozola cheese"
+          ]
+        },
+        {
+          "text": "Mimolette",
+          "count": 1,
+          "aliases": [
+            "mimolette cheese"
+          ]
+        },
+        {
+          "text": "Kasseri",
+          "count": 1,
+          "aliases": [
+            "kasseri cheese"
+          ]
+        },
+        {
+          "text": "Kefalotyri",
+          "count": 1,
+          "aliases": [
+            "kefalotiri",
+            "Kefalotyri cheese"
+          ]
+        },
+        {
+          "text": "Panela",
+          "count": 1,
+          "aliases": [
+            "queso panela",
+            "Panela cheese"
+          ]
+        },
+        {
+          "text": "Queso Chihuahua",
+          "count": 1,
+          "aliases": [
+            "chihuahua cheese",
+            "chihuahua",
+            "Queso Chihuahua cheese"
+          ]
+        },
+        {
+          "text": "Brick cheese",
+          "count": 1,
+          "aliases": [
+            "brick"
+          ]
+        },
+        {
+          "text": "Ricotta salata",
+          "count": 1,
+          "aliases": [
+            "salted ricotta",
+            "Ricotta salata cheese"
+          ]
+        },
+        {
+          "text": "Smoked cheese",
+          "count": 1,
+          "aliases": [
+            "smoked"
+          ]
+        },
+        {
+          "text": "Saint Agur",
+          "count": 1,
+          "aliases": [
+            "st agur",
+            "Saint Agur cheese"
+          ]
+        },
+        {
+          "text": "Shropshire Blue",
+          "count": 1,
+          "aliases": [
+            "shropshire",
+            "Shropshire Blue cheese"
+          ]
+        },
+        {
+          "text": "Lancashire",
+          "count": 1,
+          "aliases": [
+            "lancashire cheese"
+          ]
+        },
+        {
+          "text": "Manouri",
+          "count": 1,
+          "aliases": [
+            "manouri cheese"
+          ]
+        },
+        {
+          "text": "Mizithra",
+          "count": 1,
+          "aliases": [
+            "myzithra",
+            "Mizithra cheese"
+          ]
+        },
+        {
+          "text": "Longhorn",
+          "count": 1,
+          "aliases": [
+            "longhorn colby",
+            "Longhorn cheese"
+          ]
+        },
+        {
+          "text": "Beaufort",
+          "count": 1,
+          "aliases": [
+            "beaufort cheese"
+          ]
+        },
+        {
+          "text": "Pule",
+          "count": 1,
+          "aliases": [
+            "donkey cheese",
+            "Pule cheese"
+          ]
+        },
+        {
+          "text": "Casu marzu",
+          "count": 1,
+          "aliases": [
+            "maggot cheese",
+            "Casu marzu cheese"
+          ]
+        },
+        {
+          "text": "Sbrinz",
+          "count": 1,
+          "aliases": [
+            "sbrinz cheese"
+          ]
+        },
+        {
+          "text": "Ossau-Iraty",
+          "count": 1,
+          "aliases": [
+            "Ossau-Iraty cheese"
+          ]
+        },
+        {
+          "text": "Farmer cheese",
+          "aliases": [
+            "farmers cheese",
+            "tvorog",
+            "twarog",
+            "pot cheese",
+            "hoop cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fromage blanc",
+          "aliases": [
+            "fromage frais",
+            "Fromage blanc cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crescenza",
+          "aliases": [
+            "stracchino",
+            "Crescenza cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Robiola",
+          "count": 1,
+          "aliases": [
+            "Robiola cheese"
+          ]
+        },
+        {
+          "text": "Bel Paese",
+          "count": 1,
+          "aliases": [
+            "Bel Paese cheese"
+          ]
+        },
+        {
+          "text": "Montasio",
+          "count": 1,
+          "aliases": [
+            "Montasio cheese"
+          ]
+        },
+        {
+          "text": "Pont-l'Évêque",
+          "aliases": [
+            "pont l eveque",
+            "Pont-l'Évêque cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Livarot",
+          "count": 1,
+          "aliases": [
+            "Livarot cheese"
+          ]
+        },
+        {
+          "text": "Brillat-Savarin",
+          "count": 1,
+          "aliases": [
+            "Brillat-Savarin cheese"
+          ]
+        },
+        {
+          "text": "Vacherin",
+          "aliases": [
+            "mont dor",
+            "vacherin mont dor",
+            "vacherin fribourgeois",
+            "Vacherin cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tomme",
+          "aliases": [
+            "tomme de savoie",
+            "Tomme cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cantal",
+          "count": 1,
+          "aliases": [
+            "Cantal cheese"
+          ]
+        },
+        {
+          "text": "Saint-Nectaire",
+          "aliases": [
+            "st nectaire",
+            "Saint-Nectaire cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bleu d'Auvergne",
+          "count": 1,
+          "aliases": [
+            "Bleu d'Auvergne cheese"
+          ]
+        },
+        {
+          "text": "Fourme d'Ambert",
+          "count": 1,
+          "aliases": [
+            "Fourme d'Ambert cheese"
+          ]
+        },
+        {
+          "text": "Crottin de Chavignol",
+          "aliases": [
+            "crottin",
+            "Crottin de Chavignol cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Valençay",
+          "count": 1,
+          "aliases": [
+            "Valençay cheese"
+          ]
+        },
+        {
+          "text": "Saint-Marcellin",
+          "aliases": [
+            "st marcellin",
+            "Saint-Marcellin cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Saint André",
+          "aliases": [
+            "st andre",
+            "Saint André cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Abondance",
+          "count": 1,
+          "aliases": [
+            "Abondance cheese"
+          ]
+        },
+        {
+          "text": "Bûcheron",
+          "count": 1,
+          "aliases": [
+            "Bûcheron cheese"
+          ]
+        },
+        {
+          "text": "Cabrales",
+          "count": 1,
+          "aliases": [
+            "Cabrales cheese"
+          ]
+        },
+        {
+          "text": "Idiazabal",
+          "count": 1,
+          "aliases": [
+            "Idiazabal cheese"
+          ]
+        },
+        {
+          "text": "Mahón",
+          "aliases": [
+            "mahon cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tetilla",
+          "count": 1,
+          "aliases": [
+            "Tetilla cheese"
+          ]
+        },
+        {
+          "text": "Requeijão",
+          "count": 1,
+          "aliases": [
+            "Requeijão cheese"
+          ]
+        },
+        {
+          "text": "Catupiry",
+          "count": 1,
+          "aliases": [
+            "Catupiry cheese"
+          ]
+        },
+        {
+          "text": "Queijo minas",
+          "aliases": [
+            "minas cheese",
+            "queijo de minas",
+            "Queijo minas cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Queso añejo",
+          "aliases": [
+            "anejo cheese",
+            "Queso añejo cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Asadero",
+          "aliases": [
+            "queso asadero",
+            "Asadero cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kashkaval",
+          "aliases": [
+            "kashkawan",
+            "Kashkaval cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sirene",
+          "aliases": [
+            "bulgarian feta",
+            "bulgarian white cheese",
+            "Sirene cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bryndza",
+          "aliases": [
+            "brinza",
+            "brynza",
+            "Bryndza cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oscypek",
+          "count": 1,
+          "aliases": [
+            "Oscypek cheese"
+          ]
+        },
+        {
+          "text": "Graviera",
+          "count": 1,
+          "aliases": [
+            "Graviera cheese"
+          ]
+        },
+        {
+          "text": "Akkawi",
+          "aliases": [
+            "akawi",
+            "Akkawi cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nabulsi",
+          "count": 1,
+          "aliases": [
+            "Nabulsi cheese"
+          ]
+        },
+        {
+          "text": "Chhena",
+          "aliases": [
+            "chenna",
+            "chhana",
+            "Chhena cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chhurpi",
+          "aliases": [
+            "churpi",
+            "yak cheese",
+            "Chhurpi cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Danbo",
+          "count": 1,
+          "aliases": [
+            "Danbo cheese"
+          ]
+        },
+        {
+          "text": "Maasdam",
+          "count": 1,
+          "aliases": [
+            "Maasdam cheese"
+          ]
+        },
+        {
+          "text": "Beemster",
+          "count": 1,
+          "aliases": [
+            "Beemster cheese"
+          ]
+        },
+        {
+          "text": "Västerbotten",
+          "aliases": [
+            "vasterbottensost",
+            "Västerbotten cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Juustoleipä",
+          "aliases": [
+            "bread cheese",
+            "leipajuusto",
+            "Juustoleipä cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stinking Bishop",
+          "count": 1,
+          "aliases": [
+            "Stinking Bishop cheese"
+          ]
+        },
+        {
+          "text": "Sage Derby",
+          "aliases": [
+            "derby",
+            "Sage Derby cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dubliner",
+          "aliases": [
+            "kerrygold dubliner",
+            "Dubliner cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cashel Blue",
+          "count": 1,
+          "aliases": [
+            "Cashel Blue cheese"
+          ]
+        },
+        {
+          "text": "Humboldt Fog",
+          "count": 1,
+          "aliases": [
+            "Humboldt Fog cheese"
+          ]
+        },
+        {
+          "text": "Maytag Blue",
+          "aliases": [
+            "maytag",
+            "Maytag Blue cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Provel",
+          "count": 1,
+          "aliases": [
+            "Provel cheese"
+          ]
+        },
+        {
+          "text": "Tête de Moine",
+          "count": 1,
+          "aliases": [
+            "Tête de Moine cheese"
+          ]
+        },
+        {
+          "text": "Fiore Sardo",
+          "count": 1,
+          "aliases": [
+            "Fiore Sardo cheese"
+          ]
+        },
+        {
+          "text": "Castelmagno",
+          "count": 1,
+          "aliases": [
+            "Castelmagno cheese"
+          ]
+        },
+        {
+          "text": "Pepato",
+          "aliases": [
+            "pecorino pepato",
+            "Pepato cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Provola",
+          "count": 1,
+          "aliases": [
+            "Provola cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d11p2",
+      "prompt": "Name something a hygienist does during a cleaning appointment",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Scaling",
+          "count": 154,
+          "aliases": [
+            "scale",
+            "scrape teeth",
+            "scraping",
+            "scrape",
+            "remove tartar",
+            "tartar removal",
+            "scrape off tartar",
+            "remove calculus",
+            "calculus removal",
+            "scale teeth",
+            "hand scaling",
+            "pick teeth",
+            "picking",
+            "remove plaque",
+            "plaque removal",
+            "scrape plaque",
+            "scrape your teeth",
+            "scrape my teeth"
+          ]
+        },
+        {
+          "text": "Polishing",
+          "count": 135,
+          "aliases": [
+            "polish",
+            "polish teeth",
+            "coronal polishing",
+            "prophy paste",
+            "brush teeth",
+            "stain removal",
+            "remove stains",
+            "gritty toothpaste",
+            "buff teeth",
+            "polish your teeth",
+            "whiten teeth",
+            "prophy cup",
+            "polish my teeth"
+          ]
+        },
+        {
+          "text": "Flossing",
+          "count": 110,
+          "aliases": [
+            "floss",
+            "floss teeth",
+            "floss your teeth",
+            "clean between teeth",
+            "floss my teeth"
+          ]
+        },
+        {
+          "text": "X-rays",
+          "count": 70,
+          "aliases": [
+            "xray",
+            "radiographs",
+            "bitewings",
+            "fmx",
+            "full mouth series",
+            "panoramic x-ray",
+            "pano",
+            "take x-rays",
+            "dental x-rays",
+            "review x-rays",
+            "lead apron",
+            "lead vest",
+            "put on lead apron",
+            "bite down",
+            "take radiographs"
+          ]
+        },
+        {
+          "text": "Fluoride treatment",
+          "count": 65,
+          "aliases": [
+            "fluoride",
+            "fluoride varnish",
+            "varnish",
+            "fluoride gel",
+            "fluoride foam",
+            "apply fluoride",
+            "fluoride tray",
+            "fluoride rinse",
+            "paint fluoride"
+          ]
+        },
+        {
+          "text": "Probing",
+          "count": 45,
+          "aliases": [
+            "periodontal probing",
+            "measure gums",
+            "gum measurements",
+            "pocket depths",
+            "perio charting",
+            "periodontal charting",
+            "poke gums",
+            "measure pockets",
+            "check gums",
+            "gum check",
+            "gum measuring",
+            "probe",
+            "measure gum pockets",
+            "poke your gums",
+            "check for gum disease",
+            "gum disease check",
+            "pocket charting",
+            "poke my gums"
+          ]
+        },
+        {
+          "text": "Examine teeth",
+          "count": 35,
+          "aliases": [
+            "exam",
+            "oral exam",
+            "look at teeth",
+            "check teeth",
+            "inspect teeth",
+            "intraoral exam",
+            "examination",
+            "check up",
+            "checkup",
+            "look in mouth",
+            "check fillings",
+            "check old fillings"
+          ]
+        },
+        {
+          "text": "Oral hygiene instruction",
+          "count": 33,
+          "aliases": [
+            "ohi",
+            "brushing instructions",
+            "teach brushing",
+            "oral hygiene education",
+            "flossing instructions",
+            "home care instructions",
+            "teach flossing",
+            "education",
+            "patient education"
+          ]
+        },
+        {
+          "text": "Small talk",
+          "count": 30,
+          "aliases": [
+            "make small talk",
+            "talk",
+            "chat",
+            "ask questions",
+            "talk to you",
+            "ask questions while your mouth is full",
+            "chit chat",
+            "ask how you are",
+            "conversation",
+            "ask about your day",
+            "ask about your weekend",
+            "ask questions while my mouth is full",
+            "ask about my day",
+            "ask about my weekend"
+          ]
+        },
+        {
+          "text": "Oral cancer screening",
+          "count": 20,
+          "aliases": [
+            "cancer screening",
+            "oral cancer exam",
+            "check for oral cancer",
+            "cancer check",
+            "oral cancer check"
+          ]
+        },
+        {
+          "text": "Ultrasonic scaling",
+          "count": 20,
+          "aliases": [
+            "ultrasonic",
+            "cavitron",
+            "ultrasonic scaler",
+            "power scaling",
+            "piezo",
+            "vibrating scraper",
+            "water scaler"
+          ]
+        },
+        {
+          "text": "Check for cavities",
+          "count": 20,
+          "aliases": [
+            "look for cavities",
+            "cavity check",
+            "explorer",
+            "explore teeth",
+            "check cavities"
+          ]
+        },
+        {
+          "text": "Blood pressure",
+          "count": 18,
+          "aliases": [
+            "take blood pressure",
+            "check blood pressure",
+            "bp",
+            "vitals",
+            "vital signs",
+            "take vitals"
+          ]
+        },
+        {
+          "text": "Rinse",
+          "count": 18,
+          "aliases": [
+            "rinse mouth",
+            "rinsing",
+            "water spray",
+            "spray water",
+            "air water syringe",
+            "rinse your mouth",
+            "spit",
+            "tell you to spit",
+            "have you spit",
+            "rinse my mouth"
+          ]
+        },
+        {
+          "text": "Suction",
+          "count": 18,
+          "aliases": [
+            "saliva ejector",
+            "suck saliva",
+            "spit sucker",
+            "suctioning",
+            "suck out spit",
+            "suck spit",
+            "suck",
+            "vacuum"
+          ]
+        },
+        {
+          "text": "Free toothbrush",
+          "count": 18,
+          "aliases": [
+            "give toothbrush",
+            "new toothbrush",
+            "goodie bag",
+            "toothbrush",
+            "swag bag",
+            "free floss",
+            "give you a toothbrush",
+            "free toothpaste"
+          ]
+        },
+        {
+          "text": "Ask if you floss",
+          "count": 16,
+          "aliases": [
+            "lecture about flossing",
+            "nag about flossing",
+            "scold you",
+            "lecture",
+            "ask how often you floss",
+            "ask about flossing",
+            "judge your flossing",
+            "ask if you've been flossing",
+            "lecture you",
+            "judge my flossing"
+          ]
+        },
+        {
+          "text": "Update medical history",
+          "count": 14,
+          "aliases": [
+            "medical history",
+            "health history",
+            "review medical history",
+            "update health history",
+            "ask about medications",
+            "review medications"
+          ]
+        },
+        {
+          "text": "Prophylaxis",
+          "count": 14,
+          "aliases": [
+            "prophy",
+            "cleaning",
+            "teeth cleaning",
+            "clean teeth",
+            "dental cleaning",
+            "clean"
+          ]
+        },
+        {
+          "text": "Sealants",
+          "count": 11,
+          "aliases": [
+            "apply sealants",
+            "dental sealants"
+          ]
+        },
+        {
+          "text": "Scaling and root planing",
+          "count": 10,
+          "aliases": [
+            "root planing",
+            "srp",
+            "deep cleaning",
+            "deep clean"
+          ]
+        },
+        {
+          "text": "Schedule next appointment",
+          "count": 9,
+          "aliases": [
+            "schedule",
+            "book next appointment",
+            "recall",
+            "schedule next visit",
+            "make next appointment",
+            "book appointment",
+            "schedule appointment"
+          ]
+        },
+        {
+          "text": "Take notes",
+          "count": 8,
+          "aliases": [
+            "charting",
+            "chart",
+            "notes",
+            "documentation",
+            "document",
+            "write notes",
+            "update chart"
+          ]
+        },
+        {
+          "text": "Intraoral photos",
+          "count": 6,
+          "aliases": [
+            "photos",
+            "pictures",
+            "intraoral camera",
+            "take pictures",
+            "take photos"
+          ]
+        },
+        {
+          "text": "Sterilize instruments",
+          "count": 6,
+          "aliases": [
+            "sterilization",
+            "sterilize",
+            "autoclave",
+            "clean instruments"
+          ]
+        },
+        {
+          "text": "Sunglasses",
+          "count": 6,
+          "aliases": [
+            "protective eyewear",
+            "safety glasses",
+            "glasses",
+            "eye protection",
+            "shades",
+            "give you glasses"
+          ]
+        },
+        {
+          "text": "Bib",
+          "count": 6,
+          "aliases": [
+            "put on bib",
+            "napkin",
+            "patient bib",
+            "put on a bib"
+          ]
+        },
+        {
+          "text": "Recline the chair",
+          "count": 6,
+          "aliases": [
+            "lean chair back",
+            "adjust chair",
+            "recline",
+            "lay chair back",
+            "lower chair",
+            "lean you back"
+          ]
+        },
+        {
+          "text": "Disclosing tablets",
+          "count": 5,
+          "aliases": [
+            "disclosing solution",
+            "plaque dye",
+            "disclosing",
+            "disclosing agent",
+            "plaque disclosing"
+          ]
+        },
+        {
+          "text": "Head and neck exam",
+          "count": 5,
+          "aliases": [
+            "extraoral exam",
+            "lymph node check",
+            "feel lymph nodes",
+            "palpate neck",
+            "neck exam",
+            "check lymph nodes",
+            "feel your neck",
+            "feel my neck"
+          ]
+        },
+        {
+          "text": "Disinfect the room",
+          "count": 5,
+          "aliases": [
+            "wipe down",
+            "disinfect operatory",
+            "disinfect chair",
+            "clean room",
+            "room setup",
+            "set up room",
+            "set up",
+            "disinfect"
+          ]
+        },
+        {
+          "text": "Tell you to open wider",
+          "count": 5,
+          "aliases": [
+            "open wide",
+            "say open wide",
+            "open wider",
+            "tell you to open"
+          ]
+        },
+        {
+          "text": "Air polishing",
+          "count": 4,
+          "aliases": [
+            "air polish",
+            "prophy jet",
+            "airflow",
+            "air flow",
+            "air polisher"
+          ]
+        },
+        {
+          "text": "Desensitizing",
+          "count": 4,
+          "aliases": [
+            "desensitizer",
+            "desensitizing agent",
+            "apply desensitizer"
+          ]
+        },
+        {
+          "text": "Impressions",
+          "count": 4,
+          "aliases": [
+            "molds",
+            "dental impressions",
+            "take impressions"
+          ]
+        },
+        {
+          "text": "Local anesthesia",
+          "count": 4,
+          "aliases": [
+            "numbing",
+            "injection",
+            "numb",
+            "shot",
+            "anesthetic",
+            "numbing shot"
+          ]
+        },
+        {
+          "text": "Topical anesthetic",
+          "count": 4,
+          "aliases": [
+            "numbing gel",
+            "topical",
+            "topical numbing",
+            "oraqix"
+          ]
+        },
+        {
+          "text": "Wear gloves",
+          "count": 4,
+          "aliases": [
+            "gloves",
+            "put on gloves",
+            "mask",
+            "wear mask",
+            "ppe",
+            "wear a mask",
+            "wear ppe"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 4,
+          "aliases": [
+            "mouth rinse",
+            "antimicrobial rinse",
+            "chlorhexidine rinse",
+            "listerine"
+          ]
+        },
+        {
+          "text": "Recommend products",
+          "count": 4,
+          "aliases": [
+            "recommend electric toothbrush",
+            "recommend toothpaste",
+            "product recommendations",
+            "recommend water flosser"
+          ]
+        },
+        {
+          "text": "Call in the dentist",
+          "aliases": [
+            "get the dentist",
+            "dentist check",
+            "dentist exam",
+            "bring in the dentist",
+            "call the dentist"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Check bite",
+          "count": 3,
+          "aliases": [
+            "occlusion check",
+            "bite check",
+            "check occlusion"
+          ]
+        },
+        {
+          "text": "Lip balm",
+          "count": 3,
+          "aliases": [
+            "vaseline",
+            "chapstick",
+            "vaseline on lips",
+            "lip moisturizer"
+          ]
+        },
+        {
+          "text": "Shine the light",
+          "count": 3,
+          "aliases": [
+            "turn on light",
+            "light",
+            "overhead light",
+            "shine light in mouth"
+          ]
+        },
+        {
+          "text": "Use a mirror",
+          "count": 3,
+          "aliases": [
+            "mirror",
+            "mouth mirror"
+          ]
+        },
+        {
+          "text": "Make your gums bleed",
+          "aliases": [
+            "make gums bleed",
+            "make you bleed",
+            "bleeding gums",
+            "make my gums bleed"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Irrigation",
+          "count": 2,
+          "aliases": [
+            "subgingival irrigation",
+            "irrigate"
+          ]
+        },
+        {
+          "text": "Local antibiotics",
+          "count": 2,
+          "aliases": [
+            "arestin",
+            "antibiotic",
+            "perio chip",
+            "periochip"
+          ]
+        },
+        {
+          "text": "Caries risk assessment",
+          "count": 2,
+          "aliases": [
+            "risk assessment",
+            "cambra"
+          ]
+        },
+        {
+          "text": "Tongue cleaning",
+          "count": 2,
+          "aliases": [
+            "scrape tongue",
+            "tongue scraping",
+            "clean tongue"
+          ]
+        },
+        {
+          "text": "Smoking cessation advice",
+          "count": 2,
+          "aliases": [
+            "tobacco cessation",
+            "quit smoking advice",
+            "smoking cessation"
+          ]
+        },
+        {
+          "text": "Diet counseling",
+          "count": 2,
+          "aliases": [
+            "nutrition counseling",
+            "nutritional counseling",
+            "diet advice"
+          ]
+        },
+        {
+          "text": "Count teeth",
+          "count": 2,
+          "aliases": [
+            "tooth charting",
+            "chart teeth"
+          ]
+        },
+        {
+          "text": "Ask about pain",
+          "count": 2,
+          "aliases": [
+            "ask about sensitivity",
+            "ask if anything hurts",
+            "ask about pain or sensitivity"
+          ]
+        },
+        {
+          "text": "Seat the patient",
+          "aliases": [
+            "greet you",
+            "greet patient",
+            "bring you back",
+            "seat you",
+            "call you back",
+            "call your name",
+            "call my name"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Clean dentures",
+          "count": 1,
+          "aliases": [
+            "denture cleaning"
+          ]
+        },
+        {
+          "text": "Laser cavity detection",
+          "count": 1,
+          "aliases": [
+            "diagnodent"
+          ]
+        },
+        {
+          "text": "Implant maintenance",
+          "count": 1,
+          "aliases": [
+            "clean implants"
+          ]
+        },
+        {
+          "text": "Gum massage",
+          "count": 1,
+          "aliases": [
+            "massage gums"
+          ]
+        },
+        {
+          "text": "Bleeding check",
+          "count": 1,
+          "aliases": [
+            "bleeding on probing",
+            "bop",
+            "check for bleeding"
+          ]
+        },
+        {
+          "text": "Saliva test",
+          "count": 1,
+          "aliases": [
+            "saliva testing"
+          ]
+        },
+        {
+          "text": "Polish fillings",
+          "count": 1,
+          "aliases": [
+            "polish restorations"
+          ]
+        },
+        {
+          "text": "Wash hands",
+          "aliases": [
+            "hand washing",
+            "handwashing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sharpen instruments",
+          "aliases": [
+            "instrument sharpening",
+            "sharpen scalers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Review treatment plan",
+          "aliases": [
+            "explain treatment",
+            "treatment plan",
+            "go over treatment"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Play music",
+          "aliases": [
+            "music",
+            "turn on tv",
+            "tv"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cotton rolls",
+          "aliases": [
+            "isolate teeth",
+            "gauze",
+            "gauzes"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d11p3",
+      "prompt": "Name a toothpaste flavor",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Mint",
+          "count": 334,
+          "aliases": [
+            "minty",
+            "regular mint",
+            "original mint",
+            "mint flavor"
+          ]
+        },
+        {
+          "text": "Spearmint",
+          "count": 100,
+          "aliases": [
+            "spear mint"
+          ]
+        },
+        {
+          "text": "Peppermint",
+          "count": 95,
+          "aliases": [
+            "pepper mint"
+          ]
+        },
+        {
+          "text": "Bubblegum",
+          "count": 85,
+          "aliases": [
+            "bubble gum",
+            "bubblegum flavor"
+          ]
+        },
+        {
+          "text": "Cinnamon",
+          "count": 58,
+          "aliases": [
+            "cinnamon rush"
+          ]
+        },
+        {
+          "text": "Strawberry",
+          "count": 50,
+          "aliases": [
+            "silly strawberry",
+            "strawberry flavor"
+          ]
+        },
+        {
+          "text": "Wintergreen",
+          "count": 40,
+          "aliases": [
+            "winter green"
+          ]
+        },
+        {
+          "text": "Cool mint",
+          "count": 25,
+          "aliases": [
+            "cool"
+          ]
+        },
+        {
+          "text": "Watermelon",
+          "count": 20,
+          "aliases": [
+            "water melon"
+          ]
+        },
+        {
+          "text": "Grape",
+          "count": 20
+        },
+        {
+          "text": "Fresh mint",
+          "count": 12,
+          "aliases": [
+            "freshmint"
+          ]
+        },
+        {
+          "text": "Orange",
+          "count": 12,
+          "aliases": [
+            "orange mango"
+          ]
+        },
+        {
+          "text": "Vanilla",
+          "count": 10,
+          "aliases": [
+            "vanilla flavor"
+          ]
+        },
+        {
+          "text": "Fruit",
+          "count": 10,
+          "aliases": [
+            "fruity",
+            "tutti frutti",
+            "mixed fruit",
+            "fruit punch",
+            "fruit flavor",
+            "bubble fruit",
+            "fruitilicious"
+          ]
+        },
+        {
+          "text": "Cherry",
+          "count": 10,
+          "aliases": [
+            "wild cherry"
+          ]
+        },
+        {
+          "text": "Herbal",
+          "count": 7,
+          "aliases": [
+            "herb"
+          ]
+        },
+        {
+          "text": "Unflavored",
+          "count": 7,
+          "aliases": [
+            "flavorless",
+            "no flavor",
+            "plain",
+            "unflavoured",
+            "flavor free"
+          ]
+        },
+        {
+          "text": "Mild mint",
+          "count": 6,
+          "aliases": [
+            "gentle mint"
+          ]
+        },
+        {
+          "text": "Cotton candy",
+          "count": 6,
+          "aliases": [
+            "cottoncandy"
+          ]
+        },
+        {
+          "text": "Chocolate",
+          "count": 6,
+          "aliases": [
+            "chocolate mint"
+          ]
+        },
+        {
+          "text": "Berry",
+          "count": 6,
+          "aliases": [
+            "berry blast",
+            "mixed berry"
+          ]
+        },
+        {
+          "text": "Clean mint",
+          "count": 5,
+          "aliases": [
+            "cleanmint"
+          ]
+        },
+        {
+          "text": "Lemon",
+          "count": 5,
+          "aliases": [
+            "lemon mint"
+          ]
+        },
+        {
+          "text": "Licorice",
+          "count": 5,
+          "aliases": [
+            "liquorice",
+            "anise",
+            "aniseed",
+            "amarelli licorice",
+            "black licorice"
+          ]
+        },
+        {
+          "text": "Vanilla mint",
+          "count": 4,
+          "aliases": [
+            "vanilla peppermint"
+          ]
+        },
+        {
+          "text": "Citrus",
+          "count": 4,
+          "aliases": [
+            "citrus mint"
+          ]
+        },
+        {
+          "text": "Baking soda",
+          "count": 4,
+          "aliases": [
+            "baking soda flavor"
+          ]
+        },
+        {
+          "text": "Mango",
+          "count": 3,
+          "aliases": [
+            "mango flavor"
+          ]
+        },
+        {
+          "text": "Raspberry",
+          "count": 3,
+          "aliases": [
+            "blue raspberry"
+          ]
+        },
+        {
+          "text": "Bacon",
+          "count": 3,
+          "aliases": [
+            "bacon flavor"
+          ]
+        },
+        {
+          "text": "Ginger",
+          "count": 3,
+          "aliases": [
+            "ginger mint"
+          ]
+        },
+        {
+          "text": "Fennel",
+          "count": 3,
+          "aliases": [
+            "fennel flavor"
+          ]
+        },
+        {
+          "text": "Salt",
+          "count": 3,
+          "aliases": [
+            "salty",
+            "salt mint",
+            "bamboo salt"
+          ]
+        },
+        {
+          "text": "Green tea",
+          "count": 3,
+          "aliases": [
+            "green tea mint",
+            "matcha"
+          ]
+        },
+        {
+          "text": "Clove",
+          "count": 3
+        },
+        {
+          "text": "Eucalyptus",
+          "count": 3,
+          "aliases": [
+            "eucalyptus mint"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 3,
+          "aliases": [
+            "coconut mint"
+          ]
+        },
+        {
+          "text": "Cinnamon mint",
+          "count": 3,
+          "aliases": [
+            "cinnamint"
+          ]
+        },
+        {
+          "text": "Cupcake",
+          "count": 2,
+          "aliases": [
+            "birthday cake"
+          ]
+        },
+        {
+          "text": "Sparkle Fun",
+          "count": 2,
+          "aliases": [
+            "sparkle",
+            "crest sparkle fun"
+          ]
+        },
+        {
+          "text": "Pickle",
+          "count": 2,
+          "aliases": [
+            "dill pickle"
+          ]
+        },
+        {
+          "text": "Jasmine",
+          "count": 2,
+          "aliases": [
+            "jasmin mint",
+            "jasmine mint"
+          ]
+        },
+        {
+          "text": "Tea tree",
+          "count": 2,
+          "aliases": [
+            "tea tree oil"
+          ]
+        },
+        {
+          "text": "Neem",
+          "count": 2,
+          "aliases": [
+            "neem toothpaste"
+          ]
+        },
+        {
+          "text": "Menthol",
+          "count": 2,
+          "aliases": [
+            "menthol mint"
+          ]
+        },
+        {
+          "text": "Strong mint",
+          "count": 2,
+          "aliases": [
+            "extra strong mint",
+            "classic strong mint",
+            "extra mint"
+          ]
+        },
+        {
+          "text": "Apple",
+          "aliases": [
+            "green apple"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Banana",
+          "count": 2
+        },
+        {
+          "text": "Charcoal mint",
+          "count": 1,
+          "aliases": [
+            "charcoal",
+            "activated charcoal"
+          ]
+        },
+        {
+          "text": "Melon",
+          "count": 1,
+          "aliases": [
+            "melon flavor"
+          ]
+        },
+        {
+          "text": "Peach",
+          "count": 1,
+          "aliases": [
+            "peach flavor"
+          ]
+        },
+        {
+          "text": "Sweet mint",
+          "count": 1,
+          "aliases": [
+            "sweetmint"
+          ]
+        },
+        {
+          "text": "Icy mint",
+          "count": 1,
+          "aliases": [
+            "ice mint",
+            "arctic mint",
+            "arctic",
+            "frosty mint",
+            "frost mint"
+          ]
+        },
+        {
+          "text": "Blueberry",
+          "count": 1
+        },
+        {
+          "text": "Lime",
+          "aliases": [
+            "lemon lime"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tropical",
+          "aliases": [
+            "tropical fruit",
+            "pineapple"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rose",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d11p4",
+      "prompt": "Name a diagnostic test a dentist might perform",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "X-ray",
+          "count": 253,
+          "aliases": [
+            "xray",
+            "radiograph",
+            "dental x-ray",
+            "dental radiograph",
+            "dental xrays",
+            "digital x-ray"
+          ]
+        },
+        {
+          "text": "Periodontal probing",
+          "count": 66,
+          "aliases": [
+            "probing",
+            "pocket depth",
+            "perio charting",
+            "periodontal charting",
+            "gum measurement",
+            "measure gums",
+            "probe",
+            "perio exam",
+            "periodontal exam",
+            "gum pocket measurement",
+            "probing depth",
+            "furcation probing",
+            "clinical attachment level",
+            "attachment level"
+          ]
+        },
+        {
+          "text": "Cold test",
+          "count": 64,
+          "aliases": [
+            "cold sensitivity test",
+            "ice test",
+            "endo ice",
+            "cold",
+            "cold testing",
+            "refrigerant spray",
+            "cold sensitivity"
+          ]
+        },
+        {
+          "text": "Oral cancer screening",
+          "count": 50,
+          "aliases": [
+            "cancer screening",
+            "oral cancer exam",
+            "oral cancer test",
+            "cancer check",
+            "oral cancer check"
+          ]
+        },
+        {
+          "text": "Percussion test",
+          "count": 45,
+          "aliases": [
+            "percussion",
+            "tap test",
+            "tapping",
+            "tapping on tooth",
+            "tooth tapping"
+          ]
+        },
+        {
+          "text": "Biopsy",
+          "count": 45,
+          "aliases": [
+            "incisional biopsy",
+            "excisional biopsy",
+            "tissue biopsy",
+            "punch biopsy"
+          ]
+        },
+        {
+          "text": "Bitewing X-ray",
+          "count": 40,
+          "aliases": [
+            "bitewing",
+            "bwx",
+            "bw",
+            "bitewing radiograph"
+          ]
+        },
+        {
+          "text": "Visual exam",
+          "count": 40,
+          "aliases": [
+            "visual inspection",
+            "oral exam",
+            "visual examination",
+            "look",
+            "exam",
+            "clinical exam",
+            "intraoral exam",
+            "checkup",
+            "check up"
+          ]
+        },
+        {
+          "text": "Panoramic X-ray",
+          "count": 35,
+          "aliases": [
+            "panorex",
+            "pano",
+            "opg",
+            "panoramic",
+            "panoramic radiograph",
+            "orthopantomogram",
+            "panoramic xray"
+          ]
+        },
+        {
+          "text": "Pulp vitality test",
+          "count": 35,
+          "aliases": [
+            "vitality test",
+            "pulp test",
+            "pulp testing",
+            "vitality testing",
+            "sensibility test",
+            "pulp sensibility test"
+          ]
+        },
+        {
+          "text": "Bite test",
+          "count": 30,
+          "aliases": [
+            "tooth slooth",
+            "bite stick",
+            "bite test for cracks",
+            "crack test",
+            "fracfinder",
+            "tooth sleuth",
+            "bite block test",
+            "cotton roll test"
+          ]
+        },
+        {
+          "text": "CBCT",
+          "count": 25,
+          "aliases": [
+            "cone beam ct",
+            "cone beam",
+            "3d x-ray",
+            "cone beam computed tomography",
+            "cone beam scan"
+          ]
+        },
+        {
+          "text": "Periapical X-ray",
+          "count": 18,
+          "aliases": [
+            "periapical",
+            "pa",
+            "periapical radiograph",
+            "pa x-ray",
+            "pa xray"
+          ]
+        },
+        {
+          "text": "Electric pulp test",
+          "count": 18,
+          "aliases": [
+            "ept",
+            "pulp tester",
+            "electric pulp tester",
+            "electric pulp testing"
+          ]
+        },
+        {
+          "text": "Palpation",
+          "count": 15,
+          "aliases": [
+            "palpate",
+            "palpation test"
+          ]
+        },
+        {
+          "text": "Explorer check",
+          "count": 15,
+          "aliases": [
+            "explorer",
+            "tactile exam",
+            "explorer test",
+            "tactile examination",
+            "check for cavities",
+            "cavity check",
+            "caries detection",
+            "cavity detection"
+          ]
+        },
+        {
+          "text": "Blood pressure",
+          "count": 15,
+          "aliases": [
+            "bp",
+            "blood pressure check",
+            "vitals",
+            "vital signs"
+          ]
+        },
+        {
+          "text": "Heat test",
+          "count": 10,
+          "aliases": [
+            "hot test",
+            "heat testing",
+            "warm test"
+          ]
+        },
+        {
+          "text": "Transillumination",
+          "count": 10,
+          "aliases": [
+            "foti",
+            "light test",
+            "transillumination test"
+          ]
+        },
+        {
+          "text": "Mobility test",
+          "count": 10,
+          "aliases": [
+            "tooth mobility",
+            "mobility",
+            "wiggle test",
+            "mobility testing"
+          ]
+        },
+        {
+          "text": "Occlusal analysis",
+          "count": 10,
+          "aliases": [
+            "bite check",
+            "occlusion check",
+            "articulating paper",
+            "check bite",
+            "occlusal exam",
+            "bite analysis",
+            "occlusion",
+            "t scan",
+            "tscan",
+            "digital occlusal analysis",
+            "shimstock"
+          ]
+        },
+        {
+          "text": "Saliva test",
+          "count": 10,
+          "aliases": [
+            "salivary flow test",
+            "saliva testing",
+            "spit test",
+            "salivary test",
+            "saliva ph test",
+            "ph test",
+            "oraldna",
+            "salivary diagnostics"
+          ]
+        },
+        {
+          "text": "TMJ exam",
+          "count": 10,
+          "aliases": [
+            "jaw exam",
+            "tmj palpation",
+            "tmd exam",
+            "jaw joint exam",
+            "tmj evaluation",
+            "tmj"
+          ]
+        },
+        {
+          "text": "Laser cavity detection",
+          "count": 8,
+          "aliases": [
+            "diagnodent",
+            "laser fluorescence",
+            "cavity laser",
+            "laser caries detection"
+          ]
+        },
+        {
+          "text": "Intraoral photos",
+          "count": 8,
+          "aliases": [
+            "intraoral camera",
+            "photos",
+            "photographs",
+            "pictures"
+          ]
+        },
+        {
+          "text": "Full mouth series",
+          "count": 6,
+          "aliases": [
+            "fmx",
+            "full mouth x-rays",
+            "fmx series",
+            "full mouth xrays"
+          ]
+        },
+        {
+          "text": "Bleeding on probing",
+          "count": 6,
+          "aliases": [
+            "bop",
+            "bleeding index",
+            "gingival index"
+          ]
+        },
+        {
+          "text": "Study models",
+          "count": 6,
+          "aliases": [
+            "impressions",
+            "diagnostic casts",
+            "models",
+            "molds",
+            "diagnostic models"
+          ]
+        },
+        {
+          "text": "Lymph node exam",
+          "count": 6,
+          "aliases": [
+            "neck exam",
+            "head and neck exam",
+            "lymph node palpation",
+            "extraoral exam"
+          ]
+        },
+        {
+          "text": "Cephalometric X-ray",
+          "count": 6,
+          "aliases": [
+            "ceph",
+            "cephalometric",
+            "lateral ceph",
+            "cephalogram"
+          ]
+        },
+        {
+          "text": "CT scan",
+          "count": 6,
+          "aliases": [
+            "ct",
+            "cat scan",
+            "computed tomography"
+          ]
+        },
+        {
+          "text": "Blood test",
+          "count": 6,
+          "aliases": [
+            "bloodwork",
+            "blood work",
+            "cbc",
+            "complete blood count",
+            "hemoglobin"
+          ]
+        },
+        {
+          "text": "Digital scan",
+          "count": 6,
+          "aliases": [
+            "intraoral scan",
+            "intraoral scanner",
+            "itero",
+            "digital impression"
+          ]
+        },
+        {
+          "text": "Thermal test",
+          "count": 5,
+          "aliases": [
+            "thermal testing",
+            "thermal sensitivity test"
+          ]
+        },
+        {
+          "text": "Brush biopsy",
+          "count": 5,
+          "aliases": [
+            "oralcdx",
+            "oral cdx"
+          ]
+        },
+        {
+          "text": "Blood sugar test",
+          "count": 5,
+          "aliases": [
+            "glucose test",
+            "blood glucose",
+            "finger stick",
+            "glucometer",
+            "a1c",
+            "hba1c",
+            "blood sugar"
+          ]
+        },
+        {
+          "text": "Caries risk assessment",
+          "count": 5,
+          "aliases": [
+            "cambra",
+            "cavity risk assessment"
+          ]
+        },
+        {
+          "text": "MRI",
+          "count": 4,
+          "aliases": [
+            "magnetic resonance imaging"
+          ]
+        },
+        {
+          "text": "VELscope",
+          "count": 4,
+          "aliases": [
+            "fluorescence visualization",
+            "oral cancer light",
+            "autofluorescence",
+            "tissue fluorescence"
+          ]
+        },
+        {
+          "text": "Caries detector dye",
+          "count": 3,
+          "aliases": [
+            "caries detector",
+            "caries dye",
+            "caries detecting dye"
+          ]
+        },
+        {
+          "text": "Bacterial culture",
+          "count": 3,
+          "aliases": [
+            "culture",
+            "microbial test",
+            "culture and sensitivity",
+            "swab",
+            "bacteria test"
+          ]
+        },
+        {
+          "text": "Plaque index",
+          "count": 3,
+          "aliases": [
+            "plaque score",
+            "disclosing",
+            "disclosing tablets"
+          ]
+        },
+        {
+          "text": "Range of motion",
+          "count": 3,
+          "aliases": [
+            "mouth opening",
+            "maximum opening",
+            "jaw range of motion",
+            "maximum interincisal opening"
+          ]
+        },
+        {
+          "text": "Occlusal X-ray",
+          "count": 3,
+          "aliases": [
+            "occlusal radiograph",
+            "occlusal film"
+          ]
+        },
+        {
+          "text": "Sleep study",
+          "count": 3,
+          "aliases": [
+            "home sleep test",
+            "polysomnography",
+            "sleep apnea test"
+          ]
+        },
+        {
+          "text": "Toluidine blue",
+          "count": 3,
+          "aliases": [
+            "tblue",
+            "toluidine blue dye"
+          ]
+        },
+        {
+          "text": "Anesthetic test",
+          "count": 3,
+          "aliases": [
+            "selective anesthesia",
+            "selective anesthesia test",
+            "selective anesthetic test"
+          ]
+        },
+        {
+          "text": "Pulse oximetry",
+          "count": 3,
+          "aliases": [
+            "pulse ox",
+            "oxygen saturation",
+            "o2 sat"
+          ]
+        },
+        {
+          "text": "INR",
+          "count": 3,
+          "aliases": [
+            "pt/inr",
+            "prothrombin time"
+          ]
+        },
+        {
+          "text": "Ultrasound",
+          "count": 2,
+          "aliases": [
+            "ultrasonography"
+          ]
+        },
+        {
+          "text": "HPV test",
+          "count": 2,
+          "aliases": [
+            "hpv screening"
+          ]
+        },
+        {
+          "text": "Cytology",
+          "count": 2,
+          "aliases": [
+            "exfoliative cytology",
+            "smear"
+          ]
+        },
+        {
+          "text": "Test cavity",
+          "count": 2,
+          "aliases": [
+            "cavity test"
+          ]
+        },
+        {
+          "text": "Methylene blue",
+          "count": 2,
+          "aliases": [
+            "dye test",
+            "staining",
+            "crack dye"
+          ]
+        },
+        {
+          "text": "Breath test",
+          "count": 2,
+          "aliases": [
+            "halimeter",
+            "halitosis test",
+            "bad breath test"
+          ]
+        },
+        {
+          "text": "Allergy test",
+          "count": 2,
+          "aliases": [
+            "patch test",
+            "allergy testing",
+            "latex allergy test"
+          ]
+        },
+        {
+          "text": "COVID test",
+          "count": 2,
+          "aliases": [
+            "covid-19 test",
+            "rapid test",
+            "covid"
+          ]
+        },
+        {
+          "text": "Sialography",
+          "count": 2,
+          "aliases": [
+            "sialogram"
+          ]
+        },
+        {
+          "text": "Sinus tract tracing",
+          "count": 2,
+          "aliases": [
+            "gutta percha tracing",
+            "tracing",
+            "fistula tracing"
+          ]
+        },
+        {
+          "text": "Fremitus test",
+          "count": 2,
+          "aliases": [
+            "fremitus"
+          ]
+        },
+        {
+          "text": "Laser Doppler flowmetry",
+          "count": 1,
+          "aliases": [
+            "laser doppler"
+          ]
+        },
+        {
+          "text": "Taste test",
+          "count": 1,
+          "aliases": [
+            "gustatory test"
+          ]
+        },
+        {
+          "text": "Fine needle aspiration",
+          "count": 1,
+          "aliases": [
+            "fna",
+            "needle aspiration"
+          ]
+        },
+        {
+          "text": "Neurosensory test",
+          "aliases": [
+            "two point discrimination",
+            "nerve test",
+            "sensory test",
+            "paresthesia test"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Caries bacteria test",
+          "aliases": [
+            "strep mutans test",
+            "lactobacillus count",
+            "caries activity test",
+            "snyder test",
+            "cariscreen",
+            "atp test"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Genetic test",
+          "aliases": [
+            "il-1 test",
+            "genetic testing",
+            "dna test"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pulse",
+          "aliases": [
+            "heart rate",
+            "pulse check"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Temperature check",
+          "aliases": [
+            "temperature",
+            "thermometer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Recession measurement",
+          "aliases": [
+            "gingival recession",
+            "recession"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d11p5",
+      "prompt": "Name a nervous habit",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Nail biting",
+          "count": 257,
+          "aliases": [
+            "biting nails",
+            "bite nails",
+            "chewing nails",
+            "biting fingernails",
+            "fingernail biting",
+            "onychophagia",
+            "biting your nails",
+            "finger biting",
+            "biting fingers",
+            "chewing fingers",
+            "biting my nails"
+          ]
+        },
+        {
+          "text": "Leg bouncing",
+          "count": 70,
+          "aliases": [
+            "leg shaking",
+            "bouncing leg",
+            "shaking leg",
+            "jiggling leg",
+            "knee bouncing",
+            "bouncing knee",
+            "leg jiggling",
+            "shaking knee",
+            "bouncing your leg",
+            "leg bounce",
+            "swinging legs",
+            "leg swinging",
+            "bouncing my leg"
+          ]
+        },
+        {
+          "text": "Foot tapping",
+          "count": 64,
+          "aliases": [
+            "tapping foot",
+            "toe tapping",
+            "tapping feet",
+            "tapping toes",
+            "tapping your foot",
+            "tapping my foot"
+          ]
+        },
+        {
+          "text": "Hair twirling",
+          "count": 45,
+          "aliases": [
+            "twirling hair",
+            "playing with hair",
+            "twisting hair",
+            "touching hair",
+            "hair twisting",
+            "twirl hair",
+            "playing with your hair",
+            "playing with my hair"
+          ]
+        },
+        {
+          "text": "Knuckle cracking",
+          "count": 37,
+          "aliases": [
+            "cracking knuckles",
+            "crack knuckles",
+            "popping knuckles",
+            "cracking your knuckles",
+            "popping fingers",
+            "cracking fingers",
+            "cracking my knuckles"
+          ]
+        },
+        {
+          "text": "Pacing",
+          "count": 35,
+          "aliases": [
+            "pace",
+            "walking back and forth"
+          ]
+        },
+        {
+          "text": "Teeth grinding",
+          "count": 35,
+          "aliases": [
+            "grinding teeth",
+            "bruxism",
+            "grinding",
+            "grinding your teeth",
+            "grinding my teeth"
+          ]
+        },
+        {
+          "text": "Finger tapping",
+          "count": 30,
+          "aliases": [
+            "tapping fingers",
+            "drumming fingers",
+            "finger drumming",
+            "tapping",
+            "drumming"
+          ]
+        },
+        {
+          "text": "Lip biting",
+          "count": 30,
+          "aliases": [
+            "biting lip",
+            "chewing lip",
+            "lip chewing",
+            "biting your lip",
+            "biting my lip"
+          ]
+        },
+        {
+          "text": "Fidgeting",
+          "count": 30,
+          "aliases": [
+            "fidget",
+            "fidgety"
+          ]
+        },
+        {
+          "text": "Pen clicking",
+          "count": 25,
+          "aliases": [
+            "clicking pen",
+            "click pen",
+            "pen click",
+            "clicking a pen"
+          ]
+        },
+        {
+          "text": "Chewing pen",
+          "count": 20,
+          "aliases": [
+            "pen chewing",
+            "chewing pencil",
+            "biting pen",
+            "biting pencil",
+            "chewing on pen",
+            "pencil chewing"
+          ]
+        },
+        {
+          "text": "Cheek biting",
+          "count": 15,
+          "aliases": [
+            "biting cheek",
+            "chewing cheek",
+            "cheek chewing",
+            "biting inside of mouth",
+            "biting inside of cheek"
+          ]
+        },
+        {
+          "text": "Hair pulling",
+          "count": 15,
+          "aliases": [
+            "trichotillomania",
+            "pulling hair",
+            "eyelash pulling",
+            "eyebrow pulling",
+            "hair plucking",
+            "trich"
+          ]
+        },
+        {
+          "text": "Skin picking",
+          "count": 15,
+          "aliases": [
+            "picking skin",
+            "dermatillomania",
+            "picking at skin",
+            "picking at face",
+            "picking pimples",
+            "popping pimples",
+            "face picking"
+          ]
+        },
+        {
+          "text": "Cuticle picking",
+          "count": 15,
+          "aliases": [
+            "picking cuticles",
+            "picking at cuticles",
+            "cuticle biting",
+            "picking nails",
+            "nail picking",
+            "biting cuticles",
+            "hangnail picking"
+          ]
+        },
+        {
+          "text": "Jaw clenching",
+          "count": 15,
+          "aliases": [
+            "clenching jaw",
+            "clenching",
+            "clenching teeth",
+            "clenching my jaw",
+            "clenching my teeth"
+          ]
+        },
+        {
+          "text": "Smoking",
+          "count": 15,
+          "aliases": [
+            "cigarettes",
+            "vaping",
+            "smoke",
+            "vape"
+          ]
+        },
+        {
+          "text": "Stress eating",
+          "count": 15,
+          "aliases": [
+            "emotional eating",
+            "overeating",
+            "eating",
+            "snacking",
+            "nervous eating"
+          ]
+        },
+        {
+          "text": "Checking phone",
+          "count": 15,
+          "aliases": [
+            "phone checking",
+            "scrolling phone",
+            "looking at phone",
+            "phone",
+            "scrolling",
+            "doomscrolling",
+            "playing with phone"
+          ]
+        },
+        {
+          "text": "Chewing gum",
+          "count": 10,
+          "aliases": [
+            "gum",
+            "gum chewing",
+            "popping gum"
+          ]
+        },
+        {
+          "text": "Twiddling thumbs",
+          "count": 10,
+          "aliases": [
+            "thumb twiddling",
+            "twiddle thumbs"
+          ]
+        },
+        {
+          "text": "Thumb sucking",
+          "count": 8,
+          "aliases": [
+            "sucking thumb"
+          ]
+        },
+        {
+          "text": "Scratching",
+          "count": 8,
+          "aliases": [
+            "scratching head",
+            "scratch"
+          ]
+        },
+        {
+          "text": "Rambling",
+          "count": 8,
+          "aliases": [
+            "talking too much",
+            "talking fast",
+            "babbling",
+            "over talking"
+          ]
+        },
+        {
+          "text": "Nervous laughter",
+          "count": 8,
+          "aliases": [
+            "laughing",
+            "giggling",
+            "nervous laugh",
+            "laughing nervously"
+          ]
+        },
+        {
+          "text": "Throat clearing",
+          "count": 8,
+          "aliases": [
+            "clearing throat",
+            "clear throat",
+            "nervous cough",
+            "coughing"
+          ]
+        },
+        {
+          "text": "Hand wringing",
+          "count": 8,
+          "aliases": [
+            "wringing hands",
+            "rubbing hands",
+            "hand rubbing",
+            "rubbing hands together",
+            "rubbing fingers together"
+          ]
+        },
+        {
+          "text": "Rocking",
+          "count": 6,
+          "aliases": [
+            "rocking back and forth",
+            "swaying"
+          ]
+        },
+        {
+          "text": "Saying um",
+          "count": 6,
+          "aliases": [
+            "um",
+            "umm",
+            "filler words",
+            "saying like",
+            "uh"
+          ]
+        },
+        {
+          "text": "Touching face",
+          "count": 6,
+          "aliases": [
+            "face touching",
+            "rubbing face",
+            "touching nose",
+            "rubbing nose"
+          ]
+        },
+        {
+          "text": "Pen tapping",
+          "count": 6,
+          "aliases": [
+            "tapping pen",
+            "tapping pencil",
+            "pencil tapping"
+          ]
+        },
+        {
+          "text": "Fiddling with jewelry",
+          "count": 6,
+          "aliases": [
+            "twisting ring",
+            "playing with ring",
+            "spinning ring",
+            "fidgeting with jewelry",
+            "playing with necklace"
+          ]
+        },
+        {
+          "text": "Lip licking",
+          "count": 6,
+          "aliases": [
+            "licking lips",
+            "lick lips"
+          ]
+        },
+        {
+          "text": "Nose picking",
+          "count": 6,
+          "aliases": [
+            "picking nose"
+          ]
+        },
+        {
+          "text": "Doodling",
+          "count": 6,
+          "aliases": [
+            "doodle",
+            "drawing"
+          ]
+        },
+        {
+          "text": "Humming",
+          "count": 5,
+          "aliases": [
+            "hum"
+          ]
+        },
+        {
+          "text": "Neck cracking",
+          "count": 5,
+          "aliases": [
+            "cracking neck",
+            "crack neck",
+            "popping neck"
+          ]
+        },
+        {
+          "text": "Blinking",
+          "count": 4,
+          "aliases": [
+            "excessive blinking",
+            "rapid blinking"
+          ]
+        },
+        {
+          "text": "Whistling",
+          "count": 4,
+          "aliases": [
+            "whistle"
+          ]
+        },
+        {
+          "text": "Scab picking",
+          "count": 4,
+          "aliases": [
+            "picking scabs"
+          ]
+        },
+        {
+          "text": "Lip picking",
+          "count": 4,
+          "aliases": [
+            "picking lips",
+            "peeling lips",
+            "lip peeling"
+          ]
+        },
+        {
+          "text": "Fixing hair",
+          "count": 4,
+          "aliases": [
+            "adjusting hair",
+            "tucking hair behind ear",
+            "running fingers through hair",
+            "running hands through hair"
+          ]
+        },
+        {
+          "text": "Stuttering",
+          "count": 3,
+          "aliases": [
+            "stammering"
+          ]
+        },
+        {
+          "text": "Sniffing",
+          "count": 3,
+          "aliases": [
+            "sniffling"
+          ]
+        },
+        {
+          "text": "Pen spinning",
+          "count": 3,
+          "aliases": [
+            "spinning pen",
+            "twirling pen",
+            "fiddling with pen",
+            "playing with pen"
+          ]
+        },
+        {
+          "text": "Fidget spinner",
+          "count": 3,
+          "aliases": [
+            "fidget toy",
+            "fidget cube",
+            "stress ball",
+            "squeezing stress ball"
+          ]
+        },
+        {
+          "text": "Chewing ice",
+          "count": 3,
+          "aliases": [
+            "ice chewing"
+          ]
+        },
+        {
+          "text": "Chewing on clothes",
+          "count": 3,
+          "aliases": [
+            "chewing shirt",
+            "chewing sleeve",
+            "chewing collar",
+            "chewing hoodie strings",
+            "chewing drawstrings"
+          ]
+        },
+        {
+          "text": "Label peeling",
+          "count": 3,
+          "aliases": [
+            "peeling labels",
+            "picking labels"
+          ]
+        },
+        {
+          "text": "Sighing",
+          "count": 3,
+          "aliases": [
+            "sigh"
+          ]
+        },
+        {
+          "text": "Rubbing neck",
+          "count": 3,
+          "aliases": [
+            "neck rubbing"
+          ]
+        },
+        {
+          "text": "Adjusting glasses",
+          "count": 3,
+          "aliases": [
+            "pushing up glasses",
+            "fixing glasses"
+          ]
+        },
+        {
+          "text": "Stress cleaning",
+          "count": 3,
+          "aliases": [
+            "cleaning",
+            "organizing",
+            "tidying"
+          ]
+        },
+        {
+          "text": "Chewing hair",
+          "count": 2,
+          "aliases": [
+            "hair chewing"
+          ]
+        },
+        {
+          "text": "Ear pulling",
+          "count": 2,
+          "aliases": [
+            "tugging ear",
+            "ear tugging",
+            "pulling ear"
+          ]
+        },
+        {
+          "text": "Crossing arms",
+          "count": 2,
+          "aliases": [
+            "arm crossing",
+            "folded arms"
+          ]
+        },
+        {
+          "text": "Tongue biting",
+          "count": 2,
+          "aliases": [
+            "biting tongue"
+          ]
+        },
+        {
+          "text": "Snapping fingers",
+          "count": 2,
+          "aliases": [
+            "finger snapping"
+          ]
+        },
+        {
+          "text": "Pulling sleeves",
+          "count": 2,
+          "aliases": [
+            "sweater paws",
+            "pulling sleeves over hands",
+            "tugging sleeves"
+          ]
+        },
+        {
+          "text": "Chewing straws",
+          "count": 2,
+          "aliases": [
+            "biting straws",
+            "straw chewing"
+          ]
+        },
+        {
+          "text": "Checking the time",
+          "count": 2,
+          "aliases": [
+            "looking at watch",
+            "checking watch",
+            "clock watching"
+          ]
+        },
+        {
+          "text": "Jingling keys",
+          "count": 2,
+          "aliases": [
+            "jingling coins",
+            "keys jingling"
+          ]
+        },
+        {
+          "text": "Playing with zipper",
+          "count": 2,
+          "aliases": [
+            "zipper pulling",
+            "zipping and unzipping"
+          ]
+        },
+        {
+          "text": "Picking at clothes",
+          "count": 2,
+          "aliases": [
+            "picking lint",
+            "pulling threads"
+          ]
+        },
+        {
+          "text": "Beard stroking",
+          "aliases": [
+            "stroking beard",
+            "tugging beard",
+            "touching beard",
+            "playing with beard"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shifting weight",
+          "count": 1,
+          "aliases": [
+            "shifting"
+          ]
+        },
+        {
+          "text": "Leg crossing",
+          "count": 1,
+          "aliases": [
+            "crossing legs",
+            "recrossing legs"
+          ]
+        },
+        {
+          "text": "Over-apologizing",
+          "count": 1,
+          "aliases": [
+            "apologizing",
+            "excessive apologizing"
+          ]
+        },
+        {
+          "text": "Cracking toes",
+          "count": 1,
+          "aliases": [
+            "toe cracking"
+          ]
+        },
+        {
+          "text": "Rubbing eyes",
+          "count": 1,
+          "aliases": [
+            "eye rubbing"
+          ]
+        },
+        {
+          "text": "Clenching fists",
+          "aliases": [
+            "fist clenching",
+            "clenching hands"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Back cracking",
+          "aliases": [
+            "cracking back",
+            "cracking your back",
+            "cracking my back"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubber band snapping",
+          "aliases": [
+            "snapping rubber band",
+            "hair tie snapping",
+            "playing with hair tie"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tearing paper",
+          "aliases": [
+            "ripping paper",
+            "shredding napkins",
+            "tearing napkins",
+            "ripping napkins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tongue clicking",
+          "aliases": [
+            "clicking tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Teeth tapping",
+          "aliases": [
+            "tapping teeth",
+            "clicking teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yawning",
+          "aliases": [
+            "yawn"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spinning in chair",
+          "aliases": [
+            "swiveling chair",
+            "spinning chair",
+            "chair spinning"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Peeling nail polish",
+          "aliases": [
+            "picking nail polish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Applying lip balm",
+          "aliases": [
+            "chapstick",
+            "reapplying chapstick"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stress shopping",
+          "aliases": [
+            "retail therapy",
+            "shopping"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Talking to yourself",
+          "aliases": [
+            "self talk",
+            "muttering",
+            "talking to self"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Counting",
+          "aliases": [
+            "counting things"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d11p6",
+      "prompt": "Name a cell, layer, or structure you'd study in oral histology",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Enamel",
+          "count": 140,
+          "aliases": [
+            "tooth enamel"
+          ]
+        },
+        {
+          "text": "Dentin",
+          "count": 105,
+          "aliases": [
+            "dentine"
+          ]
+        },
+        {
+          "text": "Pulp",
+          "count": 70,
+          "aliases": [
+            "dental pulp",
+            "pulp tissue"
+          ]
+        },
+        {
+          "text": "Cementum",
+          "count": 45,
+          "aliases": [
+            "cement"
+          ]
+        },
+        {
+          "text": "Periodontal ligament",
+          "count": 40,
+          "aliases": [
+            "pdl",
+            "periodontal membrane",
+            "perio ligament"
+          ]
+        },
+        {
+          "text": "Odontoblasts",
+          "count": 40,
+          "aliases": [
+            "odontoblast layer",
+            "odontoblastic layer"
+          ]
+        },
+        {
+          "text": "Ameloblasts",
+          "count": 40,
+          "aliases": [
+            "ameloblast layer"
+          ]
+        },
+        {
+          "text": "Dentinal tubules",
+          "count": 25,
+          "aliases": [
+            "tubules",
+            "dentin tubules",
+            "dentinal tubes"
+          ]
+        },
+        {
+          "text": "Enamel rods",
+          "count": 20,
+          "aliases": [
+            "enamel prisms",
+            "rods",
+            "prisms"
+          ]
+        },
+        {
+          "text": "Cementoblasts",
+          "count": 17
+        },
+        {
+          "text": "Fibroblasts",
+          "count": 17
+        },
+        {
+          "text": "Osteoblasts",
+          "count": 11
+        },
+        {
+          "text": "Osteoclasts",
+          "count": 11
+        },
+        {
+          "text": "Alveolar bone",
+          "count": 11,
+          "aliases": [
+            "alveolar process",
+            "bone",
+            "jawbone"
+          ]
+        },
+        {
+          "text": "Gingiva",
+          "count": 11,
+          "aliases": [
+            "gums",
+            "gum tissue",
+            "gingival tissue"
+          ]
+        },
+        {
+          "text": "Junctional epithelium",
+          "count": 11,
+          "aliases": [
+            "je",
+            "epithelial attachment"
+          ]
+        },
+        {
+          "text": "Stratified squamous epithelium",
+          "count": 11,
+          "aliases": [
+            "squamous epithelium",
+            "stratified epithelium",
+            "squamous cells",
+            "keratinocytes"
+          ]
+        },
+        {
+          "text": "Taste buds",
+          "count": 9,
+          "aliases": [
+            "taste cells"
+          ]
+        },
+        {
+          "text": "Lamina propria",
+          "count": 7,
+          "aliases": [
+            "lamina propia"
+          ]
+        },
+        {
+          "text": "Papillae",
+          "count": 7,
+          "aliases": [
+            "tongue papillae",
+            "lingual papillae",
+            "papilla"
+          ]
+        },
+        {
+          "text": "Salivary glands",
+          "count": 7,
+          "aliases": [
+            "minor salivary glands",
+            "major salivary glands"
+          ]
+        },
+        {
+          "text": "Dental papilla",
+          "count": 7,
+          "aliases": [
+            "dental papillae"
+          ]
+        },
+        {
+          "text": "Enamel organ",
+          "count": 7,
+          "aliases": [
+            "dental organ"
+          ]
+        },
+        {
+          "text": "Epithelium",
+          "count": 7,
+          "aliases": [
+            "epithelial cells",
+            "epithelial layer",
+            "oral epithelium",
+            "oral mucosal epithelium"
+          ]
+        },
+        {
+          "text": "Hertwig's epithelial root sheath",
+          "count": 7,
+          "aliases": [
+            "hers",
+            "hertwig root sheath",
+            "hertwigs root sheath",
+            "root sheath",
+            "hertwigs sheath",
+            "epithelial root sheath"
+          ]
+        },
+        {
+          "text": "Dentinoenamel junction",
+          "count": 7,
+          "aliases": [
+            "dej",
+            "dentino-enamel junction",
+            "dentin enamel junction"
+          ]
+        },
+        {
+          "text": "Cementoenamel junction",
+          "count": 7,
+          "aliases": [
+            "cej",
+            "cemento-enamel junction"
+          ]
+        },
+        {
+          "text": "Sharpey's fibers",
+          "count": 7,
+          "aliases": [
+            "sharpey fibers",
+            "sharpeys fibres",
+            "sharpey"
+          ]
+        },
+        {
+          "text": "Collagen fibers",
+          "count": 6,
+          "aliases": [
+            "collagen",
+            "type i collagen",
+            "collagen fibres"
+          ]
+        },
+        {
+          "text": "Bud, cap and bell stages",
+          "count": 6,
+          "aliases": [
+            "bud stage",
+            "cap stage",
+            "bell stage",
+            "bell",
+            "bud",
+            "cap and bell",
+            "tooth development stages"
+          ]
+        },
+        {
+          "text": "Predentin",
+          "count": 4,
+          "aliases": [
+            "predentine"
+          ]
+        },
+        {
+          "text": "Lines of Retzius",
+          "count": 4,
+          "aliases": [
+            "striae of retzius",
+            "retzius lines",
+            "incremental lines of retzius",
+            "brown striae of retzius",
+            "striae"
+          ]
+        },
+        {
+          "text": "Hydroxyapatite",
+          "count": 4,
+          "aliases": [
+            "hydroxyapatite crystals",
+            "apatite",
+            "enamel crystals",
+            "crystallites"
+          ]
+        },
+        {
+          "text": "Oral mucosa",
+          "count": 4,
+          "aliases": [
+            "mucosa",
+            "mucous membrane"
+          ]
+        },
+        {
+          "text": "Submucosa",
+          "count": 4,
+          "aliases": [
+            "submucosal layer"
+          ]
+        },
+        {
+          "text": "Rete pegs",
+          "count": 4,
+          "aliases": [
+            "rete ridges",
+            "epithelial ridges",
+            "rete"
+          ]
+        },
+        {
+          "text": "Dental follicle",
+          "count": 4,
+          "aliases": [
+            "dental sac",
+            "follicle"
+          ]
+        },
+        {
+          "text": "Stellate reticulum",
+          "count": 4,
+          "aliases": [
+            "stellate reticulum cells"
+          ]
+        },
+        {
+          "text": "Dental lamina",
+          "count": 4,
+          "aliases": [
+            "dental lamina cells"
+          ]
+        },
+        {
+          "text": "Tooth germ",
+          "count": 4,
+          "aliases": [
+            "tooth bud"
+          ]
+        },
+        {
+          "text": "Fungiform papillae",
+          "count": 4,
+          "aliases": [
+            "fungiform"
+          ]
+        },
+        {
+          "text": "Filiform papillae",
+          "count": 4,
+          "aliases": [
+            "filiform"
+          ]
+        },
+        {
+          "text": "Circumvallate papillae",
+          "count": 4,
+          "aliases": [
+            "circumvallate",
+            "vallate papillae",
+            "vallate"
+          ]
+        },
+        {
+          "text": "Neural crest cells",
+          "count": 4,
+          "aliases": [
+            "neural crest",
+            "ectomesenchyme"
+          ]
+        },
+        {
+          "text": "Pulp chamber",
+          "count": 4,
+          "aliases": [
+            "coronal pulp"
+          ]
+        },
+        {
+          "text": "Root canal",
+          "count": 4,
+          "aliases": [
+            "pulp canal",
+            "radicular pulp"
+          ]
+        },
+        {
+          "text": "Sulcular epithelium",
+          "count": 4,
+          "aliases": [
+            "crevicular epithelium"
+          ]
+        },
+        {
+          "text": "Lamina dura",
+          "count": 4,
+          "aliases": [
+            "cribriform plate",
+            "alveolar bone proper",
+            "bundle bone"
+          ]
+        },
+        {
+          "text": "Basement membrane",
+          "count": 4,
+          "aliases": [
+            "basal lamina"
+          ]
+        },
+        {
+          "text": "Acini",
+          "count": 4,
+          "aliases": [
+            "acinar cells",
+            "acinus",
+            "serous acini",
+            "mucous acini"
+          ]
+        },
+        {
+          "text": "Inner enamel epithelium",
+          "count": 4,
+          "aliases": [
+            "iee",
+            "inner dental epithelium"
+          ]
+        },
+        {
+          "text": "Epithelial rests of Malassez",
+          "count": 4,
+          "aliases": [
+            "rests of malassez",
+            "malassez rests",
+            "cell rests of malassez",
+            "erm"
+          ]
+        },
+        {
+          "text": "Tomes' process",
+          "count": 4,
+          "aliases": [
+            "tomes processes"
+          ]
+        },
+        {
+          "text": "Odontoblastic process",
+          "count": 4,
+          "aliases": [
+            "odontoblast process",
+            "tomes fiber",
+            "tomes fibril"
+          ]
+        },
+        {
+          "text": "Secondary dentin",
+          "count": 4,
+          "aliases": [
+            "secondary dentine"
+          ]
+        },
+        {
+          "text": "Tertiary dentin",
+          "count": 4,
+          "aliases": [
+            "reparative dentin",
+            "reactionary dentin",
+            "reparative dentine",
+            "tertiary dentine"
+          ]
+        },
+        {
+          "text": "Osteocytes",
+          "count": 4
+        },
+        {
+          "text": "Cementocytes",
+          "count": 4
+        },
+        {
+          "text": "Cell-free zone of Weil",
+          "count": 4,
+          "aliases": [
+            "zone of weil",
+            "cell free zone",
+            "weil zone",
+            "weils zone"
+          ]
+        },
+        {
+          "text": "Pulp stones",
+          "count": 4,
+          "aliases": [
+            "denticles"
+          ]
+        },
+        {
+          "text": "Stratum basale",
+          "count": 4,
+          "aliases": [
+            "basal layer",
+            "stratum germinativum",
+            "basal cells"
+          ]
+        },
+        {
+          "text": "Non-keratinocytes",
+          "count": 4,
+          "aliases": [
+            "melanocytes",
+            "langerhans cells",
+            "langerhans",
+            "merkel cells",
+            "merkel",
+            "melanin",
+            "clear cells"
+          ]
+        },
+        {
+          "text": "Stem cells",
+          "count": 4,
+          "aliases": [
+            "dental pulp stem cells",
+            "mesenchymal stem cells",
+            "undifferentiated mesenchymal cells",
+            "mesenchymal cells",
+            "mesenchyme"
+          ]
+        },
+        {
+          "text": "Immune cells",
+          "count": 4,
+          "aliases": [
+            "macrophages",
+            "lymphocytes",
+            "neutrophils",
+            "pmn",
+            "plasma cells",
+            "mast cells",
+            "white blood cells",
+            "leukocytes"
+          ]
+        },
+        {
+          "text": "Tongue",
+          "aliases": [
+            "tongue muscle"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Foliate papillae",
+          "count": 3,
+          "aliases": [
+            "foliate"
+          ]
+        },
+        {
+          "text": "Myoepithelial cells",
+          "count": 3,
+          "aliases": [
+            "myoepithelial",
+            "basket cells"
+          ]
+        },
+        {
+          "text": "Serous cells",
+          "count": 3,
+          "aliases": [
+            "serous",
+            "serous demilunes",
+            "demilunes"
+          ]
+        },
+        {
+          "text": "Mucous cells",
+          "count": 3,
+          "aliases": [
+            "mucous"
+          ]
+        },
+        {
+          "text": "Outer enamel epithelium",
+          "count": 3,
+          "aliases": [
+            "oee",
+            "outer dental epithelium"
+          ]
+        },
+        {
+          "text": "Reduced enamel epithelium",
+          "count": 3,
+          "aliases": [
+            "ree"
+          ]
+        },
+        {
+          "text": "Stratum intermedium",
+          "count": 3,
+          "aliases": [
+            "stratum intermedium cells"
+          ]
+        },
+        {
+          "text": "Cervical loop",
+          "count": 3
+        },
+        {
+          "text": "Primary dentin",
+          "count": 3,
+          "aliases": [
+            "primary dentine",
+            "circumpulpal dentin",
+            "circumpulpal dentine"
+          ]
+        },
+        {
+          "text": "Mantle dentin",
+          "count": 3,
+          "aliases": [
+            "mantle dentine"
+          ]
+        },
+        {
+          "text": "Peritubular dentin",
+          "count": 3,
+          "aliases": [
+            "intratubular dentin",
+            "peritubular dentine"
+          ]
+        },
+        {
+          "text": "Neonatal line",
+          "count": 3
+        },
+        {
+          "text": "Perikymata",
+          "count": 3,
+          "aliases": [
+            "perikymata grooves"
+          ]
+        },
+        {
+          "text": "Hunter-Schreger bands",
+          "count": 3,
+          "aliases": [
+            "hsb"
+          ]
+        },
+        {
+          "text": "Enamel tufts",
+          "count": 3,
+          "aliases": [
+            "tufts"
+          ]
+        },
+        {
+          "text": "Enamel spindles",
+          "count": 3,
+          "aliases": [
+            "spindles"
+          ]
+        },
+        {
+          "text": "Cellular and acellular cementum",
+          "count": 3,
+          "aliases": [
+            "cellular cementum",
+            "acellular cementum",
+            "cellular cement",
+            "acellular cement"
+          ]
+        },
+        {
+          "text": "Principal fibers",
+          "count": 3,
+          "aliases": [
+            "principal fibres",
+            "pdl fibers",
+            "oblique fibers",
+            "horizontal fibers",
+            "apical fibers",
+            "alveolar crest fibers"
+          ]
+        },
+        {
+          "text": "Haversian canals",
+          "count": 3,
+          "aliases": [
+            "haversian system",
+            "osteon"
+          ]
+        },
+        {
+          "text": "Odontoclasts",
+          "count": 3,
+          "aliases": [
+            "cementoclasts"
+          ]
+        },
+        {
+          "text": "Pulp horns",
+          "count": 3
+        },
+        {
+          "text": "Cell-rich zone",
+          "count": 3
+        },
+        {
+          "text": "Plexus of Raschkow",
+          "count": 3,
+          "aliases": [
+            "raschkow",
+            "raschkow plexus",
+            "subodontoblastic plexus"
+          ]
+        },
+        {
+          "text": "Nerve fibers",
+          "count": 3,
+          "aliases": [
+            "a delta fibers",
+            "c fibers",
+            "nerves"
+          ]
+        },
+        {
+          "text": "Blood vessels",
+          "count": 3,
+          "aliases": [
+            "capillaries",
+            "arterioles",
+            "vasculature",
+            "endothelial cells",
+            "endothelium"
+          ]
+        },
+        {
+          "text": "Apical foramen",
+          "count": 3,
+          "aliases": [
+            "apical foramina"
+          ]
+        },
+        {
+          "text": "Gingival fibers",
+          "count": 3,
+          "aliases": [
+            "gingival fibres",
+            "dentogingival fibers",
+            "circular fibers",
+            "transseptal fibers"
+          ]
+        },
+        {
+          "text": "Interdental papilla",
+          "count": 3,
+          "aliases": [
+            "interdental papillae",
+            "col",
+            "interdental col",
+            "gingival col"
+          ]
+        },
+        {
+          "text": "Attached gingiva",
+          "count": 3,
+          "aliases": [
+            "attached gum"
+          ]
+        },
+        {
+          "text": "Free gingiva",
+          "count": 3,
+          "aliases": [
+            "marginal gingiva",
+            "free gingival margin"
+          ]
+        },
+        {
+          "text": "Masticatory mucosa",
+          "count": 3,
+          "aliases": [
+            "masticatory"
+          ]
+        },
+        {
+          "text": "Keratin layer",
+          "count": 3,
+          "aliases": [
+            "stratum corneum",
+            "keratinized layer",
+            "keratin",
+            "keratinized epithelium",
+            "parakeratin",
+            "orthokeratin",
+            "keratinization"
+          ]
+        },
+        {
+          "text": "Stratum spinosum",
+          "count": 3,
+          "aliases": [
+            "prickle cell layer",
+            "spinous layer"
+          ]
+        },
+        {
+          "text": "Acquired pellicle",
+          "count": 3,
+          "aliases": [
+            "pellicle"
+          ]
+        },
+        {
+          "text": "Salivary ducts",
+          "count": 2,
+          "aliases": [
+            "striated ducts",
+            "intercalated ducts",
+            "excretory ducts"
+          ]
+        },
+        {
+          "text": "Tomes' granular layer",
+          "count": 2,
+          "aliases": [
+            "granular layer of tomes"
+          ]
+        },
+        {
+          "text": "Intertubular dentin",
+          "count": 2,
+          "aliases": [
+            "intertubular dentine"
+          ]
+        },
+        {
+          "text": "Sclerotic dentin",
+          "count": 2,
+          "aliases": [
+            "transparent dentin",
+            "sclerotic dentine"
+          ]
+        },
+        {
+          "text": "Interglobular dentin",
+          "count": 2,
+          "aliases": [
+            "interglobular spaces",
+            "interglobular dentine"
+          ]
+        },
+        {
+          "text": "Enamel lamellae",
+          "count": 2,
+          "aliases": [
+            "lamellae",
+            "enamel lamella"
+          ]
+        },
+        {
+          "text": "Incremental lines of von Ebner",
+          "count": 2,
+          "aliases": [
+            "von ebner lines",
+            "lines of von ebner",
+            "imbrication lines",
+            "imbrication lines of von ebner",
+            "contour lines of owen",
+            "lines of owen",
+            "owen lines"
+          ]
+        },
+        {
+          "text": "Dentinocemental junction",
+          "count": 2,
+          "aliases": [
+            "dcj",
+            "cdj",
+            "cementodentinal junction"
+          ]
+        },
+        {
+          "text": "Oxytalan fibers",
+          "count": 2,
+          "aliases": [
+            "oxytalan"
+          ]
+        },
+        {
+          "text": "Cortical and cancellous bone",
+          "count": 2,
+          "aliases": [
+            "cortical bone",
+            "cancellous bone",
+            "trabecular bone",
+            "spongy bone",
+            "trabeculae",
+            "compact bone"
+          ]
+        },
+        {
+          "text": "Accessory canals",
+          "count": 2,
+          "aliases": [
+            "lateral canals"
+          ]
+        },
+        {
+          "text": "Mucogingival junction",
+          "count": 2,
+          "aliases": [
+            "mgj"
+          ]
+        },
+        {
+          "text": "Lining mucosa",
+          "count": 2,
+          "aliases": [
+            "lining epithelium",
+            "alveolar mucosa"
+          ]
+        },
+        {
+          "text": "Specialized mucosa",
+          "count": 2,
+          "aliases": [
+            "specialised mucosa"
+          ]
+        },
+        {
+          "text": "Stratum granulosum",
+          "count": 2,
+          "aliases": [
+            "granular layer"
+          ]
+        },
+        {
+          "text": "von Ebner's glands",
+          "count": 2,
+          "aliases": [
+            "von ebner glands",
+            "glands of von ebner"
+          ]
+        },
+        {
+          "text": "Rests of Serres",
+          "count": 2,
+          "aliases": [
+            "serres rests",
+            "epithelial rests of serres",
+            "glands of serres"
+          ]
+        },
+        {
+          "text": "Nasmyth's membrane",
+          "count": 2,
+          "aliases": [
+            "primary enamel cuticle",
+            "enamel cuticle",
+            "nasmyth membrane"
+          ]
+        },
+        {
+          "text": "Amelogenin",
+          "count": 2,
+          "aliases": [
+            "enamel matrix proteins",
+            "enamel matrix",
+            "enamelin"
+          ]
+        },
+        {
+          "text": "Enamel knot",
+          "count": 2,
+          "aliases": [
+            "primary enamel knot"
+          ]
+        },
+        {
+          "text": "Meckel's cartilage",
+          "count": 2
+        },
+        {
+          "text": "Gingival sulcus",
+          "aliases": [
+            "sulcus",
+            "gingival crevice"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Root",
+          "aliases": [
+            "tooth root"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Connective tissue",
+          "aliases": [
+            "connective tissue layer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Parotid gland",
+          "aliases": [
+            "parotid"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Interrod enamel",
+          "count": 1,
+          "aliases": [
+            "interprismatic enamel",
+            "inter rod enamel",
+            "aprismatic enamel",
+            "prismless enamel"
+          ]
+        },
+        {
+          "text": "Crown",
+          "aliases": [
+            "anatomical crown"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Submandibular gland",
+          "aliases": [
+            "submandibular"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sublingual gland",
+          "aliases": [
+            "sublingual"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Palate",
+          "aliases": [
+            "hard palate",
+            "soft palate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lips",
+          "aliases": [
+            "vermilion",
+            "vermilion border"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fordyce granules",
+          "aliases": [
+            "fordyce spots",
+            "sebaceous glands"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gnarled enamel",
+          "count": 1
+        },
+        {
+          "text": "Rod sheath",
+          "aliases": [
+            "prism sheath"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cross striations",
+          "aliases": [
+            "enamel cross striations"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dead tracts",
+          "count": 1
+        },
+        {
+          "text": "Cementicles",
+          "count": 1
+        },
+        {
+          "text": "Hemidesmosomes",
+          "count": 1
+        },
+        {
+          "text": "Desmosomes",
+          "count": 1
+        },
+        {
+          "text": "Gingival crevicular fluid",
+          "aliases": [
+            "gcf",
+            "crevicular fluid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stippling",
+          "aliases": [
+            "gingival stippling"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Biologic width",
+          "aliases": [
+            "supracrestal tissue attachment",
+            "biological width"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Osteoid",
+          "count": 1
+        },
+        {
+          "text": "Howship's lacunae",
+          "aliases": [
+            "howship lacunae",
+            "resorption lacunae",
+            "resorption bays"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bone marrow",
+          "aliases": [
+            "marrow"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periosteum",
+          "count": 1
+        },
+        {
+          "text": "Volkmann's canals",
+          "aliases": [
+            "volkmann canals"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Articular disc",
+          "aliases": [
+            "tmj disc",
+            "articular disk",
+            "tmj"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mandibular condyle",
+          "aliases": [
+            "condyle",
+            "condylar cartilage"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vestibular lamina",
+          "aliases": [
+            "lip furrow band"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Successional lamina",
+          "count": 1
+        },
+        {
+          "text": "Pharyngeal arches",
+          "aliases": [
+            "branchial arches",
+            "first pharyngeal arch",
+            "first branchial arch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stomodeum",
+          "aliases": [
+            "primitive mouth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Epithelial diaphragm",
+          "count": 1
+        },
+        {
+          "text": "Schwann cells",
+          "count": 1
+        },
+        {
+          "text": "Skeletal muscle",
+          "aliases": [
+            "muscle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ground substance",
+          "aliases": [
+            "extracellular matrix",
+            "ecm"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pulp core",
+          "aliases": [
+            "pulp proper",
+            "central pulp"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tonsils",
+          "aliases": [
+            "lingual tonsil",
+            "palatine tonsil"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d11p7",
+      "prompt": "Name something made of porcelain",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Toilet",
+          "count": 126,
+          "aliases": [
+            "toilet bowl",
+            "commode",
+            "toilet tank",
+            "porcelain throne"
+          ]
+        },
+        {
+          "text": "Plates",
+          "count": 105,
+          "aliases": [
+            "dinner plate",
+            "china plates"
+          ]
+        },
+        {
+          "text": "Teacup",
+          "count": 75,
+          "aliases": [
+            "tea cup",
+            "cup",
+            "china cup",
+            "porcelain cup"
+          ]
+        },
+        {
+          "text": "Dolls",
+          "count": 65,
+          "aliases": [
+            "porcelain doll",
+            "china doll",
+            "bisque doll"
+          ]
+        },
+        {
+          "text": "Sink",
+          "count": 55,
+          "aliases": [
+            "bathroom sink",
+            "washbasin",
+            "basin",
+            "wash basin",
+            "lavatory sink",
+            "kitchen sink",
+            "pedestal sink",
+            "farmhouse sink"
+          ]
+        },
+        {
+          "text": "Vase",
+          "count": 55,
+          "aliases": [
+            "ming vase",
+            "porcelain vase",
+            "china vase"
+          ]
+        },
+        {
+          "text": "Dental crowns",
+          "count": 45,
+          "aliases": [
+            "crown",
+            "porcelain crown",
+            "tooth crown",
+            "caps",
+            "pfm crown",
+            "porcelain fused to metal",
+            "implant crown",
+            "zirconia crown"
+          ]
+        },
+        {
+          "text": "Veneers",
+          "count": 40,
+          "aliases": [
+            "porcelain veneers",
+            "dental veneers"
+          ]
+        },
+        {
+          "text": "Dishes",
+          "count": 35,
+          "aliases": [
+            "dinnerware",
+            "dishware",
+            "tableware",
+            "crockery"
+          ]
+        },
+        {
+          "text": "Tiles",
+          "count": 32,
+          "aliases": [
+            "porcelain tile",
+            "floor tiles",
+            "wall tiles",
+            "bathroom tiles",
+            "backsplash"
+          ]
+        },
+        {
+          "text": "Bowls",
+          "count": 30,
+          "aliases": [
+            "rice bowl",
+            "soup bowl"
+          ]
+        },
+        {
+          "text": "Teapot",
+          "count": 30,
+          "aliases": [
+            "tea pot",
+            "porcelain teapot"
+          ]
+        },
+        {
+          "text": "Figurines",
+          "count": 25,
+          "aliases": [
+            "statue",
+            "statuette",
+            "hummel",
+            "hummel figurines",
+            "lladro",
+            "sculpture",
+            "porcelain figurine",
+            "bust",
+            "porcelain bust"
+          ]
+        },
+        {
+          "text": "Fine china",
+          "count": 25,
+          "aliases": [
+            "china",
+            "bone china",
+            "chinaware",
+            "china set",
+            "good china",
+            "limoges",
+            "meissen",
+            "royal doulton",
+            "lenox",
+            "noritake",
+            "wedgwood",
+            "royal copenhagen"
+          ]
+        },
+        {
+          "text": "Bathtub",
+          "count": 22,
+          "aliases": [
+            "tub",
+            "bath tub",
+            "bath"
+          ]
+        },
+        {
+          "text": "Mugs",
+          "count": 22,
+          "aliases": [
+            "coffee mug"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 10,
+          "aliases": [
+            "false teeth",
+            "fake teeth",
+            "denture teeth"
+          ]
+        },
+        {
+          "text": "Saucers",
+          "count": 10
+        },
+        {
+          "text": "Urinal",
+          "count": 9
+        },
+        {
+          "text": "Ornaments",
+          "count": 8,
+          "aliases": [
+            "christmas ornaments"
+          ]
+        },
+        {
+          "text": "Tea set",
+          "count": 8,
+          "aliases": [
+            "tea service"
+          ]
+        },
+        {
+          "text": "Lamps",
+          "count": 7,
+          "aliases": [
+            "lamp base",
+            "porcelain lamp"
+          ]
+        },
+        {
+          "text": "Electrical insulators",
+          "count": 6,
+          "aliases": [
+            "insulator",
+            "power line insulator",
+            "porcelain insulator"
+          ]
+        },
+        {
+          "text": "Platter",
+          "count": 6,
+          "aliases": [
+            "serving platter",
+            "serving dish"
+          ]
+        },
+        {
+          "text": "Knobs",
+          "count": 6,
+          "aliases": [
+            "doorknob",
+            "door knob",
+            "cabinet knobs",
+            "drawer knobs",
+            "drawer pulls"
+          ]
+        },
+        {
+          "text": "Pottery",
+          "count": 6,
+          "aliases": [
+            "ceramics"
+          ]
+        },
+        {
+          "text": "Piggy bank",
+          "count": 6,
+          "aliases": [
+            "piggybank"
+          ]
+        },
+        {
+          "text": "Dental bridge",
+          "count": 5,
+          "aliases": [
+            "bridge",
+            "porcelain bridge"
+          ]
+        },
+        {
+          "text": "Bidet",
+          "count": 5
+        },
+        {
+          "text": "Sugar bowl",
+          "count": 4,
+          "aliases": [
+            "sugar dish"
+          ]
+        },
+        {
+          "text": "Soup spoon",
+          "count": 4,
+          "aliases": [
+            "chinese soup spoon",
+            "porcelain spoon",
+            "spoon"
+          ]
+        },
+        {
+          "text": "Cookie jar",
+          "count": 4,
+          "aliases": [
+            "biscuit jar"
+          ]
+        },
+        {
+          "text": "Ashtray",
+          "count": 4,
+          "aliases": [
+            "ash tray"
+          ]
+        },
+        {
+          "text": "Mortar and pestle",
+          "count": 4,
+          "aliases": [
+            "mortar",
+            "pestle"
+          ]
+        },
+        {
+          "text": "Urn",
+          "count": 4,
+          "aliases": [
+            "burial urn",
+            "cremation urn"
+          ]
+        },
+        {
+          "text": "Pitcher",
+          "count": 4,
+          "aliases": [
+            "jug"
+          ]
+        },
+        {
+          "text": "Toothbrush holder",
+          "count": 4,
+          "aliases": [
+            "toothbrush cup"
+          ]
+        },
+        {
+          "text": "Soap dish",
+          "count": 4,
+          "aliases": [
+            "soap holder"
+          ]
+        },
+        {
+          "text": "Inlays",
+          "count": 3,
+          "aliases": [
+            "onlay",
+            "porcelain inlay",
+            "porcelain fillings",
+            "porcelain onlay"
+          ]
+        },
+        {
+          "text": "Spark plugs",
+          "count": 3,
+          "aliases": [
+            "spark plug insulator"
+          ]
+        },
+        {
+          "text": "Creamer",
+          "count": 3,
+          "aliases": [
+            "milk jug",
+            "cream jug",
+            "creamer pitcher"
+          ]
+        },
+        {
+          "text": "Gravy boat",
+          "count": 3,
+          "aliases": [
+            "gravy dish"
+          ]
+        },
+        {
+          "text": "Salt and pepper shakers",
+          "count": 3,
+          "aliases": [
+            "salt shaker",
+            "pepper shaker",
+            "shakers"
+          ]
+        },
+        {
+          "text": "Trinket box",
+          "count": 3,
+          "aliases": [
+            "jewelry box",
+            "ring dish",
+            "trinket dish"
+          ]
+        },
+        {
+          "text": "Candle holder",
+          "count": 3,
+          "aliases": [
+            "candlestick",
+            "candleholder"
+          ]
+        },
+        {
+          "text": "Thimble",
+          "count": 3
+        },
+        {
+          "text": "Beads",
+          "count": 3
+        },
+        {
+          "text": "Jewelry",
+          "count": 3,
+          "aliases": [
+            "pendant",
+            "earrings",
+            "porcelain jewelry",
+            "jewellery"
+          ]
+        },
+        {
+          "text": "Crucible",
+          "count": 3
+        },
+        {
+          "text": "Jar",
+          "count": 3,
+          "aliases": [
+            "ginger jar"
+          ]
+        },
+        {
+          "text": "Planter",
+          "count": 3,
+          "aliases": [
+            "flower pot",
+            "plant pot"
+          ]
+        },
+        {
+          "text": "Espresso cup",
+          "count": 3,
+          "aliases": [
+            "demitasse"
+          ]
+        },
+        {
+          "text": "Bathroom fixtures",
+          "count": 3,
+          "aliases": [
+            "fixtures",
+            "plumbing fixtures"
+          ]
+        },
+        {
+          "text": "Tureen",
+          "count": 2,
+          "aliases": [
+            "soup tureen"
+          ]
+        },
+        {
+          "text": "Ramekin",
+          "count": 2
+        },
+        {
+          "text": "Butter dish",
+          "count": 2,
+          "aliases": [
+            "butter plate"
+          ]
+        },
+        {
+          "text": "Sake cup",
+          "count": 2,
+          "aliases": [
+            "sake set"
+          ]
+        },
+        {
+          "text": "Enamel signs",
+          "count": 2,
+          "aliases": [
+            "porcelain sign",
+            "porcelain enamel sign",
+            "vintage sign"
+          ]
+        },
+        {
+          "text": "Buttons",
+          "count": 2
+        },
+        {
+          "text": "Evaporating dish",
+          "count": 2,
+          "aliases": [
+            "evaporating basin"
+          ]
+        },
+        {
+          "text": "Egg cup",
+          "count": 2,
+          "aliases": [
+            "eggcup"
+          ]
+        },
+        {
+          "text": "Countertop",
+          "count": 2,
+          "aliases": [
+            "porcelain countertop",
+            "porcelain slab"
+          ]
+        },
+        {
+          "text": "Stove",
+          "count": 2,
+          "aliases": [
+            "stovetop",
+            "porcelain enamel stove"
+          ]
+        },
+        {
+          "text": "Spoon rest",
+          "count": 2,
+          "aliases": [
+            "spoonrest"
+          ]
+        },
+        {
+          "text": "Doll heads",
+          "count": 2
+        },
+        {
+          "text": "Chess set",
+          "count": 2,
+          "aliases": [
+            "chess pieces"
+          ]
+        },
+        {
+          "text": "Clock",
+          "count": 2,
+          "aliases": [
+            "clock face",
+            "mantel clock"
+          ]
+        },
+        {
+          "text": "Dish set",
+          "count": 2,
+          "aliases": [
+            "dinner set",
+            "place setting"
+          ]
+        },
+        {
+          "text": "Teeth",
+          "count": 2,
+          "aliases": [
+            "porcelain teeth"
+          ]
+        },
+        {
+          "text": "Cuspidor",
+          "aliases": [
+            "spittoon",
+            "dental spittoon",
+            "spit bowl"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Büchner funnel",
+          "count": 1
+        },
+        {
+          "text": "Snuff bottle",
+          "count": 1
+        },
+        {
+          "text": "Lithophane",
+          "count": 1
+        },
+        {
+          "text": "Light socket",
+          "count": 1,
+          "aliases": [
+            "lamp socket",
+            "light fixture"
+          ]
+        },
+        {
+          "text": "Washbowl",
+          "count": 1,
+          "aliases": [
+            "washbowl and pitcher",
+            "wash bowl"
+          ]
+        },
+        {
+          "text": "Mask",
+          "count": 1,
+          "aliases": [
+            "porcelain mask"
+          ]
+        },
+        {
+          "text": "Music box",
+          "count": 1,
+          "aliases": [
+            "musical box"
+          ]
+        },
+        {
+          "text": "Pill box",
+          "count": 1,
+          "aliases": [
+            "pillbox"
+          ]
+        },
+        {
+          "text": "Chamber pot",
+          "aliases": [
+            "potty"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Collector plates",
+          "aliases": [
+            "decorative plates",
+            "wall plates",
+            "commemorative plates"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cake stand",
+          "aliases": [
+            "cake plate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coasters",
+          "count": 1
+        },
+        {
+          "text": "Chopstick rest",
+          "aliases": [
+            "chopstick holder"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bells",
+          "aliases": [
+            "porcelain bell"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Faucet handles",
+          "aliases": [
+            "tap handles"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fuse holder",
+          "aliases": [
+            "fuse box",
+            "porcelain fuse"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nativity set",
+          "aliases": [
+            "nativity scene"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Christmas village",
+          "aliases": [
+            "christmas village houses"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shower tray",
+          "aliases": [
+            "shower base"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Serving bowl",
+          "aliases": [
+            "salad bowl"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wall plaque",
+          "aliases": [
+            "plaque",
+            "porcelain plaque"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Napkin rings",
+          "count": 1
+        },
+        {
+          "text": "Wind chimes",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

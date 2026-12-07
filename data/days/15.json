@@ -1,0 +1,5683 @@
+{
+  "day": 15,
+  "prompts": [
+    {
+      "id": "d15p1",
+      "prompt": "Name a sweetener or sugar substitute",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Splenda",
+          "aliases": [
+            "sucralose",
+            "splenda sucralose",
+            "yellow packet"
+          ],
+          "count": 227
+        },
+        {
+          "text": "Stevia",
+          "aliases": [
+            "stevia leaf",
+            "pure via",
+            "stevia in the raw",
+            "stevia extract",
+            "pyure",
+            "sweetleaf",
+            "sweet leaf"
+          ],
+          "count": 150
+        },
+        {
+          "text": "Honey",
+          "aliases": [
+            "raw honey"
+          ],
+          "count": 120
+        },
+        {
+          "text": "Aspartame",
+          "aliases": [
+            "equal",
+            "nutrasweet",
+            "nutra sweet",
+            "asparteme",
+            "aspertame",
+            "blue packet"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Sweet'N Low",
+          "aliases": [
+            "sweet n low",
+            "sweet and low",
+            "saccharin",
+            "saccharine",
+            "sweetnlow",
+            "pink packet",
+            "sweet n lo"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Agave",
+          "aliases": [
+            "agave nectar",
+            "agave syrup"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Maple syrup",
+          "aliases": [
+            "maple",
+            "maple sugar"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Xylitol",
+          "aliases": [
+            "xilitol",
+            "birch sugar"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Monk fruit",
+          "aliases": [
+            "monkfruit",
+            "luo han guo",
+            "lakanto",
+            "monk fruit sweetener"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Sugar",
+          "aliases": [
+            "table sugar",
+            "white sugar",
+            "sucrose",
+            "cane sugar",
+            "granulated sugar",
+            "beet sugar",
+            "caster sugar",
+            "superfine sugar"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Erythritol",
+          "aliases": [
+            "erithritol"
+          ],
+          "count": 25
+        },
+        {
+          "text": "High-fructose corn syrup",
+          "aliases": [
+            "hfcs"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Corn syrup",
+          "aliases": [
+            "karo",
+            "karo syrup",
+            "light corn syrup"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Truvia",
+          "count": 15,
+          "aliases": []
+        },
+        {
+          "text": "Brown sugar",
+          "count": 12,
+          "aliases": []
+        },
+        {
+          "text": "Molasses",
+          "aliases": [
+            "blackstrap molasses",
+            "black treacle",
+            "treacle"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Artificial sweetener",
+          "aliases": [
+            "fake sugar",
+            "sugar substitute",
+            "artificial sugar",
+            "sweetener"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Sorbitol",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Allulose",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Swerve",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Acesulfame potassium",
+          "aliases": [
+            "ace-k",
+            "acesulfame k",
+            "acesulfame",
+            "sunett",
+            "sweet one"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Coconut sugar",
+          "aliases": [
+            "coconut palm sugar",
+            "coconut nectar"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dates",
+          "aliases": [
+            "date syrup",
+            "date sugar"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sugar alcohol",
+          "aliases": [
+            "polyols"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Maltitol",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Fructose",
+          "aliases": [
+            "fruit sugar"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cyclamate",
+          "aliases": [
+            "sodium cyclamate"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Golden syrup",
+          "aliases": [
+            "lyles golden syrup",
+            "light treacle"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Simple syrup",
+          "aliases": [
+            "sugar syrup"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Powdered sugar",
+          "aliases": [
+            "icing sugar",
+            "confectioners sugar",
+            "powder sugar"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Raw sugar",
+          "aliases": [
+            "turbinado",
+            "sugar in the raw",
+            "demerara"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Glucose",
+          "aliases": [
+            "dextrose",
+            "glucose syrup"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mannitol",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Isomalt",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Neotame",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Brown rice syrup",
+          "aliases": [
+            "rice syrup",
+            "rice malt syrup"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jaggery",
+          "aliases": [
+            "panela",
+            "piloncillo",
+            "gur",
+            "rapadura",
+            "sucanat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Palm sugar",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Sugar Twin",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Pancake syrup",
+          "aliases": [
+            "aunt jemima",
+            "mrs butterworths",
+            "table syrup"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Advantame",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Tagatose",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Thaumatin",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Licorice root",
+          "aliases": [
+            "glycyrrhizin",
+            "liquorice root",
+            "licorice",
+            "liquorice"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Barley malt syrup",
+          "aliases": [
+            "malt syrup",
+            "malt"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yacon syrup",
+          "aliases": [
+            "yacon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Muscovado",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Sorghum syrup",
+          "aliases": [
+            "sorghum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fruit juice concentrate",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Birch syrup",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lactitol",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Brazzein",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Miracle fruit",
+          "aliases": [
+            "miracle berry",
+            "miraculin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Monellin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Glycerin",
+          "aliases": [
+            "glycerol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Trehalose",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Hydrogenated starch hydrolysate",
+          "aliases": [
+            "hsh"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Invert sugar",
+          "aliases": [
+            "invert syrup"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Maltose",
+          "aliases": [
+            "malt sugar"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cane syrup",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Applesauce",
+          "aliases": [
+            "apple sauce",
+            "unsweetened applesauce"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mashed banana",
+          "aliases": [
+            "banana",
+            "ripe banana"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whole Earth",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Hermesetas",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Canderel",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p2",
+      "prompt": "Name an orthodontic appliance or a part of braces",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Brackets",
+          "aliases": [
+            "brakets",
+            "brackers"
+          ],
+          "count": 195
+        },
+        {
+          "text": "Rubber bands",
+          "aliases": [
+            "elastics",
+            "elastic bands",
+            "rubberbands",
+            "class ii elastics",
+            "class 2 elastics",
+            "interarch elastics"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Retainer",
+          "aliases": [
+            "night retainer"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Clear aligners",
+          "aliases": [
+            "invisalign",
+            "aligners",
+            "invisalign trays",
+            "smiledirectclub",
+            "smile direct club",
+            "aligner trays",
+            "trays",
+            "invisaline",
+            "clearcorrect",
+            "clear correct",
+            "spark aligners",
+            "spark",
+            "candid aligners",
+            "byte aligners"
+          ],
+          "count": 95
+        },
+        {
+          "text": "Archwire",
+          "aliases": [
+            "wire",
+            "arch wire",
+            "braces wire",
+            "nickel titanium wire",
+            "niti wire",
+            "stainless steel wire",
+            "steel wire",
+            "tma wire",
+            "beta titanium wire"
+          ],
+          "count": 90
+        },
+        {
+          "text": "Headgear",
+          "aliases": [
+            "head gear",
+            "facebow",
+            "face bow",
+            "cervical headgear",
+            "cervical pull headgear",
+            "high pull headgear",
+            "j hook headgear",
+            "j hooks"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Palatal expander",
+          "aliases": [
+            "palate expander",
+            "expander",
+            "rpe",
+            "rapid palatal expander",
+            "rapid maxillary expander",
+            "hyrax",
+            "haas expander",
+            "maxillary expander",
+            "spreader"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Ligatures",
+          "aliases": [
+            "o-rings",
+            "elastic ties",
+            "ties",
+            "colored bands",
+            "colors",
+            "ligature ties",
+            "elastic ligatures",
+            "modules",
+            "colored rubber bands",
+            "tie"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Molar bands",
+          "aliases": [
+            "bands",
+            "orthodontic bands",
+            "ortho bands"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Power chain",
+          "aliases": [
+            "chain",
+            "elastic chain",
+            "elastomeric chain",
+            "powerchain"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Braces",
+          "aliases": [
+            "metal braces",
+            "traditional braces",
+            "fixed braces"
+          ],
+          "count": 90
+        },
+        {
+          "text": "Spacers",
+          "aliases": [
+            "separators"
+          ],
+          "count": 17
+        },
+        {
+          "text": "Hawley retainer",
+          "aliases": [
+            "hawley"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Permanent retainer",
+          "aliases": [
+            "bonded retainer",
+            "fixed retainer",
+            "lingual retainer",
+            "wire retainer",
+            "permanent wire"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Essix retainer",
+          "aliases": [
+            "essix",
+            "clear retainer",
+            "vivera",
+            "vivera retainer",
+            "plastic retainer"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Herbst appliance",
+          "aliases": [
+            "herbst"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Springs",
+          "aliases": [
+            "coil spring",
+            "open coil spring",
+            "closed coil spring",
+            "open coil",
+            "coil",
+            "finger spring",
+            "z spring"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Lingual braces",
+          "aliases": [
+            "incognito",
+            "hidden braces"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ceramic braces",
+          "aliases": [
+            "clear braces",
+            "tooth-colored braces",
+            "ceramic brackets",
+            "clear brackets"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Space maintainer",
+          "aliases": [
+            "band and loop",
+            "distal shoe"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Self-ligating brackets",
+          "aliases": [
+            "damon braces",
+            "damon",
+            "self ligating braces",
+            "self-ligating",
+            "in-ovation"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Buccal tubes",
+          "aliases": [
+            "molar tube"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hooks",
+          "aliases": [
+            "crimpable hooks",
+            "power arms",
+            "kobayashi hooks",
+            "ball hooks"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Bite turbos",
+          "aliases": [
+            "bite blocks",
+            "bite ramps",
+            "turbos"
+          ],
+          "count": 5
+        },
+        {
+          "text": "TADs",
+          "aliases": [
+            "temporary anchorage devices",
+            "mini-screws",
+            "miniscrews",
+            "mini implants"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Attachments",
+          "aliases": [
+            "aligner attachments",
+            "invisalign attachments",
+            "bumps"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Habit appliance",
+          "aliases": [
+            "tongue crib",
+            "thumb crib",
+            "crib",
+            "bluegrass appliance",
+            "tongue cage",
+            "tongue spikes",
+            "rakes",
+            "thumb sucking appliance",
+            "thumb guard",
+            "t-guard"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Forsus",
+          "aliases": [
+            "forsus spring",
+            "forsus appliance"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Twin block",
+          "aliases": [
+            "twin block appliance"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Face mask",
+          "aliases": [
+            "reverse pull headgear",
+            "facemask",
+            "reverse headgear",
+            "delaire mask"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Buttons",
+          "aliases": [
+            "lingual buttons",
+            "cleats"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip bumper",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Transpalatal arch",
+          "aliases": [
+            "tpa",
+            "transpalatal bar"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Quad helix",
+          "aliases": [
+            "quadhelix"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Functional appliance",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Bite plate",
+          "aliases": [
+            "anterior bite plate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ligature wire",
+          "aliases": [
+            "steel ties",
+            "wire ties",
+            "steel tie",
+            "wire tie"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nance appliance",
+          "aliases": [
+            "nance",
+            "nance holding arch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lower lingual holding arch",
+          "aliases": [
+            "LLHA",
+            "lingual arch",
+            "lower lingual arch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chin cup",
+          "aliases": [
+            "chin cap",
+            "chincup"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gold chain",
+          "aliases": [
+            "eyelet",
+            "chain for impacted tooth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Distalizer",
+          "aliases": [
+            "carriere distalizer",
+            "carriere motion",
+            "pendulum appliance",
+            "pendulum",
+            "distal jet"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Positioner",
+          "aliases": [
+            "tooth positioner"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Activator",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "MARA",
+          "aliases": [
+            "mandibular anterior repositioning appliance"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orthodontic adhesive",
+          "aliases": [
+            "bonding adhesive",
+            "bracket glue",
+            "glue",
+            "adhesive",
+            "cement"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bionator",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Frankel appliance",
+          "aliases": [
+            "frankel",
+            "frankel regulator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tie wings",
+          "aliases": [
+            "bracket wings",
+            "wings"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stops",
+          "aliases": [
+            "crimpable stops",
+            "crimps"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Expansion screw",
+          "aliases": [
+            "jackscrew",
+            "expander key"
+          ],
+          "count": 1
+        },
+        {
+          "text": "W-arch",
+          "aliases": [
+            "w appliance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jasper Jumper",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "AdvanSync",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "PowerScope",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Bracket base",
+          "aliases": [
+            "bracket pad",
+            "mesh pad"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bracket slot",
+          "aliases": [
+            "slot",
+            "archwire slot"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spring retainer",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Wraparound retainer",
+          "aliases": [
+            "wrap around retainer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MSE expander",
+          "aliases": [
+            "mse",
+            "marpe",
+            "maxillary skeletal expander",
+            "miniscrew assisted rapid palatal expansion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Myofunctional appliance",
+          "aliases": [
+            "myobrace",
+            "myofunctional trainer",
+            "t4k"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chewies",
+          "aliases": [
+            "aligner seater",
+            "munchies",
+            "aligner chewies",
+            "chewie"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Utility arch",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Crozat",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Removable expander",
+          "aliases": [
+            "schwarz appliance",
+            "schwarz plate",
+            "expansion plate"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p3",
+      "prompt": "Name a prize a kid might pick from a dental office treasure chest",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Stickers",
+          "aliases": [
+            "sticker sheet"
+          ],
+          "count": 203
+        },
+        {
+          "text": "Toothbrush",
+          "aliases": [
+            "tooth brush",
+            "kids toothbrush"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Bouncy ball",
+          "aliases": [
+            "super ball",
+            "superball",
+            "rubber ball",
+            "bounce ball",
+            "ball",
+            "bouncey ball",
+            "bouncing ball",
+            "light up ball"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Pencil",
+          "aliases": [
+            "fun pencil"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Eraser",
+          "aliases": [
+            "rubber"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Ring",
+          "aliases": [
+            "plastic ring",
+            "toy ring",
+            "light-up ring",
+            "spider ring",
+            "glow ring",
+            "flashing ring"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Sticky hand",
+          "aliases": [
+            "slap hand",
+            "stretchy hand",
+            "sticky frog",
+            "sticky toy",
+            "sticky"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Temporary tattoo",
+          "aliases": [
+            "tattoo",
+            "fake tattoo"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Toy car",
+          "aliases": [
+            "hot wheels",
+            "matchbox car",
+            "car",
+            "race car",
+            "matchbox",
+            "pull back car",
+            "toy truck",
+            "mini car"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Slap bracelet",
+          "aliases": [
+            "snap bracelet"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Yo-yo",
+          "aliases": [
+            "yoyo"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Fidget spinner",
+          "aliases": [
+            "spinner",
+            "fidget toy",
+            "fidget"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Pop it",
+          "aliases": [
+            "popit",
+            "bubble popper",
+            "simple dimple"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Slinky",
+          "aliases": [
+            "mini slinky"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Balloon",
+          "count": 15,
+          "aliases": [
+            "water balloon"
+          ]
+        },
+        {
+          "text": "Slime",
+          "count": 15,
+          "aliases": []
+        },
+        {
+          "text": "Spinning top",
+          "aliases": [
+            "top",
+            "spin top"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Whistle",
+          "count": 12,
+          "aliases": []
+        },
+        {
+          "text": "Bubbles",
+          "aliases": [
+            "bubble wand",
+            "bubble blower"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Squishy",
+          "aliases": [
+            "squishy toy",
+            "mochi squishy"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Plastic dinosaur",
+          "aliases": [
+            "dinosaur",
+            "toy dinosaur",
+            "dino"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Bracelet",
+          "aliases": [
+            "rubber bracelet",
+            "beaded bracelet",
+            "jelly bracelet",
+            "friendship bracelet",
+            "silicone bracelet",
+            "wristband"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Rubber duck",
+          "aliases": [
+            "rubber ducky",
+            "duck",
+            "rubber duckie"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Silly putty",
+          "aliases": [
+            "putty",
+            "thinking putty"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Army men",
+          "aliases": [
+            "army man",
+            "plastic soldiers",
+            "toy soldiers",
+            "soldier"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Necklace",
+          "aliases": [
+            "bead necklace",
+            "beaded necklace"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Finger trap",
+          "aliases": [
+            "chinese finger trap"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Silly Bandz",
+          "aliases": [
+            "silly bands",
+            "shaped rubber bands"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hair clips",
+          "aliases": [
+            "barrettes",
+            "hair bow",
+            "hair ties",
+            "scrunchie",
+            "hair tie",
+            "scrunchies"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Glow stick",
+          "aliases": [
+            "glow bracelet"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Stretchy toy",
+          "aliases": [
+            "stretchy frog",
+            "stretchy lizard",
+            "stretchy animal",
+            "stretchy man"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Parachute man",
+          "aliases": [
+            "parachute guy",
+            "paratrooper",
+            "toy parachute",
+            "parachute"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Pencil topper",
+          "aliases": [
+            "pencil top eraser"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Plastic gems",
+          "aliases": [
+            "gem",
+            "jewel",
+            "fake gems",
+            "gemstones",
+            "diamond"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tooth box",
+          "aliases": [
+            "tooth container",
+            "tooth saver",
+            "tooth necklace",
+            "tooth fairy box",
+            "tooth holder",
+            "tooth keeper"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mini puzzle",
+          "aliases": [
+            "puzzle",
+            "maze",
+            "maze puzzle",
+            "mazes"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Kazoo",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Sunglasses",
+          "aliases": [
+            "sunnies",
+            "toy sunglasses",
+            "sunnie"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Plastic spider",
+          "aliases": [
+            "spider",
+            "fake spider",
+            "plastic bugs",
+            "bugs"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bookmark",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Crayons",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Gold coins",
+          "aliases": [
+            "coins",
+            "pirate coins",
+            "treasure coins",
+            "tokens"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Keychain",
+          "aliases": [
+            "key chain",
+            "keyring"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Stress ball",
+          "aliases": [
+            "squeeze ball",
+            "nee doh",
+            "needoh"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Coloring book",
+          "aliases": [
+            "coloring page",
+            "colouring book"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip gloss",
+          "aliases": [
+            "lip balm",
+            "chapstick"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Notepad",
+          "aliases": [
+            "mini notebook",
+            "notebook"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Stamp",
+          "aliases": [
+            "stamper",
+            "self-inking stamp"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ring toss game",
+          "aliases": [
+            "water game",
+            "water ring toss",
+            "handheld water game"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Frisbee",
+          "aliases": [
+            "mini frisbee",
+            "flying disc"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Kaleidoscope",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Toy airplane",
+          "aliases": [
+            "glider",
+            "foam glider",
+            "airplane",
+            "plane"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mini figurine",
+          "aliases": [
+            "figurine",
+            "figure",
+            "action figure",
+            "toy animal",
+            "animal figure"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pinwheel",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Tiara",
+          "aliases": [
+            "crown",
+            "princess crown",
+            "toy crown"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Paddle ball",
+          "aliases": [
+            "paddleball",
+            "paddle ball game"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Puffer ball",
+          "aliases": [
+            "puffer",
+            "koosh ball",
+            "koosh",
+            "porcupine ball"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Marbles",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Wind-up toy",
+          "aliases": [
+            "windup toy"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Candy",
+          "aliases": [
+            "lollipop",
+            "sugar free lollipop",
+            "sucker",
+            "lolly",
+            "sugar-free candy"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mood ring",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Harmonica",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Jump rope",
+          "aliases": [
+            "skipping rope"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Magic wand",
+          "aliases": [
+            "wand",
+            "glitter wand",
+            "fairy wand"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Eye patch",
+          "aliases": [
+            "pirate eye patch",
+            "pirate patch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fake mustache",
+          "aliases": [
+            "mustache",
+            "moustache"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jacks",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Cup and ball",
+          "aliases": [
+            "ball in cup",
+            "ball and cup"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ruler",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Pencil sharpener",
+          "aliases": [
+            "sharpener"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Magnet",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Jumping frog",
+          "aliases": [
+            "frog jumper",
+            "pop-up toy",
+            "popper",
+            "frog"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Trading cards",
+          "aliases": [
+            "pokemon cards",
+            "cards"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Floss",
+          "aliases": [
+            "floss picks",
+            "kids floss",
+            "flossers"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Toothpaste",
+          "aliases": [
+            "kids toothpaste",
+            "toothpaste sample"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pen",
+          "aliases": [
+            "gel pen",
+            "fun pen"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Play-Doh",
+          "aliases": [
+            "playdough",
+            "play dough",
+            "playdoh",
+            "modeling clay",
+            "clay"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mini flashlight",
+          "aliases": [
+            "flashlight",
+            "torch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Noisemaker",
+          "aliases": [
+            "party horn",
+            "party blower"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plastic vampire teeth",
+          "aliases": [
+            "vampire teeth",
+            "fangs",
+            "fake teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Water squirter",
+          "aliases": [
+            "squirt toy",
+            "water gun",
+            "squirt gun"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubber snake",
+          "aliases": [
+            "toy snake",
+            "snake"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wall climber",
+          "aliases": [
+            "wall crawler",
+            "window crawler",
+            "window walker"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hacky sack",
+          "aliases": [
+            "footbag"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Button pin",
+          "aliases": [
+            "badge",
+            "pin",
+            "sheriff badge"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Finger skateboard",
+          "aliases": [
+            "tech deck",
+            "fingerboard",
+            "mini skateboard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lego",
+          "aliases": [
+            "lego minifigure",
+            "minifigure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fortune teller fish",
+          "aliases": [
+            "fortune fish",
+            "miracle fish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chattering teeth",
+          "aliases": [
+            "wind-up teeth",
+            "chattery teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kinetic sand",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Rubik's cube",
+          "aliases": [
+            "puzzle cube",
+            "mini rubiks cube"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Finger puppet",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mask",
+          "aliases": [
+            "superhero mask",
+            "party mask"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Comb",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Toy watch",
+          "aliases": [
+            "watch",
+            "slap watch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tangle",
+          "aliases": [
+            "tangle toy"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p4",
+      "prompt": "Name a sign or symptom of a dental infection",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Swelling",
+          "aliases": [
+            "swollen face",
+            "facial swelling",
+            "swollen",
+            "swelling of the face",
+            "swollen cheek",
+            "swollen jaw",
+            "puffy face",
+            "facial asymmetry",
+            "lump"
+          ],
+          "count": 179
+        },
+        {
+          "text": "Pain",
+          "aliases": [
+            "toothache",
+            "tooth pain",
+            "ache",
+            "hurting",
+            "sore tooth",
+            "tooth ache",
+            "dental pain",
+            "severe pain",
+            "dull ache",
+            "sharp pain",
+            "aching",
+            "aches"
+          ],
+          "count": 170
+        },
+        {
+          "text": "Fever",
+          "aliases": [
+            "high temperature",
+            "temperature",
+            "feverish",
+            "elevated temperature"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Pus",
+          "aliases": [
+            "discharge",
+            "drainage",
+            "pus discharge",
+            "oozing pus",
+            "puss"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Bad breath",
+          "aliases": [
+            "halitosis",
+            "foul breath",
+            "stinky breath",
+            "bad smell",
+            "foul odor",
+            "foul smell",
+            "odor"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Bad taste",
+          "aliases": [
+            "foul taste",
+            "bad taste in mouth",
+            "salty taste",
+            "metallic taste",
+            "nasty taste",
+            "bitter taste"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Abscess",
+          "aliases": [
+            "dental abscess",
+            "tooth abscess",
+            "abcess",
+            "abscessed tooth",
+            "periapical abscess",
+            "gum abscess",
+            "periodontal abscess"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Redness",
+          "aliases": [
+            "red gums",
+            "erythema",
+            "redness of the gums",
+            "red"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Sensitivity to hot and cold",
+          "aliases": [
+            "sensitivity",
+            "hot and cold sensitivity",
+            "temperature sensitivity",
+            "cold sensitivity",
+            "heat sensitivity",
+            "sensitive to hot",
+            "sensitive to cold",
+            "sensitive teeth",
+            "tooth sensitivity"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Pain when biting",
+          "aliases": [
+            "pain on biting",
+            "pain when chewing",
+            "pain chewing",
+            "biting pain",
+            "tender to bite",
+            "percussion sensitivity",
+            "tender to percussion",
+            "sensitivity to biting",
+            "pain on chewing",
+            "difficulty chewing",
+            "trouble chewing"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Swollen gums",
+          "aliases": [
+            "gum swelling",
+            "puffy gums",
+            "inflamed gums"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Swollen lymph nodes",
+          "aliases": [
+            "swollen glands",
+            "lymphadenopathy",
+            "enlarged lymph nodes",
+            "swollen lymph glands",
+            "lymph nodes"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Throbbing pain",
+          "aliases": [
+            "throbbing",
+            "pulsating pain",
+            "pounding pain"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Gum boil",
+          "aliases": [
+            "fistula",
+            "sinus tract",
+            "pimple on gum",
+            "parulis",
+            "gumboil",
+            "bump on gum",
+            "draining sinus",
+            "pimple on the gum",
+            "bump on the gum"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Tenderness",
+          "aliases": [
+            "tender",
+            "tender gums",
+            "sore gums",
+            "soreness"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Bleeding gums",
+          "aliases": [
+            "bleeding"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Loose tooth",
+          "aliases": [
+            "mobility",
+            "tooth mobility",
+            "wobbly tooth"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Tooth discoloration",
+          "aliases": [
+            "dark tooth",
+            "gray tooth",
+            "grey tooth",
+            "discolored tooth",
+            "darkened tooth",
+            "black tooth",
+            "discoloration"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Jaw pain",
+          "aliases": [
+            "sore jaw",
+            "aching jaw",
+            "facial pain"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Difficulty swallowing",
+          "aliases": [
+            "dysphagia",
+            "trouble swallowing",
+            "painful swallowing",
+            "odynophagia"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Trismus",
+          "aliases": [
+            "lockjaw",
+            "difficulty opening mouth",
+            "cant open mouth",
+            "limited opening",
+            "jaw stiffness"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Headache",
+          "aliases": [
+            "head ache"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Earache",
+          "aliases": [
+            "ear pain",
+            "ear ache"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Inflammation",
+          "aliases": [
+            "inflamed"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Fatigue",
+          "aliases": [
+            "tiredness",
+            "malaise",
+            "feeling unwell",
+            "feeling sick",
+            "lethargy",
+            "weakness",
+            "tired"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Chills",
+          "aliases": [
+            "shivering",
+            "rigors",
+            "sweating",
+            "sweats",
+            "night sweats"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Radiolucency",
+          "aliases": [
+            "periapical radiolucency",
+            "dark spot on x-ray",
+            "shadow on x-ray",
+            "lesion on x-ray"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Warmth",
+          "aliases": [
+            "heat",
+            "warm to touch",
+            "hot to touch"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Difficulty breathing",
+          "aliases": [
+            "shortness of breath",
+            "trouble breathing",
+            "breathing difficulty"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Lingering pain",
+          "aliases": [
+            "lingering sensitivity",
+            "pain that lingers"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cellulitis",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Pressure",
+          "aliases": [
+            "feeling of pressure",
+            "pressure in tooth"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Spontaneous pain",
+          "aliases": [
+            "pain for no reason"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Night pain",
+          "aliases": [
+            "pain at night",
+            "pain that wakes you up",
+            "cant sleep",
+            "pain when lying down"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tooth feels high",
+          "aliases": [
+            "extruded tooth",
+            "high bite",
+            "tooth sticking out"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Numbness",
+          "aliases": [
+            "paresthesia",
+            "numb lip",
+            "numb chin",
+            "tingling"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sinus pressure",
+          "aliases": [
+            "sinus pain"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Swollen eye",
+          "aliases": [
+            "periorbital swelling",
+            "eye swelling",
+            "puffy eye"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Neck swelling",
+          "aliases": [
+            "swollen neck",
+            "throat swelling",
+            "swelling under jaw"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sepsis",
+          "aliases": [
+            "septicemia",
+            "blood poisoning"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ludwig's angina",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Radiating pain",
+          "aliases": [
+            "referred pain",
+            "pain radiating to ear",
+            "pain spreading"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dead tooth",
+          "aliases": [
+            "non-vital tooth",
+            "nonvital tooth",
+            "dead nerve",
+            "necrotic pulp",
+            "no response to cold",
+            "pulp necrosis"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fluctuance",
+          "aliases": [
+            "fluctuant swelling",
+            "soft swelling"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bone loss",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Rapid heart rate",
+          "aliases": [
+            "tachycardia",
+            "racing heart",
+            "fast heartbeat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Drooling",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Sore throat",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Loss of appetite",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Nausea",
+          "aliases": [
+            "vomiting"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Elevated white blood cell count",
+          "aliases": [
+            "leukocytosis",
+            "high white count",
+            "high wbc"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Periodontal pockets",
+          "aliases": [
+            "deep pockets",
+            "gum pockets"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Raised floor of mouth",
+          "aliases": [
+            "elevated tongue",
+            "swollen tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Muffled voice",
+          "aliases": [
+            "hot potato voice",
+            "voice change",
+            "hoarseness"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p5",
+      "prompt": "Name a facial expression",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Smile",
+          "aliases": [
+            "smiling",
+            "smiley",
+            "smiley face"
+          ],
+          "count": 220
+        },
+        {
+          "text": "Frown",
+          "aliases": [
+            "frowning",
+            "frowny face"
+          ],
+          "count": 170
+        },
+        {
+          "text": "Smirk",
+          "aliases": [
+            "smirking",
+            "half smile",
+            "mona lisa smile"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Grin",
+          "aliases": [
+            "grinning",
+            "cheesy grin",
+            "big grin",
+            "toothy grin",
+            "evil grin",
+            "sly grin",
+            "lopsided grin"
+          ],
+          "count": 66
+        },
+        {
+          "text": "Grimace",
+          "aliases": [
+            "grimacing",
+            "pained expression",
+            "pained",
+            "pain face"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Pout",
+          "aliases": [
+            "pouting",
+            "pouty face"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Wink",
+          "aliases": [
+            "winking"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Scowl",
+          "aliases": [
+            "scowling"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Sneer",
+          "aliases": [
+            "sneering",
+            "lip curl",
+            "curled lip"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Raised eyebrow",
+          "aliases": [
+            "eyebrow raise",
+            "brow raise",
+            "one eyebrow raised",
+            "arched eyebrow",
+            "the rock eyebrow",
+            "peoples eyebrow"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Eye roll",
+          "aliases": [
+            "eyeroll",
+            "rolling eyes",
+            "rolling your eyes",
+            "rolling my eyes"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Laugh",
+          "aliases": [
+            "laughing",
+            "laughter",
+            "giggle",
+            "chuckle"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Surprise",
+          "aliases": [
+            "surprised",
+            "shock",
+            "shocked",
+            "astonishment"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cry",
+          "aliases": [
+            "crying",
+            "tears",
+            "sob",
+            "weeping",
+            "teary"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Anger",
+          "aliases": [
+            "angry",
+            "mad",
+            "angry face",
+            "furious",
+            "rage"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Glare",
+          "aliases": [
+            "glaring",
+            "dirty look",
+            "stink eye"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Sad",
+          "aliases": [
+            "sadness",
+            "sad face"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Happy",
+          "aliases": [
+            "happiness",
+            "joy",
+            "happy face",
+            "joyful"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Poker face",
+          "aliases": [
+            "straight face",
+            "expressionless"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Squint",
+          "aliases": [
+            "squinting",
+            "squinch"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Duck face",
+          "aliases": [
+            "duckface",
+            "duck lips"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Disgust",
+          "aliases": [
+            "disgusted",
+            "yuck face",
+            "stink face",
+            "grossed out"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Side-eye",
+          "aliases": [
+            "sideeye",
+            "side glance"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Wince",
+          "aliases": [
+            "wincing"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Resting face",
+          "aliases": [
+            "resting bitch face",
+            "rbf"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Blank stare",
+          "aliases": [
+            "stare",
+            "staring",
+            "vacant stare",
+            "glazed look",
+            "glazed over"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Yawn",
+          "aliases": [
+            "yawning"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Fear",
+          "aliases": [
+            "scared",
+            "fearful",
+            "afraid",
+            "terrified",
+            "horrified",
+            "horror",
+            "panic"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Puppy dog eyes",
+          "aliases": [
+            "puppy eyes",
+            "pleading",
+            "pleading eyes",
+            "doe eyes"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tongue out",
+          "aliases": [
+            "sticking tongue out",
+            "sticking out tongue",
+            "tongue"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Furrowed brow",
+          "aliases": [
+            "furrow",
+            "knitted brow",
+            "brow furrow"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Snarl",
+          "aliases": [
+            "snarling",
+            "bared teeth",
+            "baring teeth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Confused",
+          "aliases": [
+            "confusion",
+            "puzzled",
+            "perplexed"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Jaw drop",
+          "aliases": [
+            "gape",
+            "gaping",
+            "open mouth",
+            "slack jaw",
+            "dropped jaw",
+            "gawk",
+            "gawking",
+            "mouth agape",
+            "agape"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Blush",
+          "aliases": [
+            "blushing"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Kissy face",
+          "aliases": [
+            "kiss face",
+            "air kiss",
+            "blowing a kiss",
+            "kiss",
+            "kissing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pucker",
+          "aliases": [
+            "puckered lips",
+            "puckering"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip bite",
+          "aliases": [
+            "biting lip",
+            "bite lip",
+            "lip biting"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Beam",
+          "aliases": [
+            "beaming"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Contempt",
+          "aliases": [
+            "contemptuous"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Glower",
+          "aliases": [
+            "glowering"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Gasp",
+          "aliases": [
+            "gasping"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Deadpan",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Neutral",
+          "aliases": [
+            "neutral face"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Funny face",
+          "aliases": [
+            "silly face",
+            "goofy face",
+            "making faces"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Smug",
+          "aliases": [
+            "smug look"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wide eyes",
+          "aliases": [
+            "wide-eyed",
+            "doe-eyed"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pursed lips",
+          "aliases": [
+            "purse lips",
+            "tight-lipped"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Raspberry",
+          "aliases": [
+            "blowing a raspberry",
+            "razz"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Smize",
+          "aliases": [
+            "smiling with your eyes",
+            "smiling with my eyes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Simper",
+          "aliases": [
+            "simpering"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Leer",
+          "aliases": [
+            "leering"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sulk",
+          "aliases": [
+            "sulking",
+            "sulky"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Skeptical",
+          "aliases": [
+            "sceptical",
+            "skeptical look",
+            "doubtful"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nose wrinkle",
+          "aliases": [
+            "scrunched nose",
+            "wrinkled nose",
+            "nose scrunch",
+            "scrunched face",
+            "scrunch face"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blink",
+          "aliases": [
+            "blinking"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Embarrassed",
+          "aliases": [
+            "embarrassment",
+            "sheepish",
+            "ashamed",
+            "shy",
+            "bashful"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bored",
+          "aliases": [
+            "boredom"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stern",
+          "aliases": [
+            "stern look",
+            "serious",
+            "serious face"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blue Steel",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Cross-eyed",
+          "aliases": [
+            "crossed eyes",
+            "crossing eyes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Worried",
+          "aliases": [
+            "worry",
+            "anxious",
+            "concerned",
+            "nervous"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cringe",
+          "aliases": [
+            "cringing",
+            "cringe face"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Scream",
+          "aliases": [
+            "screaming",
+            "yell",
+            "yelling",
+            "shout"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Moue",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Gurn",
+          "aliases": [
+            "gurning"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rictus",
+          "aliases": [
+            "rictus grin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Duchenne smile",
+          "aliases": [
+            "duchenne"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thousand-yard stare",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Awe",
+          "aliases": [
+            "awestruck",
+            "wonder"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Excited",
+          "aliases": [
+            "excitement"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clenched jaw",
+          "aliases": [
+            "jaw clench"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Forced smile",
+          "aliases": [
+            "fake smile",
+            "polite smile",
+            "pan am smile"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pensive",
+          "aliases": [
+            "thinking face",
+            "thoughtful",
+            "contemplative",
+            "thinking"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Heart eyes",
+          "aliases": [
+            "lovestruck",
+            "love struck",
+            "starry eyed"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bedroom eyes",
+          "aliases": [
+            "come hither look"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Smolder",
+          "aliases": [
+            "smoulder",
+            "smoldering",
+            "smouldering look"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Puffed cheeks",
+          "aliases": [
+            "puffing cheeks",
+            "puffy cheeks",
+            "chipmunk cheeks"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sour face",
+          "aliases": [
+            "sourpuss",
+            "lemon face"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Grumpy",
+          "aliases": [
+            "grumpy face"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Annoyed",
+          "aliases": [
+            "irritated",
+            "annoyance",
+            "exasperated"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Curious",
+          "aliases": [
+            "curiosity",
+            "intrigued"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tired",
+          "aliases": [
+            "sleepy",
+            "exhausted"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mischievous",
+          "aliases": [
+            "cheeky"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Disappointed",
+          "aliases": [
+            "disappointment"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Focused",
+          "aliases": [
+            "concentration",
+            "concentrating",
+            "determined"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p6",
+      "prompt": "Name a fictional doctor (any kind) from TV or film",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Dr. House",
+          "aliases": [
+            "house",
+            "gregory house",
+            "dr gregory house",
+            "house md",
+            "greg house",
+            "doctor house",
+            "doctor gregory house"
+          ],
+          "count": 150
+        },
+        {
+          "text": "The Doctor (Doctor Who)",
+          "aliases": [
+            "doctor who",
+            "dr who",
+            "the doctor",
+            "dr doctor who"
+          ],
+          "count": 72
+        },
+        {
+          "text": "Meredith Grey",
+          "aliases": [
+            "dr grey",
+            "meredith",
+            "dr meredith grey",
+            "dr gray",
+            "meredith gray",
+            "grey",
+            "doctor grey",
+            "doctor meredith grey",
+            "doctor gray"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Dr. Frankenstein",
+          "aliases": [
+            "frankenstein",
+            "victor frankenstein",
+            "dr victor frankenstein",
+            "doctor frankenstein",
+            "doctor victor frankenstein"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Doctor Strange",
+          "aliases": [
+            "dr strange",
+            "stephen strange",
+            "dr stephen strange",
+            "strange",
+            "doctor stephen strange"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Derek Shepherd",
+          "aliases": [
+            "mcdreamy",
+            "dr shepherd",
+            "dr derek shepherd",
+            "derek shepard",
+            "dr mcdreamy",
+            "doctor shepherd",
+            "doctor derek shepherd",
+            "doctor mcdreamy"
+          ],
+          "count": 34
+        },
+        {
+          "text": "Hannibal Lecter",
+          "aliases": [
+            "dr lecter",
+            "hannibal",
+            "dr hannibal lecter",
+            "lecter",
+            "doctor lecter",
+            "doctor hannibal lecter"
+          ],
+          "count": 20
+        },
+        {
+          "text": "J.D.",
+          "aliases": [
+            "jd",
+            "john dorian",
+            "dr dorian",
+            "dr jd",
+            "doctor dorian",
+            "doctor jd"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Doc Brown",
+          "aliases": [
+            "dr emmett brown",
+            "emmett brown",
+            "dr brown",
+            "dr emmett l brown",
+            "emmet brown",
+            "doctor emmett brown",
+            "doctor brown",
+            "doctor emmett l brown"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Dr. Jekyll",
+          "aliases": [
+            "jekyll",
+            "henry jekyll",
+            "dr henry jekyll",
+            "jekyll and hyde",
+            "dr jekyll and mr hyde",
+            "doctor jekyll",
+            "doctor henry jekyll",
+            "doctor jekyll and mr hyde",
+            "mr hyde",
+            "dr hyde",
+            "hyde"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Dr. Evil",
+          "aliases": [
+            "doctor evil"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Dr. Dolittle",
+          "aliases": [
+            "dolittle",
+            "doolittle",
+            "dr doolittle",
+            "john dolittle",
+            "dr john dolittle",
+            "doctor dolittle",
+            "doctor doolittle",
+            "doctor john dolittle"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Doc McStuffins",
+          "aliases": [
+            "mcstuffins",
+            "dottie mcstuffins"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Dr. McCoy",
+          "aliases": [
+            "bones mccoy",
+            "leonard mccoy",
+            "dr leonard mccoy",
+            "mccoy",
+            "leonard bones mccoy",
+            "doctor mccoy",
+            "doctor leonard mccoy",
+            "bones"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dr. Cox",
+          "aliases": [
+            "perry cox",
+            "dr perry cox",
+            "cox",
+            "doctor cox",
+            "doctor perry cox"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dr. Watson",
+          "aliases": [
+            "john watson",
+            "watson",
+            "dr john watson",
+            "doctor watson",
+            "doctor john watson"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Hawkeye Pierce",
+          "aliases": [
+            "hawkeye",
+            "dr pierce",
+            "benjamin franklin pierce",
+            "pierce",
+            "doctor pierce"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dr. Shaun Murphy",
+          "aliases": [
+            "shaun murphy",
+            "the good doctor",
+            "dr murphy",
+            "murphy",
+            "doctor shaun murphy",
+            "doctor murphy"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Doofenshmirtz",
+          "aliases": [
+            "dr doofenshmirtz",
+            "heinz doofenshmirtz",
+            "dr heinz doofenshmirtz",
+            "doofensmirtz",
+            "dr doof",
+            "doctor doofenshmirtz",
+            "doctor heinz doofenshmirtz",
+            "doctor doof"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cristina Yang",
+          "aliases": [
+            "dr yang",
+            "yang",
+            "christina yang",
+            "doctor yang"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Frasier Crane",
+          "aliases": [
+            "frasier",
+            "dr frasier crane",
+            "fraiser",
+            "fraiser crane",
+            "doctor frasier crane"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Doogie Howser",
+          "aliases": [
+            "doogie",
+            "dr howser",
+            "doogie howser md",
+            "dr doogie howser",
+            "doctor howser",
+            "doctor doogie howser"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Dr. Robotnik",
+          "aliases": [
+            "robotnik",
+            "eggman",
+            "dr eggman",
+            "ivo robotnik",
+            "doctor robotnik",
+            "doctor eggman"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Dr. Zoidberg",
+          "aliases": [
+            "zoidberg",
+            "john zoidberg",
+            "doctor zoidberg"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Dr. Nick Riviera",
+          "aliases": [
+            "dr nick",
+            "nick riviera",
+            "doctor nick riviera",
+            "doctor nick"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Dr. Hibbert",
+          "aliases": [
+            "hibbert",
+            "julius hibbert",
+            "doctor hibbert"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Turk",
+          "aliases": [
+            "dr turk",
+            "christopher turk",
+            "chris turk",
+            "doctor turk"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Doug Ross",
+          "aliases": [
+            "dr ross",
+            "dr doug ross",
+            "doctor ross",
+            "doctor doug ross"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Dr. Quinn, Medicine Woman",
+          "aliases": [
+            "dr quinn",
+            "michaela quinn",
+            "doctor quinn medicine woman",
+            "doctor quinn"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Doc Ock",
+          "aliases": [
+            "doctor octopus",
+            "dr octopus",
+            "otto octavius",
+            "dr octavius",
+            "dr otto octavius",
+            "doctor octavius",
+            "doctor otto octavius"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Bruce Banner",
+          "aliases": [
+            "dr banner",
+            "hulk",
+            "dr bruce banner",
+            "doctor banner",
+            "doctor bruce banner"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Sheldon Cooper",
+          "aliases": [
+            "sheldon",
+            "dr cooper",
+            "dr sheldon cooper",
+            "doctor cooper",
+            "doctor sheldon cooper"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Doctor Doom",
+          "aliases": [
+            "dr doom",
+            "victor von doom"
+          ],
+          "count": 7
+        },
+        {
+          "text": "Dr. Strangelove",
+          "aliases": [
+            "strangelove",
+            "doctor strangelove"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Dr. Zhivago",
+          "aliases": [
+            "zhivago",
+            "yuri zhivago",
+            "doctor zhivago"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Miranda Bailey",
+          "aliases": [
+            "dr bailey",
+            "bailey",
+            "doctor bailey"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cliff Huxtable",
+          "aliases": [
+            "dr huxtable",
+            "heathcliff huxtable",
+            "huxtable",
+            "doctor huxtable"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Indiana Jones",
+          "aliases": [
+            "dr jones",
+            "indy",
+            "henry jones jr",
+            "dr henry jones",
+            "doctor jones",
+            "doctor henry jones"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Dr. No",
+          "aliases": [
+            "doctor no"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Richard Kimble",
+          "aliases": [
+            "dr kimble",
+            "kimble",
+            "dr richard kimble",
+            "the fugitive",
+            "doctor kimble",
+            "doctor richard kimble"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Jack Shephard",
+          "aliases": [
+            "dr shephard",
+            "jack shepard",
+            "doctor shephard"
+          ],
+          "count": 5
+        },
+        {
+          "text": "James Wilson",
+          "aliases": [
+            "dr wilson",
+            "wilson",
+            "doctor wilson"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dana Scully",
+          "aliases": [
+            "scully",
+            "dr scully",
+            "doctor scully"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dr. Robby",
+          "aliases": [
+            "robby",
+            "dr robinavitch",
+            "michael robinavitch",
+            "doctor robby",
+            "doctor robinavitch"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dr. Nefario",
+          "aliases": [
+            "nefario",
+            "doctor nefario"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Alan Grant",
+          "aliases": [
+            "dr grant",
+            "dr alan grant",
+            "doctor grant",
+            "doctor alan grant"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mark Greene",
+          "aliases": [
+            "dr greene",
+            "dr mark greene",
+            "doctor greene",
+            "doctor mark greene"
+          ],
+          "count": 5
+        },
+        {
+          "text": "John Carter",
+          "aliases": [
+            "dr carter",
+            "dr john carter",
+            "doctor carter",
+            "doctor john carter",
+            "carter"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Elliot Reid",
+          "aliases": [
+            "dr elliot reid",
+            "elliot",
+            "doctor elliot reid"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ian Malcolm",
+          "aliases": [
+            "dr malcolm",
+            "dr ian malcolm",
+            "doctor malcolm",
+            "doctor ian malcolm"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dr. Manhattan",
+          "aliases": [
+            "doctor manhattan"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Lisa Cuddy",
+          "aliases": [
+            "dr cuddy",
+            "cuddy",
+            "doctor cuddy"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Beverly Crusher",
+          "aliases": [
+            "dr crusher",
+            "crusher",
+            "doctor crusher"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Trapper John",
+          "aliases": [
+            "trapper",
+            "trapper john mcintyre"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dr. Kildare",
+          "aliases": [
+            "kildare",
+            "doctor kildare"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Alex Karev",
+          "aliases": [
+            "dr karev",
+            "karev",
+            "doctor karev"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Mark Sloan",
+          "aliases": [
+            "mcsteamy",
+            "dr sloan",
+            "doctor sloan"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Temperance Brennan",
+          "aliases": [
+            "dr brennan",
+            "brennan",
+            "bones brennan",
+            "doctor brennan"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dr. Spaceman",
+          "aliases": [
+            "leo spaceman",
+            "dr leo spaceman",
+            "doctor spaceman",
+            "doctor leo spaceman",
+            "spaceman"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Mindy Lahiri",
+          "aliases": [
+            "dr lahiri",
+            "mindy",
+            "doctor lahiri"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Drake Ramoray",
+          "aliases": [
+            "dr drake ramoray",
+            "dr ramoray",
+            "doctor drake ramoray",
+            "doctor ramoray"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Doc Hudson",
+          "aliases": [
+            "hudson hornet"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Peter Venkman",
+          "aliases": [
+            "dr venkman",
+            "venkman",
+            "doctor venkman"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Harley Quinn",
+          "aliases": [
+            "dr harleen quinzel",
+            "harleen quinzel",
+            "dr quinzel",
+            "doctor harleen quinzel",
+            "doctor quinzel"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Van Helsing",
+          "aliases": [
+            "dr van helsing",
+            "abraham van helsing",
+            "doctor van helsing"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ross Geller",
+          "aliases": [
+            "dr geller",
+            "doctor geller"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Kelso",
+          "aliases": [
+            "bob kelso",
+            "kelso",
+            "doctor kelso"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Melfi",
+          "aliases": [
+            "jennifer melfi",
+            "melfi",
+            "doctor melfi"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Foreman",
+          "aliases": [
+            "eric foreman",
+            "foreman",
+            "doctor foreman"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Cameron",
+          "aliases": [
+            "allison cameron",
+            "doctor cameron",
+            "cameron"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Peter Benton",
+          "aliases": [
+            "dr benton",
+            "doctor benton",
+            "benton"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Facilier",
+          "aliases": [
+            "facilier",
+            "shadow man",
+            "doctor facilier"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Drakken",
+          "aliases": [
+            "drakken",
+            "doctor drakken"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Claw",
+          "aliases": [
+            "doctor claw"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Moreau",
+          "aliases": [
+            "moreau",
+            "doctor moreau"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Loomis",
+          "aliases": [
+            "sam loomis",
+            "doctor loomis",
+            "loomis"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Finkelstein",
+          "aliases": [
+            "finkelstein",
+            "doctor finkelstein"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Teeth",
+          "aliases": [
+            "doctor tooth"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Richard Webber",
+          "aliases": [
+            "dr webber",
+            "webber",
+            "doctor webber"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Addison Montgomery",
+          "aliases": [
+            "dr montgomery",
+            "addison",
+            "doctor montgomery"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Max Goodwin",
+          "aliases": [
+            "dr goodwin",
+            "new amsterdam",
+            "doctor goodwin",
+            "goodwin"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Spencer Reid",
+          "aliases": [
+            "dr spencer reid",
+            "doctor spencer reid"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Egon Spengler",
+          "aliases": [
+            "dr spengler",
+            "egon",
+            "doctor spengler"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Leonard Hofstadter",
+          "aliases": [
+            "dr hofstadter",
+            "doctor hofstadter"
+          ],
+          "count": 3
+        },
+        {
+          "text": "B.J. Hunnicutt",
+          "aliases": [
+            "bj hunnicutt",
+            "hunnicutt"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Marcus Welby",
+          "aliases": [
+            "dr welby",
+            "marcus welby md",
+            "doctor welby"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Niles Crane",
+          "aliases": [
+            "dr niles crane",
+            "niles",
+            "doctor niles crane"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Robert Chase",
+          "aliases": [
+            "dr chase",
+            "doctor chase",
+            "chase"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ray Stantz",
+          "aliases": [
+            "dr stantz",
+            "doctor stantz",
+            "stantz"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bunsen Honeydew",
+          "aliases": [
+            "dr bunsen honeydew",
+            "bunsen",
+            "dr honeydew",
+            "doctor bunsen honeydew",
+            "doctor honeydew"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Bashir",
+          "aliases": [
+            "julian bashir",
+            "doctor bashir",
+            "bashir"
+          ],
+          "count": 2
+        },
+        {
+          "text": "The EMH",
+          "aliases": [
+            "emergency medical hologram"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ellie Sattler",
+          "aliases": [
+            "dr sattler",
+            "doctor sattler",
+            "sattler"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Henry Wu",
+          "aliases": [
+            "dr wu",
+            "doctor wu"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Curt Connors",
+          "aliases": [
+            "dr connors",
+            "the lizard",
+            "doctor connors",
+            "connors"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Owen Hunt",
+          "aliases": [
+            "dr hunt",
+            "doctor hunt"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Callie Torres",
+          "aliases": [
+            "dr torres",
+            "doctor torres"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ben Casey",
+          "aliases": [
+            "dr casey",
+            "doctor casey"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Krieger",
+          "aliases": [
+            "krieger",
+            "doctor krieger"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Venture",
+          "aliases": [
+            "rusty venture",
+            "doctor venture",
+            "venture"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Horrible",
+          "aliases": [
+            "doctor horrible"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Zaius",
+          "aliases": [
+            "zaius",
+            "doctor zaius"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Smith",
+          "aliases": [
+            "zachary smith",
+            "doctor smith"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Bombay",
+          "aliases": [
+            "doctor bombay"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sam Beckett",
+          "aliases": [
+            "dr beckett",
+            "doctor beckett"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Robert Neville",
+          "aliases": [
+            "dr neville",
+            "doctor neville",
+            "neville"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Malcolm Crowe",
+          "aliases": [
+            "dr crowe",
+            "doctor crowe"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hank Pym",
+          "aliases": [
+            "dr pym",
+            "doctor pym"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Langdon",
+          "aliases": [
+            "frank langdon",
+            "doctor langdon",
+            "langdon"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Will Halstead",
+          "aliases": [
+            "dr halstead",
+            "doctor halstead",
+            "halstead"
+          ],
+          "count": 2
+        },
+        {
+          "text": "George O'Malley",
+          "aliases": [
+            "dr omalley",
+            "omalley",
+            "dr o malley"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Izzie Stevens",
+          "aliases": [
+            "dr stevens",
+            "izzie"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Charles Winchester",
+          "aliases": [
+            "winchester",
+            "dr winchester",
+            "major winchester"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Frank Burns",
+          "aliases": [
+            "major burns",
+            "dr frank burns"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sherman Potter",
+          "aliases": [
+            "colonel potter",
+            "col potter",
+            "dr potter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Doc Martin",
+          "aliases": [
+            "martin ellingham",
+            "dr ellingham"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Quincy",
+          "aliases": [
+            "quincy me",
+            "quincy m e",
+            "dr quincy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Frank-N-Furter",
+          "aliases": [
+            "frank n furter",
+            "frank n further"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Brenner",
+          "aliases": [
+            "papa",
+            "martin brenner"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dr. Rumack",
+          "aliases": [
+            "rumack"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Robert Romano",
+          "aliases": [
+            "dr romano",
+            "doctor romano",
+            "romano"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kerry Weaver",
+          "aliases": [
+            "dr weaver",
+            "doctor weaver",
+            "weaver"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Pulaski",
+          "aliases": [
+            "pulaski",
+            "doctor pulaski"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Phlox",
+          "aliases": [
+            "phlox",
+            "doctor phlox"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Herbert West",
+          "aliases": [
+            "re-animator",
+            "dr west",
+            "doctor west"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Erskine",
+          "aliases": [
+            "abraham erskine",
+            "doctor erskine",
+            "erskine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jonathan Crane (Scarecrow)",
+          "aliases": [
+            "scarecrow",
+            "jonathan crane"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Strangepork",
+          "aliases": [
+            "strangepork",
+            "doctor strangepork"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Robert Ford (Westworld)",
+          "aliases": [
+            "dr ford",
+            "robert ford",
+            "doctor ford"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jackson Avery",
+          "aliases": [
+            "dr avery"
+          ],
+          "count": 1
+        },
+        {
+          "text": "April Kepner",
+          "aliases": [
+            "kepner"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arizona Robbins",
+          "aliases": [
+            "dr robbins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lexie Grey",
+          "aliases": [
+            "dr lexie grey",
+            "little grey"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Preston Burke",
+          "aliases": [
+            "dr burke"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amelia Shepherd",
+          "aliases": [
+            "dr amelia shepherd"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Remy Hadley",
+          "aliases": [
+            "thirteen",
+            "dr hadley"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chris Taub",
+          "aliases": [
+            "dr taub",
+            "taub"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Henry Blake",
+          "aliases": [
+            "colonel blake",
+            "dr blake"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Glassman",
+          "aliases": [
+            "aaron glassman",
+            "glassman"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elizabeth Corday",
+          "aliases": [
+            "dr corday"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Luka Kovač",
+          "aliases": [
+            "dr kovac"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Susan Lewis",
+          "aliases": [
+            "dr lewis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Abby Lockhart",
+          "aliases": [
+            "dr lockhart"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Christine Palmer",
+          "aliases": [
+            "dr palmer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Helen Cho",
+          "aliases": [
+            "dr cho"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arnim Zola",
+          "aliases": [
+            "dr zola",
+            "zola"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Doctor Poison",
+          "aliases": [
+            "dr poison",
+            "dr maru",
+            "isabel maru"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Doctor Fate",
+          "aliases": [
+            "dr fate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Mabuse",
+          "aliases": [
+            "mabuse"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Caligari",
+          "aliases": [
+            "caligari"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Wily",
+          "aliases": [
+            "wily",
+            "dr willy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Gero",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Tony Tony Chopper",
+          "aliases": [
+            "chopper"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Black Jack",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Dr. Blowhole",
+          "aliases": [
+            "blowhole"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Animo",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Dr. Marvin Monroe",
+          "aliases": [
+            "marvin monroe"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Jacoby",
+          "aliases": [
+            "lawrence jacoby"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Pretorius",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Dr. Chilton",
+          "aliases": [
+            "frederick chilton"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amelia Brand",
+          "aliases": [
+            "dr brand"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Mann",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Ryan Stone",
+          "aliases": [
+            "dr stone",
+            "dr ryan stone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Harrison Wells",
+          "aliases": [
+            "dr wells"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Walter Bishop",
+          "aliases": [
+            "dr bishop"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Grace Augustine",
+          "aliases": [
+            "dr augustine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tobias Fünke",
+          "aliases": [
+            "tobias"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Leo Marvin",
+          "aliases": [
+            "dr marvin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Doc Hollywood",
+          "aliases": [
+            "benjamin stone",
+            "dr ben stone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lawrence Gordon",
+          "aliases": [
+            "dr gordon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Heywood Floyd",
+          "aliases": [
+            "dr floyd"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lance Sweets",
+          "aliases": [
+            "dr sweets",
+            "sweets"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Conrad Hawkins",
+          "aliases": [
+            "dr hawkins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Daniel Charles",
+          "aliases": [
+            "dr charles"
+          ],
+          "count": 1
+        },
+        {
+          "text": "The Todd",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Claire Browne",
+          "aliases": [
+            "dr browne"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Hfuhruhurr",
+          "aliases": [
+            "michael hfuhruhurr"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Hackenbush",
+          "aliases": [
+            "hugo z hackenbush",
+            "hackenbush"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Daniel Jackson",
+          "aliases": [
+            "dr jackson"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amy Farrah Fowler",
+          "aliases": [
+            "dr fowler",
+            "amy fowler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Raj Koothrappali",
+          "aliases": [
+            "raj",
+            "koothrappali",
+            "dr koothrappali"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Danny Castellano",
+          "aliases": [
+            "dr castellano"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hank Lawson",
+          "aliases": [
+            "dr lawson",
+            "royal pains"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zoe Hart",
+          "aliases": [
+            "dr hart",
+            "hart of dixie"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d15p7",
+      "prompt": "Name a dental supply company or manufacturer",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Henry Schein",
+          "aliases": [
+            "schein",
+            "henry shein",
+            "henry schein dental",
+            "dentrix",
+            "henry schien",
+            "henry schein orthodontics",
+            "henry schein one"
+          ],
+          "count": 146
+        },
+        {
+          "text": "Dentsply Sirona",
+          "aliases": [
+            "dentsply",
+            "sirona",
+            "caulk",
+            "cavitron",
+            "dentsply international",
+            "dentsplysirona",
+            "cerec",
+            "astra tech",
+            "dentsply gac",
+            "maillefer",
+            "dentsply maillefer",
+            "schick"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Patterson Dental",
+          "aliases": [
+            "patterson",
+            "patterson companies",
+            "eaglesoft"
+          ],
+          "count": 85
+        },
+        {
+          "text": "3M",
+          "aliases": [
+            "3m espe",
+            "3m oral care",
+            "solventum",
+            "espe",
+            "3 m",
+            "3m unitek",
+            "unitek"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Colgate",
+          "aliases": [
+            "colgate-palmolive"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Ivoclar",
+          "aliases": [
+            "ivoclar vivadent",
+            "vivadent"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Oral-B",
+          "aliases": [
+            "oralb"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Kerr",
+          "aliases": [
+            "kerr dental",
+            "sybronendo",
+            "sybron",
+            "sybron dental"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Crest",
+          "count": 20,
+          "aliases": []
+        },
+        {
+          "text": "KaVo",
+          "aliases": [
+            "kavo kerr",
+            "kavo dental"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Straumann",
+          "aliases": [
+            "straumann group",
+            "neodent"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Hu-Friedy",
+          "aliases": [
+            "hufriedy",
+            "hu-friedy mfg",
+            "hu freidy"
+          ],
+          "count": 20
+        },
+        {
+          "text": "A-dec",
+          "aliases": [
+            "adec"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Align Technology",
+          "aliases": [
+            "align",
+            "itero",
+            "invisalign"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ultradent",
+          "aliases": [
+            "ultradent products",
+            "opalescence"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Nobel Biocare",
+          "aliases": [
+            "nobel",
+            "nobelbiocare"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Benco Dental",
+          "aliases": [
+            "benco"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Glidewell",
+          "aliases": [
+            "glidewell dental",
+            "glidewell laboratories",
+            "glidewell lab",
+            "bruxzir"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Philips",
+          "aliases": [
+            "philips sonicare",
+            "sonicare",
+            "philips zoom",
+            "phillips sonicare"
+          ],
+          "count": 12
+        },
+        {
+          "text": "GC",
+          "aliases": [
+            "gc america",
+            "gc corporation",
+            "gc dental"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Septodont",
+          "aliases": [
+            "septocaine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Waterpik",
+          "aliases": [
+            "water pik"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Planmeca",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Darby Dental",
+          "aliases": [
+            "darby"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Carestream",
+          "aliases": [
+            "carestream dental",
+            "kodak dental",
+            "kodak"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sunstar",
+          "aliases": [
+            "gum",
+            "sunstar gum",
+            "sunstar butler"
+          ],
+          "count": 6
+        },
+        {
+          "text": "3Shape",
+          "aliases": [
+            "3 shape",
+            "trios"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Safco Dental",
+          "aliases": [
+            "safco"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Coltene",
+          "aliases": [
+            "coltene whaledent",
+            "whaledent",
+            "scican"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Kuraray",
+          "aliases": [
+            "kuraray noritake",
+            "noritake"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Midmark",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "NSK",
+          "aliases": [
+            "nakanishi"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Zimmer Biomet",
+          "aliases": [
+            "zimmer",
+            "zimvie",
+            "biomet 3i",
+            "biomet"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Sensodyne",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "SmileDirectClub",
+          "aliases": [
+            "smile direct club",
+            "smile direct"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Brasseler",
+          "aliases": [
+            "brasseler usa",
+            "endosequence"
+          ],
+          "count": 4
+        },
+        {
+          "text": "BioHorizons",
+          "aliases": [
+            "bio horizons"
+          ],
+          "count": 4
+        },
+        {
+          "text": "VOCO",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Pelton & Crane",
+          "aliases": [
+            "pelton crane"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Net32",
+          "aliases": [
+            "net 32"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Premier Dental",
+          "aliases": [
+            "premier"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Young Dental",
+          "aliases": [
+            "young innovations",
+            "young"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Shofu",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Bisco",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Vatech",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Bien-Air",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Belmont",
+          "aliases": [
+            "takara belmont"
+          ],
+          "count": 4
+        },
+        {
+          "text": "DenMat",
+          "aliases": [
+            "den-mat",
+            "lumineers"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Formlabs",
+          "aliases": [
+            "form labs"
+          ],
+          "count": 4
+        },
+        {
+          "text": "SprintRay",
+          "aliases": [
+            "sprint ray"
+          ],
+          "count": 4
+        },
+        {
+          "text": "VITA",
+          "aliases": [
+            "vita zahnfabrik",
+            "vident"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Procter & Gamble",
+          "aliases": [
+            "p&g",
+            "proctor and gamble",
+            "fixodent",
+            "scope"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ormco",
+          "aliases": [
+            "spark aligners"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Haleon",
+          "aliases": [
+            "gsk",
+            "glaxosmithkline",
+            "aquafresh",
+            "parodontax",
+            "biotene",
+            "polident",
+            "poligrip"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Johnson & Johnson",
+          "aliases": [
+            "j&j",
+            "kenvue",
+            "listerine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Osstem",
+          "aliases": [
+            "hiossen",
+            "osstem implant"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tokuyama",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Parkell",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "DMG",
+          "aliases": [
+            "dmg america"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Air Techniques",
+          "count": 3,
+          "aliases": [
+            "scanx"
+          ]
+        },
+        {
+          "text": "Dürr Dental",
+          "aliases": [
+            "durr"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tuttnauer",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Crosstex",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "American Eagle Instruments",
+          "aliases": [
+            "american eagle"
+          ],
+          "count": 3
+        },
+        {
+          "text": "W&H",
+          "aliases": [
+            "w&h dentalwerk"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Komet",
+          "aliases": [
+            "komet usa"
+          ],
+          "count": 3
+        },
+        {
+          "text": "SS White",
+          "aliases": [
+            "ss white dental"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Whip Mix",
+          "aliases": [
+            "whipmix"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Kulzer",
+          "aliases": [
+            "heraeus kulzer",
+            "heraeus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Garrison Dental",
+          "aliases": [
+            "garrison"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Envista",
+          "aliases": [
+            "envista holdings"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Danaher",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "American Orthodontics",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Medit",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "TePe",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Curaprox",
+          "aliases": [
+            "curaden"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Church & Dwight",
+          "aliases": [
+            "arm & hammer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pulpdent",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Mani",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Meisinger",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Practicon",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Pearson Dental",
+          "aliases": [
+            "pearson"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Burkhart Dental",
+          "aliases": [
+            "burkhart"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Midway Dental",
+          "aliases": [
+            "midway"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dental City",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "TP Orthodontics",
+          "aliases": [
+            "tp ortho"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dentaurum",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Zirkonzahn",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "ClearCorrect",
+          "aliases": [
+            "clear correct"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Byte",
+          "aliases": [
+            "byte aligners"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Quip",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "MegaGen",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Novocol",
+          "aliases": [
+            "cook-waite"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Exocad",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Acteon",
+          "aliases": [
+            "satelec"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Medicom",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Biolase",
+          "aliases": [
+            "waterlase"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dexis",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Keystone Dental",
+          "count": 1,
+          "aliases": [
+            "keystone"
+          ]
+        },
+        {
+          "text": "Neoss",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "BEGO",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Atlanta Dental",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Frontier Dental",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Rocky Mountain Orthodontics",
+          "aliases": [
+            "rmo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Candid",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Steris",
+          "aliases": [
+            "cantel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plak Smacker",
+          "aliases": [
+            "plaksmacker"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pac-Dent",
+          "aliases": [
+            "pacdent"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Centrix",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Clinician's Choice",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Kettenbach",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Zhermack",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "SDI",
+          "aliases": [
+            "sdi limited",
+            "southern dental industries"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dentium",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Bicon",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Implant Direct",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Convergent Dental",
+          "aliases": [
+            "solea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fotona",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Gendex",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Angel Align",
+          "aliases": [
+            "angelalign"
+          ],
+          "count": 1
+        },
+        {
+          "text": "National Dentex",
+          "aliases": [
+            "ndx"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tom's of Maine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Plackers",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "DenTek",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Hello",
+          "aliases": [
+            "hello toothpaste",
+            "hello products"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Burst",
+          "aliases": [
+            "burst oral care",
+            "burst toothbrush"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pierrel",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Nordent",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "PDT",
+          "aliases": [
+            "paradise dental technologies"
+          ],
+          "count": 1
+        },
+        {
+          "text": "LM-Instruments",
+          "aliases": [
+            "lm dental"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Miltex",
+          "aliases": [
+            "integra miltex"
+          ],
+          "count": 1
+        },
+        {
+          "text": "DentalEZ",
+          "aliases": [
+            "dental ez"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Forest Dental",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Flight Dental",
+          "aliases": [
+            "flight dental systems"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Argen",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "FKG",
+          "aliases": [
+            "fkg dentaire"
+          ],
+          "count": 1
+        },
+        {
+          "text": "VDW",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "EdgeEndo",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Unilever",
+          "aliases": [
+            "pepsodent",
+            "closeup",
+            "signal toothpaste"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dr. Fresh",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

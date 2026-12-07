@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drilldown</title>
+  <meta name="description" content="Drilldown is a daily dental trivia game: seven Name-a prompts, 25 seconds each. The rarer your answer, the deeper you drill into the tooth.">
+  <meta name="theme-color" content="#F28CA8">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Drilldown">
+  <meta property="og:description" content="A daily dental trivia game. Seven prompts, 25 seconds each. The rarer your answer, the deeper you drill.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Drilldown">
+  <meta name="twitter:description" content="A daily dental trivia game. The rarer your answer, the deeper you drill.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,800;1,400&family=DynaPuff:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the game</a>
+
+  <header class="gumline">
+    <div class="gumline__inner">
+      <a class="wordmark" href="./" aria-label="Drilldown, today's puzzle">
+        <img class="wordmark__icon" src="assets/favicon.svg" alt="" width="30" height="30">
+        <span class="wordmark__text">Drilldown</span>
+      </a>
+      <span class="gumline__tag" id="header-tag"></span>
+    </div>
+  </header>
+
+  <div class="practice-banner" id="practice-banner" hidden>
+    <p class="practice-banner__inner">
+      <strong id="practice-label">Practice</strong>
+      <span class="practice-banner__note">Nothing is saved.</span>
+      <a href="./">Play today's puzzle</a>
+    </p>
+  </div>
+
+  <main id="main" class="shell" tabindex="-1">
+    <div id="app" class="app" aria-busy="true">
+      <div class="screen screen--loading">
+        <p class="loading-text">Warming up the drill&hellip;</p>
+      </div>
+    </div>
+    <noscript>
+      <div class="screen">
+        <p class="card">Drilldown needs JavaScript to run. Turn it on and reload the page.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p>An original daily dental trivia game. Answer popularity is an estimate from our answer chart, not live player data.</p>
+  </footer>
+
+  <div id="live-polite" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="live-assertive" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,4923 @@
+{
+  "day": 29,
+  "prompts": [
+    {
+      "id": "d29p1",
+      "prompt": "Name a rodent",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Mouse",
+          "count": 216,
+          "aliases": [
+            "mice",
+            "house mouse",
+            "mousey",
+            "fancy mouse",
+            "lab mouse",
+            "white mouse",
+            "mickey mouse"
+          ]
+        },
+        {
+          "text": "Rat",
+          "count": 170,
+          "aliases": [
+            "brown rat",
+            "norway rat",
+            "black rat",
+            "sewer rat",
+            "fancy rat",
+            "roof rat",
+            "lab rat",
+            "white rat",
+            "polynesian rat",
+            "kiore"
+          ]
+        },
+        {
+          "text": "Squirrel",
+          "count": 110,
+          "aliases": [
+            "gray squirrel",
+            "grey squirrel",
+            "red squirrel",
+            "fox squirrel",
+            "tree squirrel",
+            "squirel",
+            "squirell",
+            "black squirrel",
+            "eastern gray squirrel",
+            "aberts squirrel",
+            "douglas squirrel"
+          ]
+        },
+        {
+          "text": "Hamster",
+          "count": 85,
+          "aliases": [
+            "hampster",
+            "syrian hamster",
+            "dwarf hamster",
+            "golden hamster",
+            "teddy bear hamster",
+            "roborovski",
+            "robo hamster",
+            "chinese hamster",
+            "hamstar",
+            "campbell hamster"
+          ]
+        },
+        {
+          "text": "Guinea pig",
+          "count": 60,
+          "aliases": [
+            "cavy",
+            "ginea pig",
+            "guinnea pig"
+          ]
+        },
+        {
+          "text": "Beaver",
+          "count": 55,
+          "aliases": [
+            "north american beaver",
+            "eurasian beaver"
+          ]
+        },
+        {
+          "text": "Chipmunk",
+          "count": 45,
+          "aliases": [
+            "chip munk"
+          ]
+        },
+        {
+          "text": "Gerbil",
+          "count": 40,
+          "aliases": [
+            "mongolian gerbil",
+            "jird",
+            "duprasi",
+            "fat-tailed gerbil",
+            "gerbal"
+          ]
+        },
+        {
+          "text": "Porcupine",
+          "count": 30,
+          "aliases": [
+            "porkupine",
+            "new world porcupine",
+            "old world porcupine",
+            "crested porcupine",
+            "north american porcupine"
+          ]
+        },
+        {
+          "text": "Capybara",
+          "count": 30,
+          "aliases": [
+            "capybera",
+            "capibara",
+            "capy"
+          ]
+        },
+        {
+          "text": "Chinchilla",
+          "count": 25,
+          "aliases": [
+            "chinchila"
+          ]
+        },
+        {
+          "text": "Groundhog",
+          "count": 20,
+          "aliases": [
+            "ground hog",
+            "woodchuck",
+            "whistle pig",
+            "whistlepig",
+            "wood chuck"
+          ]
+        },
+        {
+          "text": "Prairie dog",
+          "count": 15,
+          "aliases": [
+            "prarie dog"
+          ]
+        },
+        {
+          "text": "Gopher",
+          "count": 12,
+          "aliases": [
+            "pocket gopher"
+          ]
+        },
+        {
+          "text": "Vole",
+          "count": 8,
+          "aliases": [
+            "meadow vole",
+            "field vole",
+            "water vole",
+            "bank vole",
+            "prairie vole"
+          ]
+        },
+        {
+          "text": "Lemming",
+          "count": 6,
+          "aliases": [
+            "norway lemming",
+            "collared lemming"
+          ]
+        },
+        {
+          "text": "Marmot",
+          "count": 6,
+          "aliases": [
+            "yellow-bellied marmot",
+            "alpine marmot",
+            "hoary marmot"
+          ]
+        },
+        {
+          "text": "Muskrat",
+          "count": 6,
+          "aliases": [
+            "musk rat"
+          ]
+        },
+        {
+          "text": "Naked mole rat",
+          "count": 6,
+          "aliases": [
+            "mole rat",
+            "blind mole rat",
+            "blesmol",
+            "damaraland mole rat"
+          ]
+        },
+        {
+          "text": "Degu",
+          "count": 4,
+          "aliases": [
+            "degus"
+          ]
+        },
+        {
+          "text": "Dormouse",
+          "count": 4,
+          "aliases": [
+            "dormice",
+            "hazel dormouse",
+            "edible dormouse"
+          ]
+        },
+        {
+          "text": "Jerboa",
+          "count": 4
+        },
+        {
+          "text": "Flying squirrel",
+          "count": 4
+        },
+        {
+          "text": "Ground squirrel",
+          "count": 3,
+          "aliases": [
+            "thirteen-lined ground squirrel",
+            "gopher squirrel",
+            "suslik",
+            "souslik",
+            "richardsons ground squirrel"
+          ]
+        },
+        {
+          "text": "Kangaroo rat",
+          "count": 3
+        },
+        {
+          "text": "Nutria",
+          "count": 3,
+          "aliases": [
+            "coypu"
+          ]
+        },
+        {
+          "text": "Agouti",
+          "count": 2,
+          "aliases": [
+            "agoutis"
+          ]
+        },
+        {
+          "text": "Pack rat",
+          "count": 2,
+          "aliases": [
+            "packrat",
+            "woodrat",
+            "wood rat",
+            "trade rat"
+          ]
+        },
+        {
+          "text": "Mara",
+          "count": 2,
+          "aliases": [
+            "patagonian mara",
+            "patagonian hare",
+            "patagonian cavy"
+          ]
+        },
+        {
+          "text": "Deer mouse",
+          "count": 2,
+          "aliases": [
+            "deer mice"
+          ]
+        },
+        {
+          "text": "Field mouse",
+          "count": 2,
+          "aliases": [
+            "wood mouse",
+            "field mice",
+            "wood mice"
+          ]
+        },
+        {
+          "text": "Paca",
+          "count": 1,
+          "aliases": [
+            "lowland paca"
+          ]
+        },
+        {
+          "text": "Viscacha",
+          "count": 1,
+          "aliases": [
+            "vizcacha"
+          ]
+        },
+        {
+          "text": "Tuco-tuco",
+          "count": 1
+        },
+        {
+          "text": "Springhare",
+          "count": 1,
+          "aliases": [
+            "spring hare",
+            "springhaas"
+          ]
+        },
+        {
+          "text": "Gundi",
+          "count": 1
+        },
+        {
+          "text": "Pocket mouse",
+          "count": 1
+        },
+        {
+          "text": "Harvest mouse",
+          "count": 1
+        },
+        {
+          "text": "Hutia",
+          "count": 1
+        },
+        {
+          "text": "Mountain beaver",
+          "count": 1,
+          "aliases": [
+            "aplodontia",
+            "sewellel"
+          ]
+        },
+        {
+          "text": "Cane rat",
+          "count": 1,
+          "aliases": [
+            "grasscutter"
+          ]
+        },
+        {
+          "text": "Spiny mouse",
+          "count": 1
+        },
+        {
+          "text": "Pacarana",
+          "count": 1
+        },
+        {
+          "text": "Dassie rat",
+          "count": 1
+        },
+        {
+          "text": "Kangaroo mouse",
+          "count": 1
+        },
+        {
+          "text": "Grasshopper mouse",
+          "count": 1
+        },
+        {
+          "text": "Cotton rat",
+          "count": 1
+        },
+        {
+          "text": "Bamboo rat",
+          "count": 1
+        },
+        {
+          "text": "Giant pouched rat",
+          "count": 1,
+          "aliases": [
+            "african giant pouched rat",
+            "hero rat",
+            "gambian pouched rat"
+          ]
+        },
+        {
+          "text": "Chinchilla rat",
+          "count": 1
+        },
+        {
+          "text": "Jumping mouse",
+          "count": 1
+        },
+        {
+          "text": "Acouchi",
+          "count": 1,
+          "aliases": [
+            "acouchy"
+          ]
+        },
+        {
+          "text": "Anomalure",
+          "count": 1,
+          "aliases": [
+            "scaly-tailed squirrel",
+            "scaly tailed flying squirrel"
+          ]
+        },
+        {
+          "text": "Giant squirrel",
+          "count": 1,
+          "aliases": [
+            "malabar giant squirrel",
+            "indian giant squirrel",
+            "ratufa"
+          ]
+        },
+        {
+          "text": "Birch mouse",
+          "count": 1
+        },
+        {
+          "text": "Zokor",
+          "count": 1
+        },
+        {
+          "text": "Hopping mouse",
+          "count": 1,
+          "aliases": [
+            "spinifex hopping mouse"
+          ]
+        },
+        {
+          "text": "Rakali",
+          "count": 1,
+          "aliases": [
+            "australian water rat",
+            "water rat"
+          ]
+        },
+        {
+          "text": "Bandicoot rat",
+          "count": 1,
+          "aliases": [
+            "lesser bandicoot rat",
+            "greater bandicoot rat"
+          ]
+        },
+        {
+          "text": "Multimammate mouse",
+          "count": 1,
+          "aliases": [
+            "mastomys",
+            "multimammate rat"
+          ]
+        },
+        {
+          "text": "Rice rat",
+          "count": 1,
+          "aliases": [
+            "marsh rice rat"
+          ]
+        },
+        {
+          "text": "White-footed mouse",
+          "count": 1,
+          "aliases": [
+            "white footed mouse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d29p2",
+      "prompt": "Name a local anesthetic drug or injection technique used in dentistry",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Lidocaine",
+          "count": 321,
+          "aliases": [
+            "xylocaine",
+            "lignocaine",
+            "lignospan",
+            "octocaine",
+            "dentipatch",
+            "lidocaine patch",
+            "lido",
+            "lidocaine with epinephrine",
+            "lidocaine with epi",
+            "lidocane",
+            "lydocaine"
+          ]
+        },
+        {
+          "text": "Articaine",
+          "count": 120,
+          "aliases": [
+            "septocaine",
+            "ubistesin",
+            "orabloc",
+            "articadent",
+            "zorcaine",
+            "septanest",
+            "articane"
+          ]
+        },
+        {
+          "text": "Novocaine",
+          "count": 90,
+          "aliases": [
+            "novocain",
+            "procaine",
+            "novacaine",
+            "novacain"
+          ]
+        },
+        {
+          "text": "Inferior alveolar nerve block",
+          "count": 70,
+          "aliases": [
+            "ianb",
+            "ian block",
+            "inferior alveolar block",
+            "inferior dental block",
+            "idb",
+            "inferior dental nerve block",
+            "id block",
+            "ia block",
+            "inferior alveolar",
+            "inferior alveolar nerve",
+            "mandibular block",
+            "mandibular nerve block",
+            "inferior alveolar injection",
+            "halsted",
+            "fischer technique",
+            "fischer 123"
+          ]
+        },
+        {
+          "text": "Benzocaine",
+          "count": 50,
+          "aliases": [
+            "hurricaine",
+            "topex",
+            "orajel",
+            "benzocaine gel",
+            "benzocain",
+            "gingicaine",
+            "anbesol",
+            "hurricane"
+          ]
+        },
+        {
+          "text": "Mepivacaine",
+          "count": 45,
+          "aliases": [
+            "carbocaine",
+            "polocaine",
+            "scandonest",
+            "mepivicaine",
+            "mepivacain",
+            "isocaine"
+          ]
+        },
+        {
+          "text": "Infiltration",
+          "count": 45,
+          "aliases": [
+            "local infiltration",
+            "supraperiosteal",
+            "supraperiosteal injection",
+            "buccal infiltration",
+            "infiltration injection",
+            "infiltrate",
+            "field block",
+            "lingual infiltration"
+          ]
+        },
+        {
+          "text": "Bupivacaine",
+          "count": 30,
+          "aliases": [
+            "marcaine",
+            "vivacaine",
+            "bupivicaine",
+            "sensorcaine",
+            "exparel",
+            "liposomal bupivacaine"
+          ]
+        },
+        {
+          "text": "Prilocaine",
+          "count": 25,
+          "aliases": [
+            "citanest",
+            "prilocain"
+          ]
+        },
+        {
+          "text": "Nerve block",
+          "count": 25,
+          "aliases": [
+            "block",
+            "regional block",
+            "nerve block injection"
+          ]
+        },
+        {
+          "text": "Topical anesthetic",
+          "count": 20,
+          "aliases": [
+            "topical",
+            "numbing gel",
+            "topical gel",
+            "topical anaesthetic",
+            "topical anesthesia",
+            "topical numbing"
+          ]
+        },
+        {
+          "text": "Gow-Gates",
+          "count": 18,
+          "aliases": [
+            "gow-gates block",
+            "gowgates"
+          ]
+        },
+        {
+          "text": "PSA block",
+          "count": 12,
+          "aliases": [
+            "posterior superior alveolar",
+            "psa",
+            "posterior superior alveolar nerve block",
+            "posterior superior alveolar block",
+            "tuberosity block",
+            "psa nerve block",
+            "zygomatic block"
+          ]
+        },
+        {
+          "text": "Akinosi",
+          "count": 10,
+          "aliases": [
+            "vazirani-akinosi",
+            "closed mouth block",
+            "akinosi block",
+            "closed-mouth technique"
+          ]
+        },
+        {
+          "text": "Intraligamentary",
+          "count": 10,
+          "aliases": [
+            "pdl injection",
+            "periodontal ligament injection",
+            "intraligamentary injection",
+            "pdl",
+            "periodontal ligament"
+          ]
+        },
+        {
+          "text": "Greater palatine block",
+          "count": 8,
+          "aliases": [
+            "greater palatine",
+            "gp block",
+            "greater palatine nerve block",
+            "anterior palatine block"
+          ]
+        },
+        {
+          "text": "Nasopalatine block",
+          "count": 8,
+          "aliases": [
+            "nasopalatine",
+            "nasopalatine nerve block",
+            "incisive canal block"
+          ]
+        },
+        {
+          "text": "Long buccal block",
+          "count": 8,
+          "aliases": [
+            "buccal nerve block",
+            "long buccal",
+            "buccal block",
+            "long buccal nerve block",
+            "buccal nerve"
+          ]
+        },
+        {
+          "text": "Intraosseous",
+          "count": 6,
+          "aliases": [
+            "intraosseous injection",
+            "x-tip",
+            "xtip",
+            "stabident",
+            "quicksleeper"
+          ]
+        },
+        {
+          "text": "Intrapulpal",
+          "count": 6,
+          "aliases": [
+            "intrapulpal injection",
+            "intra pulpal"
+          ]
+        },
+        {
+          "text": "Infraorbital block",
+          "count": 6,
+          "aliases": [
+            "infraorbital",
+            "infraorbital nerve block"
+          ]
+        },
+        {
+          "text": "Mental block",
+          "count": 5,
+          "aliases": [
+            "mental nerve block",
+            "mental nerve"
+          ]
+        },
+        {
+          "text": "Computer-controlled delivery",
+          "count": 5,
+          "aliases": [
+            "the wand",
+            "sta",
+            "single tooth anesthesia",
+            "cclad",
+            "computer controlled local anesthetic delivery"
+          ]
+        },
+        {
+          "text": "Incisive block",
+          "count": 4,
+          "aliases": [
+            "incisive nerve block",
+            "incisive"
+          ]
+        },
+        {
+          "text": "Lingual nerve block",
+          "count": 4,
+          "aliases": [
+            "lingual block",
+            "lingual nerve"
+          ]
+        },
+        {
+          "text": "MSA block",
+          "count": 4,
+          "aliases": [
+            "middle superior alveolar",
+            "msa",
+            "middle superior alveolar nerve block"
+          ]
+        },
+        {
+          "text": "ASA block",
+          "count": 4,
+          "aliases": [
+            "anterior superior alveolar",
+            "asa",
+            "anterior superior alveolar nerve block"
+          ]
+        },
+        {
+          "text": "AMSA",
+          "count": 4,
+          "aliases": [
+            "anterior middle superior alveolar",
+            "amsa block",
+            "anterior middle superior alveolar block"
+          ]
+        },
+        {
+          "text": "Tetracaine",
+          "count": 4,
+          "aliases": [
+            "pontocaine",
+            "amethocaine"
+          ]
+        },
+        {
+          "text": "Cocaine",
+          "count": 4,
+          "aliases": [
+            "cocaine hydrochloride"
+          ]
+        },
+        {
+          "text": "Palatal injection",
+          "count": 3,
+          "aliases": [
+            "palatal block",
+            "palatal infiltration",
+            "palatal anesthesia"
+          ]
+        },
+        {
+          "text": "Maxillary nerve block",
+          "count": 3,
+          "aliases": [
+            "v2 block",
+            "second division block",
+            "maxillary block",
+            "second division nerve block"
+          ]
+        },
+        {
+          "text": "Jet injection",
+          "count": 3,
+          "aliases": [
+            "needleless injection",
+            "needle-free injection",
+            "needle free",
+            "syrijet",
+            "madajet",
+            "jet injector",
+            "needleless"
+          ]
+        },
+        {
+          "text": "Kovanaze",
+          "count": 3,
+          "aliases": [
+            "intranasal anesthetic",
+            "nasal spray anesthetic",
+            "tetracaine oxymetazoline"
+          ]
+        },
+        {
+          "text": "Oraqix",
+          "count": 3,
+          "aliases": [
+            "lidocaine prilocaine gel",
+            "periodontal gel"
+          ]
+        },
+        {
+          "text": "P-ASA",
+          "count": 2,
+          "aliases": [
+            "palatal anterior superior alveolar",
+            "pasa",
+            "palatal approach asa"
+          ]
+        },
+        {
+          "text": "Intraseptal",
+          "count": 2,
+          "aliases": [
+            "intraseptal injection"
+          ]
+        },
+        {
+          "text": "Cetacaine",
+          "count": 2
+        },
+        {
+          "text": "EMLA",
+          "count": 2,
+          "aliases": [
+            "emla cream",
+            "eutectic mixture"
+          ]
+        },
+        {
+          "text": "Ropivacaine",
+          "count": 2,
+          "aliases": [
+            "naropin"
+          ]
+        },
+        {
+          "text": "Mylohyoid block",
+          "count": 1,
+          "aliases": [
+            "mylohyoid nerve block"
+          ]
+        },
+        {
+          "text": "Levobupivacaine",
+          "count": 1,
+          "aliases": [
+            "chirocaine"
+          ]
+        },
+        {
+          "text": "Etidocaine",
+          "count": 1,
+          "aliases": [
+            "duranest"
+          ]
+        },
+        {
+          "text": "Dyclonine",
+          "count": 1,
+          "aliases": [
+            "dyclonine hydrochloride"
+          ]
+        },
+        {
+          "text": "Butamben",
+          "count": 1,
+          "aliases": [
+            "butyl aminobenzoate"
+          ]
+        },
+        {
+          "text": "Propoxycaine",
+          "count": 1,
+          "aliases": [
+            "ravocaine"
+          ]
+        },
+        {
+          "text": "Chloroprocaine",
+          "count": 1,
+          "aliases": [
+            "nesacaine"
+          ]
+        },
+        {
+          "text": "Ethyl chloride",
+          "count": 1,
+          "aliases": [
+            "vapocoolant",
+            "cold spray",
+            "vapocoolant spray"
+          ]
+        },
+        {
+          "text": "Submucosal injection",
+          "count": 1,
+          "aliases": [
+            "submucosal"
+          ]
+        },
+        {
+          "text": "Subperiosteal injection",
+          "count": 1,
+          "aliases": [
+            "subperiosteal"
+          ]
+        },
+        {
+          "text": "Intrapapillary injection",
+          "count": 1,
+          "aliases": [
+            "papillary injection",
+            "interpapillary injection",
+            "intrapapillary"
+          ]
+        },
+        {
+          "text": "Buffered anesthetic",
+          "count": 1,
+          "aliases": [
+            "buffered lidocaine",
+            "buffering",
+            "onset",
+            "anutra",
+            "buffered local anesthetic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d29p3",
+      "prompt": "Name a type of doughnut",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Glazed",
+          "count": 201,
+          "aliases": [
+            "glaze",
+            "honey glazed",
+            "original glazed",
+            "yeast glazed",
+            "glazed donut",
+            "glazed doughnut",
+            "sugar glazed",
+            "glazed ring",
+            "krispy kreme",
+            "krispy kreme original",
+            "glazes"
+          ]
+        },
+        {
+          "text": "Chocolate",
+          "count": 100,
+          "aliases": [
+            "chocolate frosted",
+            "chocolate glazed",
+            "chocolate iced",
+            "chocolate donut",
+            "chocolate doughnut",
+            "chocolate covered",
+            "choc"
+          ]
+        },
+        {
+          "text": "Jelly",
+          "count": 90,
+          "aliases": [
+            "jelly-filled",
+            "jam",
+            "jam filled",
+            "jam doughnut",
+            "jelly donut",
+            "jelly doughnut",
+            "jammy"
+          ]
+        },
+        {
+          "text": "Boston cream",
+          "count": 70,
+          "aliases": [
+            "boston kreme",
+            "boston creme",
+            "boston cream pie",
+            "Boston cream donut",
+            "Boston cream doughnut"
+          ]
+        },
+        {
+          "text": "Powdered",
+          "count": 50,
+          "aliases": [
+            "powdered sugar",
+            "powder",
+            "powdered sugar donut",
+            "sugar powdered",
+            "powdered donut",
+            "Powdered doughnut"
+          ]
+        },
+        {
+          "text": "Sprinkle",
+          "count": 45,
+          "aliases": [
+            "sprinkled",
+            "rainbow sprinkle",
+            "chocolate sprinkle",
+            "sprinkle donut",
+            "rainbow",
+            "Sprinkle doughnut"
+          ]
+        },
+        {
+          "text": "Old-fashioned",
+          "count": 35,
+          "aliases": [
+            "old fashion",
+            "oldfashioned",
+            "Old-fashioned donut",
+            "Old-fashioned doughnut"
+          ]
+        },
+        {
+          "text": "Cruller",
+          "count": 30,
+          "aliases": [
+            "french cruller",
+            "crueller",
+            "french crueller",
+            "french",
+            "Cruller donut",
+            "Cruller doughnut"
+          ]
+        },
+        {
+          "text": "Maple",
+          "count": 30,
+          "aliases": [
+            "maple bar",
+            "maple frosted",
+            "maple glazed",
+            "maple iced",
+            "Maple donut",
+            "Maple doughnut"
+          ]
+        },
+        {
+          "text": "Cake",
+          "count": 25,
+          "aliases": [
+            "cake donut",
+            "cake doughnut",
+            "plain cake"
+          ]
+        },
+        {
+          "text": "Apple fritter",
+          "count": 25,
+          "aliases": [
+            "fritter",
+            "Apple fritter donut",
+            "Apple fritter doughnut"
+          ]
+        },
+        {
+          "text": "Cinnamon sugar",
+          "count": 20,
+          "aliases": [
+            "cinnamon",
+            "cinnamon sugared",
+            "sugar cinnamon",
+            "cinnamon donut",
+            "Cinnamon sugar donut",
+            "Cinnamon sugar doughnut"
+          ]
+        },
+        {
+          "text": "Donut hole",
+          "count": 20,
+          "aliases": [
+            "doughnut hole",
+            "munchkins",
+            "timbits",
+            "holes",
+            "Donut hole doughnut"
+          ]
+        },
+        {
+          "text": "Cream-filled",
+          "count": 15,
+          "aliases": [
+            "cream",
+            "kreme filled",
+            "creme filled",
+            "vanilla cream filled",
+            "cream doughnut",
+            "Cream-filled donut",
+            "Cream-filled doughnut"
+          ]
+        },
+        {
+          "text": "Blueberry",
+          "count": 12,
+          "aliases": [
+            "blueberry cake",
+            "glazed blueberry",
+            "Blueberry donut",
+            "Blueberry doughnut"
+          ]
+        },
+        {
+          "text": "Strawberry",
+          "count": 12,
+          "aliases": [
+            "strawberry frosted",
+            "strawberry iced",
+            "pink frosted",
+            "pink",
+            "pink sprinkle",
+            "strawberry sprinkle",
+            "simpsons donut",
+            "homer simpson donut",
+            "Strawberry donut",
+            "Strawberry doughnut"
+          ]
+        },
+        {
+          "text": "Beignet",
+          "count": 12,
+          "aliases": [
+            "Beignet donut",
+            "Beignet doughnut"
+          ]
+        },
+        {
+          "text": "Bavarian cream",
+          "count": 10,
+          "aliases": [
+            "bavarian kreme",
+            "bavarian creme",
+            "bavarian",
+            "Bavarian cream donut",
+            "Bavarian cream doughnut"
+          ]
+        },
+        {
+          "text": "Cronut",
+          "count": 10,
+          "aliases": [
+            "croissant donut",
+            "croissant doughnut",
+            "crodough",
+            "cruffin donut",
+            "Cronut donut",
+            "Cronut doughnut"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 8,
+          "aliases": [
+            "toasted coconut",
+            "coconut flake",
+            "coconut frosted",
+            "Coconut donut",
+            "Coconut doughnut"
+          ]
+        },
+        {
+          "text": "Long john",
+          "count": 8,
+          "aliases": [
+            "longjohn",
+            "cream stick",
+            "eclair donut",
+            "Long john donut",
+            "Long john doughnut"
+          ]
+        },
+        {
+          "text": "Apple cider",
+          "count": 8,
+          "aliases": [
+            "cider",
+            "cider donut",
+            "apple cider donut",
+            "Apple cider doughnut"
+          ]
+        },
+        {
+          "text": "Vanilla",
+          "count": 8,
+          "aliases": [
+            "vanilla frosted",
+            "vanilla iced",
+            "vanilla glazed",
+            "Vanilla donut",
+            "Vanilla doughnut"
+          ]
+        },
+        {
+          "text": "Custard",
+          "count": 6,
+          "aliases": [
+            "custard-filled",
+            "Custard donut",
+            "Custard doughnut"
+          ]
+        },
+        {
+          "text": "Sugar",
+          "count": 6,
+          "aliases": [
+            "sugared",
+            "sugar raised",
+            "granulated sugar",
+            "sugar donut",
+            "Sugar doughnut"
+          ]
+        },
+        {
+          "text": "Red velvet",
+          "count": 6,
+          "aliases": [
+            "Red velvet donut",
+            "Red velvet doughnut"
+          ]
+        },
+        {
+          "text": "Sour cream",
+          "count": 6,
+          "aliases": [
+            "sour cream glazed",
+            "Sour cream donut",
+            "Sour cream doughnut"
+          ]
+        },
+        {
+          "text": "Maple bacon",
+          "count": 6,
+          "aliases": [
+            "bacon maple",
+            "bacon",
+            "bacon maple bar",
+            "Maple bacon donut",
+            "Maple bacon doughnut"
+          ]
+        },
+        {
+          "text": "Frosted",
+          "count": 6,
+          "aliases": [
+            "iced",
+            "frosting",
+            "Frosted donut",
+            "Frosted doughnut"
+          ]
+        },
+        {
+          "text": "Pumpkin",
+          "count": 5,
+          "aliases": [
+            "pumpkin spice",
+            "Pumpkin donut",
+            "Pumpkin doughnut"
+          ]
+        },
+        {
+          "text": "Yeast",
+          "count": 5,
+          "aliases": [
+            "raised",
+            "yeast raised",
+            "yeast donut",
+            "raised donut",
+            "Yeast doughnut"
+          ]
+        },
+        {
+          "text": "Pączki",
+          "count": 5,
+          "aliases": [
+            "ponchki",
+            "packzi",
+            "paczek",
+            "Pączki donut",
+            "Pączki doughnut"
+          ]
+        },
+        {
+          "text": "Chocolate cake",
+          "count": 5,
+          "aliases": [
+            "devils food",
+            "chocolate old fashioned",
+            "double chocolate cake",
+            "Chocolate cake donut",
+            "Chocolate cake doughnut"
+          ]
+        },
+        {
+          "text": "Honey dip",
+          "count": 4,
+          "aliases": [
+            "honey dipped",
+            "honey dip donut",
+            "honey",
+            "Honey dip doughnut"
+          ]
+        },
+        {
+          "text": "Twist",
+          "count": 4,
+          "aliases": [
+            "glazed twist",
+            "cinnamon twist",
+            "Twist donut",
+            "Twist doughnut"
+          ]
+        },
+        {
+          "text": "Lemon",
+          "count": 4,
+          "aliases": [
+            "lemon-filled",
+            "lemon curd",
+            "Lemon donut",
+            "Lemon doughnut"
+          ]
+        },
+        {
+          "text": "Raspberry",
+          "count": 4,
+          "aliases": [
+            "raspberry-filled",
+            "Raspberry donut",
+            "Raspberry doughnut"
+          ]
+        },
+        {
+          "text": "Double chocolate",
+          "count": 4,
+          "aliases": [
+            "double choc",
+            "Double chocolate donut",
+            "Double chocolate doughnut"
+          ]
+        },
+        {
+          "text": "Berliner",
+          "count": 4,
+          "aliases": [
+            "Berliner donut",
+            "Berliner doughnut"
+          ]
+        },
+        {
+          "text": "Mochi",
+          "count": 4,
+          "aliases": [
+            "pon de ring",
+            "mochi donut",
+            "mochi doughnut"
+          ]
+        },
+        {
+          "text": "Plain",
+          "count": 4,
+          "aliases": [
+            "plain donut",
+            "plain doughnut"
+          ]
+        },
+        {
+          "text": "Buttermilk",
+          "count": 3,
+          "aliases": [
+            "buttermilk bar",
+            "Buttermilk donut",
+            "Buttermilk doughnut"
+          ]
+        },
+        {
+          "text": "Crumb",
+          "count": 3,
+          "aliases": [
+            "crumb cake donut",
+            "crumb donut",
+            "crumb topped",
+            "Crumb doughnut"
+          ]
+        },
+        {
+          "text": "Filled",
+          "count": 3,
+          "aliases": [
+            "filled donut",
+            "Filled doughnut"
+          ]
+        },
+        {
+          "text": "Bismarck",
+          "count": 3,
+          "aliases": [
+            "bismark",
+            "Bismarck donut",
+            "Bismarck doughnut"
+          ]
+        },
+        {
+          "text": "Malasada",
+          "count": 3,
+          "aliases": [
+            "Malasada donut",
+            "Malasada doughnut"
+          ]
+        },
+        {
+          "text": "Cookies and cream",
+          "count": 3,
+          "aliases": [
+            "oreo",
+            "cookies n cream",
+            "Cookies and cream donut",
+            "Cookies and cream doughnut"
+          ]
+        },
+        {
+          "text": "Mini",
+          "count": 3,
+          "aliases": [
+            "mini donut",
+            "mini doughnuts"
+          ]
+        },
+        {
+          "text": "Ring",
+          "count": 2,
+          "aliases": [
+            "ring donut",
+            "ring doughnut"
+          ]
+        },
+        {
+          "text": "Sufganiyah",
+          "count": 2,
+          "aliases": [
+            "sufganiyot",
+            "sufganiya",
+            "Sufganiyah donut",
+            "Sufganiyah doughnut"
+          ]
+        },
+        {
+          "text": "Bombolone",
+          "count": 2,
+          "aliases": [
+            "bomboloni",
+            "Bombolone donut",
+            "Bombolone doughnut"
+          ]
+        },
+        {
+          "text": "Zeppole",
+          "count": 2,
+          "aliases": [
+            "zeppoli",
+            "zeppola",
+            "Zeppole donut",
+            "Zeppole doughnut"
+          ]
+        },
+        {
+          "text": "Loukoumades",
+          "count": 2,
+          "aliases": [
+            "loukoumas",
+            "Loukoumades donut",
+            "Loukoumades doughnut"
+          ]
+        },
+        {
+          "text": "Churro",
+          "count": 2,
+          "aliases": [
+            "Churro donut",
+            "Churro doughnut"
+          ]
+        },
+        {
+          "text": "Spudnut",
+          "count": 2,
+          "aliases": [
+            "potato doughnut",
+            "potato donut",
+            "Spudnut donut",
+            "Spudnut doughnut"
+          ]
+        },
+        {
+          "text": "Caramel",
+          "count": 2,
+          "aliases": [
+            "salted caramel",
+            "Caramel donut",
+            "Caramel doughnut"
+          ]
+        },
+        {
+          "text": "Birthday cake",
+          "count": 2,
+          "aliases": [
+            "funfetti",
+            "Birthday cake donut",
+            "Birthday cake doughnut"
+          ]
+        },
+        {
+          "text": "S'mores",
+          "count": 2,
+          "aliases": [
+            "S'mores donut",
+            "S'mores doughnut"
+          ]
+        },
+        {
+          "text": "Nutella",
+          "count": 2,
+          "aliases": [
+            "Nutella donut",
+            "Nutella doughnut"
+          ]
+        },
+        {
+          "text": "Peanut butter",
+          "count": 2,
+          "aliases": [
+            "pb&j",
+            "peanut butter and jelly",
+            "Peanut butter donut",
+            "Peanut butter doughnut"
+          ]
+        },
+        {
+          "text": "Baked",
+          "count": 2,
+          "aliases": [
+            "baked donut",
+            "Baked doughnut"
+          ]
+        },
+        {
+          "text": "Bear claw",
+          "count": 2,
+          "aliases": [
+            "bearclaw",
+            "Bear claw donut",
+            "Bear claw doughnut"
+          ]
+        },
+        {
+          "text": "Cereal",
+          "count": 2,
+          "aliases": [
+            "cereal topped",
+            "fruity pebbles",
+            "froot loops",
+            "fruit loops",
+            "captain crunch",
+            "capn crunch",
+            "Cereal donut",
+            "Cereal doughnut"
+          ]
+        },
+        {
+          "text": "Oliebollen",
+          "count": 1,
+          "aliases": [
+            "oliebol",
+            "Oliebollen donut",
+            "Oliebollen doughnut"
+          ]
+        },
+        {
+          "text": "Koeksister",
+          "count": 1,
+          "aliases": [
+            "Koeksister donut",
+            "Koeksister doughnut"
+          ]
+        },
+        {
+          "text": "Mandazi",
+          "count": 1,
+          "aliases": [
+            "Mandazi donut",
+            "Mandazi doughnut"
+          ]
+        },
+        {
+          "text": "Puff-puff",
+          "count": 1,
+          "aliases": [
+            "Puff-puff donut",
+            "Puff-puff doughnut"
+          ]
+        },
+        {
+          "text": "Picarones",
+          "count": 1,
+          "aliases": [
+            "Picarones donut",
+            "Picarones doughnut"
+          ]
+        },
+        {
+          "text": "Buñuelo",
+          "count": 1,
+          "aliases": [
+            "Buñuelo donut",
+            "Buñuelo doughnut"
+          ]
+        },
+        {
+          "text": "Medu vada",
+          "count": 1,
+          "aliases": [
+            "vada",
+            "Medu vada donut",
+            "Medu vada doughnut"
+          ]
+        },
+        {
+          "text": "Youtiao",
+          "count": 1,
+          "aliases": [
+            "you tiao",
+            "chinese cruller",
+            "chinese doughnut",
+            "Youtiao donut",
+            "Youtiao doughnut"
+          ]
+        },
+        {
+          "text": "Sata andagi",
+          "count": 1,
+          "aliases": [
+            "andagi",
+            "Sata andagi donut",
+            "Sata andagi doughnut"
+          ]
+        },
+        {
+          "text": "Krapfen",
+          "count": 1,
+          "aliases": [
+            "Krapfen donut",
+            "Krapfen doughnut"
+          ]
+        },
+        {
+          "text": "Coffee roll",
+          "count": 1,
+          "aliases": [
+            "Coffee roll donut",
+            "Coffee roll doughnut"
+          ]
+        },
+        {
+          "text": "Dutchie",
+          "count": 1,
+          "aliases": [
+            "Dutchie donut",
+            "Dutchie doughnut"
+          ]
+        },
+        {
+          "text": "Matcha",
+          "count": 1,
+          "aliases": [
+            "green tea",
+            "Matcha donut",
+            "Matcha doughnut"
+          ]
+        },
+        {
+          "text": "Ube",
+          "count": 1,
+          "aliases": [
+            "Ube donut",
+            "Ube doughnut"
+          ]
+        },
+        {
+          "text": "Key lime",
+          "count": 1,
+          "aliases": [
+            "Key lime donut",
+            "Key lime doughnut"
+          ]
+        },
+        {
+          "text": "Gingerbread",
+          "count": 1,
+          "aliases": [
+            "Gingerbread donut",
+            "Gingerbread doughnut"
+          ]
+        },
+        {
+          "text": "Cookie dough",
+          "count": 1,
+          "aliases": [
+            "Cookie dough donut",
+            "Cookie dough doughnut"
+          ]
+        },
+        {
+          "text": "German chocolate",
+          "count": 1,
+          "aliases": [
+            "German chocolate donut",
+            "German chocolate doughnut"
+          ]
+        },
+        {
+          "text": "Cherry",
+          "count": 1,
+          "aliases": [
+            "cherry filled",
+            "Cherry donut",
+            "Cherry doughnut"
+          ]
+        },
+        {
+          "text": "Dulce de leche",
+          "count": 1,
+          "aliases": [
+            "Dulce de leche donut",
+            "Dulce de leche doughnut"
+          ]
+        },
+        {
+          "text": "Butternut",
+          "count": 1,
+          "aliases": [
+            "Butternut donut",
+            "Butternut doughnut"
+          ]
+        },
+        {
+          "text": "Coffee",
+          "count": 1,
+          "aliases": [
+            "coffee glazed",
+            "mocha",
+            "espresso",
+            "Coffee donut",
+            "Coffee doughnut"
+          ]
+        },
+        {
+          "text": "Pistachio",
+          "count": 1,
+          "aliases": [
+            "Pistachio donut",
+            "Pistachio doughnut"
+          ]
+        },
+        {
+          "text": "Banana",
+          "count": 1,
+          "aliases": [
+            "banana cream",
+            "Banana donut",
+            "Banana doughnut"
+          ]
+        },
+        {
+          "text": "Cookie butter",
+          "count": 1,
+          "aliases": [
+            "biscoff",
+            "speculoos",
+            "Cookie butter donut",
+            "Cookie butter doughnut"
+          ]
+        },
+        {
+          "text": "Crème brûlée",
+          "count": 1,
+          "aliases": [
+            "creme brulee",
+            "brulee",
+            "Crème brûlée donut",
+            "Crème brûlée doughnut"
+          ]
+        },
+        {
+          "text": "Brioche",
+          "count": 1,
+          "aliases": [
+            "brioche donut",
+            "Brioche doughnut"
+          ]
+        },
+        {
+          "text": "Peanut",
+          "count": 1,
+          "aliases": [
+            "chopped peanut",
+            "peanut topped",
+            "Peanut donut",
+            "Peanut doughnut"
+          ]
+        },
+        {
+          "text": "Apple-filled",
+          "count": 1,
+          "aliases": [
+            "apple",
+            "apple filled",
+            "Apple-filled donut",
+            "Apple-filled doughnut"
+          ]
+        },
+        {
+          "text": "Vegan",
+          "count": 1,
+          "aliases": [
+            "vegan donut",
+            "Vegan doughnut"
+          ]
+        },
+        {
+          "text": "Gluten-free",
+          "count": 1,
+          "aliases": [
+            "gluten free",
+            "Gluten-free donut",
+            "Gluten-free doughnut"
+          ]
+        },
+        {
+          "text": "Fasnacht",
+          "count": 1,
+          "aliases": [
+            "fastnacht",
+            "fat tuesday donut",
+            "Fasnacht donut",
+            "Fasnacht doughnut"
+          ]
+        },
+        {
+          "text": "Pyshka",
+          "count": 1,
+          "aliases": [
+            "pyshki",
+            "ponchik",
+            "ponchiki",
+            "Pyshka donut",
+            "Pyshka doughnut"
+          ]
+        },
+        {
+          "text": "Sfenj",
+          "count": 1,
+          "aliases": [
+            "sfinj",
+            "Sfenj donut",
+            "Sfenj doughnut"
+          ]
+        },
+        {
+          "text": "Kkwabaegi",
+          "count": 1,
+          "aliases": [
+            "korean twist donut",
+            "korean twisted donut",
+            "Kkwabaegi donut",
+            "Kkwabaegi doughnut"
+          ]
+        },
+        {
+          "text": "Sopapilla",
+          "count": 1,
+          "aliases": [
+            "sopaipilla",
+            "Sopapilla donut",
+            "Sopapilla doughnut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d29p4",
+      "prompt": "Name a dental cement, liner, or base",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Glass ionomer",
+          "count": 200,
+          "aliases": [
+            "gic",
+            "glass ionomer cement",
+            "gi",
+            "ionomer",
+            "glass ionomer liner",
+            "glass ionomer base",
+            "glass inomer",
+            "glass polyalkenoate",
+            "aspa",
+            "glass ionomer restorative"
+          ]
+        },
+        {
+          "text": "Zinc phosphate",
+          "count": 130,
+          "aliases": [
+            "zinc phosphate cement",
+            "zinc oxyphosphate",
+            "znpo4",
+            "zinc phospate"
+          ]
+        },
+        {
+          "text": "Zinc oxide eugenol",
+          "count": 110,
+          "aliases": [
+            "zoe",
+            "zinc oxide",
+            "znoe",
+            "zinc oxide and eugenol",
+            "eugenol",
+            "zoe cement"
+          ]
+        },
+        {
+          "text": "Calcium hydroxide",
+          "count": 110,
+          "aliases": [
+            "caoh",
+            "ca oh 2",
+            "calcium hydroxide liner",
+            "cal hydroxide",
+            "calcium hydroxyde",
+            "ultracal",
+            "calasept",
+            "pulpdent",
+            "calcium hydroxide paste"
+          ]
+        },
+        {
+          "text": "Polycarboxylate",
+          "count": 70,
+          "aliases": [
+            "zinc polycarboxylate",
+            "carboxylate",
+            "polycarboxylate cement",
+            "pcc",
+            "zinc polycarboxylate cement",
+            "polycarboxilate",
+            "polyacrylate",
+            "zinc polyacrylate"
+          ]
+        },
+        {
+          "text": "Resin-modified glass ionomer",
+          "count": 50,
+          "aliases": [
+            "rmgi",
+            "rmgic",
+            "hybrid ionomer",
+            "resin ionomer",
+            "rmgi liner",
+            "resin-modified gi"
+          ]
+        },
+        {
+          "text": "Resin cement",
+          "count": 50,
+          "aliases": [
+            "composite cement",
+            "resin luting cement",
+            "adhesive resin cement",
+            "composite resin cement",
+            "resin",
+            "composite"
+          ]
+        },
+        {
+          "text": "MTA",
+          "count": 40,
+          "aliases": [
+            "mineral trioxide aggregate",
+            "proroot",
+            "proroot mta",
+            "white mta",
+            "neomta",
+            "neoputty",
+            "mta angelus",
+            "angelus"
+          ]
+        },
+        {
+          "text": "Dycal",
+          "count": 28,
+          "aliases": [
+            "dycal liner"
+          ]
+        },
+        {
+          "text": "Biodentine",
+          "count": 18,
+          "aliases": [
+            "bio dentine"
+          ]
+        },
+        {
+          "text": "IRM",
+          "count": 17,
+          "aliases": [
+            "intermediate restorative material",
+            "irm cement"
+          ]
+        },
+        {
+          "text": "Cavity varnish",
+          "count": 16,
+          "aliases": [
+            "copal varnish",
+            "varnish",
+            "copalite",
+            "copal"
+          ]
+        },
+        {
+          "text": "TheraCal",
+          "count": 12,
+          "aliases": [
+            "theracal lc",
+            "thera cal"
+          ]
+        },
+        {
+          "text": "Vitrebond",
+          "count": 12,
+          "aliases": [
+            "vitrebond liner"
+          ]
+        },
+        {
+          "text": "Temporary cement",
+          "count": 12,
+          "aliases": [
+            "temp cement",
+            "provisional cement",
+            "temporary luting cement",
+            "interim cement"
+          ]
+        },
+        {
+          "text": "TempBond",
+          "count": 12,
+          "aliases": [
+            "temp bond",
+            "tempbond ne",
+            "temp bond ne",
+            "tempbond clear",
+            "temp bond clear"
+          ]
+        },
+        {
+          "text": "Flowable composite",
+          "count": 12,
+          "aliases": [
+            "flowable",
+            "flowable liner",
+            "flowable resin",
+            "flowable composite liner"
+          ]
+        },
+        {
+          "text": "RelyX",
+          "count": 10,
+          "aliases": [
+            "relyx unicem",
+            "unicem",
+            "relyx luting",
+            "relyx luting plus",
+            "relyx ultimate",
+            "rely x"
+          ]
+        },
+        {
+          "text": "Calcium silicate",
+          "count": 10,
+          "aliases": [
+            "tricalcium silicate",
+            "bioceramic",
+            "bioactive cement",
+            "calcium silicate cement",
+            "bioceramic cement",
+            "endosequence",
+            "bc putty",
+            "totalfill",
+            "bioaggregate",
+            "bioroot",
+            "ercem"
+          ]
+        },
+        {
+          "text": "Self-adhesive resin cement",
+          "count": 8,
+          "aliases": [
+            "self adhesive",
+            "self-adhesive cement",
+            "self-etch resin cement"
+          ]
+        },
+        {
+          "text": "Fuji",
+          "count": 8,
+          "aliases": [
+            "fuji i",
+            "fuji ii lc",
+            "fuji ix",
+            "gc fuji",
+            "fuji plus",
+            "fuji lining lc",
+            "fuji 1",
+            "fuji 9",
+            "fuji triage",
+            "fuji ix gp"
+          ]
+        },
+        {
+          "text": "Ketac",
+          "count": 5,
+          "aliases": [
+            "ketac cem",
+            "ketac molar",
+            "ketac fil"
+          ]
+        },
+        {
+          "text": "Panavia",
+          "count": 5,
+          "aliases": [
+            "panavia f",
+            "panavia v5",
+            "panavia sa"
+          ]
+        },
+        {
+          "text": "Luting cement",
+          "count": 4,
+          "aliases": [
+            "luting agent",
+            "lute"
+          ]
+        },
+        {
+          "text": "Compomer",
+          "count": 3,
+          "aliases": [
+            "polyacid-modified composite",
+            "polyacid modified resin",
+            "dyract",
+            "dyract cem",
+            "compomer cement"
+          ]
+        },
+        {
+          "text": "Silicate cement",
+          "count": 3,
+          "aliases": [
+            "silicate"
+          ]
+        },
+        {
+          "text": "EBA cement",
+          "count": 3,
+          "aliases": [
+            "super eba",
+            "ethoxybenzoic acid",
+            "eba",
+            "eba-reinforced zoe"
+          ]
+        },
+        {
+          "text": "Dual-cure resin cement",
+          "count": 3,
+          "aliases": [
+            "dual cure",
+            "dual cure cement"
+          ]
+        },
+        {
+          "text": "SDR",
+          "count": 3,
+          "aliases": [
+            "bulk fill flowable",
+            "smart dentin replacement",
+            "bulk fill base"
+          ]
+        },
+        {
+          "text": "Root canal sealer",
+          "count": 3,
+          "aliases": [
+            "endodontic sealer",
+            "sealer",
+            "endo sealer",
+            "ah plus",
+            "sealapex",
+            "grossmans sealer",
+            "bioceramic sealer"
+          ]
+        },
+        {
+          "text": "Durelon",
+          "count": 2
+        },
+        {
+          "text": "Non-eugenol temporary cement",
+          "count": 2,
+          "aliases": [
+            "non-eugenol",
+            "ne cement",
+            "eugenol-free",
+            "freegenol",
+            "nogenol",
+            "relyx temp ne"
+          ]
+        },
+        {
+          "text": "Variolink",
+          "count": 2,
+          "aliases": [
+            "variolink esthetic",
+            "variolink ii"
+          ]
+        },
+        {
+          "text": "Vitremer",
+          "count": 2
+        },
+        {
+          "text": "Activa",
+          "count": 2,
+          "aliases": [
+            "activa bioactive"
+          ]
+        },
+        {
+          "text": "Core build-up",
+          "count": 2,
+          "aliases": [
+            "core buildup",
+            "build up",
+            "buildup",
+            "core material",
+            "corepaste",
+            "multicore",
+            "luxacore"
+          ]
+        },
+        {
+          "text": "Life",
+          "count": 1,
+          "aliases": [
+            "kerr life"
+          ]
+        },
+        {
+          "text": "Multilink",
+          "count": 1,
+          "aliases": [
+            "multilink automix"
+          ]
+        },
+        {
+          "text": "Maxcem",
+          "count": 1,
+          "aliases": [
+            "maxcem elite"
+          ]
+        },
+        {
+          "text": "Calibra",
+          "count": 1,
+          "aliases": [
+            "calibra universal"
+          ]
+        },
+        {
+          "text": "NX3",
+          "count": 1,
+          "aliases": [
+            "nx3 nexus",
+            "nexus"
+          ]
+        },
+        {
+          "text": "SpeedCEM",
+          "count": 1,
+          "aliases": [
+            "speedcem plus",
+            "speed cem"
+          ]
+        },
+        {
+          "text": "TheraCem",
+          "count": 1,
+          "aliases": [
+            "thera cem"
+          ]
+        },
+        {
+          "text": "Duo-Link",
+          "count": 1,
+          "aliases": [
+            "duolink"
+          ]
+        },
+        {
+          "text": "Ultra-Blend",
+          "count": 1,
+          "aliases": [
+            "ultrablend plus"
+          ]
+        },
+        {
+          "text": "Ionoseal",
+          "count": 1,
+          "aliases": [
+            "iono seal"
+          ]
+        },
+        {
+          "text": "Riva",
+          "count": 1,
+          "aliases": [
+            "riva self cure",
+            "riva luting",
+            "riva light cure"
+          ]
+        },
+        {
+          "text": "Equia",
+          "count": 1,
+          "aliases": [
+            "equia forte"
+          ]
+        },
+        {
+          "text": "Kalzinol",
+          "count": 1
+        },
+        {
+          "text": "Copper cement",
+          "count": 1,
+          "aliases": [
+            "black copper cement",
+            "copper"
+          ]
+        },
+        {
+          "text": "Zinc silicophosphate",
+          "count": 1,
+          "aliases": [
+            "silicophosphate",
+            "silicophosphate cement"
+          ]
+        },
+        {
+          "text": "CEM cement",
+          "count": 1,
+          "aliases": [
+            "calcium enriched mixture"
+          ]
+        },
+        {
+          "text": "Fleck's",
+          "count": 1,
+          "aliases": [
+            "fleck's zinc cement",
+            "flecks cement"
+          ]
+        },
+        {
+          "text": "Poly-F",
+          "count": 1
+        },
+        {
+          "text": "Hy-Bond",
+          "count": 1,
+          "aliases": [
+            "hybond"
+          ]
+        },
+        {
+          "text": "Cermet",
+          "count": 1,
+          "aliases": [
+            "silver cermet",
+            "ketac silver",
+            "miracle mix",
+            "metal-reinforced glass ionomer",
+            "metal reinforced gi"
+          ]
+        },
+        {
+          "text": "Harvard cement",
+          "count": 1,
+          "aliases": [
+            "harvard"
+          ]
+        },
+        {
+          "text": "G-CEM",
+          "count": 1,
+          "aliases": [
+            "gcem",
+            "g cem",
+            "g-cem linkforce"
+          ]
+        },
+        {
+          "text": "BisCem",
+          "count": 1,
+          "aliases": [
+            "bis cem"
+          ]
+        },
+        {
+          "text": "Breeze",
+          "count": 1,
+          "aliases": [
+            "breeze cement"
+          ]
+        },
+        {
+          "text": "Clearfil SA Cement",
+          "count": 1,
+          "aliases": [
+            "clearfil sa",
+            "clearfil cement"
+          ]
+        },
+        {
+          "text": "Ceramir",
+          "count": 1,
+          "aliases": [
+            "ceramir crown and bridge"
+          ]
+        },
+        {
+          "text": "Photac-Fil",
+          "count": 1,
+          "aliases": [
+            "photac fil",
+            "photac"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d29p5",
+      "prompt": "Name something you can do with baking soda",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Bake",
+          "count": 195,
+          "aliases": [
+            "baking",
+            "make cakes",
+            "cakes",
+            "bake cookies",
+            "baking cookies",
+            "cookies",
+            "leavening",
+            "leavening agent",
+            "make bread rise",
+            "bread",
+            "muffins",
+            "make bread",
+            "cooking",
+            "cook",
+            "banana bread",
+            "biscuits",
+            "rise",
+            "cupcakes",
+            "scones",
+            "cornbread",
+            "brownies",
+            "snickerdoodles",
+            "self-rising flour",
+            "cookie",
+            "brownie"
+          ]
+        },
+        {
+          "text": "Clean",
+          "count": 150,
+          "aliases": [
+            "cleaning",
+            "cleaner",
+            "cleanser",
+            "scrub",
+            "scrubbing",
+            "scour",
+            "scouring",
+            "cleaning agent",
+            "clean the house",
+            "clean surfaces",
+            "clean counters",
+            "clean the kitchen",
+            "clean toys",
+            "clean walls",
+            "cutting board",
+            "clean cutting boards",
+            "water bottle",
+            "thermos",
+            "degrease",
+            "remove grease"
+          ]
+        },
+        {
+          "text": "Volcano",
+          "count": 85,
+          "aliases": [
+            "science experiment",
+            "volcano experiment",
+            "baking soda volcano",
+            "science project",
+            "erupting volcano",
+            "experiment",
+            "make a volcano",
+            "science fair volcano"
+          ]
+        },
+        {
+          "text": "Deodorize the fridge",
+          "count": 70,
+          "aliases": [
+            "fridge",
+            "refrigerator",
+            "put in fridge",
+            "fridge odor",
+            "fridge deodorizer",
+            "freshen fridge",
+            "absorb fridge odors",
+            "fridge smell",
+            "keep in fridge"
+          ]
+        },
+        {
+          "text": "Absorb odors",
+          "count": 50,
+          "aliases": [
+            "deodorize",
+            "deodorizer",
+            "odor",
+            "remove odors",
+            "neutralize odors",
+            "absorb smells",
+            "smells",
+            "freshen",
+            "freshener",
+            "air freshener",
+            "odor absorber",
+            "get rid of smells",
+            "eliminate odors",
+            "deodorizing",
+            "closet",
+            "car odors",
+            "car smell",
+            "deodorize car",
+            "gym bag",
+            "suitcase"
+          ]
+        },
+        {
+          "text": "Brush your teeth",
+          "count": 45,
+          "aliases": [
+            "toothpaste",
+            "brushing teeth",
+            "clean teeth",
+            "brush teeth",
+            "teeth",
+            "brush",
+            "brush my teeth"
+          ]
+        },
+        {
+          "text": "Whiten teeth",
+          "count": 45,
+          "aliases": [
+            "teeth whitening",
+            "whitening",
+            "whiten",
+            "whiten your teeth",
+            "tooth whitening",
+            "whiten my teeth"
+          ]
+        },
+        {
+          "text": "Heartburn relief",
+          "count": 35,
+          "aliases": [
+            "antacid",
+            "heartburn",
+            "indigestion",
+            "medicine",
+            "acid reflux",
+            "upset stomach",
+            "neutralize stomach acid",
+            "stomach ache",
+            "stomachache",
+            "settle stomach",
+            "reflux"
+          ]
+        },
+        {
+          "text": "Unclog a drain",
+          "count": 35,
+          "aliases": [
+            "drain",
+            "clean drains",
+            "clogged drain",
+            "drain cleaner",
+            "unclog drain",
+            "clean the drain",
+            "unclog sink",
+            "clear drains"
+          ]
+        },
+        {
+          "text": "Deodorant",
+          "count": 18,
+          "aliases": [
+            "natural deodorant",
+            "armpits",
+            "underarms",
+            "homemade deodorant"
+          ]
+        },
+        {
+          "text": "React with vinegar",
+          "count": 17,
+          "aliases": [
+            "vinegar",
+            "mix with vinegar",
+            "fizz",
+            "fizzing",
+            "bubbles",
+            "chemical reaction",
+            "vinegar reaction",
+            "baking soda and vinegar",
+            "make it fizz"
+          ]
+        },
+        {
+          "text": "Freshen carpet",
+          "count": 16,
+          "aliases": [
+            "carpet",
+            "rug",
+            "carpet deodorizer",
+            "deodorize carpet",
+            "clean carpet",
+            "carpet cleaner",
+            "couch",
+            "sofa",
+            "upholstery"
+          ]
+        },
+        {
+          "text": "Laundry",
+          "count": 16,
+          "aliases": [
+            "laundry booster",
+            "washing clothes",
+            "wash clothes",
+            "brighten laundry",
+            "laundry detergent",
+            "whiten clothes",
+            "laundry soap",
+            "washing machine",
+            "clean washing machine"
+          ]
+        },
+        {
+          "text": "Make slime",
+          "count": 10,
+          "aliases": [
+            "slime"
+          ]
+        },
+        {
+          "text": "Scrub pots and pans",
+          "count": 10,
+          "aliases": [
+            "pots",
+            "pans",
+            "burnt pans",
+            "clean pots",
+            "clean pans",
+            "pots and pans",
+            "burnt pots",
+            "dishes"
+          ]
+        },
+        {
+          "text": "Clean the oven",
+          "count": 10,
+          "aliases": [
+            "oven",
+            "oven cleaner",
+            "clean oven",
+            "stovetop",
+            "clean stove",
+            "clean the stove"
+          ]
+        },
+        {
+          "text": "Bug bite relief",
+          "count": 10,
+          "aliases": [
+            "bee sting",
+            "insect bites",
+            "itch relief",
+            "stings",
+            "mosquito bites",
+            "itchy",
+            "bug bites",
+            "bites",
+            "stop itching"
+          ]
+        },
+        {
+          "text": "Put out a grease fire",
+          "count": 8,
+          "aliases": [
+            "grease fire",
+            "fire extinguisher",
+            "put out fires",
+            "extinguish fire",
+            "fire",
+            "kitchen fire"
+          ]
+        },
+        {
+          "text": "Exfoliate",
+          "count": 8,
+          "aliases": [
+            "face scrub",
+            "exfoliant",
+            "scrub face",
+            "facial scrub",
+            "exfoliator",
+            "exfoliating",
+            "skin scrub",
+            "body scrub",
+            "wash face",
+            "acne",
+            "acne treatment",
+            "face mask",
+            "hand scrub"
+          ]
+        },
+        {
+          "text": "Remove stains",
+          "count": 8,
+          "aliases": [
+            "stains",
+            "stain remover",
+            "get stains out",
+            "stain removal",
+            "remove crayon",
+            "oil stains",
+            "garage floor",
+            "sweat stains"
+          ]
+        },
+        {
+          "text": "Neutralize acid",
+          "count": 8,
+          "aliases": [
+            "neutralize",
+            "neutralizer",
+            "acid spill",
+            "neutralize ph",
+            "balance ph"
+          ]
+        },
+        {
+          "text": "Bath bombs",
+          "count": 8,
+          "aliases": [
+            "bath fizzies"
+          ]
+        },
+        {
+          "text": "Deodorize shoes",
+          "count": 8,
+          "aliases": [
+            "shoes",
+            "smelly shoes",
+            "sneakers",
+            "shoe deodorizer",
+            "stinky shoes",
+            "clean shoes",
+            "clean sneakers"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 6,
+          "aliases": [
+            "mouth rinse",
+            "rinse",
+            "gargle",
+            "rinse mouth",
+            "mouth wash",
+            "freshen breath",
+            "bad breath",
+            "breath freshener",
+            "sore throat",
+            "salt water gargle"
+          ]
+        },
+        {
+          "text": "Bath soak",
+          "count": 6,
+          "aliases": [
+            "bath",
+            "bath salts",
+            "soak in tub"
+          ]
+        },
+        {
+          "text": "Pancakes",
+          "count": 6,
+          "aliases": [
+            "waffles"
+          ]
+        },
+        {
+          "text": "Clean grout",
+          "count": 6,
+          "aliases": [
+            "grout",
+            "tile",
+            "clean tiles"
+          ]
+        },
+        {
+          "text": "Clean silver",
+          "count": 6,
+          "aliases": [
+            "silver",
+            "polish silver",
+            "tarnish",
+            "remove tarnish",
+            "clean jewelry",
+            "jewelry",
+            "polish jewelry",
+            "silverware",
+            "clean copper",
+            "clean brass",
+            "copper",
+            "brass"
+          ]
+        },
+        {
+          "text": "Pool alkalinity",
+          "count": 5,
+          "aliases": [
+            "pool",
+            "pool chemistry",
+            "raise ph",
+            "ph",
+            "hot tub",
+            "raise alkalinity",
+            "swimming pool"
+          ]
+        },
+        {
+          "text": "Clean the toilet",
+          "count": 5,
+          "aliases": [
+            "toilet",
+            "toilet cleaner",
+            "clean toilet",
+            "toilet bowl",
+            "unclog toilet"
+          ]
+        },
+        {
+          "text": "Dry shampoo",
+          "count": 4,
+          "aliases": [
+            "shampoo",
+            "clarifying shampoo",
+            "hair",
+            "wash hair",
+            "clarify hair"
+          ]
+        },
+        {
+          "text": "Tenderize meat",
+          "count": 4,
+          "aliases": [
+            "tenderize",
+            "velveting",
+            "meat tenderizer",
+            "velvet chicken",
+            "tenderizer"
+          ]
+        },
+        {
+          "text": "Clean retainers",
+          "count": 4,
+          "aliases": [
+            "retainer",
+            "dentures",
+            "clean dentures",
+            "mouthguard",
+            "denture cleaner",
+            "invisalign"
+          ]
+        },
+        {
+          "text": "Freshen litter box",
+          "count": 4,
+          "aliases": [
+            "litter box",
+            "cat litter",
+            "kitty litter",
+            "litter"
+          ]
+        },
+        {
+          "text": "Freshen trash can",
+          "count": 4,
+          "aliases": [
+            "trash can",
+            "garbage can",
+            "garbage",
+            "trash",
+            "bin",
+            "garbage disposal",
+            "trash bin"
+          ]
+        },
+        {
+          "text": "Wash produce",
+          "count": 4,
+          "aliases": [
+            "wash fruit",
+            "wash vegetables",
+            "remove pesticides",
+            "clean fruit",
+            "clean vegetables",
+            "fruit wash",
+            "veggie wash"
+          ]
+        },
+        {
+          "text": "Soothe rashes",
+          "count": 4,
+          "aliases": [
+            "rash",
+            "poison ivy",
+            "diaper rash",
+            "hives",
+            "chickenpox",
+            "chicken pox"
+          ]
+        },
+        {
+          "text": "Clean the sink",
+          "count": 4,
+          "aliases": [
+            "sink",
+            "bathtub",
+            "tub",
+            "bathroom",
+            "clean sink",
+            "clean bathtub",
+            "clean the tub"
+          ]
+        },
+        {
+          "text": "Soda bread",
+          "count": 3,
+          "aliases": [
+            "irish soda bread"
+          ]
+        },
+        {
+          "text": "Pretzels",
+          "count": 3,
+          "aliases": [
+            "pretzel bath",
+            "soft pretzels",
+            "bagels"
+          ]
+        },
+        {
+          "text": "Kill weeds",
+          "count": 3,
+          "aliases": [
+            "weeds",
+            "weed killer"
+          ]
+        },
+        {
+          "text": "Foot soak",
+          "count": 3,
+          "aliases": [
+            "feet",
+            "soak feet",
+            "smelly feet",
+            "foot bath",
+            "feet soak",
+            "athletes foot"
+          ]
+        },
+        {
+          "text": "Clean battery terminals",
+          "count": 3,
+          "aliases": [
+            "battery corrosion",
+            "car battery",
+            "battery acid",
+            "battery",
+            "battery terminals",
+            "corrosion"
+          ]
+        },
+        {
+          "text": "Sunburn relief",
+          "count": 3,
+          "aliases": [
+            "sunburn",
+            "soothe sunburn"
+          ]
+        },
+        {
+          "text": "Clean the microwave",
+          "count": 3,
+          "aliases": [
+            "microwave",
+            "clean microwave"
+          ]
+        },
+        {
+          "text": "Clean a mattress",
+          "count": 3,
+          "aliases": [
+            "mattress",
+            "deodorize mattress"
+          ]
+        },
+        {
+          "text": "Honeycomb candy",
+          "count": 3,
+          "aliases": [
+            "honeycomb",
+            "sponge toffee",
+            "seafoam candy",
+            "cinder toffee",
+            "hokey pokey",
+            "dalgona",
+            "dalgona candy",
+            "seafoam",
+            "sponge candy"
+          ]
+        },
+        {
+          "text": "Canker sore rinse",
+          "count": 3,
+          "aliases": [
+            "canker sore",
+            "mouth ulcers",
+            "mouth sores",
+            "ulcers"
+          ]
+        },
+        {
+          "text": "Make play dough",
+          "count": 3,
+          "aliases": [
+            "play dough",
+            "playdough",
+            "clay",
+            "homemade clay",
+            "salt dough",
+            "modeling clay"
+          ]
+        },
+        {
+          "text": "Peanut brittle",
+          "count": 2,
+          "aliases": [
+            "brittle"
+          ]
+        },
+        {
+          "text": "Clean the grill",
+          "count": 2,
+          "aliases": [
+            "grill",
+            "bbq",
+            "barbecue",
+            "grill grates"
+          ]
+        },
+        {
+          "text": "Clean coffee maker",
+          "count": 2,
+          "aliases": [
+            "coffee maker",
+            "coffee pot",
+            "coffee stains",
+            "coffee mug stains",
+            "mug stains"
+          ]
+        },
+        {
+          "text": "Clean hairbrushes",
+          "count": 2,
+          "aliases": [
+            "hairbrush",
+            "comb",
+            "makeup brushes",
+            "clean makeup brushes"
+          ]
+        },
+        {
+          "text": "Soften beans",
+          "count": 2,
+          "aliases": [
+            "beans",
+            "cook beans",
+            "soak beans",
+            "chickpeas",
+            "hummus",
+            "smoother hummus"
+          ]
+        },
+        {
+          "text": "Rocket",
+          "count": 2,
+          "aliases": [
+            "baking soda rocket",
+            "bottle rocket",
+            "film canister rocket"
+          ]
+        },
+        {
+          "text": "Soften water",
+          "count": 2,
+          "aliases": [
+            "water softener"
+          ]
+        },
+        {
+          "text": "Remove splinters",
+          "count": 2,
+          "aliases": [
+            "splinter"
+          ]
+        },
+        {
+          "text": "Test soil ph",
+          "count": 2,
+          "aliases": [
+            "soil",
+            "soil test",
+            "test soil",
+            "garden",
+            "soil ph"
+          ]
+        },
+        {
+          "text": "Clean headlights",
+          "count": 2,
+          "aliases": [
+            "headlights",
+            "clean car",
+            "car",
+            "wash car"
+          ]
+        },
+        {
+          "text": "Inflate a balloon",
+          "count": 2,
+          "aliases": [
+            "blow up a balloon",
+            "balloon",
+            "balloon experiment",
+            "inflate balloons"
+          ]
+        },
+        {
+          "text": "Make baking powder",
+          "count": 2,
+          "aliases": [
+            "baking powder",
+            "baking powder substitute",
+            "homemade baking powder"
+          ]
+        },
+        {
+          "text": "Kill pests",
+          "count": 2,
+          "aliases": [
+            "kill ants",
+            "ants",
+            "roaches",
+            "kill roaches",
+            "cockroaches",
+            "pest control",
+            "kill bugs",
+            "slugs"
+          ]
+        },
+        {
+          "text": "Fungicide",
+          "count": 2,
+          "aliases": [
+            "powdery mildew",
+            "plant fungicide",
+            "garden spray",
+            "mildew",
+            "plant spray",
+            "plant fungus"
+          ]
+        },
+        {
+          "text": "Reduce acidity in sauce",
+          "count": 2,
+          "aliases": [
+            "tomato sauce",
+            "reduce acidity",
+            "cut acidity",
+            "sweeten tomatoes",
+            "less acidic coffee",
+            "neutralize tomato sauce"
+          ]
+        },
+        {
+          "text": "Sinus rinse",
+          "count": 2,
+          "aliases": [
+            "nasal rinse",
+            "neti pot",
+            "saline rinse",
+            "nasal irrigation",
+            "sinus"
+          ]
+        },
+        {
+          "text": "Remove rust",
+          "count": 2,
+          "aliases": [
+            "rust",
+            "rust remover",
+            "clean rust"
+          ]
+        },
+        {
+          "text": "Bicarbonate loading",
+          "count": 1,
+          "aliases": [
+            "sodium bicarbonate loading",
+            "bicarb loading",
+            "soda loading",
+            "sports performance",
+            "athletic performance"
+          ]
+        },
+        {
+          "text": "Ramen noodles",
+          "count": 1,
+          "aliases": [
+            "alkaline noodles",
+            "baked baking soda",
+            "noodles",
+            "kansui"
+          ]
+        },
+        {
+          "text": "Make invisible ink",
+          "count": 1,
+          "aliases": [
+            "invisible ink",
+            "secret message",
+            "secret ink"
+          ]
+        },
+        {
+          "text": "Fake snow",
+          "count": 1,
+          "aliases": [
+            "snow",
+            "homemade snow"
+          ]
+        },
+        {
+          "text": "Caramelize onions",
+          "count": 1,
+          "aliases": [
+            "onions",
+            "brown onions"
+          ]
+        },
+        {
+          "text": "Treat acidosis",
+          "count": 1,
+          "aliases": [
+            "acidosis",
+            "metabolic acidosis",
+            "kidney disease",
+            "hyperkalemia",
+            "aspirin overdose",
+            "sodium bicarbonate iv"
+          ]
+        },
+        {
+          "text": "Make fizzy drinks",
+          "count": 1,
+          "aliases": [
+            "fizzy drink",
+            "sherbet powder",
+            "sherbet",
+            "soda water",
+            "club soda",
+            "homemade soda"
+          ]
+        },
+        {
+          "text": "Lava lamp",
+          "count": 1,
+          "aliases": [
+            "homemade lava lamp"
+          ]
+        },
+        {
+          "text": "Crispy wings",
+          "count": 1,
+          "aliases": [
+            "crispy chicken",
+            "chicken wings",
+            "crispy potatoes",
+            "roast potatoes",
+            "crispy skin"
+          ]
+        },
+        {
+          "text": "Peel eggs",
+          "count": 1,
+          "aliases": [
+            "boiled eggs",
+            "hard boiled eggs",
+            "easy peel eggs",
+            "eggs"
+          ]
+        },
+        {
+          "text": "Egg substitute",
+          "count": 1,
+          "aliases": [
+            "egg replacer"
+          ]
+        },
+        {
+          "text": "Ear wax removal",
+          "count": 1,
+          "aliases": [
+            "ear wax",
+            "earwax",
+            "ear drops",
+            "clean ears"
+          ]
+        },
+        {
+          "text": "Deodorize pets",
+          "count": 1,
+          "aliases": [
+            "dog",
+            "dog shampoo",
+            "wash dog",
+            "pet odor",
+            "pet smell",
+            "pet bed"
+          ]
+        },
+        {
+          "text": "Make washing soda",
+          "count": 1,
+          "aliases": [
+            "washing soda",
+            "sodium carbonate"
+          ]
+        },
+        {
+          "text": "Soothe razor burn",
+          "count": 1,
+          "aliases": [
+            "razor burn",
+            "razor bumps",
+            "shaving",
+            "aftershave"
+          ]
+        },
+        {
+          "text": "Clean baby bottles",
+          "count": 1,
+          "aliases": [
+            "baby bottles",
+            "bottles",
+            "pacifiers",
+            "baby toys"
+          ]
+        },
+        {
+          "text": "Clean the dishwasher",
+          "count": 1,
+          "aliases": [
+            "dishwasher",
+            "dishwasher deodorizer"
+          ]
+        },
+        {
+          "text": "Fade hair dye",
+          "count": 1,
+          "aliases": [
+            "remove hair dye",
+            "strip hair color"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d29p6",
+      "prompt": "Name a bone or bony feature of the skull (not the jawbones)",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Frontal bone",
+          "count": 135,
+          "aliases": [
+            "frontal",
+            "forehead bone",
+            "forehead"
+          ]
+        },
+        {
+          "text": "Temporal bone",
+          "count": 122,
+          "aliases": [
+            "temporal",
+            "temple bone",
+            "temple"
+          ]
+        },
+        {
+          "text": "Occipital bone",
+          "count": 105,
+          "aliases": [
+            "occipital",
+            "occiput"
+          ]
+        },
+        {
+          "text": "Parietal bone",
+          "count": 95,
+          "aliases": [
+            "parietal"
+          ]
+        },
+        {
+          "text": "Zygomatic bone",
+          "count": 75,
+          "aliases": [
+            "zygoma",
+            "zygomatic",
+            "cheekbone",
+            "cheek bone",
+            "malar bone",
+            "malar",
+            "cheek"
+          ]
+        },
+        {
+          "text": "Nasal bone",
+          "count": 55,
+          "aliases": [
+            "nasal",
+            "nose bone",
+            "nose"
+          ]
+        },
+        {
+          "text": "Sphenoid",
+          "count": 50,
+          "aliases": [
+            "sphenoid bone",
+            "sphenoidal"
+          ]
+        },
+        {
+          "text": "Ethmoid",
+          "count": 34,
+          "aliases": [
+            "ethmoid bone",
+            "ethmoidal"
+          ]
+        },
+        {
+          "text": "Mastoid process",
+          "count": 28,
+          "aliases": [
+            "mastoid",
+            "mastoid bone"
+          ]
+        },
+        {
+          "text": "Foramen magnum",
+          "count": 22,
+          "aliases": [
+            "foramen magnun",
+            "magnum"
+          ]
+        },
+        {
+          "text": "Lacrimal bone",
+          "count": 16,
+          "aliases": [
+            "lacrimal",
+            "lachrymal"
+          ]
+        },
+        {
+          "text": "Vomer",
+          "count": 16,
+          "aliases": [
+            "vomer bone"
+          ]
+        },
+        {
+          "text": "Palatine bone",
+          "count": 16,
+          "aliases": [
+            "palatine",
+            "hard palate",
+            "palate"
+          ]
+        },
+        {
+          "text": "Zygomatic arch",
+          "count": 14,
+          "aliases": [
+            "cheek arch"
+          ]
+        },
+        {
+          "text": "Styloid process",
+          "count": 10,
+          "aliases": [
+            "styloid"
+          ]
+        },
+        {
+          "text": "Sella turcica",
+          "count": 10,
+          "aliases": [
+            "sella",
+            "turkish saddle",
+            "hypophyseal fossa",
+            "pituitary fossa"
+          ]
+        },
+        {
+          "text": "Orbit",
+          "count": 10,
+          "aliases": [
+            "eye socket",
+            "orbital cavity",
+            "bony orbit"
+          ]
+        },
+        {
+          "text": "Superciliary arch",
+          "count": 8,
+          "aliases": [
+            "brow",
+            "brow ridge",
+            "supraorbital ridge",
+            "superciliary ridge",
+            "eyebrow ridge",
+            "brow bone",
+            "browbone"
+          ]
+        },
+        {
+          "text": "Occipital condyle",
+          "count": 6
+        },
+        {
+          "text": "Inferior nasal concha",
+          "count": 6,
+          "aliases": [
+            "inferior turbinate",
+            "turbinate",
+            "concha",
+            "nasal concha",
+            "inferior concha",
+            "nasal conchae"
+          ]
+        },
+        {
+          "text": "Malleus",
+          "count": 6,
+          "aliases": [
+            "hammer"
+          ]
+        },
+        {
+          "text": "Stapes",
+          "count": 6,
+          "aliases": [
+            "stirrup"
+          ]
+        },
+        {
+          "text": "Glabella",
+          "count": 6
+        },
+        {
+          "text": "External occipital protuberance",
+          "count": 6,
+          "aliases": [
+            "inion",
+            "occipital protuberance",
+            "occipital bump",
+            "external occipital protuberence"
+          ]
+        },
+        {
+          "text": "Sagittal suture",
+          "count": 6,
+          "aliases": [
+            "sagittal"
+          ]
+        },
+        {
+          "text": "Fontanelle",
+          "count": 6,
+          "aliases": [
+            "soft spot",
+            "fontanel",
+            "anterior fontanelle",
+            "posterior fontanelle",
+            "sphenoidal fontanelle",
+            "mastoid fontanelle"
+          ]
+        },
+        {
+          "text": "Mandibular fossa",
+          "count": 6,
+          "aliases": [
+            "glenoid fossa",
+            "articular fossa",
+            "glenoid"
+          ]
+        },
+        {
+          "text": "Incus",
+          "count": 5,
+          "aliases": [
+            "anvil"
+          ]
+        },
+        {
+          "text": "Cribriform plate",
+          "count": 5,
+          "aliases": [
+            "cribiform plate"
+          ]
+        },
+        {
+          "text": "Pterygoid plates",
+          "count": 5,
+          "aliases": [
+            "lateral pterygoid plate",
+            "medial pterygoid plate",
+            "pterygoid process"
+          ]
+        },
+        {
+          "text": "Coronal suture",
+          "count": 5,
+          "aliases": [
+            "coronal"
+          ]
+        },
+        {
+          "text": "Crista galli",
+          "count": 4
+        },
+        {
+          "text": "Pterion",
+          "count": 4
+        },
+        {
+          "text": "Lambdoid suture",
+          "count": 4,
+          "aliases": [
+            "lambdoid",
+            "lambdoidal suture"
+          ]
+        },
+        {
+          "text": "Frontal sinus",
+          "count": 4,
+          "aliases": [
+            "frontal sinuses"
+          ]
+        },
+        {
+          "text": "Foramen ovale",
+          "count": 4
+        },
+        {
+          "text": "External acoustic meatus",
+          "count": 4,
+          "aliases": [
+            "ear canal",
+            "external auditory meatus",
+            "eam",
+            "external auditory canal",
+            "acoustic meatus"
+          ]
+        },
+        {
+          "text": "Calvaria",
+          "count": 4,
+          "aliases": [
+            "skullcap",
+            "skull cap",
+            "calvarium",
+            "cranial vault",
+            "skull vault"
+          ]
+        },
+        {
+          "text": "Auditory ossicles",
+          "count": 3,
+          "aliases": [
+            "ossicles",
+            "ear bones",
+            "middle ear bones"
+          ]
+        },
+        {
+          "text": "Supraorbital foramen",
+          "count": 3,
+          "aliases": [
+            "supraorbital notch"
+          ]
+        },
+        {
+          "text": "Nasion",
+          "count": 3
+        },
+        {
+          "text": "Articular eminence",
+          "count": 3,
+          "aliases": [
+            "articular tubercle",
+            "eminence"
+          ]
+        },
+        {
+          "text": "Optic canal",
+          "count": 3,
+          "aliases": [
+            "optic foramen"
+          ]
+        },
+        {
+          "text": "Foramen rotundum",
+          "count": 3,
+          "aliases": [
+            "rotundum"
+          ]
+        },
+        {
+          "text": "Petrous ridge",
+          "count": 3,
+          "aliases": [
+            "petrous part",
+            "petrous bone",
+            "petrous temporal",
+            "petrous portion",
+            "petrous"
+          ]
+        },
+        {
+          "text": "Cranial fossa",
+          "count": 3,
+          "aliases": [
+            "anterior cranial fossa",
+            "middle cranial fossa",
+            "posterior cranial fossa",
+            "cranial fossae"
+          ]
+        },
+        {
+          "text": "Bregma",
+          "count": 2
+        },
+        {
+          "text": "Lambda",
+          "count": 2
+        },
+        {
+          "text": "Hamulus",
+          "count": 2,
+          "aliases": [
+            "pterygoid hamulus",
+            "hamular process"
+          ]
+        },
+        {
+          "text": "Greater wing of sphenoid",
+          "count": 2,
+          "aliases": [
+            "greater wing"
+          ]
+        },
+        {
+          "text": "Squamous suture",
+          "count": 2,
+          "aliases": [
+            "squamous",
+            "squamosal suture"
+          ]
+        },
+        {
+          "text": "Sphenoid sinus",
+          "count": 2,
+          "aliases": [
+            "sphenoidal sinus"
+          ]
+        },
+        {
+          "text": "Ethmoid air cells",
+          "count": 2,
+          "aliases": [
+            "ethmoid sinus",
+            "ethmoidal sinus",
+            "ethmoid sinuses",
+            "ethmoidal air cells"
+          ]
+        },
+        {
+          "text": "Clivus",
+          "count": 2,
+          "aliases": [
+            "basilar part",
+            "basiocciput"
+          ]
+        },
+        {
+          "text": "Internal acoustic meatus",
+          "count": 2,
+          "aliases": [
+            "internal auditory meatus",
+            "iam",
+            "internal auditory canal"
+          ]
+        },
+        {
+          "text": "Superior orbital fissure",
+          "count": 2
+        },
+        {
+          "text": "Foramen spinosum",
+          "count": 2,
+          "aliases": [
+            "spinosum"
+          ]
+        },
+        {
+          "text": "Foramen lacerum",
+          "count": 2,
+          "aliases": [
+            "lacerum"
+          ]
+        },
+        {
+          "text": "Jugular foramen",
+          "count": 2
+        },
+        {
+          "text": "Zygomatic process",
+          "count": 2,
+          "aliases": [
+            "zygomatic process of temporal bone"
+          ]
+        },
+        {
+          "text": "Wormian bones",
+          "count": 2,
+          "aliases": [
+            "sutural bones",
+            "inca bone",
+            "interparietal bone"
+          ]
+        },
+        {
+          "text": "Temporal fossa",
+          "count": 2
+        },
+        {
+          "text": "Nasal septum",
+          "count": 2,
+          "aliases": [
+            "bony nasal septum",
+            "septum"
+          ]
+        },
+        {
+          "text": "Cranium",
+          "count": 2,
+          "aliases": [
+            "neurocranium",
+            "braincase",
+            "brain case"
+          ]
+        },
+        {
+          "text": "Sinuses",
+          "count": 2,
+          "aliases": [
+            "paranasal sinuses",
+            "sinus",
+            "air sinuses"
+          ]
+        },
+        {
+          "text": "Sutures",
+          "count": 2,
+          "aliases": [
+            "cranial sutures",
+            "skull sutures"
+          ]
+        },
+        {
+          "text": "Lesser wing of sphenoid",
+          "count": 1,
+          "aliases": [
+            "lesser wing"
+          ]
+        },
+        {
+          "text": "Asterion",
+          "count": 1
+        },
+        {
+          "text": "Mastoid air cells",
+          "count": 1,
+          "aliases": [
+            "mastoid cells"
+          ]
+        },
+        {
+          "text": "Carotid canal",
+          "count": 1
+        },
+        {
+          "text": "Hypoglossal canal",
+          "count": 1
+        },
+        {
+          "text": "Stylomastoid foramen",
+          "count": 1
+        },
+        {
+          "text": "Dorsum sellae",
+          "count": 1
+        },
+        {
+          "text": "Clinoid process",
+          "count": 1,
+          "aliases": [
+            "anterior clinoid process",
+            "posterior clinoid process",
+            "clinoid"
+          ]
+        },
+        {
+          "text": "Perpendicular plate of ethmoid",
+          "count": 1,
+          "aliases": [
+            "perpendicular plate"
+          ]
+        },
+        {
+          "text": "Middle nasal concha",
+          "count": 1,
+          "aliases": [
+            "middle turbinate"
+          ]
+        },
+        {
+          "text": "Diploe",
+          "count": 1
+        },
+        {
+          "text": "Pharyngeal tubercle",
+          "count": 1
+        },
+        {
+          "text": "Arcuate eminence",
+          "count": 1
+        },
+        {
+          "text": "Lamina papyracea",
+          "count": 1,
+          "aliases": [
+            "orbital plate of ethmoid"
+          ]
+        },
+        {
+          "text": "Basion",
+          "count": 1
+        },
+        {
+          "text": "Opisthion",
+          "count": 1
+        },
+        {
+          "text": "Nuchal lines",
+          "count": 1,
+          "aliases": [
+            "superior nuchal line",
+            "inferior nuchal line"
+          ]
+        },
+        {
+          "text": "Temporal lines",
+          "count": 1,
+          "aliases": [
+            "superior temporal line"
+          ]
+        },
+        {
+          "text": "Infratemporal fossa",
+          "count": 1
+        },
+        {
+          "text": "Pterygopalatine fossa",
+          "count": 1,
+          "aliases": [
+            "pterygopalatine"
+          ]
+        },
+        {
+          "text": "Squama",
+          "count": 1,
+          "aliases": [
+            "squamous part",
+            "frontal squama",
+            "occipital squama"
+          ]
+        },
+        {
+          "text": "Metopic suture",
+          "count": 1,
+          "aliases": [
+            "metopic"
+          ]
+        },
+        {
+          "text": "Vertex",
+          "count": 1
+        },
+        {
+          "text": "Supraorbital margin",
+          "count": 1,
+          "aliases": [
+            "supraorbital rim",
+            "orbital rim",
+            "orbital margin"
+          ]
+        },
+        {
+          "text": "Superior nasal concha",
+          "count": 1,
+          "aliases": [
+            "superior turbinate"
+          ]
+        },
+        {
+          "text": "Bony labyrinth",
+          "count": 1,
+          "aliases": [
+            "cochlea",
+            "semicircular canals",
+            "otic capsule"
+          ]
+        },
+        {
+          "text": "Skull base",
+          "count": 1,
+          "aliases": [
+            "base of skull",
+            "cranial base",
+            "basicranium"
+          ]
+        },
+        {
+          "text": "Viscerocranium",
+          "count": 1,
+          "aliases": [
+            "facial skeleton",
+            "splanchnocranium"
+          ]
+        },
+        {
+          "text": "Inferior orbital fissure",
+          "count": 1
+        },
+        {
+          "text": "Foramen cecum",
+          "count": 1,
+          "aliases": [
+            "foramen caecum"
+          ]
+        },
+        {
+          "text": "Condylar canal",
+          "count": 1
+        },
+        {
+          "text": "Mastoid foramen",
+          "count": 1
+        },
+        {
+          "text": "Internal occipital protuberance",
+          "count": 1
+        },
+        {
+          "text": "Tympanic part",
+          "count": 1,
+          "aliases": [
+            "tympanic plate",
+            "tympanic bone"
+          ]
+        },
+        {
+          "text": "Pterygoid canal",
+          "count": 1,
+          "aliases": [
+            "vidian canal"
+          ]
+        },
+        {
+          "text": "Uncinate process",
+          "count": 1
+        },
+        {
+          "text": "Lacrimal fossa",
+          "count": 1,
+          "aliases": [
+            "lacrimal groove",
+            "nasolacrimal canal",
+            "fossa for lacrimal sac"
+          ]
+        },
+        {
+          "text": "Greater palatine foramen",
+          "count": 1,
+          "aliases": [
+            "greater palatine canal",
+            "lesser palatine foramen"
+          ]
+        },
+        {
+          "text": "Sphenopalatine foramen",
+          "count": 1
+        },
+        {
+          "text": "Frontal eminence",
+          "count": 1,
+          "aliases": [
+            "frontal tuber",
+            "frontal bossing"
+          ]
+        },
+        {
+          "text": "Parietal eminence",
+          "count": 1,
+          "aliases": [
+            "parietal tuber",
+            "parietal boss"
+          ]
+        },
+        {
+          "text": "Parietal foramen",
+          "count": 1
+        },
+        {
+          "text": "Zygomaticofacial foramen",
+          "count": 1
+        },
+        {
+          "text": "Porion",
+          "count": 1
+        },
+        {
+          "text": "Rhinion",
+          "count": 1
+        },
+        {
+          "text": "Frontonasal suture",
+          "count": 1
+        },
+        {
+          "text": "Frontozygomatic suture",
+          "count": 1
+        },
+        {
+          "text": "Occipitomastoid suture",
+          "count": 1
+        },
+        {
+          "text": "Zygomaticotemporal suture",
+          "count": 1
+        },
+        {
+          "text": "Pterygomaxillary fissure",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d29p7",
+      "prompt": "Name something besides a tooth that has enamel",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Nail polish",
+          "count": 230,
+          "aliases": [
+            "nail enamel",
+            "nails",
+            "nail varnish",
+            "polish",
+            "fingernail polish",
+            "nail paint",
+            "fingernails",
+            "nail lacquer"
+          ]
+        },
+        {
+          "text": "Paint",
+          "count": 140,
+          "aliases": [
+            "enamel paint",
+            "gloss paint",
+            "spray paint",
+            "cabinets",
+            "trim",
+            "doors"
+          ]
+        },
+        {
+          "text": "Bathtub",
+          "count": 90,
+          "aliases": [
+            "tub",
+            "bath tub",
+            "bath",
+            "clawfoot tub",
+            "enamel tub",
+            "shower tray",
+            "shower base"
+          ]
+        },
+        {
+          "text": "Pots and pans",
+          "count": 75,
+          "aliases": [
+            "pots",
+            "pans",
+            "cookware",
+            "cooking pot",
+            "enamel pot",
+            "enamel pan",
+            "saucepan",
+            "stock pot",
+            "utensils",
+            "ladle"
+          ]
+        },
+        {
+          "text": "Cast iron cookware",
+          "count": 62,
+          "aliases": [
+            "cast iron",
+            "cast iron pot",
+            "cast iron skillet",
+            "enameled cast iron",
+            "enamelled cast iron",
+            "skillet",
+            "le creuset",
+            "staub"
+          ]
+        },
+        {
+          "text": "Dutch oven",
+          "count": 50,
+          "aliases": [
+            "french oven",
+            "cocotte"
+          ]
+        },
+        {
+          "text": "Pins",
+          "count": 50,
+          "aliases": [
+            "enamel pins",
+            "lapel pins",
+            "hat pins"
+          ]
+        },
+        {
+          "text": "Mug",
+          "count": 40,
+          "aliases": [
+            "enamel mug",
+            "camping mug",
+            "cup",
+            "tin mug",
+            "coffee mug",
+            "camp mug",
+            "tin cup",
+            "tumbler"
+          ]
+        },
+        {
+          "text": "Sink",
+          "count": 40,
+          "aliases": [
+            "kitchen sink",
+            "basin",
+            "wash basin",
+            "farmhouse sink"
+          ]
+        },
+        {
+          "text": "Jewelry",
+          "count": 35,
+          "aliases": [
+            "jewellery",
+            "enamel jewelry",
+            "jewels",
+            "necklace",
+            "pendant",
+            "locket",
+            "bracelet",
+            "charm"
+          ]
+        },
+        {
+          "text": "Stove",
+          "count": 25,
+          "aliases": [
+            "oven",
+            "range",
+            "cooktop",
+            "stovetop",
+            "kitchen stove",
+            "aga",
+            "aga cooker",
+            "range cooker"
+          ]
+        },
+        {
+          "text": "Porcelain",
+          "count": 18,
+          "aliases": [
+            "china",
+            "ceramics",
+            "pottery",
+            "fine china",
+            "porcelain dishes"
+          ]
+        },
+        {
+          "text": "Badges",
+          "count": 16,
+          "aliases": [
+            "enamel badge",
+            "name badge",
+            "police badge",
+            "car badge",
+            "car emblem",
+            "emblem",
+            "insignia",
+            "rank insignia"
+          ]
+        },
+        {
+          "text": "Signs",
+          "count": 10,
+          "aliases": [
+            "porcelain signs",
+            "enamel signs",
+            "street signs",
+            "metal signs",
+            "vintage signs"
+          ]
+        },
+        {
+          "text": "Kettle",
+          "count": 10,
+          "aliases": [
+            "tea kettle",
+            "teakettle",
+            "teapot",
+            "tea pot"
+          ]
+        },
+        {
+          "text": "Plates",
+          "count": 10,
+          "aliases": [
+            "dishes",
+            "bowls",
+            "enamel plates",
+            "enamel bowl",
+            "camping plates",
+            "tableware",
+            "mixing bowl"
+          ]
+        },
+        {
+          "text": "Enamelware",
+          "count": 10,
+          "aliases": [
+            "enamel ware",
+            "camping dishes",
+            "graniteware",
+            "agateware",
+            "speckleware",
+            "camping gear",
+            "camp cookware"
+          ]
+        },
+        {
+          "text": "Appliances",
+          "count": 10,
+          "aliases": [
+            "washing machine",
+            "washer",
+            "dryer",
+            "dishwasher",
+            "white goods",
+            "old appliances"
+          ]
+        },
+        {
+          "text": "Fridge",
+          "count": 6,
+          "aliases": [
+            "refrigerator",
+            "old fridges",
+            "icebox"
+          ]
+        },
+        {
+          "text": "Fabergé eggs",
+          "count": 6,
+          "aliases": [
+            "faberge",
+            "imperial eggs"
+          ]
+        },
+        {
+          "text": "Medals",
+          "count": 6,
+          "aliases": [
+            "military medals",
+            "war medals",
+            "awards"
+          ]
+        },
+        {
+          "text": "Cloisonné",
+          "count": 5,
+          "aliases": [
+            "cloisonné vase",
+            "champleve",
+            "vase",
+            "plique-a-jour"
+          ]
+        },
+        {
+          "text": "Grill",
+          "count": 4,
+          "aliases": [
+            "barbecue",
+            "kettle grill",
+            "weber grill",
+            "bbq",
+            "weber",
+            "barbecue grill"
+          ]
+        },
+        {
+          "text": "Car paint",
+          "count": 4,
+          "aliases": [
+            "car",
+            "automotive paint",
+            "auto paint",
+            "car finish",
+            "motorcycle",
+            "motorcycle tank"
+          ]
+        },
+        {
+          "text": "Clock or watch face",
+          "count": 3,
+          "aliases": [
+            "watch dial",
+            "clock face",
+            "watch face",
+            "dial",
+            "watch",
+            "clock",
+            "pocket watch"
+          ]
+        },
+        {
+          "text": "Wire",
+          "count": 3,
+          "aliases": [
+            "magnet wire",
+            "enameled wire",
+            "enamelled wire",
+            "copper wire",
+            "coil",
+            "motor windings",
+            "transformer"
+          ]
+        },
+        {
+          "text": "Glass",
+          "count": 2,
+          "aliases": [
+            "enameled glass",
+            "stained glass",
+            "glassware",
+            "glass beads"
+          ]
+        },
+        {
+          "text": "Model paint",
+          "count": 2,
+          "aliases": [
+            "testors",
+            "model kits",
+            "models",
+            "scale models"
+          ]
+        },
+        {
+          "text": "Whiteboard",
+          "count": 2,
+          "aliases": [
+            "porcelain whiteboard",
+            "chalkboard",
+            "dry erase board",
+            "porcelain steel board"
+          ]
+        },
+        {
+          "text": "Water heater",
+          "count": 2,
+          "aliases": [
+            "hot water tank",
+            "glass-lined tank",
+            "boiler"
+          ]
+        },
+        {
+          "text": "Wood stove",
+          "count": 2,
+          "aliases": [
+            "woodburning stove",
+            "wood burning stove",
+            "wood burner",
+            "log burner",
+            "fireplace",
+            "fireplace insert"
+          ]
+        },
+        {
+          "text": "Bucket",
+          "count": 2,
+          "aliases": [
+            "pail",
+            "enamel bucket",
+            "enamel pail"
+          ]
+        },
+        {
+          "text": "Cufflinks",
+          "count": 2,
+          "aliases": [
+            "cuff links"
+          ]
+        },
+        {
+          "text": "Brooch",
+          "count": 2,
+          "aliases": [
+            "broach"
+          ]
+        },
+        {
+          "text": "Earrings",
+          "count": 2
+        },
+        {
+          "text": "Keychains",
+          "count": 2,
+          "aliases": [
+            "key chain",
+            "key ring",
+            "keyring"
+          ]
+        },
+        {
+          "text": "Casserole dish",
+          "count": 2,
+          "aliases": [
+            "baking dish",
+            "roasting pan",
+            "roaster",
+            "roasting tin",
+            "casserole",
+            "baking tray",
+            "bakeware",
+            "baking sheet"
+          ]
+        },
+        {
+          "text": "Coffee pot",
+          "count": 2,
+          "aliases": [
+            "percolator",
+            "enamel coffee pot",
+            "coffeepot"
+          ]
+        },
+        {
+          "text": "Hospital enamelware",
+          "count": 2,
+          "aliases": [
+            "kidney dish",
+            "emesis basin",
+            "bedpan",
+            "enamel tray",
+            "instrument tray",
+            "kidney bowl"
+          ]
+        },
+        {
+          "text": "Colander",
+          "count": 1,
+          "aliases": [
+            "strainer"
+          ]
+        },
+        {
+          "text": "Pitcher",
+          "count": 1,
+          "aliases": [
+            "jug",
+            "enamel jug",
+            "water pitcher"
+          ]
+        },
+        {
+          "text": "Chamber pot",
+          "count": 1,
+          "aliases": [
+            "potty"
+          ]
+        },
+        {
+          "text": "Bicycle",
+          "count": 1,
+          "aliases": [
+            "bike",
+            "bike frame"
+          ]
+        },
+        {
+          "text": "License plates",
+          "count": 1,
+          "aliases": [
+            "porcelain license plates"
+          ]
+        },
+        {
+          "text": "Trinket box",
+          "count": 1,
+          "aliases": [
+            "limoges box",
+            "snuff box",
+            "enamel box",
+            "pill box"
+          ]
+        },
+        {
+          "text": "Radiator",
+          "count": 1
+        },
+        {
+          "text": "Rings",
+          "count": 1
+        },
+        {
+          "text": "Lamp shades",
+          "count": 1,
+          "aliases": [
+            "lampshade",
+            "enamel lamp",
+            "pendant light",
+            "light fixture"
+          ]
+        },
+        {
+          "text": "Bread bin",
+          "count": 1,
+          "aliases": [
+            "bread box",
+            "breadbox",
+            "enamel bread bin"
+          ]
+        },
+        {
+          "text": "Spittoon",
+          "count": 1,
+          "aliases": [
+            "cuspidor"
+          ]
+        },
+        {
+          "text": "Silo",
+          "count": 1,
+          "aliases": [
+            "harvestore",
+            "grain silo",
+            "storage tank"
+          ]
+        },
+        {
+          "text": "Building panels",
+          "count": 1,
+          "aliases": [
+            "cladding",
+            "wall panels",
+            "architectural panels",
+            "lustron house",
+            "tunnel panels"
+          ]
+        },
+        {
+          "text": "Enamel art",
+          "count": 1,
+          "aliases": [
+            "art",
+            "artwork",
+            "enameling",
+            "enamel painting",
+            "sculpture"
+          ]
+        },
+        {
+          "text": "Religious icons",
+          "count": 1,
+          "aliases": [
+            "icon",
+            "icons",
+            "reliquary",
+            "chalice",
+            "byzantine enamel"
+          ]
+        },
+        {
+          "text": "Portrait miniatures",
+          "count": 1,
+          "aliases": [
+            "miniature",
+            "enamel miniature"
+          ]
+        },
+        {
+          "text": "Compact",
+          "count": 1,
+          "aliases": [
+            "powder compact",
+            "makeup compact"
+          ]
+        },
+        {
+          "text": "Buttons",
+          "count": 1,
+          "aliases": [
+            "enamel buttons"
+          ]
+        },
+        {
+          "text": "Challenge coins",
+          "count": 1,
+          "aliases": [
+            "challenge coin",
+            "enamel coin",
+            "military coins"
+          ]
+        },
+        {
+          "text": "Watering can",
+          "count": 1
+        },
+        {
+          "text": "Canisters",
+          "count": 1,
+          "aliases": [
+            "storage jars",
+            "kitchen canisters"
+          ]
+        },
+        {
+          "text": "Microwave",
+          "count": 1,
+          "aliases": [
+            "microwave oven"
+          ]
+        },
+        {
+          "text": "Fish scales",
+          "count": 1,
+          "aliases": [
+            "ganoid scales",
+            "gar scales"
+          ]
+        }
+      ]
+    }
+  ]
+}

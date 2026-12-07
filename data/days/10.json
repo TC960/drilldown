@@ -1,0 +1,5710 @@
+{
+  "day": 10,
+  "prompts": [
+    {
+      "id": "d10p1",
+      "prompt": "Name a crunchy snack",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Chips",
+          "count": 195,
+          "aliases": [
+            "potato chips",
+            "crisps",
+            "potato crisps"
+          ]
+        },
+        {
+          "text": "Pretzels",
+          "count": 95,
+          "aliases": [
+            "pretzel sticks",
+            "pretzel rods",
+            "pretzel crisps",
+            "pretzel twists",
+            "hard pretzels"
+          ]
+        },
+        {
+          "text": "Popcorn",
+          "count": 90,
+          "aliases": [
+            "pop corn",
+            "kettle corn",
+            "caramel corn",
+            "smartfood",
+            "caramel popcorn",
+            "popped corn",
+            "microwave popcorn"
+          ]
+        },
+        {
+          "text": "Crackers",
+          "count": 45,
+          "aliases": [
+            "club crackers",
+            "peanut butter crackers",
+            "cheese and crackers"
+          ]
+        },
+        {
+          "text": "Doritos",
+          "count": 40,
+          "aliases": [
+            "cool ranch doritos",
+            "nacho cheese doritos"
+          ]
+        },
+        {
+          "text": "Cheetos",
+          "count": 40,
+          "aliases": [
+            "hot cheetos",
+            "flamin hot cheetos",
+            "flaming hot cheetos",
+            "crunchy cheetos",
+            "flamin hot",
+            "flaming hot"
+          ]
+        },
+        {
+          "text": "Tortilla chips",
+          "count": 30,
+          "aliases": [
+            "tostitos",
+            "corn tortilla chips",
+            "chips and salsa"
+          ]
+        },
+        {
+          "text": "Carrots",
+          "count": 30,
+          "aliases": [
+            "carrot sticks",
+            "baby carrots"
+          ]
+        },
+        {
+          "text": "Pringles",
+          "count": 25
+        },
+        {
+          "text": "Goldfish",
+          "count": 25,
+          "aliases": [
+            "goldfish crackers"
+          ]
+        },
+        {
+          "text": "Nuts",
+          "count": 20,
+          "aliases": [
+            "mixed nuts"
+          ]
+        },
+        {
+          "text": "Almonds",
+          "count": 18,
+          "aliases": [
+            "roasted almonds"
+          ]
+        },
+        {
+          "text": "Pork rinds",
+          "count": 18,
+          "aliases": [
+            "chicharrones",
+            "chicharron",
+            "pork crackling",
+            "cracklins",
+            "pork scratchings",
+            "pork skins"
+          ]
+        },
+        {
+          "text": "Apples",
+          "count": 18,
+          "aliases": [
+            "apple slices"
+          ]
+        },
+        {
+          "text": "Takis",
+          "count": 15,
+          "aliases": [
+            "taki"
+          ]
+        },
+        {
+          "text": "Cheez-Its",
+          "count": 15,
+          "aliases": [
+            "cheezit",
+            "cheez it",
+            "cheese its",
+            "cheese it",
+            "cheese crackers"
+          ]
+        },
+        {
+          "text": "Celery",
+          "count": 12,
+          "aliases": [
+            "celery sticks",
+            "ants on a log"
+          ]
+        },
+        {
+          "text": "Peanuts",
+          "count": 12,
+          "aliases": [
+            "roasted peanuts",
+            "honey roasted peanuts"
+          ]
+        },
+        {
+          "text": "Fritos",
+          "count": 10,
+          "aliases": [
+            "corn chips"
+          ]
+        },
+        {
+          "text": "Granola",
+          "count": 10,
+          "aliases": [
+            "granola clusters"
+          ]
+        },
+        {
+          "text": "Granola bars",
+          "count": 10,
+          "aliases": [
+            "nature valley",
+            "crunchy granola bar"
+          ]
+        },
+        {
+          "text": "Rice cakes",
+          "count": 10
+        },
+        {
+          "text": "Trail mix",
+          "count": 8,
+          "aliases": [
+            "gorp"
+          ]
+        },
+        {
+          "text": "Chex Mix",
+          "count": 8,
+          "aliases": [
+            "chex"
+          ]
+        },
+        {
+          "text": "Pita chips",
+          "count": 8,
+          "aliases": [
+            "stacys pita chips"
+          ]
+        },
+        {
+          "text": "Lay's",
+          "count": 8
+        },
+        {
+          "text": "Cheese puffs",
+          "count": 8,
+          "aliases": [
+            "cheese curls",
+            "cheese balls",
+            "puffs"
+          ]
+        },
+        {
+          "text": "Sun Chips",
+          "count": 7,
+          "aliases": [
+            "sunchips"
+          ]
+        },
+        {
+          "text": "Ruffles",
+          "count": 6,
+          "aliases": [
+            "ruffles chips"
+          ]
+        },
+        {
+          "text": "Kettle chips",
+          "count": 6,
+          "aliases": [
+            "kettle cooked chips",
+            "cape cod",
+            "miss vickies",
+            "kettle brand"
+          ]
+        },
+        {
+          "text": "Funyuns",
+          "count": 6,
+          "aliases": [
+            "funyon"
+          ]
+        },
+        {
+          "text": "Corn nuts",
+          "count": 6,
+          "aliases": [
+            "cornnuts"
+          ]
+        },
+        {
+          "text": "Veggie straws",
+          "count": 6,
+          "aliases": [
+            "veggie sticks"
+          ]
+        },
+        {
+          "text": "Sunflower seeds",
+          "count": 6
+        },
+        {
+          "text": "Ritz",
+          "count": 6,
+          "aliases": [
+            "ritz crackers"
+          ]
+        },
+        {
+          "text": "Pistachios",
+          "count": 5
+        },
+        {
+          "text": "Wheat Thins",
+          "count": 5
+        },
+        {
+          "text": "Cashews",
+          "count": 4
+        },
+        {
+          "text": "Saltines",
+          "count": 4,
+          "aliases": [
+            "saltine crackers",
+            "soda crackers"
+          ]
+        },
+        {
+          "text": "Graham crackers",
+          "count": 4,
+          "aliases": [
+            "teddy grahams",
+            "grahams"
+          ]
+        },
+        {
+          "text": "Bagel chips",
+          "count": 4
+        },
+        {
+          "text": "Nachos",
+          "count": 4
+        },
+        {
+          "text": "Pickles",
+          "count": 4,
+          "aliases": [
+            "dill pickles",
+            "pickle spears"
+          ]
+        },
+        {
+          "text": "Cereal",
+          "count": 4,
+          "aliases": [
+            "dry cereal",
+            "cheerios",
+            "rice krispies",
+            "granola cereal"
+          ]
+        },
+        {
+          "text": "Cookies",
+          "count": 4,
+          "aliases": [
+            "biscuits",
+            "chocolate chip cookies",
+            "shortbread",
+            "cookie"
+          ]
+        },
+        {
+          "text": "Triscuits",
+          "count": 3
+        },
+        {
+          "text": "Animal crackers",
+          "count": 3,
+          "aliases": [
+            "animal cookies"
+          ]
+        },
+        {
+          "text": "Biscotti",
+          "count": 3,
+          "aliases": [
+            "biscotto"
+          ]
+        },
+        {
+          "text": "Seaweed snacks",
+          "count": 3,
+          "aliases": [
+            "roasted seaweed",
+            "seaweed",
+            "nori",
+            "seaweed chips"
+          ]
+        },
+        {
+          "text": "Kale chips",
+          "count": 3
+        },
+        {
+          "text": "Banana chips",
+          "count": 3
+        },
+        {
+          "text": "Plantain chips",
+          "count": 3,
+          "aliases": [
+            "platanitos",
+            "chifles"
+          ]
+        },
+        {
+          "text": "Wasabi peas",
+          "count": 3
+        },
+        {
+          "text": "Roasted chickpeas",
+          "count": 3,
+          "aliases": [
+            "crunchy chickpeas",
+            "chickpea snacks"
+          ]
+        },
+        {
+          "text": "Pumpkin seeds",
+          "count": 3,
+          "aliases": [
+            "pepitas"
+          ]
+        },
+        {
+          "text": "Combos",
+          "count": 3
+        },
+        {
+          "text": "Bugles",
+          "count": 3
+        },
+        {
+          "text": "Cucumbers",
+          "count": 3,
+          "aliases": [
+            "cucumber slices"
+          ]
+        },
+        {
+          "text": "Rice crackers",
+          "count": 3,
+          "aliases": [
+            "senbei"
+          ]
+        },
+        {
+          "text": "Veggie chips",
+          "count": 3,
+          "aliases": [
+            "vegetable chips",
+            "terra chips",
+            "sweet potato chips"
+          ]
+        },
+        {
+          "text": "Oreos",
+          "aliases": [
+            "oreo cookies"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Apple chips",
+          "count": 2,
+          "aliases": [
+            "dried apple chips"
+          ]
+        },
+        {
+          "text": "Snap peas",
+          "count": 2,
+          "aliases": [
+            "sugar snap peas"
+          ]
+        },
+        {
+          "text": "Bell peppers",
+          "count": 2,
+          "aliases": [
+            "pepper strips",
+            "bell pepper slices"
+          ]
+        },
+        {
+          "text": "Jicama",
+          "count": 2,
+          "aliases": [
+            "jicama sticks"
+          ]
+        },
+        {
+          "text": "Croutons",
+          "count": 2
+        },
+        {
+          "text": "Breadsticks",
+          "count": 2,
+          "aliases": [
+            "grissini",
+            "bread sticks"
+          ]
+        },
+        {
+          "text": "Shrimp chips",
+          "count": 2,
+          "aliases": [
+            "prawn crackers",
+            "shrimp crackers",
+            "prawn crisps"
+          ]
+        },
+        {
+          "text": "Cracker Jack",
+          "count": 2,
+          "aliases": [
+            "crackerjack"
+          ]
+        },
+        {
+          "text": "Freeze-dried fruit",
+          "count": 2,
+          "aliases": [
+            "freeze dried strawberries",
+            "freeze dried apples"
+          ]
+        },
+        {
+          "text": "Pirate's Booty",
+          "count": 2
+        },
+        {
+          "text": "Toast",
+          "count": 2,
+          "aliases": [
+            "toasted bread"
+          ]
+        },
+        {
+          "text": "Peanut brittle",
+          "count": 2,
+          "aliases": [
+            "brittle"
+          ]
+        },
+        {
+          "text": "Kit Kat",
+          "aliases": [
+            "kitkat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nestle Crunch",
+          "aliases": [
+            "crunch bar",
+            "crunch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "PopCorners",
+          "aliases": [
+            "pop corners",
+            "popcorners chips"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Radishes",
+          "count": 1
+        },
+        {
+          "text": "Melba toast",
+          "count": 1,
+          "aliases": [
+            "melba"
+          ]
+        },
+        {
+          "text": "Crispbread",
+          "count": 1,
+          "aliases": [
+            "wasa",
+            "knackebrod",
+            "rye crisps",
+            "crisp bread"
+          ]
+        },
+        {
+          "text": "Papadum",
+          "count": 1,
+          "aliases": [
+            "papad",
+            "poppadom",
+            "pappadum",
+            "papadam"
+          ]
+        },
+        {
+          "text": "Coconut chips",
+          "count": 1,
+          "aliases": [
+            "toasted coconut chips"
+          ]
+        },
+        {
+          "text": "Hot Fries",
+          "count": 1
+        },
+        {
+          "text": "Oyster crackers",
+          "count": 1
+        },
+        {
+          "text": "Walnuts",
+          "count": 1
+        },
+        {
+          "text": "Pecans",
+          "count": 1
+        },
+        {
+          "text": "Macadamia nuts",
+          "count": 1,
+          "aliases": [
+            "macadamias"
+          ]
+        },
+        {
+          "text": "Matzo",
+          "count": 1,
+          "aliases": [
+            "matzah",
+            "matza",
+            "matzoh"
+          ]
+        },
+        {
+          "text": "Broccoli",
+          "count": 1,
+          "aliases": [
+            "raw broccoli"
+          ]
+        },
+        {
+          "text": "Roasted edamame",
+          "count": 1,
+          "aliases": [
+            "dry roasted edamame",
+            "crunchy edamame"
+          ]
+        },
+        {
+          "text": "Cheese crisps",
+          "count": 1,
+          "aliases": [
+            "parmesan crisps",
+            "whisps"
+          ]
+        },
+        {
+          "text": "Puffed corn",
+          "count": 1,
+          "aliases": [
+            "corn puffs"
+          ]
+        },
+        {
+          "text": "Pretzel Goldfish",
+          "count": 1,
+          "aliases": [
+            "goldfish pretzels"
+          ]
+        },
+        {
+          "text": "Crispy onions",
+          "count": 1,
+          "aliases": [
+            "fried onions",
+            "french fried onions"
+          ]
+        },
+        {
+          "text": "Butterfinger",
+          "count": 1
+        },
+        {
+          "text": "Pocky",
+          "aliases": [
+            "pocky sticks"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wafers",
+          "aliases": [
+            "wafer cookies",
+            "nilla wafers",
+            "vanilla wafers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Popchips",
+          "aliases": [
+            "pop chips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cheese Nips",
+          "count": 1
+        },
+        {
+          "text": "Gardetto's",
+          "count": 1
+        },
+        {
+          "text": "Hazelnuts",
+          "aliases": [
+            "filberts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pears",
+          "aliases": [
+            "asian pear"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cauliflower",
+          "count": 1
+        },
+        {
+          "text": "Namkeen",
+          "aliases": [
+            "bhujia",
+            "sev",
+            "murukku",
+            "chakli",
+            "chivda",
+            "indian snack mix",
+            "bombay mix",
+            "mixture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Roasted fava beans",
+          "aliases": [
+            "broad beans",
+            "fava beans",
+            "crunchy broad beans"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Toffee",
+          "aliases": [
+            "english toffee",
+            "heath bar"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chocolate-covered pretzels",
+          "aliases": [
+            "chocolate pretzels",
+            "yogurt pretzels"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tostones",
+          "aliases": [
+            "fried plantains"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Taco shells",
+          "aliases": [
+            "hard taco shells",
+            "tostadas"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p2",
+      "prompt": "Name something used for infection control in a dental office",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Gloves",
+          "count": 209,
+          "aliases": [
+            "nitrile gloves",
+            "latex gloves",
+            "exam gloves",
+            "disposable gloves",
+            "vinyl gloves",
+            "gloving",
+            "sterile gloves",
+            "surgical gloves"
+          ]
+        },
+        {
+          "text": "Masks",
+          "count": 140,
+          "aliases": [
+            "face mask",
+            "surgical mask",
+            "procedure mask",
+            "facemask",
+            "ear loop mask"
+          ]
+        },
+        {
+          "text": "Autoclave",
+          "count": 95,
+          "aliases": [
+            "steam sterilizer",
+            "sterilizer",
+            "autoclaving",
+            "steam autoclave",
+            "steam sterilization"
+          ]
+        },
+        {
+          "text": "Hand sanitizer",
+          "count": 66,
+          "aliases": [
+            "sanitizer",
+            "purell",
+            "alcohol hand rub",
+            "hand rub",
+            "alcohol based hand rub",
+            "hand sanitiser",
+            "hand sanitizing gel"
+          ]
+        },
+        {
+          "text": "Disinfectant wipes",
+          "count": 45,
+          "aliases": [
+            "wipes",
+            "caviwipes",
+            "cavi wipes",
+            "sani-cloth",
+            "clorox wipes",
+            "lysol wipes",
+            "disinfecting wipes"
+          ]
+        },
+        {
+          "text": "Face shield",
+          "count": 33,
+          "aliases": [
+            "shield",
+            "visor"
+          ]
+        },
+        {
+          "text": "Hand washing",
+          "count": 32,
+          "aliases": [
+            "handwashing",
+            "washing hands",
+            "hand hygiene",
+            "wash hands",
+            "surgical hand scrub",
+            "hand scrub"
+          ]
+        },
+        {
+          "text": "Safety glasses",
+          "count": 30,
+          "aliases": [
+            "protective eyewear",
+            "eye protection",
+            "protective glasses",
+            "eyewear",
+            "safety eyewear"
+          ]
+        },
+        {
+          "text": "Gowns",
+          "count": 25,
+          "aliases": [
+            "isolation gown",
+            "disposable gown",
+            "protective gown",
+            "protective clothing"
+          ]
+        },
+        {
+          "text": "Barriers",
+          "count": 25,
+          "aliases": [
+            "barrier film",
+            "plastic barriers",
+            "plastic wrap",
+            "barrier tape",
+            "plastic covers",
+            "plastic sleeves",
+            "saran wrap",
+            "cling wrap",
+            "barrier sleeves",
+            "headrest covers",
+            "chair covers",
+            "tray covers",
+            "keyboard covers",
+            "light handle covers",
+            "barrier protection"
+          ]
+        },
+        {
+          "text": "PPE",
+          "count": 25,
+          "aliases": [
+            "personal protective equipment"
+          ]
+        },
+        {
+          "text": "Surface disinfectant",
+          "count": 20,
+          "aliases": [
+            "disinfectant",
+            "disinfectant spray",
+            "cavicide",
+            "lysol",
+            "surface spray",
+            "birex",
+            "opticide",
+            "disinfection",
+            "surface disinfection"
+          ]
+        },
+        {
+          "text": "Goggles",
+          "count": 15,
+          "aliases": [
+            "safety goggles",
+            "protective goggles"
+          ]
+        },
+        {
+          "text": "Bleach",
+          "count": 15,
+          "aliases": [
+            "sodium hypochlorite",
+            "clorox",
+            "bleach solution"
+          ]
+        },
+        {
+          "text": "Sterilization pouches",
+          "count": 15,
+          "aliases": [
+            "pouches",
+            "sterilization bags",
+            "autoclave bags",
+            "autoclave pouches",
+            "peel pouches",
+            "sterile pouches",
+            "sterilization wrap",
+            "csr wrap"
+          ]
+        },
+        {
+          "text": "Sharps container",
+          "count": 15,
+          "aliases": [
+            "sharps",
+            "sharps bin",
+            "sharps box",
+            "needle container",
+            "sharps disposal",
+            "puncture resistant container"
+          ]
+        },
+        {
+          "text": "Ultrasonic cleaner",
+          "count": 12,
+          "aliases": [
+            "ultrasonic",
+            "ultrasonic bath",
+            "ultrasonic machine",
+            "ultrasonic cleaning",
+            "ultrasonic unit"
+          ]
+        },
+        {
+          "text": "Sterilization",
+          "count": 10,
+          "aliases": [
+            "sterilize",
+            "sterilizing",
+            "instrument sterilization",
+            "heat sterilization",
+            "handpiece sterilization",
+            "sterilizing instruments"
+          ]
+        },
+        {
+          "text": "Respirator",
+          "count": 10,
+          "aliases": [
+            "n95",
+            "n95 mask",
+            "kn95",
+            "n95 respirator",
+            "fit tested respirator"
+          ]
+        },
+        {
+          "text": "Rubber dam",
+          "count": 8,
+          "aliases": [
+            "dental dam",
+            "rubber dam isolation"
+          ]
+        },
+        {
+          "text": "Disposables",
+          "count": 8,
+          "aliases": [
+            "single-use items",
+            "disposable instruments",
+            "single use instruments",
+            "single use",
+            "disposable items",
+            "single use disposables",
+            "disposable cups",
+            "disposable needles",
+            "disposable saliva ejectors"
+          ]
+        },
+        {
+          "text": "Spore testing",
+          "count": 8,
+          "aliases": [
+            "spore test",
+            "biological indicators",
+            "biological monitoring",
+            "spore strips"
+          ]
+        },
+        {
+          "text": "Lab coat",
+          "count": 8,
+          "aliases": [
+            "clinic jacket",
+            "clinic coat"
+          ]
+        },
+        {
+          "text": "Scrubs",
+          "count": 8
+        },
+        {
+          "text": "Soap",
+          "count": 6,
+          "aliases": [
+            "antimicrobial soap",
+            "antibacterial soap",
+            "chlorhexidine soap",
+            "hand soap"
+          ]
+        },
+        {
+          "text": "Preprocedural rinse",
+          "count": 6,
+          "aliases": [
+            "pre-procedural rinse",
+            "preprocedural mouthrinse",
+            "antimicrobial rinse",
+            "mouthwash",
+            "mouth rinse",
+            "pre procedural mouthwash"
+          ]
+        },
+        {
+          "text": "Chlorhexidine",
+          "count": 6,
+          "aliases": [
+            "chx",
+            "peridex",
+            "chlorhexidine gluconate"
+          ]
+        },
+        {
+          "text": "Alcohol",
+          "count": 6,
+          "aliases": [
+            "rubbing alcohol",
+            "isopropyl alcohol",
+            "isopropyl",
+            "ethanol",
+            "alcohol wipes"
+          ]
+        },
+        {
+          "text": "UV light",
+          "count": 6,
+          "aliases": [
+            "uv",
+            "uv sterilizer",
+            "ultraviolet light",
+            "uvc light",
+            "ultraviolet",
+            "uv lamp",
+            "uvc"
+          ]
+        },
+        {
+          "text": "HEPA air filter",
+          "count": 6,
+          "aliases": [
+            "hepa filter",
+            "hepa",
+            "air purifier",
+            "air filter",
+            "air filtration",
+            "air scrubber",
+            "air cleaner",
+            "ventilation",
+            "air purification"
+          ]
+        },
+        {
+          "text": "High-volume evacuation",
+          "count": 6,
+          "aliases": [
+            "hve",
+            "high volume evacuator",
+            "high volume suction",
+            "suction",
+            "high speed suction",
+            "evacuation"
+          ]
+        },
+        {
+          "text": "Vaccination",
+          "count": 6,
+          "aliases": [
+            "vaccines",
+            "hepatitis b vaccine",
+            "hep b vaccine",
+            "hep b shot",
+            "immunization",
+            "flu shot"
+          ]
+        },
+        {
+          "text": "Standard precautions",
+          "count": 6,
+          "aliases": [
+            "universal precautions"
+          ]
+        },
+        {
+          "text": "Waterline treatment",
+          "count": 5,
+          "aliases": [
+            "waterline cleaner",
+            "waterline tablets",
+            "dental unit waterline treatment",
+            "waterline disinfectant",
+            "waterline",
+            "waterline cleaning",
+            "waterline shock"
+          ]
+        },
+        {
+          "text": "Biohazard bags",
+          "count": 5,
+          "aliases": [
+            "red bag",
+            "biohazard waste",
+            "biohazard bin",
+            "medical waste bin",
+            "biohazard container"
+          ]
+        },
+        {
+          "text": "Chemical indicators",
+          "count": 4,
+          "aliases": [
+            "indicator strips",
+            "process indicators",
+            "color change indicators",
+            "sterilization indicators"
+          ]
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "count": 4,
+          "aliases": [
+            "peroxide",
+            "accelerated hydrogen peroxide",
+            "optim",
+            "optim 33"
+          ]
+        },
+        {
+          "text": "Instrument cassettes",
+          "count": 4,
+          "aliases": [
+            "cassettes"
+          ]
+        },
+        {
+          "text": "Patient bibs",
+          "count": 4,
+          "aliases": [
+            "bib",
+            "patient napkin"
+          ]
+        },
+        {
+          "text": "Head covers",
+          "count": 4,
+          "aliases": [
+            "scrub cap",
+            "bouffant cap",
+            "hair cover",
+            "hair net",
+            "surgical cap",
+            "bouffant"
+          ]
+        },
+        {
+          "text": "Eyewash station",
+          "count": 4,
+          "aliases": [
+            "eye wash",
+            "eyewash",
+            "eye wash station"
+          ]
+        },
+        {
+          "text": "Utility gloves",
+          "count": 4,
+          "aliases": [
+            "heavy duty gloves",
+            "rubber utility gloves",
+            "cleaning gloves",
+            "puncture resistant gloves",
+            "heavy duty utility gloves"
+          ]
+        },
+        {
+          "text": "Autoclave tape",
+          "count": 3,
+          "aliases": [
+            "sterilization tape",
+            "indicator tape"
+          ]
+        },
+        {
+          "text": "Washer-disinfector",
+          "count": 3,
+          "aliases": [
+            "instrument washer",
+            "thermal disinfector",
+            "instrument washer disinfector"
+          ]
+        },
+        {
+          "text": "Glutaraldehyde",
+          "count": 3,
+          "aliases": [
+            "cidex",
+            "glutaraldehyde solution"
+          ]
+        },
+        {
+          "text": "Extraoral suction",
+          "count": 2,
+          "aliases": [
+            "extraoral evacuator",
+            "aerosol evacuator",
+            "aerosol suction",
+            "extraoral aerosol suction"
+          ]
+        },
+        {
+          "text": "Distilled water",
+          "count": 2,
+          "aliases": [
+            "sterile water",
+            "sterile saline"
+          ]
+        },
+        {
+          "text": "Dry heat sterilizer",
+          "count": 2,
+          "aliases": [
+            "dry heat",
+            "dry heat oven"
+          ]
+        },
+        {
+          "text": "Chemiclave",
+          "count": 2,
+          "aliases": [
+            "chemical vapor sterilizer",
+            "unsaturated chemical vapor",
+            "chemical vapor"
+          ]
+        },
+        {
+          "text": "Statim",
+          "count": 2,
+          "aliases": [
+            "cassette autoclave"
+          ]
+        },
+        {
+          "text": "Cold sterilant",
+          "count": 2,
+          "aliases": [
+            "cold sterilization",
+            "high-level disinfectant",
+            "immersion disinfectant",
+            "cold sterile solution",
+            "cold sterile"
+          ]
+        },
+        {
+          "text": "Iodophor",
+          "count": 2,
+          "aliases": [
+            "povidone iodine",
+            "betadine"
+          ]
+        },
+        {
+          "text": "Quaternary ammonium",
+          "count": 2,
+          "aliases": [
+            "quats",
+            "quaternary ammonium compounds"
+          ]
+        },
+        {
+          "text": "Shoe covers",
+          "count": 2,
+          "aliases": [
+            "booties",
+            "shoe booties",
+            "bootie"
+          ]
+        },
+        {
+          "text": "Disposable syringe tips",
+          "count": 2,
+          "aliases": [
+            "air water syringe tips",
+            "disposable tips",
+            "disposable air water tips"
+          ]
+        },
+        {
+          "text": "Disposable prophy angles",
+          "count": 2,
+          "aliases": [
+            "dpa"
+          ]
+        },
+        {
+          "text": "Enzymatic cleaner",
+          "count": 2,
+          "aliases": [
+            "enzyme cleaner",
+            "enzymatic detergent",
+            "enzyme solution",
+            "enzymatic solution"
+          ]
+        },
+        {
+          "text": "Touchless faucet",
+          "count": 2,
+          "aliases": [
+            "foot pedal sink",
+            "hands free faucet",
+            "sensor faucet",
+            "touchless sink",
+            "automatic faucet"
+          ]
+        },
+        {
+          "text": "Paper towels",
+          "count": 2,
+          "aliases": [
+            "disposable towels"
+          ]
+        },
+        {
+          "text": "Safety needles",
+          "aliases": [
+            "safety syringes",
+            "needle recapping device",
+            "scoop technique",
+            "one handed scoop",
+            "one handed recapping",
+            "recapping device"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Phenolics",
+          "count": 1,
+          "aliases": [
+            "phenol",
+            "phenolic disinfectant"
+          ]
+        },
+        {
+          "text": "Medical history review",
+          "count": 1,
+          "aliases": [
+            "health history",
+            "medical history"
+          ]
+        },
+        {
+          "text": "Holding solution",
+          "count": 1,
+          "aliases": [
+            "presoak",
+            "pre-soak",
+            "holding bath"
+          ]
+        },
+        {
+          "text": "Bloodborne pathogens training",
+          "aliases": [
+            "osha training",
+            "infection control training",
+            "osha",
+            "bloodborne pathogen training"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Exposure control plan",
+          "aliases": [
+            "infection control plan",
+            "exposure plan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Instrument processing area",
+          "aliases": [
+            "sterilization area",
+            "sterilization center",
+            "steri center",
+            "sterilization room",
+            "instrument reprocessing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sterile drapes",
+          "aliases": [
+            "surgical drapes",
+            "drapes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Antibiotic premedication",
+          "aliases": [
+            "antibiotic prophylaxis",
+            "premedication",
+            "premed",
+            "antibiotics"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Temperature screening",
+          "aliases": [
+            "thermometer",
+            "temperature check",
+            "covid screening",
+            "screening questionnaire",
+            "patient screening"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypochlorous acid",
+          "aliases": [
+            "hocl"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p3",
+      "prompt": "Name a home remedy for a toothache",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Clove oil",
+          "count": 201,
+          "aliases": [
+            "clove",
+            "oil of cloves",
+            "whole cloves",
+            "clove bud oil",
+            "eugenol",
+            "toothache drops",
+            "red cross toothache medicine"
+          ]
+        },
+        {
+          "text": "Salt water rinse",
+          "count": 190,
+          "aliases": [
+            "salt water",
+            "saltwater",
+            "salt water gargle",
+            "warm salt water",
+            "salt rinse",
+            "saltwater rinse",
+            "gargle salt water",
+            "salt",
+            "salt water swish",
+            "saline rinse"
+          ]
+        },
+        {
+          "text": "Ice pack",
+          "count": 80,
+          "aliases": [
+            "ice",
+            "cold compress",
+            "ice cubes",
+            "cold pack",
+            "frozen peas",
+            "ice bag"
+          ]
+        },
+        {
+          "text": "Ibuprofen",
+          "count": 66,
+          "aliases": [
+            "advil",
+            "motrin",
+            "nurofen",
+            "nsaid"
+          ]
+        },
+        {
+          "text": "Garlic",
+          "count": 55,
+          "aliases": [
+            "raw garlic",
+            "garlic clove",
+            "crushed garlic",
+            "garlic paste"
+          ]
+        },
+        {
+          "text": "Whiskey",
+          "count": 40,
+          "aliases": [
+            "whisky",
+            "bourbon",
+            "scotch",
+            "brandy",
+            "liquor",
+            "alcohol",
+            "booze",
+            "rum",
+            "vodka",
+            "moonshine",
+            "gin",
+            "tequila"
+          ]
+        },
+        {
+          "text": "Numbing gel",
+          "count": 33,
+          "aliases": [
+            "orajel",
+            "anbesol",
+            "benzocaine",
+            "oral gel",
+            "teething gel",
+            "numbing cream",
+            "oragel",
+            "oral numbing gel",
+            "ora jel",
+            "orajel gel",
+            "hurricaine",
+            "numbing ointment",
+            "teething tablets"
+          ]
+        },
+        {
+          "text": "Painkillers",
+          "count": 30,
+          "aliases": [
+            "pain killer",
+            "pain medicine",
+            "pain reliever",
+            "pain pills",
+            "pain medication",
+            "otc painkillers",
+            "pain meds",
+            "excedrin",
+            "otc pain reliever"
+          ]
+        },
+        {
+          "text": "Tea bag",
+          "count": 30,
+          "aliases": [
+            "teabag",
+            "wet tea bag",
+            "black tea bag",
+            "tea",
+            "green tea bag",
+            "warm tea bag"
+          ]
+        },
+        {
+          "text": "Hydrogen peroxide rinse",
+          "count": 25,
+          "aliases": [
+            "hydrogen peroxide",
+            "peroxide",
+            "peroxide rinse"
+          ]
+        },
+        {
+          "text": "Tylenol",
+          "count": 20,
+          "aliases": [
+            "acetaminophen",
+            "paracetamol",
+            "panadol"
+          ]
+        },
+        {
+          "text": "Aspirin",
+          "count": 15,
+          "aliases": [
+            "bayer",
+            "aspirin on the gum"
+          ]
+        },
+        {
+          "text": "Peppermint",
+          "count": 15,
+          "aliases": [
+            "peppermint oil",
+            "peppermint tea",
+            "peppermint tea bag",
+            "mint",
+            "mint oil",
+            "mint leaves",
+            "spearmint"
+          ]
+        },
+        {
+          "text": "Baking soda",
+          "count": 15,
+          "aliases": [
+            "baking soda paste",
+            "bicarbonate of soda",
+            "sodium bicarbonate",
+            "baking soda rinse"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 15,
+          "aliases": [
+            "flossing",
+            "floss out food"
+          ]
+        },
+        {
+          "text": "Mouthwash",
+          "count": 15,
+          "aliases": [
+            "listerine",
+            "mouth rinse",
+            "antiseptic mouthwash"
+          ]
+        },
+        {
+          "text": "Vanilla extract",
+          "count": 10,
+          "aliases": [
+            "vanilla"
+          ]
+        },
+        {
+          "text": "Honey",
+          "count": 10,
+          "aliases": [
+            "manuka honey",
+            "raw honey"
+          ]
+        },
+        {
+          "text": "Heat pack",
+          "count": 8,
+          "aliases": [
+            "heating pad",
+            "warm compress",
+            "hot compress",
+            "hot water bottle",
+            "heat"
+          ]
+        },
+        {
+          "text": "Turmeric",
+          "count": 8,
+          "aliases": [
+            "turmeric paste"
+          ]
+        },
+        {
+          "text": "Oil pulling",
+          "count": 8,
+          "aliases": [
+            "coconut oil",
+            "coconut oil pulling",
+            "sesame oil"
+          ]
+        },
+        {
+          "text": "Ginger",
+          "count": 6,
+          "aliases": [
+            "ginger root",
+            "fresh ginger"
+          ]
+        },
+        {
+          "text": "Onion",
+          "count": 6,
+          "aliases": [
+            "raw onion",
+            "onion slice"
+          ]
+        },
+        {
+          "text": "Apple cider vinegar",
+          "count": 6,
+          "aliases": [
+            "vinegar",
+            "acv"
+          ]
+        },
+        {
+          "text": "Warm water rinse",
+          "count": 6,
+          "aliases": [
+            "warm water",
+            "rinse with warm water"
+          ]
+        },
+        {
+          "text": "Sensitive toothpaste",
+          "count": 6,
+          "aliases": [
+            "sensodyne",
+            "desensitizing toothpaste",
+            "toothpaste for sensitive teeth"
+          ]
+        },
+        {
+          "text": "Aloe vera",
+          "count": 5,
+          "aliases": [
+            "aloe",
+            "aloe vera gel"
+          ]
+        },
+        {
+          "text": "Tea tree oil",
+          "count": 5,
+          "aliases": [
+            "tea tree"
+          ]
+        },
+        {
+          "text": "Sleep propped up",
+          "count": 5,
+          "aliases": [
+            "elevate head",
+            "elevate your head",
+            "keep head elevated",
+            "extra pillow",
+            "sleep elevated",
+            "prop head up",
+            "elevation",
+            "elevate my head"
+          ]
+        },
+        {
+          "text": "Oregano oil",
+          "count": 4,
+          "aliases": [
+            "oregano",
+            "oil of oregano"
+          ]
+        },
+        {
+          "text": "Guava leaves",
+          "count": 4,
+          "aliases": [
+            "guava leaf",
+            "guava"
+          ]
+        },
+        {
+          "text": "Naproxen",
+          "count": 4,
+          "aliases": [
+            "aleve"
+          ]
+        },
+        {
+          "text": "Thyme",
+          "count": 3,
+          "aliases": [
+            "thyme oil"
+          ]
+        },
+        {
+          "text": "Neem",
+          "count": 3,
+          "aliases": [
+            "neem leaves",
+            "neem twig",
+            "neem stick"
+          ]
+        },
+        {
+          "text": "Cayenne pepper",
+          "count": 3,
+          "aliases": [
+            "cayenne",
+            "capsaicin",
+            "hot pepper"
+          ]
+        },
+        {
+          "text": "Lemon",
+          "count": 3,
+          "aliases": [
+            "lemon juice"
+          ]
+        },
+        {
+          "text": "Cold water",
+          "count": 3,
+          "aliases": [
+            "cold water rinse",
+            "ice water"
+          ]
+        },
+        {
+          "text": "Chamomile",
+          "count": 3,
+          "aliases": [
+            "chamomile tea"
+          ]
+        },
+        {
+          "text": "Cinnamon",
+          "count": 3,
+          "aliases": [
+            "cinnamon and honey"
+          ]
+        },
+        {
+          "text": "Chew on the other side",
+          "count": 3,
+          "aliases": [
+            "chew on other side",
+            "avoid chewing on that side",
+            "eat on other side"
+          ]
+        },
+        {
+          "text": "Brush your teeth",
+          "count": 3,
+          "aliases": [
+            "brushing",
+            "brush gently",
+            "brush teeth",
+            "brush my teeth"
+          ]
+        },
+        {
+          "text": "Wheatgrass",
+          "count": 2,
+          "aliases": [
+            "wheat grass"
+          ]
+        },
+        {
+          "text": "Cucumber",
+          "count": 2,
+          "aliases": [
+            "cucumber slice"
+          ]
+        },
+        {
+          "text": "Potato",
+          "count": 2,
+          "aliases": [
+            "raw potato",
+            "potato slice"
+          ]
+        },
+        {
+          "text": "Asafoetida",
+          "count": 2,
+          "aliases": [
+            "hing",
+            "asafetida"
+          ]
+        },
+        {
+          "text": "Myrrh",
+          "count": 2,
+          "aliases": [
+            "myrrh tincture"
+          ]
+        },
+        {
+          "text": "Toothache plant",
+          "count": 2,
+          "aliases": [
+            "spilanthes",
+            "buzz button",
+            "jambu",
+            "electric daisy",
+            "szechuan button"
+          ]
+        },
+        {
+          "text": "Activated charcoal",
+          "count": 2,
+          "aliases": [
+            "charcoal"
+          ]
+        },
+        {
+          "text": "Willow bark",
+          "count": 2,
+          "aliases": [
+            "white willow bark"
+          ]
+        },
+        {
+          "text": "Witch hazel",
+          "count": 2,
+          "aliases": [
+            "witchhazel"
+          ]
+        },
+        {
+          "text": "Black pepper",
+          "count": 2,
+          "aliases": [
+            "pepper",
+            "salt and pepper paste"
+          ]
+        },
+        {
+          "text": "Sage",
+          "count": 2,
+          "aliases": [
+            "sage rinse"
+          ]
+        },
+        {
+          "text": "Echinacea",
+          "count": 2,
+          "aliases": [
+            "echinacea tea"
+          ]
+        },
+        {
+          "text": "Acupressure",
+          "count": 2,
+          "aliases": [
+            "pressure point"
+          ]
+        },
+        {
+          "text": "Avoid sweets",
+          "count": 2,
+          "aliases": [
+            "avoid sugar",
+            "no sugar",
+            "no sweets"
+          ]
+        },
+        {
+          "text": "Avoid hot and cold foods",
+          "count": 2,
+          "aliases": [
+            "avoid hot and cold",
+            "avoid cold drinks"
+          ]
+        },
+        {
+          "text": "Temporary filling kit",
+          "aliases": [
+            "dentemp",
+            "temporary filling",
+            "dental cement",
+            "temparin",
+            "temporary cement"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Licorice root",
+          "count": 1,
+          "aliases": [
+            "licorice"
+          ]
+        },
+        {
+          "text": "Goldenseal",
+          "count": 1,
+          "aliases": [
+            "golden seal"
+          ]
+        },
+        {
+          "text": "Plantain leaf",
+          "count": 1,
+          "aliases": [
+            "plantain"
+          ]
+        },
+        {
+          "text": "Yarrow",
+          "count": 1,
+          "aliases": [
+            "yarrow leaf"
+          ]
+        },
+        {
+          "text": "Prickly ash",
+          "count": 1,
+          "aliases": [
+            "toothache tree",
+            "prickly ash bark"
+          ]
+        },
+        {
+          "text": "Lidocaine",
+          "count": 1,
+          "aliases": [
+            "lidocaine gel",
+            "viscous lidocaine"
+          ]
+        },
+        {
+          "text": "Mustard oil",
+          "aliases": [
+            "mustard oil and salt"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lavender oil",
+          "aliases": [
+            "lavender"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eucalyptus oil",
+          "aliases": [
+            "eucalyptus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vicks VapoRub",
+          "aliases": [
+            "vicks",
+            "vapor rub",
+            "vaporub"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tulsi",
+          "aliases": [
+            "holy basil",
+            "basil leaves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bay leaf",
+          "aliases": [
+            "bay leaves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tobacco",
+          "aliases": [
+            "snuff",
+            "chewing tobacco"
+          ],
+          "count": 1
+        },
+        {
+          "text": "CBD",
+          "aliases": [
+            "cbd oil",
+            "cannabis",
+            "marijuana",
+            "weed"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ice on the hand",
+          "aliases": [
+            "ice massage",
+            "rub ice on your hand",
+            "ice between thumb and finger",
+            "rub ice on my hand"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p4",
+      "prompt": "Name a course or subject taught in dental school",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Anatomy",
+          "count": 126,
+          "aliases": [
+            "human anatomy",
+            "anatomy and physiology",
+            "anat"
+          ]
+        },
+        {
+          "text": "Dental anatomy",
+          "count": 70,
+          "aliases": [
+            "tooth anatomy",
+            "tooth morphology",
+            "dental morphology",
+            "dental anatomy and occlusion",
+            "tooth morph",
+            "dental anat",
+            "oral anatomy",
+            "tooth carving"
+          ]
+        },
+        {
+          "text": "Pharmacology",
+          "count": 66,
+          "aliases": [
+            "pharm",
+            "pharma",
+            "dental pharmacology"
+          ]
+        },
+        {
+          "text": "Biochemistry",
+          "count": 40,
+          "aliases": [
+            "biochem"
+          ]
+        },
+        {
+          "text": "Physiology",
+          "count": 40,
+          "aliases": [
+            "human physiology",
+            "physio"
+          ]
+        },
+        {
+          "text": "Microbiology",
+          "count": 35,
+          "aliases": [
+            "micro",
+            "oral microbiology",
+            "infectious disease",
+            "microbiology and immunology"
+          ]
+        },
+        {
+          "text": "Histology",
+          "count": 35,
+          "aliases": [
+            "microanatomy",
+            "general histology",
+            "histo"
+          ]
+        },
+        {
+          "text": "Periodontics",
+          "count": 35,
+          "aliases": [
+            "periodontology",
+            "perio",
+            "periodontal"
+          ]
+        },
+        {
+          "text": "Endodontics",
+          "count": 35,
+          "aliases": [
+            "endo",
+            "endodontology"
+          ]
+        },
+        {
+          "text": "Orthodontics",
+          "count": 35,
+          "aliases": [
+            "ortho"
+          ]
+        },
+        {
+          "text": "Pathology",
+          "count": 30,
+          "aliases": [
+            "general pathology",
+            "path",
+            "general and oral pathology",
+            "pathophysiology"
+          ]
+        },
+        {
+          "text": "Oral pathology",
+          "count": 30,
+          "aliases": [
+            "oral path",
+            "oral and maxillofacial pathology"
+          ]
+        },
+        {
+          "text": "Oral surgery",
+          "count": 30,
+          "aliases": [
+            "oral and maxillofacial surgery",
+            "omfs",
+            "oral maxillofacial surgery",
+            "exodontia",
+            "extractions",
+            "oms"
+          ]
+        },
+        {
+          "text": "Prosthodontics",
+          "count": 25,
+          "aliases": [
+            "prostho",
+            "prosthetics"
+          ]
+        },
+        {
+          "text": "Operative dentistry",
+          "count": 25,
+          "aliases": [
+            "operative",
+            "restorative",
+            "restorative dentistry"
+          ]
+        },
+        {
+          "text": "Oral radiology",
+          "count": 25,
+          "aliases": [
+            "radiology",
+            "dental radiology",
+            "radiography",
+            "x-rays",
+            "oral and maxillofacial radiology",
+            "dental radiography",
+            "omfr",
+            "radiation safety",
+            "radiation physics"
+          ]
+        },
+        {
+          "text": "Pediatric dentistry",
+          "count": 22,
+          "aliases": [
+            "pedodontics",
+            "pedo",
+            "pediatrics",
+            "peds",
+            "paediatric dentistry",
+            "pediatric dental"
+          ]
+        },
+        {
+          "text": "Dental materials",
+          "count": 22,
+          "aliases": [
+            "biomaterials",
+            "dental biomaterials",
+            "materials science",
+            "dental material science",
+            "dental materials science"
+          ]
+        },
+        {
+          "text": "Head and neck anatomy",
+          "count": 18,
+          "aliases": [
+            "head and neck"
+          ]
+        },
+        {
+          "text": "Gross anatomy",
+          "count": 13,
+          "aliases": [
+            "gross anat",
+            "cadaver lab"
+          ]
+        },
+        {
+          "text": "Occlusion",
+          "count": 13,
+          "aliases": [
+            "dental occlusion",
+            "occlusal"
+          ]
+        },
+        {
+          "text": "Oral histology",
+          "count": 10,
+          "aliases": [
+            "oral histology and embryology",
+            "oral histo"
+          ]
+        },
+        {
+          "text": "Neuroscience",
+          "count": 10,
+          "aliases": [
+            "neuroanatomy",
+            "neurobiology",
+            "neuro"
+          ]
+        },
+        {
+          "text": "Immunology",
+          "count": 10,
+          "aliases": [
+            "immuno"
+          ]
+        },
+        {
+          "text": "Dental public health",
+          "count": 10,
+          "aliases": [
+            "public health",
+            "community dentistry",
+            "community health",
+            "community oral health",
+            "outreach",
+            "community outreach"
+          ]
+        },
+        {
+          "text": "Ethics",
+          "count": 10,
+          "aliases": [
+            "dental ethics",
+            "bioethics",
+            "professionalism",
+            "professional ethics"
+          ]
+        },
+        {
+          "text": "Practice management",
+          "count": 10,
+          "aliases": [
+            "business",
+            "dental practice management",
+            "practice administration",
+            "business management",
+            "dental business"
+          ]
+        },
+        {
+          "text": "Local anesthesia",
+          "count": 10,
+          "aliases": [
+            "anesthesia",
+            "dental anesthesia",
+            "pain control",
+            "anesthesiology",
+            "local anesthetics",
+            "local anaesthesia",
+            "pain management"
+          ]
+        },
+        {
+          "text": "Fixed prosthodontics",
+          "count": 8,
+          "aliases": [
+            "fixed pros",
+            "crown and bridge",
+            "fixed prosthetics",
+            "fixed prosth"
+          ]
+        },
+        {
+          "text": "Embryology",
+          "count": 8,
+          "aliases": [
+            "developmental biology",
+            "oral embryology"
+          ]
+        },
+        {
+          "text": "Oral medicine",
+          "count": 8,
+          "aliases": [
+            "oral med"
+          ]
+        },
+        {
+          "text": "Implant dentistry",
+          "count": 8,
+          "aliases": [
+            "implants",
+            "implantology",
+            "dental implants"
+          ]
+        },
+        {
+          "text": "Removable prosthodontics",
+          "count": 6,
+          "aliases": [
+            "removable pros",
+            "removable partial dentures",
+            "rpd",
+            "removable prosthetics"
+          ]
+        },
+        {
+          "text": "Oral diagnosis",
+          "count": 6,
+          "aliases": [
+            "diagnosis",
+            "oral diagnostics"
+          ]
+        },
+        {
+          "text": "Treatment planning",
+          "count": 6,
+          "aliases": [
+            "tx planning",
+            "treatment plan"
+          ]
+        },
+        {
+          "text": "Cariology",
+          "count": 6,
+          "aliases": [
+            "caries",
+            "dental caries"
+          ]
+        },
+        {
+          "text": "Nutrition",
+          "count": 6,
+          "aliases": [
+            "nutrition and diet",
+            "dietetics"
+          ]
+        },
+        {
+          "text": "Infection control",
+          "count": 6,
+          "aliases": [
+            "sterilization",
+            "infection prevention"
+          ]
+        },
+        {
+          "text": "Oral biology",
+          "count": 6,
+          "aliases": [
+            "oral bio"
+          ]
+        },
+        {
+          "text": "Medical emergencies",
+          "count": 5,
+          "aliases": [
+            "emergency medicine",
+            "medical emergencies in the dental office",
+            "emergencies"
+          ]
+        },
+        {
+          "text": "Esthetic dentistry",
+          "count": 5,
+          "aliases": [
+            "cosmetic dentistry",
+            "aesthetic dentistry",
+            "esthetics",
+            "aesthetics"
+          ]
+        },
+        {
+          "text": "Preclinical simulation lab",
+          "count": 5,
+          "aliases": [
+            "sim lab",
+            "simulation lab",
+            "preclinical lab",
+            "sim clinic",
+            "preclinic",
+            "preclinical",
+            "simulation"
+          ]
+        },
+        {
+          "text": "Complete dentures",
+          "count": 4,
+          "aliases": [
+            "dentures",
+            "full dentures"
+          ]
+        },
+        {
+          "text": "Genetics",
+          "count": 4,
+          "aliases": [
+            "human genetics"
+          ]
+        },
+        {
+          "text": "Cell biology",
+          "count": 4,
+          "aliases": [
+            "cellular biology",
+            "cell bio"
+          ]
+        },
+        {
+          "text": "Behavioral science",
+          "count": 4,
+          "aliases": [
+            "psychology",
+            "behavioral dentistry",
+            "patient management",
+            "behavioural science"
+          ]
+        },
+        {
+          "text": "Geriatric dentistry",
+          "count": 4,
+          "aliases": [
+            "gerodontology",
+            "geriatrics",
+            "gerodontics"
+          ]
+        },
+        {
+          "text": "Waxing",
+          "count": 4,
+          "aliases": [
+            "wax carving",
+            "tooth waxing",
+            "wax up",
+            "waxup"
+          ]
+        },
+        {
+          "text": "Orofacial pain",
+          "count": 4,
+          "aliases": [
+            "tmd",
+            "tmj",
+            "temporomandibular disorders"
+          ]
+        },
+        {
+          "text": "Biostatistics",
+          "count": 3,
+          "aliases": [
+            "statistics",
+            "stats"
+          ]
+        },
+        {
+          "text": "Epidemiology",
+          "count": 3,
+          "aliases": [
+            "epi"
+          ]
+        },
+        {
+          "text": "Evidence-based dentistry",
+          "count": 3,
+          "aliases": [
+            "ebd",
+            "research methods",
+            "research",
+            "evidence based practice"
+          ]
+        },
+        {
+          "text": "Internal medicine",
+          "count": 3,
+          "aliases": [
+            "medicine",
+            "general medicine",
+            "medical sciences",
+            "systemic disease"
+          ]
+        },
+        {
+          "text": "Preventive dentistry",
+          "count": 3,
+          "aliases": [
+            "prevention",
+            "preventive",
+            "preventative dentistry"
+          ]
+        },
+        {
+          "text": "Craniofacial growth and development",
+          "count": 3,
+          "aliases": [
+            "growth and development",
+            "craniofacial development",
+            "craniofacial growth"
+          ]
+        },
+        {
+          "text": "Chemistry",
+          "count": 3,
+          "aliases": [
+            "organic chemistry",
+            "general chemistry",
+            "chem",
+            "biochemistry and chemistry"
+          ]
+        },
+        {
+          "text": "Forensic odontology",
+          "count": 3,
+          "aliases": [
+            "forensic dentistry",
+            "forensics"
+          ]
+        },
+        {
+          "text": "Sedation",
+          "count": 3,
+          "aliases": [
+            "conscious sedation",
+            "nitrous oxide",
+            "iv sedation",
+            "moderate sedation"
+          ]
+        },
+        {
+          "text": "CPR",
+          "count": 3,
+          "aliases": [
+            "bls",
+            "basic life support",
+            "first aid"
+          ]
+        },
+        {
+          "text": "Clinical rotations",
+          "aliases": [
+            "clinic",
+            "clinical practice",
+            "clinical dentistry",
+            "patient care",
+            "comprehensive care",
+            "general dentistry",
+            "clinicals"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Molecular biology",
+          "count": 2,
+          "aliases": [
+            "molecular bio"
+          ]
+        },
+        {
+          "text": "Dental jurisprudence",
+          "count": 2,
+          "aliases": [
+            "dental law",
+            "law",
+            "jurisprudence",
+            "ethics and jurisprudence"
+          ]
+        },
+        {
+          "text": "Physical evaluation",
+          "count": 2,
+          "aliases": [
+            "physical diagnosis",
+            "physical exam",
+            "patient evaluation",
+            "physical assessment"
+          ]
+        },
+        {
+          "text": "Special care dentistry",
+          "count": 2,
+          "aliases": [
+            "special needs dentistry",
+            "special needs"
+          ]
+        },
+        {
+          "text": "Digital dentistry",
+          "count": 2,
+          "aliases": [
+            "cad cam",
+            "cadcam"
+          ]
+        },
+        {
+          "text": "Communication skills",
+          "count": 2,
+          "aliases": [
+            "communication",
+            "patient communication"
+          ]
+        },
+        {
+          "text": "Dental hygiene",
+          "count": 2,
+          "aliases": [
+            "hygiene",
+            "oral hygiene"
+          ]
+        },
+        {
+          "text": "Dental sleep medicine",
+          "count": 1,
+          "aliases": [
+            "sleep medicine",
+            "sleep apnea"
+          ]
+        },
+        {
+          "text": "Ergonomics",
+          "count": 1,
+          "aliases": [
+            "dental ergonomics"
+          ]
+        },
+        {
+          "text": "History of dentistry",
+          "count": 1,
+          "aliases": [
+            "dental history"
+          ]
+        },
+        {
+          "text": "Dental informatics",
+          "count": 1,
+          "aliases": [
+            "informatics"
+          ]
+        },
+        {
+          "text": "Health policy",
+          "count": 1,
+          "aliases": [
+            "health care policy",
+            "healthcare systems"
+          ]
+        },
+        {
+          "text": "Dental terminology",
+          "aliases": [
+            "terminology",
+            "medical terminology"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hospital dentistry",
+          "aliases": [
+            "hospital rotation",
+            "hospital dental service"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Maxillofacial prosthetics",
+          "aliases": [
+            "maxillofacial prosthodontics"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cultural competency",
+          "aliases": [
+            "cultural competence",
+            "diversity and inclusion",
+            "health disparities"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dental photography",
+          "aliases": [
+            "clinical photography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lasers in dentistry",
+          "aliases": [
+            "dental lasers",
+            "lasers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dental emergencies",
+          "aliases": [
+            "emergency dentistry",
+            "urgent care dentistry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Endodontic surgery",
+          "aliases": [
+            "surgical endodontics"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periodontal surgery",
+          "aliases": [
+            "perio surgery"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral and maxillofacial anatomy",
+          "aliases": [
+            "craniofacial anatomy",
+            "skull anatomy",
+            "osteology"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Board exam prep",
+          "aliases": [
+            "board prep",
+            "inbde prep",
+            "nbde prep",
+            "boards"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p5",
+      "prompt": "Name a famous boxer or MMA fighter",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Muhammad Ali",
+          "count": 190,
+          "aliases": [
+            "ali",
+            "cassius clay",
+            "muhammed ali",
+            "mohammed ali",
+            "mohamed ali",
+            "mohammad ali"
+          ]
+        },
+        {
+          "text": "Mike Tyson",
+          "count": 160,
+          "aliases": [
+            "tyson",
+            "iron mike"
+          ]
+        },
+        {
+          "text": "Conor McGregor",
+          "count": 72,
+          "aliases": [
+            "mcgregor",
+            "connor mcgregor",
+            "conor mcgreggor",
+            "notorious",
+            "conor",
+            "connor mcgreggor"
+          ]
+        },
+        {
+          "text": "Floyd Mayweather",
+          "count": 66,
+          "aliases": [
+            "mayweather",
+            "floyd mayweather jr",
+            "money mayweather",
+            "floyd mayweather junior",
+            "pretty boy floyd",
+            "floyd"
+          ]
+        },
+        {
+          "text": "George Foreman",
+          "count": 35,
+          "aliases": [
+            "foreman",
+            "big george"
+          ]
+        },
+        {
+          "text": "Jake Paul",
+          "count": 34,
+          "aliases": [
+            "the problem child"
+          ]
+        },
+        {
+          "text": "Manny Pacquiao",
+          "count": 32,
+          "aliases": [
+            "pacquiao",
+            "pacman",
+            "manny",
+            "manny pacman"
+          ]
+        },
+        {
+          "text": "Khabib Nurmagomedov",
+          "count": 22,
+          "aliases": [
+            "khabib",
+            "habib",
+            "the eagle"
+          ]
+        },
+        {
+          "text": "Ronda Rousey",
+          "count": 20,
+          "aliases": [
+            "rousey",
+            "rhonda rousey",
+            "rowdy ronda"
+          ]
+        },
+        {
+          "text": "Jon Jones",
+          "count": 20,
+          "aliases": [
+            "bones jones",
+            "jonny bones",
+            "jon bones jones",
+            "jonathan jones"
+          ]
+        },
+        {
+          "text": "Evander Holyfield",
+          "count": 15,
+          "aliases": [
+            "holyfield",
+            "the real deal"
+          ]
+        },
+        {
+          "text": "Canelo Alvarez",
+          "count": 15,
+          "aliases": [
+            "canelo",
+            "saul alvarez",
+            "saul canelo alvarez"
+          ]
+        },
+        {
+          "text": "Tyson Fury",
+          "count": 15,
+          "aliases": [
+            "gypsy king",
+            "fury"
+          ]
+        },
+        {
+          "text": "Rocky Balboa",
+          "count": 14,
+          "aliases": [
+            "rocky",
+            "balboa"
+          ]
+        },
+        {
+          "text": "Joe Frazier",
+          "count": 12,
+          "aliases": [
+            "frazier",
+            "smokin joe"
+          ]
+        },
+        {
+          "text": "Sugar Ray Leonard",
+          "count": 10,
+          "aliases": [
+            "ray leonard",
+            "sugar ray",
+            "leonard"
+          ]
+        },
+        {
+          "text": "Georges St-Pierre",
+          "count": 10,
+          "aliases": [
+            "gsp",
+            "george st pierre",
+            "st pierre",
+            "georges saint pierre"
+          ]
+        },
+        {
+          "text": "Anderson Silva",
+          "count": 7,
+          "aliases": [
+            "the spider",
+            "silva"
+          ]
+        },
+        {
+          "text": "Anthony Joshua",
+          "count": 7,
+          "aliases": [
+            "aj",
+            "joshua"
+          ]
+        },
+        {
+          "text": "Lennox Lewis",
+          "count": 7,
+          "aliases": [
+            "lennox",
+            "lewis"
+          ]
+        },
+        {
+          "text": "Oscar De La Hoya",
+          "count": 7,
+          "aliases": [
+            "de la hoya",
+            "golden boy",
+            "oscar dela hoya"
+          ]
+        },
+        {
+          "text": "Sugar Ray Robinson",
+          "count": 6,
+          "aliases": [
+            "ray robinson",
+            "robinson"
+          ]
+        },
+        {
+          "text": "Joe Louis",
+          "count": 6,
+          "aliases": [
+            "brown bomber",
+            "louis"
+          ]
+        },
+        {
+          "text": "Rocky Marciano",
+          "count": 6,
+          "aliases": [
+            "marciano"
+          ]
+        },
+        {
+          "text": "Israel Adesanya",
+          "count": 6,
+          "aliases": [
+            "adesanya",
+            "izzy",
+            "stylebender"
+          ]
+        },
+        {
+          "text": "Chuck Liddell",
+          "count": 6,
+          "aliases": [
+            "liddell",
+            "the iceman"
+          ]
+        },
+        {
+          "text": "Francis Ngannou",
+          "count": 6,
+          "aliases": [
+            "ngannou",
+            "the predator"
+          ]
+        },
+        {
+          "text": "Brock Lesnar",
+          "count": 4,
+          "aliases": [
+            "lesnar"
+          ]
+        },
+        {
+          "text": "Deontay Wilder",
+          "count": 4,
+          "aliases": [
+            "wilder",
+            "bronze bomber"
+          ]
+        },
+        {
+          "text": "Jack Dempsey",
+          "count": 4,
+          "aliases": [
+            "dempsey"
+          ]
+        },
+        {
+          "text": "Sonny Liston",
+          "count": 4,
+          "aliases": [
+            "liston"
+          ]
+        },
+        {
+          "text": "Nate Diaz",
+          "count": 4,
+          "aliases": [
+            "nathan diaz",
+            "diaz"
+          ]
+        },
+        {
+          "text": "Daniel Cormier",
+          "count": 4,
+          "aliases": [
+            "cormier",
+            "dc"
+          ]
+        },
+        {
+          "text": "Alex Pereira",
+          "count": 4,
+          "aliases": [
+            "poatan",
+            "pereira"
+          ]
+        },
+        {
+          "text": "Logan Paul",
+          "count": 3,
+          "aliases": [
+            "logan"
+          ]
+        },
+        {
+          "text": "Islam Makhachev",
+          "count": 3,
+          "aliases": [
+            "makhachev"
+          ]
+        },
+        {
+          "text": "Roy Jones Jr",
+          "count": 3,
+          "aliases": [
+            "roy jones",
+            "roy jones junior"
+          ]
+        },
+        {
+          "text": "Marvin Hagler",
+          "count": 3,
+          "aliases": [
+            "marvelous marvin hagler",
+            "hagler"
+          ]
+        },
+        {
+          "text": "Roberto Duran",
+          "count": 3,
+          "aliases": [
+            "duran",
+            "hands of stone"
+          ]
+        },
+        {
+          "text": "Terence Crawford",
+          "count": 3,
+          "aliases": [
+            "bud crawford",
+            "crawford"
+          ]
+        },
+        {
+          "text": "Gervonta Davis",
+          "count": 3,
+          "aliases": [
+            "tank davis",
+            "tank"
+          ]
+        },
+        {
+          "text": "Oleksandr Usyk",
+          "count": 3,
+          "aliases": [
+            "usyk",
+            "alexander usyk"
+          ]
+        },
+        {
+          "text": "Amanda Nunes",
+          "count": 3,
+          "aliases": [
+            "nunes",
+            "the lioness"
+          ]
+        },
+        {
+          "text": "Sean O'Malley",
+          "count": 3,
+          "aliases": [
+            "suga sean",
+            "omalley",
+            "sugar sean"
+          ]
+        },
+        {
+          "text": "Nick Diaz",
+          "count": 2,
+          "aliases": [
+            "nicholas diaz"
+          ]
+        },
+        {
+          "text": "Laila Ali",
+          "count": 2,
+          "aliases": [
+            "layla ali"
+          ]
+        },
+        {
+          "text": "Claressa Shields",
+          "count": 2,
+          "aliases": [
+            "shields",
+            "gwoat"
+          ]
+        },
+        {
+          "text": "Naoya Inoue",
+          "count": 2,
+          "aliases": [
+            "inoue",
+            "the monster"
+          ]
+        },
+        {
+          "text": "Larry Holmes",
+          "count": 2,
+          "aliases": [
+            "holmes"
+          ]
+        },
+        {
+          "text": "Thomas Hearns",
+          "count": 2,
+          "aliases": [
+            "tommy hearns",
+            "hitman hearns",
+            "hearns"
+          ]
+        },
+        {
+          "text": "Julio Cesar Chavez",
+          "count": 2,
+          "aliases": [
+            "chavez",
+            "julio chavez"
+          ]
+        },
+        {
+          "text": "Gennady Golovkin",
+          "count": 2,
+          "aliases": [
+            "ggg",
+            "triple g",
+            "golovkin"
+          ]
+        },
+        {
+          "text": "Ryan Garcia",
+          "count": 2,
+          "aliases": [
+            "kingry"
+          ]
+        },
+        {
+          "text": "Wladimir Klitschko",
+          "count": 2,
+          "aliases": [
+            "wladimir",
+            "vladimir klitschko",
+            "klitschko",
+            "klitschko brothers",
+            "dr steelhammer"
+          ]
+        },
+        {
+          "text": "Jack Johnson",
+          "count": 2,
+          "aliases": [
+            "galveston giant"
+          ]
+        },
+        {
+          "text": "Max Holloway",
+          "count": 2,
+          "aliases": [
+            "holloway",
+            "blessed"
+          ]
+        },
+        {
+          "text": "Dustin Poirier",
+          "count": 2,
+          "aliases": [
+            "poirier",
+            "the diamond"
+          ]
+        },
+        {
+          "text": "Stipe Miocic",
+          "count": 2,
+          "aliases": [
+            "stipe",
+            "miocic"
+          ]
+        },
+        {
+          "text": "Fedor Emelianenko",
+          "count": 2,
+          "aliases": [
+            "fedor",
+            "emelianenko",
+            "the last emperor"
+          ]
+        },
+        {
+          "text": "Royce Gracie",
+          "count": 2,
+          "aliases": [
+            "gracie"
+          ]
+        },
+        {
+          "text": "Randy Couture",
+          "count": 2,
+          "aliases": [
+            "couture",
+            "the natural"
+          ]
+        },
+        {
+          "text": "Kamaru Usman",
+          "count": 2,
+          "aliases": [
+            "usman",
+            "nigerian nightmare"
+          ]
+        },
+        {
+          "text": "Jorge Masvidal",
+          "count": 2,
+          "aliases": [
+            "masvidal",
+            "gamebred"
+          ]
+        },
+        {
+          "text": "Ilia Topuria",
+          "count": 2,
+          "aliases": [
+            "topuria"
+          ]
+        },
+        {
+          "text": "Apollo Creed",
+          "count": 2,
+          "aliases": [
+            "apollo"
+          ]
+        },
+        {
+          "text": "Adonis Creed",
+          "count": 2,
+          "aliases": [
+            "adonis",
+            "donnie creed"
+          ]
+        },
+        {
+          "text": "KSI",
+          "count": 2,
+          "aliases": [
+            "ksi boxing"
+          ]
+        },
+        {
+          "text": "Bernard Hopkins",
+          "count": 2,
+          "aliases": [
+            "hopkins"
+          ]
+        },
+        {
+          "text": "Vasyl Lomachenko",
+          "count": 2,
+          "aliases": [
+            "lomachenko",
+            "loma"
+          ]
+        },
+        {
+          "text": "Katie Taylor",
+          "count": 2,
+          "aliases": [
+            "katie"
+          ]
+        },
+        {
+          "text": "Buster Douglas",
+          "count": 2,
+          "aliases": [
+            "james buster douglas"
+          ]
+        },
+        {
+          "text": "Amir Khan",
+          "count": 2,
+          "aliases": [
+            "khan"
+          ]
+        },
+        {
+          "text": "Jake LaMotta",
+          "count": 2,
+          "aliases": [
+            "lamotta",
+            "raging bull"
+          ]
+        },
+        {
+          "text": "Tito Ortiz",
+          "count": 2,
+          "aliases": [
+            "ortiz"
+          ]
+        },
+        {
+          "text": "Cain Velasquez",
+          "count": 2,
+          "aliases": [
+            "velasquez"
+          ]
+        },
+        {
+          "text": "Kimbo Slice",
+          "count": 2,
+          "aliases": [
+            "kimbo"
+          ]
+        },
+        {
+          "text": "Rampage Jackson",
+          "count": 2,
+          "aliases": [
+            "quinton jackson",
+            "quinton rampage jackson",
+            "rampage"
+          ]
+        },
+        {
+          "text": "Henry Cejudo",
+          "count": 2,
+          "aliases": [
+            "cejudo"
+          ]
+        },
+        {
+          "text": "Justin Gaethje",
+          "count": 2,
+          "aliases": [
+            "gaethje"
+          ]
+        },
+        {
+          "text": "Zhang Weili",
+          "count": 2,
+          "aliases": [
+            "weili zhang"
+          ]
+        },
+        {
+          "text": "Jose Aldo",
+          "count": 2,
+          "aliases": [
+            "aldo"
+          ]
+        },
+        {
+          "text": "James J. Braddock",
+          "aliases": [
+            "jim braddock",
+            "james braddock",
+            "cinderella man",
+            "braddock"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Vitali Klitschko",
+          "count": 1,
+          "aliases": [
+            "vitali",
+            "vitaly klitschko"
+          ]
+        },
+        {
+          "text": "Ivan Drago",
+          "count": 1,
+          "aliases": [
+            "drago"
+          ]
+        },
+        {
+          "text": "Tommy Fury",
+          "count": 1
+        },
+        {
+          "text": "Naseem Hamed",
+          "count": 1,
+          "aliases": [
+            "prince naseem",
+            "prince naseem hamed"
+          ]
+        },
+        {
+          "text": "Errol Spence Jr",
+          "count": 1,
+          "aliases": [
+            "errol spence"
+          ]
+        },
+        {
+          "text": "Amanda Serrano",
+          "count": 1,
+          "aliases": [
+            "serrano"
+          ]
+        },
+        {
+          "text": "Ricky Hatton",
+          "count": 1,
+          "aliases": [
+            "hatton"
+          ]
+        },
+        {
+          "text": "Micky Ward",
+          "count": 1,
+          "aliases": [
+            "mickey ward",
+            "irish micky ward"
+          ]
+        },
+        {
+          "text": "Arturo Gatti",
+          "count": 1,
+          "aliases": [
+            "gatti"
+          ]
+        },
+        {
+          "text": "Floyd Patterson",
+          "count": 1,
+          "aliases": [
+            "patterson"
+          ]
+        },
+        {
+          "text": "Leon Spinks",
+          "count": 1,
+          "aliases": [
+            "leon"
+          ]
+        },
+        {
+          "text": "Michael Spinks",
+          "count": 1,
+          "aliases": [
+            "jinx"
+          ]
+        },
+        {
+          "text": "Ken Norton",
+          "count": 1,
+          "aliases": [
+            "norton"
+          ]
+        },
+        {
+          "text": "Riddick Bowe",
+          "count": 1,
+          "aliases": [
+            "bowe"
+          ]
+        },
+        {
+          "text": "Joe Calzaghe",
+          "count": 1,
+          "aliases": [
+            "calzaghe"
+          ]
+        },
+        {
+          "text": "Frank Bruno",
+          "count": 1,
+          "aliases": [
+            "bruno"
+          ]
+        },
+        {
+          "text": "Gene Tunney",
+          "count": 1,
+          "aliases": [
+            "tunney"
+          ]
+        },
+        {
+          "text": "Max Schmeling",
+          "count": 1,
+          "aliases": [
+            "schmeling"
+          ]
+        },
+        {
+          "text": "Hector Camacho",
+          "count": 1,
+          "aliases": [
+            "macho camacho"
+          ]
+        },
+        {
+          "text": "Juan Manuel Marquez",
+          "count": 1
+        },
+        {
+          "text": "Shakur Stevenson",
+          "count": 1,
+          "aliases": [
+            "shakur"
+          ]
+        },
+        {
+          "text": "Devin Haney",
+          "count": 1,
+          "aliases": [
+            "haney"
+          ]
+        },
+        {
+          "text": "Teofimo Lopez",
+          "count": 1,
+          "aliases": [
+            "teofimo"
+          ]
+        },
+        {
+          "text": "BJ Penn",
+          "count": 1,
+          "aliases": [
+            "b j penn"
+          ]
+        },
+        {
+          "text": "Holly Holm",
+          "count": 1,
+          "aliases": [
+            "preachers daughter"
+          ]
+        },
+        {
+          "text": "Miesha Tate",
+          "count": 1,
+          "aliases": [
+            "tate"
+          ]
+        },
+        {
+          "text": "Gina Carano",
+          "count": 1,
+          "aliases": [
+            "carano"
+          ]
+        },
+        {
+          "text": "Michael Bisping",
+          "count": 1,
+          "aliases": [
+            "bisping"
+          ]
+        },
+        {
+          "text": "Wanderlei Silva",
+          "count": 1,
+          "aliases": [
+            "wanderlei"
+          ]
+        },
+        {
+          "text": "Mauricio Rua",
+          "count": 1,
+          "aliases": [
+            "shogun rua",
+            "shogun"
+          ]
+        },
+        {
+          "text": "Demetrious Johnson",
+          "count": 1,
+          "aliases": [
+            "mighty mouse"
+          ]
+        },
+        {
+          "text": "Charles Oliveira",
+          "count": 1,
+          "aliases": [
+            "do bronx",
+            "oliveira"
+          ]
+        },
+        {
+          "text": "Valentina Shevchenko",
+          "count": 1,
+          "aliases": [
+            "shevchenko",
+            "bullet"
+          ]
+        },
+        {
+          "text": "Paddy Pimblett",
+          "count": 1,
+          "aliases": [
+            "paddy the baddy",
+            "pimblett"
+          ]
+        },
+        {
+          "text": "Ken Shamrock",
+          "count": 1,
+          "aliases": [
+            "shamrock"
+          ]
+        },
+        {
+          "text": "Merab Dvalishvili",
+          "count": 1,
+          "aliases": [
+            "merab"
+          ]
+        },
+        {
+          "text": "Tom Aspinall",
+          "count": 1,
+          "aliases": [
+            "aspinall"
+          ]
+        },
+        {
+          "text": "Dricus du Plessis",
+          "count": 1,
+          "aliases": [
+            "dricus"
+          ]
+        },
+        {
+          "text": "Andy Ruiz Jr",
+          "aliases": [
+            "andy ruiz",
+            "ruiz"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shane Mosley",
+          "aliases": [
+            "sugar shane",
+            "mosley"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pernell Whitaker",
+          "aliases": [
+            "sweet pea",
+            "whitaker"
+          ],
+          "count": 1
+        },
+        {
+          "text": "James Toney",
+          "aliases": [
+            "lights out toney"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Miguel Cotto",
+          "aliases": [
+            "cotto"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Felix Trinidad",
+          "aliases": [
+            "tito trinidad",
+            "trinidad"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Erik Morales",
+          "aliases": [
+            "el terrible"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Marco Antonio Barrera",
+          "aliases": [
+            "barrera"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Alexis Arguello",
+          "aliases": [
+            "arguello"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ray Mancini",
+          "aliases": [
+            "boom boom mancini",
+            "mancini"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Butterbean",
+          "aliases": [
+            "eric esch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chris Eubank",
+          "aliases": [
+            "eubank",
+            "chris eubank jr"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nigel Benn",
+          "aliases": [
+            "dark destroyer",
+            "benn"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Carl Froch",
+          "aliases": [
+            "froch",
+            "cobra"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Henry Cooper",
+          "aliases": [
+            "our enry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dmitry Bivol",
+          "aliases": [
+            "bivol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Artur Beterbiev",
+          "aliases": [
+            "beterbiev"
+          ],
+          "count": 1
+        },
+        {
+          "text": "David Benavidez",
+          "aliases": [
+            "benavidez",
+            "mexican monster"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jermell Charlo",
+          "aliases": [
+            "charlo",
+            "jermall charlo",
+            "charlo twins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Keith Thurman",
+          "aliases": [
+            "one time thurman",
+            "thurman"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Adrien Broner",
+          "aliases": [
+            "broner",
+            "about billions"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jaron Ennis",
+          "aliases": [
+            "boots ennis",
+            "boots"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ezzard Charles",
+          "count": 1
+        },
+        {
+          "text": "Archie Moore",
+          "count": 1
+        },
+        {
+          "text": "Jersey Joe Walcott",
+          "aliases": [
+            "joe walcott",
+            "walcott"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Henry Armstrong",
+          "count": 1
+        },
+        {
+          "text": "Willie Pep",
+          "count": 1
+        },
+        {
+          "text": "John L. Sullivan",
+          "aliases": [
+            "boston strong boy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vinny Paz",
+          "aliases": [
+            "vinny pazienza",
+            "pazienza"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Christy Martin",
+          "aliases": [
+            "coal miners daughter"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Matt Hughes",
+          "count": 1
+        },
+        {
+          "text": "Forrest Griffin",
+          "count": 1
+        },
+        {
+          "text": "Lyoto Machida",
+          "aliases": [
+            "machida",
+            "the dragon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dan Henderson",
+          "aliases": [
+            "hendo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cris Cyborg",
+          "aliases": [
+            "cyborg",
+            "cristiane justino"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rose Namajunas",
+          "aliases": [
+            "thug rose",
+            "namajunas"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Joanna Jedrzejczyk",
+          "aliases": [
+            "joanna champion",
+            "jedrzejczyk"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Colby Covington",
+          "aliases": [
+            "chaos",
+            "covington"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tony Ferguson",
+          "aliases": [
+            "el cucuy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Donald Cerrone",
+          "aliases": [
+            "cowboy cerrone",
+            "cerrone",
+            "cowboy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Khamzat Chimaev",
+          "aliases": [
+            "chimaev",
+            "borz",
+            "khamzat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Alexander Volkanovski",
+          "aliases": [
+            "volkanovski",
+            "volk",
+            "alex volkanovski"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Robert Whittaker",
+          "aliases": [
+            "bobby knuckles",
+            "whittaker"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jiri Prochazka",
+          "aliases": [
+            "prochazka",
+            "jiri"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Leon Edwards",
+          "aliases": [
+            "rocky edwards"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sean Strickland",
+          "aliases": [
+            "strickland"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Urijah Faber",
+          "aliases": [
+            "faber",
+            "the california kid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dominick Cruz",
+          "aliases": [
+            "dominic cruz"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chael Sonnen",
+          "aliases": [
+            "sonnen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Michael Chandler",
+          "aliases": [
+            "chandler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Paige VanZant",
+          "aliases": [
+            "paige van zant",
+            "vanzant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bas Rutten",
+          "aliases": [
+            "el guapo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mirko Cro Cop",
+          "aliases": [
+            "cro cop",
+            "mirko filipovic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Junior dos Santos",
+          "aliases": [
+            "jds",
+            "cigano"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mark Hunt",
+          "aliases": [
+            "super samoan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Derrick Lewis",
+          "aliases": [
+            "the black beast"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clubber Lang",
+          "count": 1
+        },
+        {
+          "text": "Little Mac",
+          "aliases": [
+            "punch out"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p6",
+      "prompt": "Name a dance craze or viral dance move",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Macarena",
+          "count": 137,
+          "aliases": [
+            "macarena dance"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 100,
+          "aliases": [
+            "flossing",
+            "floss dance",
+            "backpack kid dance"
+          ]
+        },
+        {
+          "text": "Dab",
+          "count": 65,
+          "aliases": [
+            "dabbing"
+          ]
+        },
+        {
+          "text": "Moonwalk",
+          "count": 60,
+          "aliases": [
+            "moon walk",
+            "moonwalking",
+            "billie jean"
+          ]
+        },
+        {
+          "text": "Electric Slide",
+          "count": 40,
+          "aliases": [
+            "electric slide dance"
+          ]
+        },
+        {
+          "text": "Cha Cha Slide",
+          "count": 40,
+          "aliases": [
+            "chacha slide"
+          ]
+        },
+        {
+          "text": "Twist",
+          "count": 30,
+          "aliases": [
+            "twisting"
+          ]
+        },
+        {
+          "text": "Gangnam Style",
+          "count": 30,
+          "aliases": [
+            "gangnam",
+            "oppa gangnam style",
+            "horse dance"
+          ]
+        },
+        {
+          "text": "YMCA",
+          "count": 25,
+          "aliases": [
+            "y m c a",
+            "ymca dance"
+          ]
+        },
+        {
+          "text": "Griddy",
+          "count": 22,
+          "aliases": [
+            "hit the griddy"
+          ]
+        },
+        {
+          "text": "Harlem Shake",
+          "count": 20
+        },
+        {
+          "text": "Chicken Dance",
+          "count": 20,
+          "aliases": [
+            "bird dance"
+          ]
+        },
+        {
+          "text": "Robot",
+          "count": 20,
+          "aliases": [
+            "robot dance",
+            "doing the robot"
+          ]
+        },
+        {
+          "text": "Running Man",
+          "count": 16,
+          "aliases": [
+            "running man challenge"
+          ]
+        },
+        {
+          "text": "Worm",
+          "count": 16
+        },
+        {
+          "text": "Twerk",
+          "count": 16,
+          "aliases": [
+            "twerking"
+          ]
+        },
+        {
+          "text": "Cupid Shuffle",
+          "count": 16,
+          "aliases": [
+            "cupid"
+          ]
+        },
+        {
+          "text": "Nae Nae",
+          "count": 12,
+          "aliases": [
+            "whip nae nae",
+            "watch me"
+          ]
+        },
+        {
+          "text": "Hokey Pokey",
+          "count": 12,
+          "aliases": [
+            "hokey cokey"
+          ]
+        },
+        {
+          "text": "Carlton",
+          "count": 12,
+          "aliases": [
+            "carlton dance",
+            "fresh prince dance"
+          ]
+        },
+        {
+          "text": "Whip",
+          "count": 10,
+          "aliases": [
+            "whip dance"
+          ]
+        },
+        {
+          "text": "Crank That",
+          "count": 10,
+          "aliases": [
+            "soulja boy",
+            "superman",
+            "crank that soulja boy",
+            "superman dance"
+          ]
+        },
+        {
+          "text": "Cotton Eye Joe",
+          "count": 10,
+          "aliases": [
+            "cotton eyed joe"
+          ]
+        },
+        {
+          "text": "Sprinkler",
+          "count": 10
+        },
+        {
+          "text": "Renegade",
+          "count": 10,
+          "aliases": [
+            "renegade dance",
+            "lottery"
+          ]
+        },
+        {
+          "text": "Stanky Leg",
+          "count": 6,
+          "aliases": [
+            "stanky legg"
+          ]
+        },
+        {
+          "text": "Thriller",
+          "count": 6,
+          "aliases": [
+            "thriller dance"
+          ]
+        },
+        {
+          "text": "Wobble",
+          "count": 6
+        },
+        {
+          "text": "Dougie",
+          "count": 6,
+          "aliases": [
+            "teach me how to dougie"
+          ]
+        },
+        {
+          "text": "Breakdancing",
+          "count": 6,
+          "aliases": [
+            "breakdance",
+            "breaking",
+            "b-boying",
+            "bboying"
+          ]
+        },
+        {
+          "text": "Charleston",
+          "count": 6
+        },
+        {
+          "text": "Line dancing",
+          "count": 6,
+          "aliases": [
+            "line dance",
+            "boot scootin boogie",
+            "achy breaky heart",
+            "boot scooting boogie"
+          ]
+        },
+        {
+          "text": "Shuffle",
+          "count": 6,
+          "aliases": [
+            "cutting shapes",
+            "melbourne shuffle",
+            "shuffling"
+          ]
+        },
+        {
+          "text": "Hit the Quan",
+          "count": 5,
+          "aliases": [
+            "quan"
+          ]
+        },
+        {
+          "text": "Hustle",
+          "count": 5,
+          "aliases": [
+            "van mccoy hustle"
+          ]
+        },
+        {
+          "text": "Vogue",
+          "count": 5,
+          "aliases": [
+            "voguing"
+          ]
+        },
+        {
+          "text": "Default Dance",
+          "count": 5,
+          "aliases": [
+            "fortnite dance",
+            "default",
+            "fortnite"
+          ]
+        },
+        {
+          "text": "Orange Justice",
+          "count": 5,
+          "aliases": [
+            "orange justice dance"
+          ]
+        },
+        {
+          "text": "Milly Rock",
+          "count": 5,
+          "aliases": [
+            "milly rocking"
+          ]
+        },
+        {
+          "text": "Shmoney",
+          "count": 5,
+          "aliases": [
+            "shmoney dance"
+          ]
+        },
+        {
+          "text": "Mashed Potato",
+          "count": 5
+        },
+        {
+          "text": "Loco-Motion",
+          "count": 5,
+          "aliases": [
+            "locomotion"
+          ]
+        },
+        {
+          "text": "Cabbage Patch",
+          "count": 5,
+          "aliases": [
+            "cabbage patch dance"
+          ]
+        },
+        {
+          "text": "Single Ladies",
+          "count": 5,
+          "aliases": [
+            "put a ring on it",
+            "single ladies dance"
+          ]
+        },
+        {
+          "text": "Hammer Dance",
+          "count": 5,
+          "aliases": [
+            "hammer time",
+            "cant touch this",
+            "u cant touch this",
+            "hammer"
+          ]
+        },
+        {
+          "text": "Wednesday Dance",
+          "count": 5,
+          "aliases": [
+            "wednesday addams dance",
+            "wednesday"
+          ]
+        },
+        {
+          "text": "Conga",
+          "count": 5,
+          "aliases": [
+            "conga line"
+          ]
+        },
+        {
+          "text": "Limbo",
+          "count": 5
+        },
+        {
+          "text": "Shoot",
+          "count": 4,
+          "aliases": [
+            "hit dem folks",
+            "shoot dance"
+          ]
+        },
+        {
+          "text": "Shopping Cart",
+          "count": 4
+        },
+        {
+          "text": "Git Up Challenge",
+          "count": 4,
+          "aliases": [
+            "git up"
+          ]
+        },
+        {
+          "text": "Kiki Challenge",
+          "count": 4,
+          "aliases": [
+            "in my feelings",
+            "in my feelings challenge",
+            "kiki",
+            "shiggy",
+            "shiggy challenge",
+            "kiki do you love me"
+          ]
+        },
+        {
+          "text": "Lambada",
+          "count": 4
+        },
+        {
+          "text": "Jitterbug",
+          "count": 4
+        },
+        {
+          "text": "Lindy Hop",
+          "count": 4,
+          "aliases": [
+            "lindy"
+          ]
+        },
+        {
+          "text": "Bernie",
+          "count": 3,
+          "aliases": [
+            "bernie lean"
+          ]
+        },
+        {
+          "text": "Tootsie Roll",
+          "count": 3
+        },
+        {
+          "text": "Toosie Slide",
+          "count": 3,
+          "aliases": [
+            "toosie"
+          ]
+        },
+        {
+          "text": "Woah",
+          "count": 3,
+          "aliases": [
+            "hit the woah",
+            "whoa"
+          ]
+        },
+        {
+          "text": "Juju on That Beat",
+          "count": 3,
+          "aliases": [
+            "juju",
+            "juju on the beat"
+          ]
+        },
+        {
+          "text": "Popping",
+          "count": 3,
+          "aliases": [
+            "popping and locking",
+            "locking",
+            "pop and lock"
+          ]
+        },
+        {
+          "text": "Crip Walk",
+          "count": 3,
+          "aliases": [
+            "c-walk",
+            "cwalk"
+          ]
+        },
+        {
+          "text": "Bunny Hop",
+          "count": 3
+        },
+        {
+          "text": "Ketchup Song",
+          "count": 3,
+          "aliases": [
+            "asereje"
+          ]
+        },
+        {
+          "text": "Disco Point",
+          "count": 3,
+          "aliases": [
+            "travolta",
+            "saturday night fever",
+            "staying alive",
+            "disco"
+          ]
+        },
+        {
+          "text": "Cha-cha",
+          "count": 3,
+          "aliases": [
+            "cha cha cha"
+          ]
+        },
+        {
+          "text": "Funky Chicken",
+          "count": 3
+        },
+        {
+          "text": "Hand Jive",
+          "count": 3
+        },
+        {
+          "text": "Riverdance",
+          "count": 3,
+          "aliases": [
+            "irish dancing",
+            "irish step dance",
+            "irish step dancing"
+          ]
+        },
+        {
+          "text": "Mannequin Challenge",
+          "aliases": [
+            "mannequin"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lawnmower",
+          "count": 2,
+          "aliases": [
+            "lawn mower",
+            "lawnmower dance"
+          ]
+        },
+        {
+          "text": "Roger Rabbit",
+          "count": 2
+        },
+        {
+          "text": "Kid 'n Play kick step",
+          "count": 2,
+          "aliases": [
+            "kid n play",
+            "kid and play",
+            "kickstep",
+            "kid n play kickstep"
+          ]
+        },
+        {
+          "text": "Humpty Dance",
+          "count": 2,
+          "aliases": [
+            "humpty"
+          ]
+        },
+        {
+          "text": "Savage",
+          "count": 2,
+          "aliases": [
+            "savage challenge"
+          ]
+        },
+        {
+          "text": "Say So",
+          "count": 2,
+          "aliases": [
+            "say so dance"
+          ]
+        },
+        {
+          "text": "WAP",
+          "count": 2,
+          "aliases": [
+            "wap dance"
+          ]
+        },
+        {
+          "text": "Krump",
+          "count": 2,
+          "aliases": [
+            "krumping"
+          ]
+        },
+        {
+          "text": "Tutting",
+          "count": 2,
+          "aliases": [
+            "tut"
+          ]
+        },
+        {
+          "text": "Swing",
+          "count": 2,
+          "aliases": [
+            "swing dancing"
+          ]
+        },
+        {
+          "text": "Bump",
+          "count": 2
+        },
+        {
+          "text": "Jerk",
+          "count": 2
+        },
+        {
+          "text": "Lean Back",
+          "count": 2,
+          "aliases": [
+            "lean back dance"
+          ]
+        },
+        {
+          "text": "Walk It Out",
+          "count": 2,
+          "aliases": [
+            "walk it out dance"
+          ]
+        },
+        {
+          "text": "Cat Daddy",
+          "count": 2
+        },
+        {
+          "text": "Headspin",
+          "count": 2,
+          "aliases": [
+            "head spin"
+          ]
+        },
+        {
+          "text": "Blinding Lights",
+          "count": 2,
+          "aliases": [
+            "blinding lights challenge"
+          ]
+        },
+        {
+          "text": "Time Warp",
+          "aliases": [
+            "lets do the time warp again",
+            "rocky horror"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Take the L",
+          "aliases": [
+            "l dance",
+            "take the l dance"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pony",
+          "count": 1
+        },
+        {
+          "text": "Watusi",
+          "count": 1
+        },
+        {
+          "text": "Stroll",
+          "count": 1
+        },
+        {
+          "text": "Hitch Hike",
+          "count": 1,
+          "aliases": [
+            "hitchhike"
+          ]
+        },
+        {
+          "text": "Frug",
+          "count": 1
+        },
+        {
+          "text": "Bus Stop",
+          "count": 1
+        },
+        {
+          "text": "Chicken Noodle Soup",
+          "count": 1,
+          "aliases": [
+            "chicken noodle soup dance"
+          ]
+        },
+        {
+          "text": "Smurf",
+          "count": 1
+        },
+        {
+          "text": "Windmill",
+          "count": 1
+        },
+        {
+          "text": "Electric Boogaloo",
+          "count": 1,
+          "aliases": [
+            "boogaloo"
+          ]
+        },
+        {
+          "text": "Jerusalema",
+          "count": 1,
+          "aliases": [
+            "jerusalema challenge"
+          ]
+        },
+        {
+          "text": "Lean Wit It Rock Wit It",
+          "count": 1,
+          "aliases": [
+            "lean with it rock with it",
+            "rock with it"
+          ]
+        },
+        {
+          "text": "Gwara Gwara",
+          "count": 1,
+          "aliases": [
+            "gwara"
+          ]
+        },
+        {
+          "text": "Hype",
+          "count": 1,
+          "aliases": [
+            "hype dance"
+          ]
+        },
+        {
+          "text": "Snoopy Dance",
+          "aliases": [
+            "snoopy happy dance",
+            "peanuts dance",
+            "charlie brown dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elaine Dance",
+          "aliases": [
+            "seinfeld dance",
+            "little kicks"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Napoleon Dynamite Dance",
+          "aliases": [
+            "napoleon dynamite"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tequila Dance",
+          "aliases": [
+            "pee wee herman dance",
+            "pee wee dance",
+            "tequila"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rasputin",
+          "aliases": [
+            "rasputin dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Laxed Siren Beat",
+          "aliases": [
+            "laxed",
+            "siren beat",
+            "culture dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jiggle Jiggle",
+          "aliases": [
+            "jiggle jiggle dance",
+            "my money dont jiggle jiggle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buss It Challenge",
+          "aliases": [
+            "buss it"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Corvette Corvette",
+          "count": 1
+        },
+        {
+          "text": "M to the B",
+          "aliases": [
+            "m to the b dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Butterfly",
+          "aliases": [
+            "butterfly dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bankhead Bounce",
+          "count": 1
+        },
+        {
+          "text": "Chicken Head",
+          "aliases": [
+            "chickenhead"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shimmy",
+          "aliases": [
+            "shimmy shimmy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Madison",
+          "count": 1
+        },
+        {
+          "text": "Hully Gully",
+          "count": 1
+        },
+        {
+          "text": "Monkey",
+          "count": 1
+        },
+        {
+          "text": "Dutty Wine",
+          "aliases": [
+            "dutty whine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Azonto",
+          "count": 1
+        },
+        {
+          "text": "Shaku Shaku",
+          "count": 1
+        },
+        {
+          "text": "Jump On It",
+          "aliases": [
+            "apache jump on it",
+            "jump on it dance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pop Lock and Drop It",
+          "aliases": [
+            "pop lock drop it"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Smeeze",
+          "aliases": [
+            "smeeze dance"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d10p7",
+      "prompt": "Name a surgical procedure ending in \"-ectomy\"",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Appendectomy",
+          "count": 162,
+          "aliases": [
+            "appendicectomy"
+          ]
+        },
+        {
+          "text": "Tonsillectomy",
+          "count": 140,
+          "aliases": [
+            "tonsilectomy"
+          ]
+        },
+        {
+          "text": "Vasectomy",
+          "count": 110
+        },
+        {
+          "text": "Hysterectomy",
+          "count": 100,
+          "aliases": [
+            "partial hysterectomy",
+            "total hysterectomy",
+            "radical hysterectomy"
+          ]
+        },
+        {
+          "text": "Mastectomy",
+          "count": 75,
+          "aliases": [
+            "double mastectomy",
+            "mammectomy",
+            "bilateral mastectomy"
+          ]
+        },
+        {
+          "text": "Cholecystectomy",
+          "count": 33,
+          "aliases": [
+            "laparoscopic cholecystectomy",
+            "lap chole"
+          ]
+        },
+        {
+          "text": "Gingivectomy",
+          "count": 33
+        },
+        {
+          "text": "Pulpectomy",
+          "count": 32
+        },
+        {
+          "text": "Lumpectomy",
+          "count": 25
+        },
+        {
+          "text": "Apicoectomy",
+          "count": 25,
+          "aliases": [
+            "apicectomy",
+            "apectomy"
+          ]
+        },
+        {
+          "text": "Frenectomy",
+          "count": 25,
+          "aliases": [
+            "frenulectomy",
+            "lingual frenectomy",
+            "labial frenectomy"
+          ]
+        },
+        {
+          "text": "Adenoidectomy",
+          "count": 15,
+          "aliases": [
+            "adenotonsillectomy",
+            "tonsillectomy and adenoidectomy"
+          ]
+        },
+        {
+          "text": "Colectomy",
+          "count": 10,
+          "aliases": [
+            "hemicolectomy"
+          ]
+        },
+        {
+          "text": "Gastrectomy",
+          "count": 10,
+          "aliases": [
+            "sleeve gastrectomy"
+          ]
+        },
+        {
+          "text": "Splenectomy",
+          "count": 10
+        },
+        {
+          "text": "Thyroidectomy",
+          "count": 10,
+          "aliases": [
+            "hemithyroidectomy",
+            "total thyroidectomy"
+          ]
+        },
+        {
+          "text": "Nephrectomy",
+          "count": 8,
+          "aliases": [
+            "partial nephrectomy"
+          ]
+        },
+        {
+          "text": "Prostatectomy",
+          "count": 8,
+          "aliases": [
+            "radical prostatectomy"
+          ]
+        },
+        {
+          "text": "Lobectomy",
+          "count": 6
+        },
+        {
+          "text": "Laminectomy",
+          "count": 6
+        },
+        {
+          "text": "Oophorectomy",
+          "count": 6,
+          "aliases": [
+            "ovariectomy",
+            "salpingo oophorectomy",
+            "bso",
+            "bilateral salpingo oophorectomy"
+          ]
+        },
+        {
+          "text": "Discectomy",
+          "count": 5,
+          "aliases": [
+            "diskectomy",
+            "microdiscectomy"
+          ]
+        },
+        {
+          "text": "Pneumonectomy",
+          "count": 4,
+          "aliases": [
+            "pneumectomy"
+          ]
+        },
+        {
+          "text": "Salpingectomy",
+          "count": 4,
+          "aliases": [
+            "tubectomy"
+          ]
+        },
+        {
+          "text": "Orchiectomy",
+          "count": 4,
+          "aliases": [
+            "orchidectomy"
+          ]
+        },
+        {
+          "text": "Glossectomy",
+          "count": 4,
+          "aliases": [
+            "hemiglossectomy",
+            "partial glossectomy"
+          ]
+        },
+        {
+          "text": "Parotidectomy",
+          "count": 4,
+          "aliases": [
+            "superficial parotidectomy"
+          ]
+        },
+        {
+          "text": "Alveolectomy",
+          "count": 4
+        },
+        {
+          "text": "Ostectomy",
+          "count": 4
+        },
+        {
+          "text": "Coronectomy",
+          "count": 4
+        },
+        {
+          "text": "Laryngectomy",
+          "count": 4
+        },
+        {
+          "text": "Hemorrhoidectomy",
+          "count": 4,
+          "aliases": [
+            "haemorrhoidectomy"
+          ]
+        },
+        {
+          "text": "Craniectomy",
+          "count": 3,
+          "aliases": [
+            "decompressive craniectomy"
+          ]
+        },
+        {
+          "text": "Myomectomy",
+          "count": 3
+        },
+        {
+          "text": "Polypectomy",
+          "count": 3
+        },
+        {
+          "text": "Parathyroidectomy",
+          "count": 3
+        },
+        {
+          "text": "Adrenalectomy",
+          "count": 3
+        },
+        {
+          "text": "Pancreatectomy",
+          "count": 3,
+          "aliases": [
+            "pancreaticoduodenectomy"
+          ]
+        },
+        {
+          "text": "Esophagectomy",
+          "count": 3,
+          "aliases": [
+            "oesophagectomy"
+          ]
+        },
+        {
+          "text": "Mandibulectomy",
+          "count": 3,
+          "aliases": [
+            "hemimandibulectomy",
+            "marginal mandibulectomy",
+            "segmental mandibulectomy"
+          ]
+        },
+        {
+          "text": "Maxillectomy",
+          "count": 3,
+          "aliases": [
+            "partial maxillectomy",
+            "hemimaxillectomy"
+          ]
+        },
+        {
+          "text": "Operculectomy",
+          "count": 3
+        },
+        {
+          "text": "Mastoidectomy",
+          "count": 3
+        },
+        {
+          "text": "Stapedectomy",
+          "count": 3
+        },
+        {
+          "text": "Vitrectomy",
+          "count": 3
+        },
+        {
+          "text": "Lymphadenectomy",
+          "count": 3
+        },
+        {
+          "text": "Endarterectomy",
+          "count": 3,
+          "aliases": [
+            "carotid endarterectomy"
+          ]
+        },
+        {
+          "text": "Thrombectomy",
+          "count": 3,
+          "aliases": [
+            "mechanical thrombectomy"
+          ]
+        },
+        {
+          "text": "Bunionectomy",
+          "count": 3
+        },
+        {
+          "text": "Meniscectomy",
+          "count": 3
+        },
+        {
+          "text": "Cystectomy",
+          "count": 3,
+          "aliases": [
+            "radical cystectomy",
+            "pilonidal cystectomy",
+            "ovarian cystectomy"
+          ]
+        },
+        {
+          "text": "Rhytidectomy",
+          "count": 3
+        },
+        {
+          "text": "Hepatectomy",
+          "count": 2,
+          "aliases": [
+            "partial hepatectomy"
+          ]
+        },
+        {
+          "text": "Sialadenectomy",
+          "count": 2,
+          "aliases": [
+            "sialoadenectomy",
+            "submandibular sialadenectomy"
+          ]
+        },
+        {
+          "text": "Odontectomy",
+          "count": 2
+        },
+        {
+          "text": "Radisectomy",
+          "count": 2,
+          "aliases": [
+            "radectomy"
+          ]
+        },
+        {
+          "text": "Condylectomy",
+          "count": 2
+        },
+        {
+          "text": "Uvulectomy",
+          "count": 2
+        },
+        {
+          "text": "Turbinectomy",
+          "count": 2
+        },
+        {
+          "text": "Ethmoidectomy",
+          "count": 2
+        },
+        {
+          "text": "Trabeculectomy",
+          "count": 2
+        },
+        {
+          "text": "Iridectomy",
+          "count": 2
+        },
+        {
+          "text": "Keratectomy",
+          "count": 2,
+          "aliases": [
+            "photorefractive keratectomy"
+          ]
+        },
+        {
+          "text": "Embolectomy",
+          "count": 2
+        },
+        {
+          "text": "Thymectomy",
+          "count": 2
+        },
+        {
+          "text": "Panniculectomy",
+          "count": 2
+        },
+        {
+          "text": "Hypophysectomy",
+          "count": 2,
+          "aliases": [
+            "transsphenoidal hypophysectomy"
+          ]
+        },
+        {
+          "text": "Sequestrectomy",
+          "count": 1
+        },
+        {
+          "text": "Coronoidectomy",
+          "count": 1
+        },
+        {
+          "text": "Pharyngectomy",
+          "count": 1,
+          "aliases": [
+            "pharyngolaryngectomy"
+          ]
+        },
+        {
+          "text": "Atherectomy",
+          "count": 1
+        },
+        {
+          "text": "Pericardiectomy",
+          "count": 1
+        },
+        {
+          "text": "Sympathectomy",
+          "count": 1
+        },
+        {
+          "text": "Fistulectomy",
+          "count": 1,
+          "aliases": [
+            "anal fistulectomy"
+          ]
+        },
+        {
+          "text": "Fasciectomy",
+          "count": 1
+        },
+        {
+          "text": "Synovectomy",
+          "count": 1
+        },
+        {
+          "text": "Patellectomy",
+          "count": 1
+        },
+        {
+          "text": "Trachelectomy",
+          "count": 1,
+          "aliases": [
+            "cervicectomy"
+          ]
+        },
+        {
+          "text": "Vulvectomy",
+          "count": 1
+        },
+        {
+          "text": "Penectomy",
+          "count": 1
+        },
+        {
+          "text": "Lipectomy",
+          "count": 1,
+          "aliases": [
+            "suction lipectomy"
+          ]
+        },
+        {
+          "text": "Quadrantectomy",
+          "count": 1
+        },
+        {
+          "text": "Cordectomy",
+          "count": 1
+        },
+        {
+          "text": "Ureterectomy",
+          "count": 1,
+          "aliases": [
+            "nephroureterectomy"
+          ]
+        },
+        {
+          "text": "Neurectomy",
+          "count": 1
+        },
+        {
+          "text": "Corpectomy",
+          "count": 1
+        },
+        {
+          "text": "Labyrinthectomy",
+          "count": 1
+        },
+        {
+          "text": "Septectomy",
+          "count": 1
+        },
+        {
+          "text": "Ganglionectomy",
+          "count": 1
+        },
+        {
+          "text": "Omentectomy",
+          "count": 1
+        },
+        {
+          "text": "Pleurectomy",
+          "count": 1
+        },
+        {
+          "text": "Torectomy",
+          "aliases": [
+            "torusectomy",
+            "tori removal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Colpectomy",
+          "aliases": [
+            "vaginectomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Epididymectomy",
+          "count": 1
+        },
+        {
+          "text": "Varicocelectomy",
+          "count": 1
+        },
+        {
+          "text": "Hydrocelectomy",
+          "count": 1
+        },
+        {
+          "text": "Proctectomy",
+          "aliases": [
+            "proctocolectomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sigmoidectomy",
+          "aliases": [
+            "sigmoid colectomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Segmentectomy",
+          "count": 1
+        },
+        {
+          "text": "Facetectomy",
+          "count": 1
+        },
+        {
+          "text": "Hemispherectomy",
+          "count": 1
+        },
+        {
+          "text": "Amygdalohippocampectomy",
+          "count": 1
+        },
+        {
+          "text": "Ovariohysterectomy",
+          "aliases": [
+            "ovario hysterectomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diverticulectomy",
+          "count": 1
+        },
+        {
+          "text": "Bullectomy",
+          "count": 1
+        },
+        {
+          "text": "Sclerectomy",
+          "count": 1
+        },
+        {
+          "text": "Papillectomy",
+          "count": 1
+        },
+        {
+          "text": "Duodenectomy",
+          "count": 1
+        },
+        {
+          "text": "Ileectomy",
+          "count": 1
+        },
+        {
+          "text": "Thrombendarterectomy",
+          "aliases": [
+            "pulmonary thromboendarterectomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lingulectomy",
+          "count": 1
+        },
+        {
+          "text": "Pinealectomy",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

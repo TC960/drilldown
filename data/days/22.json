@@ -1,0 +1,5398 @@
+{
+  "day": 22,
+  "prompts": [
+    {
+      "id": "d22p1",
+      "prompt": "Name a berry",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Strawberry",
+          "count": 200,
+          "aliases": [
+            "strawberies",
+            "strawbarry",
+            "wild strawberry",
+            "alpine strawberry",
+            "fraise des bois"
+          ]
+        },
+        {
+          "text": "Blueberry",
+          "count": 184,
+          "aliases": [
+            "bluberry",
+            "blue berry",
+            "blueberrie",
+            "wild blueberry"
+          ]
+        },
+        {
+          "text": "Raspberry",
+          "count": 150,
+          "aliases": [
+            "rasberry",
+            "razberry",
+            "rasperry",
+            "razzberry",
+            "red raspberry",
+            "golden raspberry",
+            "yellow raspberry"
+          ]
+        },
+        {
+          "text": "Blackberry",
+          "count": 105,
+          "aliases": [
+            "black berry",
+            "bramble",
+            "brambleberry",
+            "blackbery"
+          ]
+        },
+        {
+          "text": "Cranberry",
+          "count": 70,
+          "aliases": [
+            "cran berry",
+            "craneberry",
+            "craisins"
+          ]
+        },
+        {
+          "text": "Gooseberry",
+          "count": 35,
+          "aliases": [
+            "goose berry",
+            "gooseberrie"
+          ]
+        },
+        {
+          "text": "Elderberry",
+          "count": 35,
+          "aliases": [
+            "elder berry",
+            "elderbery",
+            "elder",
+            "sambucus"
+          ]
+        },
+        {
+          "text": "Boysenberry",
+          "count": 32,
+          "aliases": [
+            "boysen berry",
+            "boisenberry",
+            "boysenbery"
+          ]
+        },
+        {
+          "text": "Huckleberry",
+          "count": 20,
+          "aliases": [
+            "huckle berry",
+            "huckelberry"
+          ]
+        },
+        {
+          "text": "Mulberry",
+          "count": 18,
+          "aliases": [
+            "mul berry",
+            "mullberry",
+            "white mulberry",
+            "black mulberry"
+          ]
+        },
+        {
+          "text": "Goji berry",
+          "count": 16,
+          "aliases": [
+            "goji",
+            "wolfberry",
+            "gogi berry"
+          ]
+        },
+        {
+          "text": "Acai berry",
+          "count": 16,
+          "aliases": [
+            "acai",
+            "assai",
+            "acai bowl"
+          ]
+        },
+        {
+          "text": "Currant",
+          "count": 10,
+          "aliases": [
+            "blackcurrant",
+            "black currant",
+            "redcurrant",
+            "red currant",
+            "whitecurrant",
+            "white currant",
+            "cassis",
+            "currents"
+          ]
+        },
+        {
+          "text": "Lingonberry",
+          "count": 6,
+          "aliases": [
+            "lingon",
+            "cowberry",
+            "lingon berry",
+            "mountain cranberry"
+          ]
+        },
+        {
+          "text": "Grape",
+          "count": 6,
+          "aliases": [
+            "muscadine",
+            "concord grape",
+            "raisin",
+            "scuppernong",
+            "grapes"
+          ]
+        },
+        {
+          "text": "Banana",
+          "count": 6,
+          "aliases": [
+            "plantain"
+          ]
+        },
+        {
+          "text": "Tomato",
+          "count": 5,
+          "aliases": [
+            "tomatoes",
+            "cherry tomato"
+          ]
+        },
+        {
+          "text": "Loganberry",
+          "count": 4,
+          "aliases": [
+            "logan berry"
+          ]
+        },
+        {
+          "text": "Cloudberry",
+          "count": 4,
+          "aliases": [
+            "bakeapple",
+            "cloud berry",
+            "knotberry"
+          ]
+        },
+        {
+          "text": "Juniper berry",
+          "count": 4,
+          "aliases": [
+            "juniper"
+          ]
+        },
+        {
+          "text": "Marionberry",
+          "count": 4,
+          "aliases": [
+            "marion berry"
+          ]
+        },
+        {
+          "text": "Black raspberry",
+          "count": 3,
+          "aliases": [
+            "black cap",
+            "blackcap"
+          ]
+        },
+        {
+          "text": "Bilberry",
+          "count": 3,
+          "aliases": [
+            "whortleberry",
+            "european blueberry",
+            "blaeberry"
+          ]
+        },
+        {
+          "text": "Dewberry",
+          "count": 3,
+          "aliases": [
+            "dew berry"
+          ]
+        },
+        {
+          "text": "Chokeberry",
+          "count": 3,
+          "aliases": [
+            "aronia",
+            "aronia berry",
+            "choke berry",
+            "black chokeberry"
+          ]
+        },
+        {
+          "text": "Miracle berry",
+          "count": 3,
+          "aliases": [
+            "miracle fruit",
+            "synsepalum"
+          ]
+        },
+        {
+          "text": "Thimbleberry",
+          "count": 2,
+          "aliases": [
+            "thimble berry"
+          ]
+        },
+        {
+          "text": "Salmonberry",
+          "count": 2,
+          "aliases": [
+            "salmon berry"
+          ]
+        },
+        {
+          "text": "Serviceberry",
+          "count": 2,
+          "aliases": [
+            "saskatoon",
+            "saskatoon berry",
+            "juneberry",
+            "shadbush",
+            "shadberry",
+            "service berry"
+          ]
+        },
+        {
+          "text": "Honeyberry",
+          "count": 2,
+          "aliases": [
+            "haskap",
+            "haskap berry",
+            "blue honeysuckle"
+          ]
+        },
+        {
+          "text": "Sea buckthorn",
+          "count": 2,
+          "aliases": [
+            "seaberry",
+            "sea berry",
+            "buckthorn",
+            "sea buckthorn berry"
+          ]
+        },
+        {
+          "text": "Goldenberry",
+          "count": 2,
+          "aliases": [
+            "golden berry",
+            "cape gooseberry",
+            "ground cherry",
+            "physalis",
+            "inca berry",
+            "poha berry"
+          ]
+        },
+        {
+          "text": "Kiwi",
+          "count": 2,
+          "aliases": [
+            "kiwifruit",
+            "kiwi fruit",
+            "chinese gooseberry"
+          ]
+        },
+        {
+          "text": "Eggplant",
+          "count": 2,
+          "aliases": [
+            "aubergine",
+            "egg plant"
+          ]
+        },
+        {
+          "text": "Avocado",
+          "count": 2
+        },
+        {
+          "text": "Watermelon",
+          "count": 2,
+          "aliases": [
+            "water melon"
+          ]
+        },
+        {
+          "text": "Tayberry",
+          "count": 1,
+          "aliases": [
+            "tay berry"
+          ]
+        },
+        {
+          "text": "Wineberry",
+          "count": 1,
+          "aliases": [
+            "wine berry"
+          ]
+        },
+        {
+          "text": "Olallieberry",
+          "count": 1,
+          "aliases": [
+            "olallie berry",
+            "ollalieberry"
+          ]
+        },
+        {
+          "text": "Youngberry",
+          "count": 1,
+          "aliases": [
+            "young berry"
+          ]
+        },
+        {
+          "text": "Jostaberry",
+          "count": 1,
+          "aliases": [
+            "josta berry"
+          ]
+        },
+        {
+          "text": "Barberry",
+          "count": 1,
+          "aliases": [
+            "bar berry"
+          ]
+        },
+        {
+          "text": "Bearberry",
+          "count": 1,
+          "aliases": [
+            "kinnikinnick",
+            "uva ursi"
+          ]
+        },
+        {
+          "text": "Crowberry",
+          "count": 1,
+          "aliases": [
+            "crow berry"
+          ]
+        },
+        {
+          "text": "Partridgeberry",
+          "count": 1,
+          "aliases": [
+            "partridge berry"
+          ]
+        },
+        {
+          "text": "Wintergreen berry",
+          "count": 1,
+          "aliases": [
+            "teaberry",
+            "checkerberry",
+            "wintergreen"
+          ]
+        },
+        {
+          "text": "Snowberry",
+          "count": 1,
+          "aliases": [
+            "snow berry"
+          ]
+        },
+        {
+          "text": "Holly berry",
+          "count": 1,
+          "aliases": [
+            "holly",
+            "hollyberry"
+          ]
+        },
+        {
+          "text": "Rowan berry",
+          "count": 1,
+          "aliases": [
+            "rowan",
+            "rowanberry",
+            "mountain ash berry"
+          ]
+        },
+        {
+          "text": "Hackberry",
+          "count": 1,
+          "aliases": [
+            "sugarberry"
+          ]
+        },
+        {
+          "text": "Maqui berry",
+          "count": 1,
+          "aliases": [
+            "maqui"
+          ]
+        },
+        {
+          "text": "Schisandra",
+          "count": 1,
+          "aliases": [
+            "schisandra berry",
+            "magnolia berry",
+            "five flavor berry"
+          ]
+        },
+        {
+          "text": "Sloe",
+          "count": 1,
+          "aliases": [
+            "sloe berry",
+            "sloeberry",
+            "blackthorn"
+          ]
+        },
+        {
+          "text": "Hawthorn berry",
+          "count": 1,
+          "aliases": [
+            "hawthorn",
+            "haw",
+            "mayhaw"
+          ]
+        },
+        {
+          "text": "Pokeberry",
+          "count": 1,
+          "aliases": [
+            "pokeweed",
+            "poke berry",
+            "pokeweed berry",
+            "inkberry"
+          ]
+        },
+        {
+          "text": "Beautyberry",
+          "count": 1,
+          "aliases": [
+            "callicarpa",
+            "beauty berry"
+          ]
+        },
+        {
+          "text": "Buffaloberry",
+          "count": 1,
+          "aliases": [
+            "buffalo berry",
+            "soapberry"
+          ]
+        },
+        {
+          "text": "Salal",
+          "count": 1,
+          "aliases": [
+            "salal berry"
+          ]
+        },
+        {
+          "text": "Persimmon",
+          "count": 1
+        },
+        {
+          "text": "Chili pepper",
+          "count": 1,
+          "aliases": [
+            "chili",
+            "chile",
+            "chilli",
+            "bell pepper",
+            "capsicum",
+            "pepper",
+            "jalapeno"
+          ]
+        },
+        {
+          "text": "Papaya",
+          "count": 1
+        },
+        {
+          "text": "Guava",
+          "count": 1
+        },
+        {
+          "text": "Pumpkin",
+          "count": 1,
+          "aliases": [
+            "squash",
+            "zucchini",
+            "butternut squash",
+            "gourd"
+          ]
+        },
+        {
+          "text": "Cucumber",
+          "count": 1
+        },
+        {
+          "text": "Pomegranate",
+          "count": 1,
+          "aliases": [
+            "pomegranite"
+          ]
+        },
+        {
+          "text": "Citrus fruit",
+          "count": 1,
+          "aliases": [
+            "orange",
+            "lemon",
+            "lime",
+            "grapefruit",
+            "citrus",
+            "tangerine",
+            "clementine",
+            "mandarin"
+          ]
+        },
+        {
+          "text": "Cantaloupe",
+          "count": 1,
+          "aliases": [
+            "melon",
+            "honeydew",
+            "muskmelon",
+            "rockmelon"
+          ]
+        },
+        {
+          "text": "Coffee berry",
+          "count": 1,
+          "aliases": [
+            "coffee cherry",
+            "coffee"
+          ]
+        },
+        {
+          "text": "Bayberry",
+          "count": 1,
+          "aliases": [
+            "bay berry",
+            "wax myrtle",
+            "yangmei",
+            "chinese bayberry"
+          ]
+        },
+        {
+          "text": "Mistletoe berry",
+          "count": 1,
+          "aliases": [
+            "mistletoe"
+          ]
+        },
+        {
+          "text": "Baneberry",
+          "count": 1,
+          "aliases": [
+            "doll's eyes"
+          ]
+        },
+        {
+          "text": "Nightshade berry",
+          "count": 1,
+          "aliases": [
+            "deadly nightshade",
+            "belladonna",
+            "nightshade"
+          ]
+        },
+        {
+          "text": "Yew berry",
+          "count": 1,
+          "aliases": [
+            "yew"
+          ]
+        },
+        {
+          "text": "Bunchberry",
+          "count": 1,
+          "aliases": [
+            "bunch berry",
+            "dwarf dogwood"
+          ]
+        },
+        {
+          "text": "Allspice berry",
+          "count": 1,
+          "aliases": [
+            "allspice",
+            "pimento berry"
+          ]
+        },
+        {
+          "text": "Amla",
+          "count": 1,
+          "aliases": [
+            "indian gooseberry",
+            "amalaki"
+          ]
+        },
+        {
+          "text": "Nannyberry",
+          "count": 1,
+          "aliases": [
+            "nanny berry"
+          ]
+        },
+        {
+          "text": "Arctic raspberry",
+          "count": 1,
+          "aliases": [
+            "nagoonberry",
+            "arctic bramble"
+          ]
+        },
+        {
+          "text": "Strawberry tree",
+          "count": 1,
+          "aliases": [
+            "arbutus",
+            "madrone berry"
+          ]
+        },
+        {
+          "text": "Autumn berry",
+          "count": 1,
+          "aliases": [
+            "autumn olive",
+            "autumnberry"
+          ]
+        },
+        {
+          "text": "Pineberry",
+          "count": 1,
+          "aliases": [
+            "white strawberry",
+            "pine berry"
+          ]
+        },
+        {
+          "text": "Oregon grape",
+          "count": 1,
+          "aliases": [
+            "mahonia",
+            "oregon grape berry"
+          ]
+        },
+        {
+          "text": "Tomatillo",
+          "count": 1,
+          "aliases": [
+            "tomatillos"
+          ]
+        },
+        {
+          "text": "Kiwiberry",
+          "count": 1,
+          "aliases": [
+            "hardy kiwi",
+            "baby kiwi",
+            "kiwi berry"
+          ]
+        },
+        {
+          "text": "Camu camu",
+          "count": 1,
+          "aliases": [
+            "camu camu berry"
+          ]
+        },
+        {
+          "text": "Passion fruit",
+          "count": 1,
+          "aliases": [
+            "passionfruit",
+            "maracuja",
+            "granadilla"
+          ]
+        },
+        {
+          "text": "Feijoa",
+          "count": 1,
+          "aliases": [
+            "pineapple guava"
+          ]
+        },
+        {
+          "text": "Highbush cranberry",
+          "count": 1,
+          "aliases": [
+            "cranberrybush",
+            "american cranberrybush",
+            "cranberry bush"
+          ]
+        },
+        {
+          "text": "Dragon fruit",
+          "count": 1,
+          "aliases": [
+            "pitaya",
+            "pitahaya",
+            "dragonfruit"
+          ]
+        },
+        {
+          "text": "Prickly pear",
+          "count": 1,
+          "aliases": [
+            "cactus pear",
+            "cactus fruit",
+            "nopal fruit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p2",
+      "prompt": "Name a dental insurance term",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Deductible",
+          "count": 182,
+          "aliases": [
+            "deductable",
+            "deductible amount",
+            "annual deductible",
+            "yearly deductible"
+          ]
+        },
+        {
+          "text": "Copay",
+          "count": 136,
+          "aliases": [
+            "co-pay",
+            "copayment",
+            "co payment"
+          ]
+        },
+        {
+          "text": "Premium",
+          "count": 95,
+          "aliases": [
+            "monthly premium"
+          ]
+        },
+        {
+          "text": "Annual maximum",
+          "count": 70,
+          "aliases": [
+            "maximum",
+            "max",
+            "yearly maximum",
+            "annual max",
+            "benefit maximum",
+            "calendar year maximum",
+            "plan maximum",
+            "annual limit",
+            "yearly max",
+            "remaining maximum",
+            "remaining benefits",
+            "annual cap",
+            "benefit cap",
+            "annual benefit"
+          ]
+        },
+        {
+          "text": "Coinsurance",
+          "count": 45,
+          "aliases": [
+            "co-insurance"
+          ]
+        },
+        {
+          "text": "PPO",
+          "count": 45,
+          "aliases": [
+            "preferred provider organization",
+            "dppo",
+            "dental ppo",
+            "preferred provider"
+          ]
+        },
+        {
+          "text": "Waiting period",
+          "count": 35,
+          "aliases": [
+            "wait period",
+            "probationary period"
+          ]
+        },
+        {
+          "text": "HMO",
+          "count": 30,
+          "aliases": [
+            "dhmo",
+            "health maintenance organization",
+            "dental hmo",
+            "dmo"
+          ]
+        },
+        {
+          "text": "In-network",
+          "count": 25,
+          "aliases": [
+            "network",
+            "participating provider",
+            "network provider",
+            "par provider",
+            "participating"
+          ]
+        },
+        {
+          "text": "Claim",
+          "count": 25,
+          "aliases": [
+            "insurance claim",
+            "claim form",
+            "ada claim form"
+          ]
+        },
+        {
+          "text": "Out-of-network",
+          "count": 22,
+          "aliases": [
+            "oon",
+            "non-participating",
+            "non participating provider",
+            "nonpar",
+            "non par"
+          ]
+        },
+        {
+          "text": "EOB",
+          "count": 20,
+          "aliases": [
+            "explanation of benefits"
+          ]
+        },
+        {
+          "text": "Coverage",
+          "count": 20,
+          "aliases": [
+            "covered",
+            "covered services",
+            "covered benefits"
+          ]
+        },
+        {
+          "text": "Out-of-pocket",
+          "count": 15,
+          "aliases": [
+            "out of pocket cost",
+            "oop",
+            "out of pocket expense",
+            "patient responsibility",
+            "patient portion",
+            "patient share"
+          ]
+        },
+        {
+          "text": "Pre-authorization",
+          "count": 15,
+          "aliases": [
+            "preauthorization",
+            "prior authorization",
+            "preauth",
+            "prior auth",
+            "pre auth",
+            "preauthorisation",
+            "prior approval"
+          ]
+        },
+        {
+          "text": "Preventive care",
+          "count": 15,
+          "aliases": [
+            "preventive",
+            "preventative",
+            "preventative care",
+            "diagnostic and preventive",
+            "preventive services",
+            "class i services",
+            "class 1 services",
+            "class i",
+            "class 1"
+          ]
+        },
+        {
+          "text": "Benefits",
+          "count": 10,
+          "aliases": [
+            "dental benefits"
+          ]
+        },
+        {
+          "text": "Predetermination",
+          "count": 8,
+          "aliases": [
+            "pre-determination",
+            "pretreatment estimate",
+            "pre-treatment estimate",
+            "pre estimate",
+            "preestimate",
+            "treatment estimate",
+            "pre-d"
+          ]
+        },
+        {
+          "text": "Fee schedule",
+          "count": 8,
+          "aliases": [
+            "contracted fee",
+            "negotiated fee",
+            "negotiated rate",
+            "contracted rate",
+            "ppo fee schedule"
+          ]
+        },
+        {
+          "text": "UCR",
+          "count": 8,
+          "aliases": [
+            "usual customary and reasonable",
+            "usual and customary",
+            "reasonable and customary",
+            "usual customary reasonable",
+            "usual fee",
+            "prevailing fee"
+          ]
+        },
+        {
+          "text": "Coordination of benefits",
+          "count": 6,
+          "aliases": [
+            "cob",
+            "dual coverage",
+            "double coverage",
+            "dual insurance"
+          ]
+        },
+        {
+          "text": "Major services",
+          "count": 6,
+          "aliases": [
+            "major",
+            "major care",
+            "major procedures",
+            "class iii services",
+            "class 3 services",
+            "class iii",
+            "class 3"
+          ]
+        },
+        {
+          "text": "Medicaid",
+          "count": 6,
+          "aliases": [
+            "medi-cal",
+            "denti-cal",
+            "dental medicaid"
+          ]
+        },
+        {
+          "text": "Allowed amount",
+          "count": 5,
+          "aliases": [
+            "allowable",
+            "allowed charge",
+            "maximum allowable charge",
+            "mac",
+            "allowable amount",
+            "maximum allowable",
+            "allowable fee"
+          ]
+        },
+        {
+          "text": "Frequency limitation",
+          "count": 5,
+          "aliases": [
+            "frequency limit",
+            "frequency"
+          ]
+        },
+        {
+          "text": "Subscriber",
+          "count": 5,
+          "aliases": [
+            "policyholder",
+            "policy holder",
+            "insured",
+            "member",
+            "primary insured",
+            "enrollee"
+          ]
+        },
+        {
+          "text": "Policy",
+          "count": 5,
+          "aliases": [
+            "insurance policy",
+            "policy number"
+          ]
+        },
+        {
+          "text": "Basic services",
+          "count": 5,
+          "aliases": [
+            "basic",
+            "basic care",
+            "basic procedures",
+            "class ii services",
+            "class 2 services",
+            "class ii",
+            "class 2"
+          ]
+        },
+        {
+          "text": "Lifetime maximum",
+          "count": 5,
+          "aliases": [
+            "lifetime max",
+            "orthodontic lifetime maximum",
+            "ortho maximum",
+            "ortho max",
+            "lifetime limit",
+            "orthodontic maximum"
+          ]
+        },
+        {
+          "text": "Missing tooth clause",
+          "count": 4,
+          "aliases": [
+            "missing tooth exclusion"
+          ]
+        },
+        {
+          "text": "Primary insurance",
+          "count": 4,
+          "aliases": [
+            "primary",
+            "primary carrier",
+            "primary coverage"
+          ]
+        },
+        {
+          "text": "Dependent",
+          "count": 4,
+          "aliases": [
+            "dependant"
+          ]
+        },
+        {
+          "text": "Exclusion",
+          "count": 4,
+          "aliases": [
+            "excluded services",
+            "non covered service",
+            "noncovered",
+            "not covered",
+            "cosmetic exclusion"
+          ]
+        },
+        {
+          "text": "Pre-existing condition",
+          "count": 4,
+          "aliases": [
+            "preexisting condition",
+            "preexisting"
+          ]
+        },
+        {
+          "text": "Discount plan",
+          "count": 4,
+          "aliases": [
+            "dental discount plan",
+            "dental savings plan",
+            "savings plan",
+            "discount dental plan",
+            "membership plan",
+            "in house membership plan"
+          ]
+        },
+        {
+          "text": "Open enrollment",
+          "count": 4,
+          "aliases": [
+            "enrollment",
+            "enrollment period"
+          ]
+        },
+        {
+          "text": "FSA",
+          "count": 4,
+          "aliases": [
+            "flexible spending account",
+            "flex spending",
+            "flex spending account"
+          ]
+        },
+        {
+          "text": "CDT code",
+          "count": 4,
+          "aliases": [
+            "cdt",
+            "procedure code",
+            "dental code",
+            "billing code",
+            "ada code",
+            "current dental terminology",
+            "d code",
+            "cdt codes"
+          ]
+        },
+        {
+          "text": "Denial",
+          "count": 4,
+          "aliases": [
+            "denied claim",
+            "claim denial",
+            "denied"
+          ]
+        },
+        {
+          "text": "Out-of-pocket maximum",
+          "count": 4,
+          "aliases": [
+            "out of pocket max",
+            "oop max",
+            "moop"
+          ]
+        },
+        {
+          "text": "Secondary insurance",
+          "count": 3,
+          "aliases": [
+            "secondary",
+            "secondary carrier",
+            "secondary coverage"
+          ]
+        },
+        {
+          "text": "Carrier",
+          "count": 3,
+          "aliases": [
+            "insurance carrier",
+            "insurer",
+            "payer",
+            "payor",
+            "insurance company"
+          ]
+        },
+        {
+          "text": "Provider",
+          "count": 3,
+          "aliases": [
+            "dental provider",
+            "healthcare provider"
+          ]
+        },
+        {
+          "text": "Least expensive alternative treatment",
+          "count": 3,
+          "aliases": [
+            "leat",
+            "alternate benefit",
+            "alternative benefit",
+            "downgrade",
+            "downgrading",
+            "least expensive alternative"
+          ]
+        },
+        {
+          "text": "100-80-50",
+          "count": 3,
+          "aliases": [
+            "100-80-50 coverage"
+          ]
+        },
+        {
+          "text": "Balance billing",
+          "count": 3,
+          "aliases": [
+            "balance bill"
+          ]
+        },
+        {
+          "text": "Indemnity plan",
+          "count": 3,
+          "aliases": [
+            "indemnity",
+            "fee for service",
+            "traditional plan",
+            "dental indemnity",
+            "ffs"
+          ]
+        },
+        {
+          "text": "Capitation",
+          "count": 3,
+          "aliases": [
+            "capitated",
+            "capitation payment"
+          ]
+        },
+        {
+          "text": "HSA",
+          "count": 3,
+          "aliases": [
+            "health savings account"
+          ]
+        },
+        {
+          "text": "Medicare",
+          "count": 3,
+          "aliases": [
+            "medicare advantage"
+          ]
+        },
+        {
+          "text": "Eligibility",
+          "count": 3,
+          "aliases": [
+            "eligibility verification",
+            "verification of benefits",
+            "benefits verification",
+            "vob",
+            "insurance verification",
+            "breakdown of benefits"
+          ]
+        },
+        {
+          "text": "Reimbursement",
+          "count": 3,
+          "aliases": [
+            "reimbursed",
+            "reimburse"
+          ]
+        },
+        {
+          "text": "Beneficiary",
+          "count": 2
+        },
+        {
+          "text": "Group number",
+          "count": 2,
+          "aliases": [
+            "group id",
+            "group #"
+          ]
+        },
+        {
+          "text": "Member ID",
+          "count": 2,
+          "aliases": [
+            "subscriber id",
+            "member number",
+            "id number",
+            "member id number",
+            "insurance card",
+            "id card",
+            "member card"
+          ]
+        },
+        {
+          "text": "Rollover",
+          "count": 2,
+          "aliases": [
+            "carryover",
+            "max rollover",
+            "maximum rollover",
+            "maximum carryover",
+            "rollover benefit",
+            "carry over"
+          ]
+        },
+        {
+          "text": "Write-off",
+          "count": 2,
+          "aliases": [
+            "writeoff",
+            "contractual write-off",
+            "adjustment"
+          ]
+        },
+        {
+          "text": "Assignment of benefits",
+          "count": 2,
+          "aliases": [
+            "aob",
+            "assignment"
+          ]
+        },
+        {
+          "text": "COBRA",
+          "count": 2,
+          "aliases": [
+            "cobra coverage"
+          ]
+        },
+        {
+          "text": "Medically necessary",
+          "count": 2,
+          "aliases": [
+            "medical necessity",
+            "dental necessity",
+            "necessary"
+          ]
+        },
+        {
+          "text": "Appeal",
+          "count": 2,
+          "aliases": [
+            "claim appeal"
+          ]
+        },
+        {
+          "text": "Benefit year",
+          "count": 2,
+          "aliases": [
+            "plan year",
+            "calendar year",
+            "benefit period",
+            "contract year",
+            "renewal date",
+            "plan renewal"
+          ]
+        },
+        {
+          "text": "Effective date",
+          "count": 2,
+          "aliases": [
+            "start date",
+            "coverage date",
+            "coverage start date"
+          ]
+        },
+        {
+          "text": "Family deductible",
+          "count": 2
+        },
+        {
+          "text": "Birthday rule",
+          "count": 2
+        },
+        {
+          "text": "Orthodontic benefit",
+          "count": 2,
+          "aliases": [
+            "ortho coverage",
+            "orthodontic coverage",
+            "ortho benefit"
+          ]
+        },
+        {
+          "text": "Group plan",
+          "count": 2,
+          "aliases": [
+            "group policy",
+            "employer plan",
+            "employer sponsored plan",
+            "group insurance",
+            "employer sponsored"
+          ]
+        },
+        {
+          "text": "Narrative",
+          "count": 1,
+          "aliases": [
+            "claim narrative",
+            "attachments"
+          ]
+        },
+        {
+          "text": "Resubmission",
+          "count": 1,
+          "aliases": [
+            "resubmit",
+            "corrected claim"
+          ]
+        },
+        {
+          "text": "Superbill",
+          "count": 1,
+          "aliases": [
+            "super bill"
+          ]
+        },
+        {
+          "text": "Termination date",
+          "count": 1,
+          "aliases": [
+            "term date",
+            "coverage end date"
+          ]
+        },
+        {
+          "text": "CHIP",
+          "count": 1,
+          "aliases": [
+            "childrens health insurance program"
+          ]
+        },
+        {
+          "text": "NPI",
+          "count": 1,
+          "aliases": [
+            "npi number",
+            "national provider identifier"
+          ]
+        },
+        {
+          "text": "Tax ID",
+          "count": 1,
+          "aliases": [
+            "tin",
+            "tax identification number",
+            "ein"
+          ]
+        },
+        {
+          "text": "Credentialing",
+          "count": 1,
+          "aliases": [
+            "credentialed"
+          ]
+        },
+        {
+          "text": "Cost share",
+          "count": 1,
+          "aliases": [
+            "cost sharing"
+          ]
+        },
+        {
+          "text": "Rider",
+          "count": 1,
+          "aliases": [
+            "insurance rider",
+            "policy rider"
+          ]
+        },
+        {
+          "text": "Clearinghouse",
+          "count": 1,
+          "aliases": [
+            "claims clearinghouse",
+            "clearing house"
+          ]
+        },
+        {
+          "text": "Grace period",
+          "count": 1
+        },
+        {
+          "text": "EPO",
+          "count": 1,
+          "aliases": [
+            "exclusive provider organization"
+          ]
+        },
+        {
+          "text": "Nonduplication of benefits",
+          "count": 1,
+          "aliases": [
+            "non duplication",
+            "nonduplication",
+            "carve out",
+            "carveout"
+          ]
+        },
+        {
+          "text": "Limitations",
+          "count": 1,
+          "aliases": [
+            "limitations and exclusions"
+          ]
+        },
+        {
+          "text": "Individual plan",
+          "count": 1,
+          "aliases": [
+            "individual policy",
+            "individual dental plan",
+            "individual coverage"
+          ]
+        },
+        {
+          "text": "ERA",
+          "count": 1,
+          "aliases": [
+            "electronic remittance advice",
+            "remittance advice",
+            "remittance"
+          ]
+        },
+        {
+          "text": "TPA",
+          "count": 1,
+          "aliases": [
+            "third party administrator"
+          ]
+        },
+        {
+          "text": "Bundling",
+          "count": 1,
+          "aliases": [
+            "unbundling",
+            "bundled",
+            "bundled procedure"
+          ]
+        },
+        {
+          "text": "Upcoding",
+          "count": 1,
+          "aliases": [
+            "up coding",
+            "upcode"
+          ]
+        },
+        {
+          "text": "Clean claim",
+          "count": 1
+        },
+        {
+          "text": "Self-funded plan",
+          "count": 1,
+          "aliases": [
+            "self insured",
+            "self funded",
+            "aso plan",
+            "administrative services only"
+          ]
+        },
+        {
+          "text": "Summary of benefits",
+          "count": 1,
+          "aliases": [
+            "sbc",
+            "benefit summary",
+            "summary of benefits and coverage",
+            "benefits summary"
+          ]
+        },
+        {
+          "text": "Essential health benefit",
+          "count": 1,
+          "aliases": [
+            "ehb",
+            "pediatric dental benefit"
+          ]
+        },
+        {
+          "text": "TRICARE",
+          "count": 1,
+          "aliases": [
+            "tricare dental",
+            "tricare dental program",
+            "tdp"
+          ]
+        },
+        {
+          "text": "FEDVIP",
+          "count": 1,
+          "aliases": [
+            "federal employees dental and vision insurance program"
+          ]
+        },
+        {
+          "text": "HRA",
+          "count": 1,
+          "aliases": [
+            "health reimbursement arrangement",
+            "health reimbursement account"
+          ]
+        },
+        {
+          "text": "ERISA",
+          "count": 1,
+          "aliases": [
+            "employee retirement income security act"
+          ]
+        },
+        {
+          "text": "POS plan",
+          "count": 1,
+          "aliases": [
+            "point of service",
+            "point of service plan",
+            "pos"
+          ]
+        },
+        {
+          "text": "Referral",
+          "count": 1,
+          "aliases": [
+            "specialist referral",
+            "referral required"
+          ]
+        },
+        {
+          "text": "Primary care dentist",
+          "count": 1,
+          "aliases": [
+            "assigned dentist",
+            "pcd",
+            "assigned provider"
+          ]
+        },
+        {
+          "text": "Electronic claim",
+          "count": 1,
+          "aliases": [
+            "edi",
+            "electronic data interchange",
+            "e-claim",
+            "eclaim",
+            "electronic claims submission"
+          ]
+        },
+        {
+          "text": "ICD-10 code",
+          "count": 1,
+          "aliases": [
+            "icd 10",
+            "icd10",
+            "icd code",
+            "diagnosis code"
+          ]
+        },
+        {
+          "text": "Self-pay",
+          "count": 1,
+          "aliases": [
+            "cash pay",
+            "uninsured",
+            "cash patient",
+            "private pay"
+          ]
+        },
+        {
+          "text": "Payer ID",
+          "count": 1,
+          "aliases": [
+            "payor id"
+          ]
+        },
+        {
+          "text": "Billed amount",
+          "count": 1,
+          "aliases": [
+            "submitted fee",
+            "billed charge",
+            "full fee",
+            "submitted charge"
+          ]
+        },
+        {
+          "text": "Age limit",
+          "count": 1,
+          "aliases": [
+            "age limitation",
+            "dependent age limit",
+            "age 26 rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p3",
+      "prompt": "Name a breakfast cereal mascot",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Tony the Tiger",
+          "count": 257,
+          "aliases": [
+            "tony",
+            "tony tiger",
+            "tony da tiger",
+            "tony the tigre",
+            "frosted flakes tiger",
+            "frosties tiger"
+          ]
+        },
+        {
+          "text": "Toucan Sam",
+          "count": 140,
+          "aliases": [
+            "toucan",
+            "froot loops bird",
+            "fruit loops toucan",
+            "froot loops toucan",
+            "toucan sammy",
+            "sam the toucan"
+          ]
+        },
+        {
+          "text": "Cap'n Crunch",
+          "count": 115,
+          "aliases": [
+            "captain crunch",
+            "cap n crunch",
+            "horatio crunch",
+            "horatio magellan crunch",
+            "captian crunch"
+          ]
+        },
+        {
+          "text": "Trix Rabbit",
+          "count": 105,
+          "aliases": [
+            "trix bunny",
+            "silly rabbit",
+            "trix the rabbit",
+            "rabbit",
+            "trix"
+          ]
+        },
+        {
+          "text": "Lucky the Leprechaun",
+          "count": 105,
+          "aliases": [
+            "lucky",
+            "leprechaun",
+            "lucky charms leprechaun",
+            "lucky charms guy",
+            "lucky charms"
+          ]
+        },
+        {
+          "text": "Snap, Crackle & Pop",
+          "count": 45,
+          "aliases": [
+            "snap",
+            "crackle",
+            "pop",
+            "rice krispies elves",
+            "rice krispies gnomes",
+            "snap crackle pop",
+            "snap crackle"
+          ]
+        },
+        {
+          "text": "Count Chocula",
+          "count": 40,
+          "aliases": [
+            "chocula",
+            "count choculla",
+            "count chokula"
+          ]
+        },
+        {
+          "text": "Sonny the Cuckoo Bird",
+          "count": 32,
+          "aliases": [
+            "sonny",
+            "cocoa puffs bird",
+            "cuckoo bird",
+            "sonny the cuckoo",
+            "cuckoo",
+            "coco puffs bird"
+          ]
+        },
+        {
+          "text": "Buzz the Bee",
+          "count": 22,
+          "aliases": [
+            "buzzbee",
+            "buzz bee",
+            "honey nut cheerios bee",
+            "cheerios bee",
+            "honey bee",
+            "bee",
+            "buzz",
+            "honey nut bee",
+            "buzz the honey bee"
+          ]
+        },
+        {
+          "text": "Fred Flintstone",
+          "count": 16,
+          "aliases": [
+            "fred",
+            "fruity pebbles guy",
+            "fred flinstone"
+          ]
+        },
+        {
+          "text": "Franken Berry",
+          "count": 16,
+          "aliases": [
+            "frankenberry",
+            "frankenberri"
+          ]
+        },
+        {
+          "text": "Boo Berry",
+          "count": 16,
+          "aliases": [
+            "booberry",
+            "boo berri"
+          ]
+        },
+        {
+          "text": "Dig 'Em Frog",
+          "count": 12,
+          "aliases": [
+            "dig em",
+            "digem",
+            "honey smacks frog",
+            "smacks frog",
+            "frog",
+            "dig em the frog"
+          ]
+        },
+        {
+          "text": "Cornelius Rooster",
+          "count": 10,
+          "aliases": [
+            "cornelius",
+            "corn flakes rooster",
+            "kelloggs rooster",
+            "rooster",
+            "cornelius the rooster"
+          ]
+        },
+        {
+          "text": "Chip the Dog",
+          "count": 8,
+          "aliases": [
+            "chip",
+            "chip the wolf",
+            "cookie crisp dog",
+            "cookie crisp wolf",
+            "chip the cookie hound",
+            "cookie hound"
+          ]
+        },
+        {
+          "text": "Quaker Oats Man",
+          "count": 8,
+          "aliases": [
+            "quaker",
+            "quaker man",
+            "quaker oats guy",
+            "larry the quaker",
+            "quaker oats",
+            "quaker guy"
+          ]
+        },
+        {
+          "text": "Sugar Bear",
+          "count": 7,
+          "aliases": [
+            "golden crisp bear",
+            "sugar crisp bear",
+            "super sugar crisp bear"
+          ]
+        },
+        {
+          "text": "Coco the Monkey",
+          "count": 6,
+          "aliases": [
+            "coco",
+            "cocoa krispies monkey",
+            "coco pops monkey",
+            "monkey",
+            "coco monkey"
+          ]
+        },
+        {
+          "text": "Barney Rubble",
+          "count": 4,
+          "aliases": [
+            "barney"
+          ]
+        },
+        {
+          "text": "Honey Monster",
+          "count": 3,
+          "aliases": [
+            "sugar puffs monster",
+            "honey monsta"
+          ]
+        },
+        {
+          "text": "Wendell",
+          "count": 3,
+          "aliases": [
+            "chef wendell",
+            "cinnamon toast crunch baker",
+            "wendell the baker",
+            "cinnamon toast crunch chef"
+          ]
+        },
+        {
+          "text": "Fruit Brute",
+          "count": 2,
+          "aliases": [
+            "frute brute",
+            "fruit brut"
+          ]
+        },
+        {
+          "text": "Yummy Mummy",
+          "count": 2,
+          "aliases": [
+            "yummy mummie"
+          ]
+        },
+        {
+          "text": "Cookie Jarvis",
+          "count": 2,
+          "aliases": [
+            "cookie crisp wizard",
+            "wizard"
+          ]
+        },
+        {
+          "text": "Cookie Crook",
+          "count": 2,
+          "aliases": [
+            "cookie crisp crook",
+            "cookie thief"
+          ]
+        },
+        {
+          "text": "Quisp",
+          "count": 2,
+          "aliases": [
+            "quisp alien"
+          ]
+        },
+        {
+          "text": "Crazy Squares",
+          "count": 2,
+          "aliases": [
+            "cinnamon toast crunch squares",
+            "ctc squares"
+          ]
+        },
+        {
+          "text": "Sunny",
+          "count": 2,
+          "aliases": [
+            "raisin bran sun",
+            "sunny the sun",
+            "sun",
+            "raisin bran sunny"
+          ]
+        },
+        {
+          "text": "Mikey",
+          "count": 2,
+          "aliases": [
+            "life cereal kid",
+            "mikey likes it",
+            "life kid"
+          ]
+        },
+        {
+          "text": "Dino",
+          "count": 2,
+          "aliases": [
+            "dino the dinosaur",
+            "fruity pebbles dinosaur",
+            "pebbles dinosaur"
+          ]
+        },
+        {
+          "text": "Officer Crumb",
+          "count": 1
+        },
+        {
+          "text": "Quake",
+          "count": 1,
+          "aliases": [
+            "quake cereal"
+          ]
+        },
+        {
+          "text": "King Vitaman",
+          "count": 1,
+          "aliases": [
+            "king vitamin"
+          ]
+        },
+        {
+          "text": "Cinnadudes",
+          "count": 1,
+          "aliases": [
+            "cinna dudes"
+          ]
+        },
+        {
+          "text": "Jean LaFoote",
+          "count": 1,
+          "aliases": [
+            "barefoot bandit",
+            "jean la foote"
+          ]
+        },
+        {
+          "text": "Crunchberry Beast",
+          "count": 1,
+          "aliases": [
+            "crunch berry beast"
+          ]
+        },
+        {
+          "text": "Seadog",
+          "count": 1,
+          "aliases": [
+            "sea dog"
+          ]
+        },
+        {
+          "text": "Cheerios Kid",
+          "count": 1,
+          "aliases": [
+            "cheerio kid"
+          ]
+        },
+        {
+          "text": "Linus the Lionhearted",
+          "count": 1,
+          "aliases": [
+            "linus",
+            "linus the lion"
+          ]
+        },
+        {
+          "text": "Sugar Pops Pete",
+          "count": 1,
+          "aliases": [
+            "sugar pops"
+          ]
+        },
+        {
+          "text": "CinnaMon",
+          "count": 1,
+          "aliases": [
+            "cinna mon",
+            "apple jacks cinnamon stick",
+            "cinnamon stick"
+          ]
+        },
+        {
+          "text": "Bad Apple",
+          "count": 1,
+          "aliases": [
+            "apple jacks apple"
+          ]
+        },
+        {
+          "text": "Tony Jr.",
+          "count": 1,
+          "aliases": [
+            "tony junior"
+          ]
+        },
+        {
+          "text": "Freakies",
+          "count": 1,
+          "aliases": [
+            "boss moss"
+          ]
+        },
+        {
+          "text": "Pink Panther",
+          "count": 1,
+          "aliases": [
+            "pink panther flakes"
+          ]
+        },
+        {
+          "text": "Smurfs",
+          "count": 1,
+          "aliases": [
+            "smurf berry crunch"
+          ]
+        },
+        {
+          "text": "Crazy Craving",
+          "count": 1,
+          "aliases": [
+            "honeycomb monster",
+            "honeycomb craving"
+          ]
+        },
+        {
+          "text": "Twinkles the Elephant",
+          "count": 1,
+          "aliases": [
+            "twinkles"
+          ]
+        },
+        {
+          "text": "Sir Grapefellow",
+          "count": 1,
+          "aliases": [
+            "grapefellow"
+          ]
+        },
+        {
+          "text": "Baron Von Redberry",
+          "count": 1,
+          "aliases": [
+            "baron redberry",
+            "redberry"
+          ]
+        },
+        {
+          "text": "Quicky",
+          "count": 1,
+          "aliases": [
+            "nesquik bunny",
+            "nesquik rabbit",
+            "quicky the nesquik bunny"
+          ]
+        },
+        {
+          "text": "Smaxey the Seal",
+          "count": 1,
+          "aliases": [
+            "smaxey"
+          ]
+        },
+        {
+          "text": "Bigg Mixx",
+          "count": 1,
+          "aliases": [
+            "big mix",
+            "bigg mix"
+          ]
+        },
+        {
+          "text": "Mr. T",
+          "count": 1,
+          "aliases": [
+            "mr t cereal",
+            "mister t"
+          ]
+        },
+        {
+          "text": "Yogi Bear",
+          "count": 1,
+          "aliases": [
+            "yogi",
+            "oks bear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p4",
+      "prompt": "Name an appliance or prosthesis a dentist might make (not for straightening teeth)",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Night guard",
+          "count": 240,
+          "aliases": [
+            "nightguard",
+            "night gaurd",
+            "bite guard",
+            "biteguard",
+            "occlusal guard",
+            "bruxism guard",
+            "grinding guard",
+            "teeth grinding guard",
+            "tooth grinding guard",
+            "bruxism splint",
+            "night splint",
+            "dental guard",
+            "grind guard"
+          ]
+        },
+        {
+          "text": "Mouthguard",
+          "count": 178,
+          "aliases": [
+            "mouth guard",
+            "sports guard",
+            "sports mouthguard",
+            "athletic mouthguard",
+            "gum shield",
+            "mouth piece",
+            "mouthpiece",
+            "football mouthguard",
+            "boxing mouthguard",
+            "custom mouthguard",
+            "gumguard",
+            "gum guard"
+          ]
+        },
+        {
+          "text": "Denture",
+          "count": 120,
+          "aliases": [
+            "false teeth",
+            "complete denture",
+            "full denture",
+            "plates",
+            "upper denture",
+            "lower denture",
+            "fake teeth"
+          ]
+        },
+        {
+          "text": "Retainer",
+          "count": 70,
+          "aliases": [
+            "hawley",
+            "hawley retainer",
+            "essix",
+            "essix retainer",
+            "clear retainer",
+            "permanent retainer",
+            "bonded retainer",
+            "fixed retainer",
+            "vivera",
+            "lingual retainer",
+            "retainers"
+          ]
+        },
+        {
+          "text": "Partial denture",
+          "count": 60,
+          "aliases": [
+            "partial",
+            "removable partial denture",
+            "rpd",
+            "cast partial",
+            "valplast",
+            "flexible partial"
+          ]
+        },
+        {
+          "text": "Sleep apnea appliance",
+          "count": 45,
+          "aliases": [
+            "sleep apnea device",
+            "mandibular advancement device",
+            "mad",
+            "mandibular advancement splint",
+            "oral appliance",
+            "sleep appliance",
+            "osa appliance",
+            "sleep apnea mouthpiece",
+            "mandibular repositioning device",
+            "herbst sleep appliance",
+            "sleep apnea guard"
+          ]
+        },
+        {
+          "text": "Snore guard",
+          "count": 35,
+          "aliases": [
+            "anti snoring device",
+            "anti-snoring mouthpiece",
+            "snoring appliance",
+            "snoring mouthguard",
+            "snore appliance",
+            "anti snore device",
+            "snoring device",
+            "snoring guard",
+            "anti-snoring guard"
+          ]
+        },
+        {
+          "text": "TMJ splint",
+          "count": 30,
+          "aliases": [
+            "tmj appliance",
+            "tmd splint",
+            "occlusal splint",
+            "splint",
+            "stabilization splint",
+            "michigan splint",
+            "flat plane splint",
+            "jaw splint",
+            "tmj guard",
+            "tmd appliance",
+            "bite splint"
+          ]
+        },
+        {
+          "text": "Whitening trays",
+          "count": 30,
+          "aliases": [
+            "bleaching trays",
+            "bleach trays",
+            "custom whitening trays",
+            "teeth whitening trays",
+            "whitening stent"
+          ]
+        },
+        {
+          "text": "Space maintainer",
+          "count": 25,
+          "aliases": [
+            "spacer",
+            "band and loop",
+            "crown and loop",
+            "distal shoe",
+            "lingual holding arch",
+            "lha",
+            "lower lingual holding arch",
+            "space keeper"
+          ]
+        },
+        {
+          "text": "Bridge",
+          "count": 25,
+          "aliases": [
+            "dental bridge",
+            "fixed bridge",
+            "maryland bridge",
+            "fixed partial denture",
+            "fpd",
+            "pontic"
+          ]
+        },
+        {
+          "text": "Crown",
+          "count": 25,
+          "aliases": [
+            "cap",
+            "dental crown",
+            "implant crown",
+            "gold crown",
+            "porcelain crown",
+            "zirconia crown",
+            "gold tooth",
+            "gold cap"
+          ]
+        },
+        {
+          "text": "Flipper",
+          "count": 20,
+          "aliases": [
+            "flipper tooth",
+            "flipper denture",
+            "interim partial",
+            "stayplate",
+            "stay plate"
+          ]
+        },
+        {
+          "text": "Veneers",
+          "count": 15,
+          "aliases": [
+            "porcelain veneers",
+            "lumineers",
+            "composite veneers"
+          ]
+        },
+        {
+          "text": "Thumb-sucking appliance",
+          "count": 12,
+          "aliases": [
+            "habit appliance",
+            "habit breaker",
+            "thumb crib",
+            "tongue crib",
+            "palatal crib",
+            "bluegrass appliance",
+            "bluegrass",
+            "tongue thrust appliance",
+            "thumb guard",
+            "finger sucking appliance",
+            "habit crib",
+            "tongue rake",
+            "tongue spikes"
+          ]
+        },
+        {
+          "text": "Implant-supported denture",
+          "count": 6,
+          "aliases": [
+            "overdenture",
+            "implant denture",
+            "snap in dentures",
+            "all-on-4",
+            "all on four",
+            "hybrid denture",
+            "hybrid prosthesis",
+            "implant bridge",
+            "fixed hybrid"
+          ]
+        },
+        {
+          "text": "Obturator",
+          "count": 6,
+          "aliases": [
+            "palatal obturator",
+            "cleft palate obturator",
+            "surgical obturator"
+          ]
+        },
+        {
+          "text": "Temporary crown",
+          "count": 6,
+          "aliases": [
+            "provisional crown",
+            "temp crown",
+            "temporaries",
+            "provisional",
+            "temporary bridge",
+            "provisional restoration"
+          ]
+        },
+        {
+          "text": "Dental implant",
+          "count": 6,
+          "aliases": [
+            "implant",
+            "tooth implant"
+          ]
+        },
+        {
+          "text": "Fluoride trays",
+          "count": 4,
+          "aliases": [
+            "custom fluoride trays",
+            "fluoride carrier"
+          ]
+        },
+        {
+          "text": "Immediate denture",
+          "count": 4,
+          "aliases": [
+            "immediates",
+            "temporary denture",
+            "interim denture",
+            "transitional denture"
+          ]
+        },
+        {
+          "text": "Surgical guide",
+          "count": 4,
+          "aliases": [
+            "implant guide",
+            "surgical stent",
+            "implant surgical guide",
+            "guided surgery template",
+            "drill guide"
+          ]
+        },
+        {
+          "text": "NTI",
+          "count": 3,
+          "aliases": [
+            "nti-tss",
+            "nociceptive trigeminal inhibition"
+          ]
+        },
+        {
+          "text": "Nance appliance",
+          "count": 3,
+          "aliases": [
+            "nance",
+            "nance button",
+            "nance holding arch"
+          ]
+        },
+        {
+          "text": "Snap-On Smile",
+          "count": 3,
+          "aliases": [
+            "snap-on veneers",
+            "clip on veneers",
+            "press on veneers"
+          ]
+        },
+        {
+          "text": "Maxillofacial prosthesis",
+          "count": 3,
+          "aliases": [
+            "facial prosthesis",
+            "maxillofacial prosthetic",
+            "prosthetic face"
+          ]
+        },
+        {
+          "text": "Grillz",
+          "count": 3,
+          "aliases": [
+            "grill",
+            "gold grill",
+            "gold grillz"
+          ]
+        },
+        {
+          "text": "Anterior repositioning splint",
+          "count": 2,
+          "aliases": [
+            "repositioning splint",
+            "anterior repositioning appliance",
+            "ara"
+          ]
+        },
+        {
+          "text": "Deprogrammer",
+          "count": 2,
+          "aliases": [
+            "lucia jig",
+            "leaf gauge",
+            "kois deprogrammer",
+            "anterior deprogrammer"
+          ]
+        },
+        {
+          "text": "Speech bulb",
+          "count": 2,
+          "aliases": [
+            "speech aid",
+            "speech appliance",
+            "palatal lift",
+            "palatal lift prosthesis",
+            "speech bulb obturator",
+            "pharyngeal obturator"
+          ]
+        },
+        {
+          "text": "Feeding plate",
+          "count": 2,
+          "aliases": [
+            "feeding appliance",
+            "feeding obturator",
+            "cleft feeding plate"
+          ]
+        },
+        {
+          "text": "Tongue retaining device",
+          "count": 2,
+          "aliases": [
+            "trd",
+            "tongue stabilizing device",
+            "tsd",
+            "aveotsd",
+            "tongue retainer"
+          ]
+        },
+        {
+          "text": "Ocular prosthesis",
+          "count": 2,
+          "aliases": [
+            "prosthetic eye",
+            "artificial eye",
+            "glass eye",
+            "fake eye"
+          ]
+        },
+        {
+          "text": "Trauma splint",
+          "count": 2,
+          "aliases": [
+            "wire splint",
+            "periodontal splint",
+            "tooth splint",
+            "mobility splint",
+            "splinting"
+          ]
+        },
+        {
+          "text": "Onlay",
+          "count": 2,
+          "aliases": [
+            "inlay",
+            "inlay onlay"
+          ]
+        },
+        {
+          "text": "Bite plane",
+          "count": 2,
+          "aliases": [
+            "anterior bite plane",
+            "bite plate",
+            "hawley bite plane"
+          ]
+        },
+        {
+          "text": "Nasoalveolar molding",
+          "count": 1,
+          "aliases": [
+            "nam",
+            "nam appliance",
+            "nasoalveolar molding appliance"
+          ]
+        },
+        {
+          "text": "Radiation stent",
+          "count": 1,
+          "aliases": [
+            "radiation shield",
+            "radiation carrier",
+            "positioning stent",
+            "tongue displacing stent",
+            "tongue depressing stent"
+          ]
+        },
+        {
+          "text": "TAP appliance",
+          "count": 1,
+          "aliases": [
+            "tap",
+            "thornton adjustable positioner",
+            "tap 3"
+          ]
+        },
+        {
+          "text": "SomnoDent",
+          "count": 1,
+          "aliases": [
+            "somno dent"
+          ]
+        },
+        {
+          "text": "EMA appliance",
+          "count": 1,
+          "aliases": [
+            "ema",
+            "elastic mandibular advancement"
+          ]
+        },
+        {
+          "text": "Narval",
+          "count": 1,
+          "aliases": [
+            "narval cc"
+          ]
+        },
+        {
+          "text": "Nasal prosthesis",
+          "count": 1,
+          "aliases": [
+            "prosthetic nose",
+            "artificial nose",
+            "fake nose"
+          ]
+        },
+        {
+          "text": "Ear prosthesis",
+          "count": 1,
+          "aliases": [
+            "auricular prosthesis",
+            "prosthetic ear",
+            "artificial ear"
+          ]
+        },
+        {
+          "text": "Mouthstick",
+          "count": 1,
+          "aliases": [
+            "mouth stick"
+          ]
+        },
+        {
+          "text": "Periodontal tray",
+          "count": 1,
+          "aliases": [
+            "perio tray",
+            "perio protect",
+            "perio protect tray",
+            "medication tray",
+            "medication carrier"
+          ]
+        },
+        {
+          "text": "MORA",
+          "count": 1,
+          "aliases": [
+            "mandibular orthopedic repositioning appliance",
+            "gelb appliance"
+          ]
+        },
+        {
+          "text": "Palatal stent",
+          "count": 1,
+          "aliases": [
+            "palatal splint",
+            "palatal guard",
+            "palatal protector"
+          ]
+        },
+        {
+          "text": "Post and core",
+          "count": 1,
+          "aliases": [
+            "post",
+            "cast post",
+            "cast post and core",
+            "post core",
+            "dowel core"
+          ]
+        },
+        {
+          "text": "Custom abutment",
+          "count": 1,
+          "aliases": [
+            "abutment",
+            "implant abutment"
+          ]
+        },
+        {
+          "text": "Gingival veneer",
+          "count": 1,
+          "aliases": [
+            "gum veneer",
+            "gingival mask",
+            "gingival prosthesis",
+            "flexible gum veneer",
+            "pink porcelain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p5",
+      "prompt": "Name a candy company",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Hershey",
+          "count": 262,
+          "aliases": [
+            "the hershey company",
+            "hersey",
+            "hershys",
+            "hershey foods",
+            "hersheys chocolate"
+          ]
+        },
+        {
+          "text": "Mars",
+          "count": 145,
+          "aliases": [
+            "mars inc",
+            "mars incorporated",
+            "mars wrigley",
+            "mars candy",
+            "m and m mars"
+          ]
+        },
+        {
+          "text": "Nestle",
+          "count": 100,
+          "aliases": [
+            "nestle company",
+            "nestly",
+            "nestle usa"
+          ]
+        },
+        {
+          "text": "Cadbury",
+          "count": 65,
+          "aliases": [
+            "cadbury schweppes",
+            "cadbery"
+          ]
+        },
+        {
+          "text": "Haribo",
+          "count": 40,
+          "aliases": [
+            "harribo",
+            "haribo gummies"
+          ]
+        },
+        {
+          "text": "Ferrero",
+          "count": 40,
+          "aliases": [
+            "ferrero rocher",
+            "ferrero group",
+            "ferraro"
+          ]
+        },
+        {
+          "text": "Lindt",
+          "count": 35,
+          "aliases": [
+            "lindt and sprungli",
+            "lindor",
+            "lint"
+          ]
+        },
+        {
+          "text": "Ghirardelli",
+          "count": 30,
+          "aliases": [
+            "ghiradelli",
+            "ghirardeli",
+            "girardelli",
+            "ghirardelli chocolate"
+          ]
+        },
+        {
+          "text": "Wonka",
+          "count": 30,
+          "aliases": [
+            "willy wonka",
+            "willy wonka candy company",
+            "wonka candy company",
+            "wonka industries",
+            "willie wonka"
+          ]
+        },
+        {
+          "text": "Reese's",
+          "count": 22,
+          "aliases": [
+            "hb reese",
+            "h b reese candy company",
+            "reese candy company"
+          ]
+        },
+        {
+          "text": "Godiva",
+          "count": 18,
+          "aliases": [
+            "godiva chocolatier"
+          ]
+        },
+        {
+          "text": "Jelly Belly",
+          "count": 18,
+          "aliases": [
+            "jelly belly candy company",
+            "herman goelitz",
+            "goelitz"
+          ]
+        },
+        {
+          "text": "Tootsie Roll Industries",
+          "count": 15,
+          "aliases": [
+            "tootsie",
+            "tootsie roll"
+          ]
+        },
+        {
+          "text": "Russell Stover",
+          "count": 15,
+          "aliases": [
+            "russel stover",
+            "russell stover candies"
+          ]
+        },
+        {
+          "text": "Wrigley",
+          "count": 15,
+          "aliases": [
+            "wm wrigley",
+            "wrigley company"
+          ]
+        },
+        {
+          "text": "See's Candies",
+          "count": 12,
+          "aliases": [
+            "sees"
+          ]
+        },
+        {
+          "text": "Mondelez",
+          "count": 10,
+          "aliases": [
+            "mondelez international",
+            "mondalez",
+            "kraft foods",
+            "kraft"
+          ]
+        },
+        {
+          "text": "Ferrara",
+          "count": 8,
+          "aliases": [
+            "ferrara candy company",
+            "ferrara pan",
+            "ferrara candy"
+          ]
+        },
+        {
+          "text": "Brach's",
+          "count": 8,
+          "aliases": [
+            "brach's candy"
+          ]
+        },
+        {
+          "text": "Just Born",
+          "count": 6,
+          "aliases": [
+            "justborn"
+          ]
+        },
+        {
+          "text": "Pez",
+          "count": 5,
+          "aliases": [
+            "pez candy"
+          ]
+        },
+        {
+          "text": "Trolli",
+          "count": 5,
+          "aliases": [
+            "trolli gummies"
+          ]
+        },
+        {
+          "text": "Albanese",
+          "count": 4,
+          "aliases": [
+            "albanese candy"
+          ]
+        },
+        {
+          "text": "Smarties Candy Company",
+          "count": 4,
+          "aliases": [
+            "smarties",
+            "ce de candy",
+            "smarties candy",
+            "smartie"
+          ]
+        },
+        {
+          "text": "Perfetti Van Melle",
+          "count": 3,
+          "aliases": [
+            "perfetti",
+            "van melle"
+          ]
+        },
+        {
+          "text": "Necco",
+          "count": 3,
+          "aliases": [
+            "new england confectionery company",
+            "new england confectionery"
+          ]
+        },
+        {
+          "text": "Lotte",
+          "count": 3,
+          "aliases": [
+            "lotte confectionery"
+          ]
+        },
+        {
+          "text": "Ritter Sport",
+          "count": 3,
+          "aliases": [
+            "ritter",
+            "alfred ritter"
+          ]
+        },
+        {
+          "text": "Meiji",
+          "count": 2,
+          "aliases": [
+            "meiji seika"
+          ]
+        },
+        {
+          "text": "Morinaga",
+          "count": 2,
+          "aliases": [
+            "morinaga and co"
+          ]
+        },
+        {
+          "text": "Rowntree's",
+          "count": 2,
+          "aliases": [
+            "rowntree mackintosh"
+          ]
+        },
+        {
+          "text": "Whitman's",
+          "count": 2
+        },
+        {
+          "text": "Fannie May",
+          "count": 2,
+          "aliases": [
+            "fanny may",
+            "fannie may candies"
+          ]
+        },
+        {
+          "text": "Rocky Mountain Chocolate Factory",
+          "count": 2,
+          "aliases": [
+            "rocky mountain chocolate",
+            "rmcf"
+          ]
+        },
+        {
+          "text": "American Licorice Company",
+          "count": 2,
+          "aliases": [
+            "american licorice"
+          ]
+        },
+        {
+          "text": "Bazooka Candy Brands",
+          "count": 2,
+          "aliases": [
+            "bazooka",
+            "topps",
+            "bazooka candy"
+          ]
+        },
+        {
+          "text": "Dylan's Candy Bar",
+          "count": 2,
+          "aliases": [
+            "dylans"
+          ]
+        },
+        {
+          "text": "Jolly Rancher",
+          "count": 2,
+          "aliases": [
+            "jolly rancher company"
+          ]
+        },
+        {
+          "text": "Spangler",
+          "count": 2,
+          "aliases": [
+            "spangler candy",
+            "spangler candy company"
+          ]
+        },
+        {
+          "text": "Tony's Chocolonely",
+          "count": 2,
+          "aliases": [
+            "tonys",
+            "chocolonely"
+          ]
+        },
+        {
+          "text": "Terry's",
+          "count": 1,
+          "aliases": [
+            "terrys of york"
+          ]
+        },
+        {
+          "text": "Thorntons",
+          "count": 1
+        },
+        {
+          "text": "Lake Champlain Chocolates",
+          "count": 1,
+          "aliases": [
+            "lake champlain"
+          ]
+        },
+        {
+          "text": "Vosges",
+          "count": 1,
+          "aliases": [
+            "vosges haut chocolat"
+          ]
+        },
+        {
+          "text": "Valrhona",
+          "count": 1,
+          "aliases": [
+            "valhrona"
+          ]
+        },
+        {
+          "text": "Barry Callebaut",
+          "count": 1,
+          "aliases": [
+            "callebaut"
+          ]
+        },
+        {
+          "text": "Guittard",
+          "count": 1,
+          "aliases": [
+            "guittard chocolate"
+          ]
+        },
+        {
+          "text": "Scharffen Berger",
+          "count": 1,
+          "aliases": [
+            "scharffenberger"
+          ]
+        },
+        {
+          "text": "Ethel M",
+          "count": 1,
+          "aliases": [
+            "ethel m chocolates"
+          ]
+        },
+        {
+          "text": "Asher's",
+          "count": 1,
+          "aliases": [
+            "ashers chocolates"
+          ]
+        },
+        {
+          "text": "Goetze's",
+          "count": 1,
+          "aliases": [
+            "goetze"
+          ]
+        },
+        {
+          "text": "Pearson's",
+          "count": 1,
+          "aliases": [
+            "pearson candy"
+          ]
+        },
+        {
+          "text": "Annabelle Candy Company",
+          "count": 1,
+          "aliases": [
+            "annabelle",
+            "annabelle candy"
+          ]
+        },
+        {
+          "text": "Boyer Candy Company",
+          "count": 1,
+          "aliases": [
+            "boyer",
+            "boyer candy"
+          ]
+        },
+        {
+          "text": "Idaho Candy Company",
+          "count": 1,
+          "aliases": [
+            "idaho candy"
+          ]
+        },
+        {
+          "text": "Atkinson Candy Company",
+          "count": 1,
+          "aliases": [
+            "atkinsons"
+          ]
+        },
+        {
+          "text": "Impact Confections",
+          "count": 1,
+          "aliases": [
+            "impact"
+          ]
+        },
+        {
+          "text": "Charms Company",
+          "count": 1,
+          "aliases": [
+            "charms"
+          ]
+        },
+        {
+          "text": "Sugarfina",
+          "count": 1,
+          "aliases": [
+            "sugar fina"
+          ]
+        },
+        {
+          "text": "IT'SUGAR",
+          "count": 1,
+          "aliases": [
+            "its sugar"
+          ]
+        },
+        {
+          "text": "Cote d'Or",
+          "count": 1
+        },
+        {
+          "text": "Neuhaus",
+          "count": 1,
+          "aliases": [
+            "neuhaus chocolates"
+          ]
+        },
+        {
+          "text": "Leonidas",
+          "count": 1,
+          "aliases": [
+            "leonidas chocolates"
+          ]
+        },
+        {
+          "text": "Guylian",
+          "count": 1,
+          "aliases": [
+            "guylian chocolates"
+          ]
+        },
+        {
+          "text": "Fazer",
+          "count": 1,
+          "aliases": [
+            "fazer chocolate"
+          ]
+        },
+        {
+          "text": "Marabou",
+          "count": 1,
+          "aliases": [
+            "marabou chocolate"
+          ]
+        },
+        {
+          "text": "Storck",
+          "count": 1,
+          "aliases": [
+            "august storck"
+          ]
+        },
+        {
+          "text": "Ricola",
+          "count": 1,
+          "aliases": [
+            "ricola drops"
+          ]
+        },
+        {
+          "text": "Swizzels",
+          "count": 1,
+          "aliases": [
+            "swizzels matlow"
+          ]
+        },
+        {
+          "text": "Bassett's",
+          "count": 1
+        },
+        {
+          "text": "Katjes",
+          "count": 1,
+          "aliases": [
+            "katjes gummies"
+          ]
+        },
+        {
+          "text": "Glico",
+          "count": 1,
+          "aliases": [
+            "ezaki glico"
+          ]
+        },
+        {
+          "text": "Kasugai",
+          "count": 1,
+          "aliases": [
+            "kasugai gummy"
+          ]
+        },
+        {
+          "text": "UHA Mikakuto",
+          "count": 1,
+          "aliases": [
+            "uha"
+          ]
+        },
+        {
+          "text": "R.M. Palmer",
+          "count": 1,
+          "aliases": [
+            "rm palmer",
+            "palmer chocolate",
+            "palmer candy"
+          ]
+        },
+        {
+          "text": "Frankford Candy",
+          "count": 1,
+          "aliases": [
+            "frankford"
+          ]
+        },
+        {
+          "text": "Sanders",
+          "count": 1,
+          "aliases": [
+            "sanders candy",
+            "sanders chocolates"
+          ]
+        },
+        {
+          "text": "Hammond's Candies",
+          "count": 1,
+          "aliases": [
+            "hammonds"
+          ]
+        },
+        {
+          "text": "Gertrude Hawk",
+          "count": 1,
+          "aliases": [
+            "gertrude hawk chocolates"
+          ]
+        },
+        {
+          "text": "Farley's & Sathers",
+          "count": 1,
+          "aliases": [
+            "farleys",
+            "sathers",
+            "farley and sathers"
+          ]
+        },
+        {
+          "text": "Fry's",
+          "count": 1,
+          "aliases": [
+            "frys chocolate",
+            "j s fry",
+            "j s fry and sons"
+          ]
+        },
+        {
+          "text": "Hotel Chocolat",
+          "count": 1
+        },
+        {
+          "text": "Green & Black's",
+          "count": 1
+        },
+        {
+          "text": "Theo Chocolate",
+          "count": 1,
+          "aliases": [
+            "theo"
+          ]
+        },
+        {
+          "text": "Endangered Species Chocolate",
+          "count": 1,
+          "aliases": [
+            "endangered species"
+          ]
+        },
+        {
+          "text": "Hu Kitchen",
+          "count": 1,
+          "aliases": [
+            "hu chocolate",
+            "hu"
+          ]
+        },
+        {
+          "text": "Lily's",
+          "count": 1,
+          "aliases": [
+            "lilys sweets",
+            "lilys chocolate"
+          ]
+        },
+        {
+          "text": "SmartSweets",
+          "count": 1,
+          "aliases": [
+            "smart sweets"
+          ]
+        },
+        {
+          "text": "Unreal",
+          "count": 1,
+          "aliases": [
+            "unreal candy"
+          ]
+        },
+        {
+          "text": "YumEarth",
+          "count": 1,
+          "aliases": [
+            "yum earth"
+          ]
+        },
+        {
+          "text": "Chupa Chups",
+          "count": 1
+        },
+        {
+          "text": "Cloetta",
+          "count": 1
+        },
+        {
+          "text": "Fini",
+          "count": 1,
+          "aliases": [
+            "fini gummies"
+          ]
+        },
+        {
+          "text": "Vidal",
+          "count": 1,
+          "aliases": [
+            "vidal candies",
+            "vidal gummies"
+          ]
+        },
+        {
+          "text": "De la Rosa",
+          "count": 1,
+          "aliases": [
+            "dulces de la rosa",
+            "mazapan de la rosa"
+          ]
+        },
+        {
+          "text": "Vero",
+          "count": 1,
+          "aliases": [
+            "dulces vero",
+            "vero candy"
+          ]
+        },
+        {
+          "text": "Sonric's",
+          "count": 1
+        },
+        {
+          "text": "Zachary Confections",
+          "count": 1,
+          "aliases": [
+            "zachary",
+            "zachary candy"
+          ]
+        },
+        {
+          "text": "Wilbur Chocolate",
+          "count": 1,
+          "aliases": [
+            "wilbur"
+          ]
+        },
+        {
+          "text": "Maynards",
+          "count": 1,
+          "aliases": [
+            "maynards bassetts"
+          ]
+        },
+        {
+          "text": "Tunnock's",
+          "count": 1
+        },
+        {
+          "text": "Parle",
+          "count": 1,
+          "aliases": [
+            "parle products",
+            "parle agro"
+          ]
+        },
+        {
+          "text": "Roshen",
+          "count": 1
+        },
+        {
+          "text": "Ülker",
+          "count": 1
+        },
+        {
+          "text": "Sweet's Candy Company",
+          "count": 1
+        },
+        {
+          "text": "Leaf",
+          "count": 1,
+          "aliases": [
+            "leaf brands",
+            "leaf candy company"
+          ]
+        },
+        {
+          "text": "Heath",
+          "count": 1,
+          "aliases": [
+            "l s heath",
+            "ls heath and sons",
+            "heath bar"
+          ]
+        },
+        {
+          "text": "Andes",
+          "count": 1,
+          "aliases": [
+            "andes candies",
+            "andes mints"
+          ]
+        },
+        {
+          "text": "Laura Secord",
+          "count": 1
+        },
+        {
+          "text": "Purdys",
+          "count": 1,
+          "aliases": [
+            "purdys chocolatier",
+            "purdy"
+          ]
+        },
+        {
+          "text": "Ganong",
+          "count": 1,
+          "aliases": [
+            "ganong bros"
+          ]
+        },
+        {
+          "text": "Orion",
+          "count": 1,
+          "aliases": [
+            "orion confectionery"
+          ]
+        },
+        {
+          "text": "Perugina",
+          "count": 1
+        },
+        {
+          "text": "Bob's Candies",
+          "count": 1,
+          "aliases": [
+            "bobs candy canes",
+            "bobs candy"
+          ]
+        },
+        {
+          "text": "Suchard",
+          "count": 1,
+          "aliases": [
+            "milka"
+          ]
+        },
+        {
+          "text": "Tobler",
+          "count": 1,
+          "aliases": [
+            "toblerone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p6",
+      "prompt": "Name a property used to describe dental materials",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Hardness",
+          "count": 128,
+          "aliases": [
+            "hard",
+            "surface hardness",
+            "microhardness",
+            "mohs hardness",
+            "mohs"
+          ]
+        },
+        {
+          "text": "Strength",
+          "count": 112,
+          "aliases": [
+            "material strength",
+            "fracture strength",
+            "fracture load"
+          ]
+        },
+        {
+          "text": "Compressive strength",
+          "count": 64,
+          "aliases": [
+            "compression strength",
+            "compressive"
+          ]
+        },
+        {
+          "text": "Tensile strength",
+          "count": 58,
+          "aliases": [
+            "tensile",
+            "tension strength"
+          ]
+        },
+        {
+          "text": "Biocompatibility",
+          "count": 45,
+          "aliases": [
+            "biocompatible",
+            "bio compatibility",
+            "biological compatibility",
+            "tissue compatibility",
+            "compatibility"
+          ]
+        },
+        {
+          "text": "Elastic modulus",
+          "count": 38,
+          "aliases": [
+            "modulus of elasticity",
+            "youngs modulus",
+            "elasticity modulus",
+            "modulus",
+            "e modulus"
+          ]
+        },
+        {
+          "text": "Flexural strength",
+          "count": 33,
+          "aliases": [
+            "flexural",
+            "bending strength",
+            "modulus of rupture",
+            "transverse strength",
+            "flexure strength"
+          ]
+        },
+        {
+          "text": "Elasticity",
+          "count": 25,
+          "aliases": [
+            "elastic",
+            "elastic behavior"
+          ]
+        },
+        {
+          "text": "Toughness",
+          "count": 21,
+          "aliases": [
+            "tough"
+          ]
+        },
+        {
+          "text": "Brittleness",
+          "count": 18,
+          "aliases": [
+            "brittle"
+          ]
+        },
+        {
+          "text": "Fracture toughness",
+          "count": 18,
+          "aliases": [
+            "fracture resistance",
+            "kic",
+            "k1c"
+          ]
+        },
+        {
+          "text": "Ductility",
+          "count": 16,
+          "aliases": [
+            "ductile"
+          ]
+        },
+        {
+          "text": "Stiffness",
+          "count": 16,
+          "aliases": [
+            "rigidity",
+            "rigid",
+            "stiff"
+          ]
+        },
+        {
+          "text": "Durability",
+          "count": 15,
+          "aliases": [
+            "durable",
+            "longevity",
+            "lifespan",
+            "life span",
+            "service life"
+          ]
+        },
+        {
+          "text": "Wear resistance",
+          "count": 15,
+          "aliases": [
+            "wear",
+            "abrasion resistance",
+            "wear rate"
+          ]
+        },
+        {
+          "text": "Bond strength",
+          "count": 14,
+          "aliases": [
+            "adhesion",
+            "bonding strength",
+            "shear bond strength",
+            "microtensile bond strength",
+            "adhesive strength"
+          ]
+        },
+        {
+          "text": "Thermal conductivity",
+          "count": 13,
+          "aliases": [
+            "conductivity",
+            "heat conductivity",
+            "thermal conduction",
+            "thermal insulation",
+            "insulation",
+            "insulating"
+          ]
+        },
+        {
+          "text": "Thermal expansion",
+          "count": 13,
+          "aliases": [
+            "coefficient of thermal expansion",
+            "cte",
+            "coefficient of expansion",
+            "expansion",
+            "thermal expansion coefficient"
+          ]
+        },
+        {
+          "text": "Polymerization shrinkage",
+          "count": 13,
+          "aliases": [
+            "shrinkage",
+            "curing shrinkage",
+            "polymerisation shrinkage",
+            "setting shrinkage",
+            "volumetric shrinkage",
+            "contraction",
+            "polymerization contraction"
+          ]
+        },
+        {
+          "text": "Malleability",
+          "count": 12,
+          "aliases": [
+            "malleable"
+          ]
+        },
+        {
+          "text": "Shear strength",
+          "count": 12,
+          "aliases": [
+            "shear"
+          ]
+        },
+        {
+          "text": "Viscosity",
+          "count": 12,
+          "aliases": [
+            "viscous",
+            "consistency"
+          ]
+        },
+        {
+          "text": "Setting time",
+          "count": 10,
+          "aliases": [
+            "set time",
+            "setting",
+            "curing time",
+            "cure time"
+          ]
+        },
+        {
+          "text": "Radiopacity",
+          "count": 10,
+          "aliases": [
+            "radiopaque",
+            "radiodensity",
+            "radiolucency",
+            "radiolucent",
+            "radiodense"
+          ]
+        },
+        {
+          "text": "Translucency",
+          "count": 10,
+          "aliases": [
+            "translucent",
+            "translucency parameter",
+            "light transmission"
+          ]
+        },
+        {
+          "text": "Esthetics",
+          "count": 10,
+          "aliases": [
+            "aesthetics",
+            "appearance",
+            "natural appearance"
+          ]
+        },
+        {
+          "text": "Fatigue",
+          "count": 8,
+          "aliases": [
+            "fatigue strength",
+            "fatigue resistance",
+            "fatigue limit",
+            "endurance limit",
+            "cyclic fatigue"
+          ]
+        },
+        {
+          "text": "Resilience",
+          "count": 8,
+          "aliases": [
+            "resilient",
+            "modulus of resilience",
+            "resiliency"
+          ]
+        },
+        {
+          "text": "Yield strength",
+          "count": 8,
+          "aliases": [
+            "yield point",
+            "yield stress",
+            "offset yield strength",
+            "yield"
+          ]
+        },
+        {
+          "text": "Density",
+          "count": 8,
+          "aliases": [
+            "dense",
+            "specific gravity",
+            "weight"
+          ]
+        },
+        {
+          "text": "Dimensional stability",
+          "count": 8,
+          "aliases": [
+            "dimensional change",
+            "dimensional accuracy"
+          ]
+        },
+        {
+          "text": "Flexibility",
+          "count": 8,
+          "aliases": [
+            "flexible",
+            "pliability",
+            "pliable"
+          ]
+        },
+        {
+          "text": "Solubility",
+          "count": 8,
+          "aliases": [
+            "soluble",
+            "water solubility",
+            "disintegration"
+          ]
+        },
+        {
+          "text": "Corrosion resistance",
+          "count": 8,
+          "aliases": [
+            "corrosion",
+            "corrosive",
+            "corrosion resistant"
+          ]
+        },
+        {
+          "text": "Flow",
+          "count": 6,
+          "aliases": [
+            "flowability",
+            "flowable"
+          ]
+        },
+        {
+          "text": "Working time",
+          "count": 6,
+          "aliases": [
+            "work time",
+            "gel time"
+          ]
+        },
+        {
+          "text": "Plasticity",
+          "count": 6,
+          "aliases": [
+            "plastic deformation",
+            "plastic"
+          ]
+        },
+        {
+          "text": "Stress",
+          "count": 6,
+          "aliases": [
+            "mechanical stress"
+          ]
+        },
+        {
+          "text": "Melting point",
+          "count": 6,
+          "aliases": [
+            "melting temperature",
+            "fusion temperature",
+            "melting range",
+            "fusion range"
+          ]
+        },
+        {
+          "text": "Opacity",
+          "count": 5,
+          "aliases": [
+            "opaque",
+            "contrast ratio"
+          ]
+        },
+        {
+          "text": "Creep",
+          "count": 5,
+          "aliases": [
+            "creep resistance"
+          ]
+        },
+        {
+          "text": "Strain",
+          "count": 5,
+          "aliases": [
+            "mechanical strain"
+          ]
+        },
+        {
+          "text": "Water sorption",
+          "count": 5,
+          "aliases": [
+            "sorption",
+            "absorption",
+            "water absorption",
+            "hygroscopic"
+          ]
+        },
+        {
+          "text": "Color stability",
+          "count": 4,
+          "aliases": [
+            "colour stability",
+            "stain resistance",
+            "discoloration resistance"
+          ]
+        },
+        {
+          "text": "Proportional limit",
+          "count": 4,
+          "aliases": [
+            "proportional"
+          ]
+        },
+        {
+          "text": "Elastic limit",
+          "count": 4,
+          "aliases": [
+            "limit of elasticity"
+          ]
+        },
+        {
+          "text": "Ultimate strength",
+          "count": 4,
+          "aliases": [
+            "ultimate tensile strength",
+            "uts"
+          ]
+        },
+        {
+          "text": "Thermal diffusivity",
+          "count": 4,
+          "aliases": [
+            "diffusivity"
+          ]
+        },
+        {
+          "text": "Wettability",
+          "count": 4,
+          "aliases": [
+            "wetting",
+            "contact angle",
+            "surface energy",
+            "surface tension"
+          ]
+        },
+        {
+          "text": "Viscoelasticity",
+          "count": 4,
+          "aliases": [
+            "viscoelastic"
+          ]
+        },
+        {
+          "text": "Vickers hardness",
+          "count": 4,
+          "aliases": [
+            "vickers",
+            "vhn",
+            "vickers hardness number"
+          ]
+        },
+        {
+          "text": "Knoop hardness",
+          "count": 4,
+          "aliases": [
+            "knoop",
+            "khn",
+            "knoop hardness number"
+          ]
+        },
+        {
+          "text": "Surface roughness",
+          "count": 4,
+          "aliases": [
+            "roughness",
+            "ra",
+            "smoothness",
+            "texture",
+            "surface texture"
+          ]
+        },
+        {
+          "text": "Porosity",
+          "count": 4,
+          "aliases": [
+            "porous"
+          ]
+        },
+        {
+          "text": "Color",
+          "count": 4,
+          "aliases": [
+            "colour",
+            "shade",
+            "hue",
+            "value",
+            "chroma"
+          ]
+        },
+        {
+          "text": "Fluoride release",
+          "count": 4,
+          "aliases": [
+            "fluoride releasing",
+            "fluoride recharge",
+            "releases fluoride",
+            "fluoride"
+          ]
+        },
+        {
+          "text": "Percent elongation",
+          "count": 3,
+          "aliases": [
+            "elongation",
+            "percentage elongation"
+          ]
+        },
+        {
+          "text": "Poisson's ratio",
+          "count": 3,
+          "aliases": [
+            "poisson ratio"
+          ]
+        },
+        {
+          "text": "Setting expansion",
+          "count": 3,
+          "aliases": [
+            "hygroscopic expansion"
+          ]
+        },
+        {
+          "text": "Film thickness",
+          "count": 3,
+          "aliases": [
+            "film"
+          ]
+        },
+        {
+          "text": "Thixotropy",
+          "count": 3,
+          "aliases": [
+            "thixotropic",
+            "shear thinning",
+            "pseudoplastic",
+            "pseudoplasticity"
+          ]
+        },
+        {
+          "text": "Tear strength",
+          "count": 3,
+          "aliases": [
+            "tear resistance"
+          ]
+        },
+        {
+          "text": "Impact strength",
+          "count": 3,
+          "aliases": [
+            "impact resistance"
+          ]
+        },
+        {
+          "text": "Depth of cure",
+          "count": 3,
+          "aliases": [
+            "cure depth",
+            "curing depth"
+          ]
+        },
+        {
+          "text": "Deformation",
+          "count": 3,
+          "aliases": [
+            "permanent deformation"
+          ]
+        },
+        {
+          "text": "Bioactivity",
+          "count": 3,
+          "aliases": [
+            "bioactive",
+            "bio activity"
+          ]
+        },
+        {
+          "text": "Marginal adaptation",
+          "count": 3,
+          "aliases": [
+            "marginal fit",
+            "marginal seal",
+            "microleakage",
+            "marginal integrity",
+            "seal",
+            "sealing ability",
+            "leakage"
+          ]
+        },
+        {
+          "text": "Handling",
+          "count": 3,
+          "aliases": [
+            "handling properties",
+            "ease of use",
+            "ease of handling",
+            "manipulation"
+          ]
+        },
+        {
+          "text": "Specific heat",
+          "count": 2,
+          "aliases": [
+            "heat capacity",
+            "specific heat capacity"
+          ]
+        },
+        {
+          "text": "Stress relaxation",
+          "count": 2,
+          "aliases": [
+            "relaxation"
+          ]
+        },
+        {
+          "text": "Elastic recovery",
+          "count": 2,
+          "aliases": [
+            "recovery from deformation"
+          ]
+        },
+        {
+          "text": "Diametral tensile strength",
+          "count": 2,
+          "aliases": [
+            "dts",
+            "brazilian test",
+            "indirect tensile strength"
+          ]
+        },
+        {
+          "text": "Brinell hardness",
+          "count": 2,
+          "aliases": [
+            "brinell",
+            "bhn"
+          ]
+        },
+        {
+          "text": "Polishability",
+          "count": 2,
+          "aliases": [
+            "gloss retention",
+            "gloss",
+            "luster",
+            "lustre"
+          ]
+        },
+        {
+          "text": "Fluorescence",
+          "count": 2,
+          "aliases": [
+            "fluorescent"
+          ]
+        },
+        {
+          "text": "Opalescence",
+          "count": 2,
+          "aliases": [
+            "opalescent"
+          ]
+        },
+        {
+          "text": "Electrical conductivity",
+          "count": 2,
+          "aliases": [
+            "galvanism",
+            "galvanic",
+            "electrical resistance"
+          ]
+        },
+        {
+          "text": "Rheology",
+          "count": 2,
+          "aliases": [
+            "rheological"
+          ]
+        },
+        {
+          "text": "Detail reproduction",
+          "count": 2,
+          "aliases": [
+            "surface detail",
+            "reproduction of detail"
+          ]
+        },
+        {
+          "text": "Abrasiveness",
+          "count": 2,
+          "aliases": [
+            "abrasivity",
+            "abrasive"
+          ]
+        },
+        {
+          "text": "Tarnish resistance",
+          "count": 2,
+          "aliases": [
+            "tarnish"
+          ]
+        },
+        {
+          "text": "Cytotoxicity",
+          "count": 2,
+          "aliases": [
+            "toxicity",
+            "toxic",
+            "nontoxic",
+            "non toxic"
+          ]
+        },
+        {
+          "text": "Antibacterial",
+          "count": 2,
+          "aliases": [
+            "antibacterial properties",
+            "antimicrobial",
+            "antibacterial activity"
+          ]
+        },
+        {
+          "text": "Chemical stability",
+          "count": 2,
+          "aliases": [
+            "stability",
+            "chemical resistance",
+            "inertness",
+            "inert"
+          ]
+        },
+        {
+          "text": "Superelasticity",
+          "count": 2,
+          "aliases": [
+            "superelastic",
+            "pseudoelasticity",
+            "pseudoelastic"
+          ]
+        },
+        {
+          "text": "Shape memory",
+          "count": 2,
+          "aliases": [
+            "shape memory effect",
+            "memory"
+          ]
+        },
+        {
+          "text": "Springback",
+          "count": 2,
+          "aliases": [
+            "spring back",
+            "maximum elastic deflection",
+            "range"
+          ]
+        },
+        {
+          "text": "Hydrophilicity",
+          "count": 2,
+          "aliases": [
+            "hydrophilic",
+            "hydrophobic",
+            "hydrophobicity",
+            "moisture tolerance"
+          ]
+        },
+        {
+          "text": "Glass transition temperature",
+          "count": 1,
+          "aliases": [
+            "tg",
+            "glass transition"
+          ]
+        },
+        {
+          "text": "Rockwell hardness",
+          "count": 1,
+          "aliases": [
+            "rockwell"
+          ]
+        },
+        {
+          "text": "Shore hardness",
+          "count": 1,
+          "aliases": [
+            "shore a",
+            "shore a hardness",
+            "durometer"
+          ]
+        },
+        {
+          "text": "Refractive index",
+          "count": 1,
+          "aliases": [
+            "refraction",
+            "index of refraction"
+          ]
+        },
+        {
+          "text": "Sag resistance",
+          "count": 1,
+          "aliases": [
+            "sag"
+          ]
+        },
+        {
+          "text": "Castability",
+          "count": 1,
+          "aliases": [
+            "castable"
+          ]
+        },
+        {
+          "text": "Formability",
+          "count": 1,
+          "aliases": [
+            "formable",
+            "bendability"
+          ]
+        },
+        {
+          "text": "Coefficient of friction",
+          "count": 1,
+          "aliases": [
+            "friction",
+            "frictional resistance"
+          ]
+        },
+        {
+          "text": "Exothermic reaction",
+          "count": 1,
+          "aliases": [
+            "exotherm",
+            "exothermic",
+            "heat of polymerization",
+            "heat generation"
+          ]
+        },
+        {
+          "text": "Packability",
+          "count": 1,
+          "aliases": [
+            "packable",
+            "condensability"
+          ]
+        },
+        {
+          "text": "Metamerism",
+          "count": 1
+        },
+        {
+          "text": "Machinability",
+          "count": 1,
+          "aliases": [
+            "millability",
+            "machinable"
+          ]
+        },
+        {
+          "text": "Torsional strength",
+          "count": 1,
+          "aliases": [
+            "torsion",
+            "torsional resistance"
+          ]
+        },
+        {
+          "text": "Allergenicity",
+          "count": 1,
+          "aliases": [
+            "allergy",
+            "allergenic",
+            "allergic potential"
+          ]
+        },
+        {
+          "text": "Retention",
+          "count": 1,
+          "aliases": [
+            "retentive strength",
+            "retentiveness"
+          ]
+        },
+        {
+          "text": "Degree of conversion",
+          "count": 1,
+          "aliases": [
+            "dc",
+            "monomer conversion",
+            "conversion"
+          ]
+        },
+        {
+          "text": "Anisotropy",
+          "count": 1,
+          "aliases": [
+            "anisotropic",
+            "isotropy",
+            "isotropic"
+          ]
+        },
+        {
+          "text": "Degradation",
+          "count": 1,
+          "aliases": [
+            "hydrolytic degradation",
+            "biodegradation",
+            "biodegradability"
+          ]
+        },
+        {
+          "text": "Shrinkage stress",
+          "count": 1,
+          "aliases": [
+            "polymerization stress",
+            "contraction stress",
+            "polymerisation stress"
+          ]
+        },
+        {
+          "text": "Flexural modulus",
+          "count": 1,
+          "aliases": [
+            "bending modulus"
+          ]
+        },
+        {
+          "text": "Shear modulus",
+          "count": 1,
+          "aliases": [
+            "modulus of rigidity"
+          ]
+        },
+        {
+          "text": "Osteoconductivity",
+          "count": 1,
+          "aliases": [
+            "osteoconductive",
+            "osseoconductive",
+            "osseointegration",
+            "osteoinductive",
+            "osteoinductivity"
+          ]
+        },
+        {
+          "text": "pH",
+          "count": 1,
+          "aliases": [
+            "acidity",
+            "alkalinity",
+            "ph value"
+          ]
+        },
+        {
+          "text": "Fineness",
+          "count": 1,
+          "aliases": [
+            "karat",
+            "carat",
+            "gold content",
+            "purity"
+          ]
+        },
+        {
+          "text": "Nobility",
+          "count": 1,
+          "aliases": [
+            "noble metal content",
+            "noble",
+            "high noble"
+          ]
+        },
+        {
+          "text": "Grain size",
+          "count": 1,
+          "aliases": [
+            "grain structure",
+            "grain refinement"
+          ]
+        },
+        {
+          "text": "Solderability",
+          "count": 1,
+          "aliases": [
+            "weldability",
+            "solderable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d22p7",
+      "prompt": "Name a shade or word for white",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Ivory",
+          "count": 185,
+          "aliases": [
+            "ivorie",
+            "ivery",
+            "ivory white"
+          ]
+        },
+        {
+          "text": "Cream",
+          "count": 127,
+          "aliases": [
+            "creme",
+            "cream white",
+            "creamy",
+            "whipped cream",
+            "creamy white"
+          ]
+        },
+        {
+          "text": "Off-white",
+          "count": 100,
+          "aliases": [
+            "offwhite"
+          ]
+        },
+        {
+          "text": "Eggshell",
+          "count": 90,
+          "aliases": [
+            "egg shell",
+            "eggshell white",
+            "egg white"
+          ]
+        },
+        {
+          "text": "Snow",
+          "count": 80,
+          "aliases": [
+            "snow white",
+            "snowy",
+            "snowwhite"
+          ]
+        },
+        {
+          "text": "Pearl",
+          "count": 65,
+          "aliases": [
+            "pearly",
+            "pearl white",
+            "pearlescent",
+            "pearly white",
+            "mother of pearl",
+            "nacre",
+            "nacreous"
+          ]
+        },
+        {
+          "text": "Alabaster",
+          "count": 50,
+          "aliases": [
+            "alabaster white",
+            "alabastor"
+          ]
+        },
+        {
+          "text": "Bone",
+          "count": 40,
+          "aliases": [
+            "bone white"
+          ]
+        },
+        {
+          "text": "Chalk",
+          "count": 32,
+          "aliases": [
+            "chalky",
+            "chalk white"
+          ]
+        },
+        {
+          "text": "Linen",
+          "count": 21,
+          "aliases": [
+            "linen white"
+          ]
+        },
+        {
+          "text": "Milk",
+          "count": 20,
+          "aliases": [
+            "milky",
+            "milk white",
+            "milky white",
+            "milk glass"
+          ]
+        },
+        {
+          "text": "Porcelain",
+          "count": 20,
+          "aliases": [
+            "porcelain white"
+          ]
+        },
+        {
+          "text": "Vanilla",
+          "count": 12,
+          "aliases": [
+            "vanilla white"
+          ]
+        },
+        {
+          "text": "Ghost white",
+          "count": 10,
+          "aliases": [
+            "ghost",
+            "ghostly",
+            "ghostly white"
+          ]
+        },
+        {
+          "text": "Pale",
+          "count": 10,
+          "aliases": [
+            "pallid",
+            "pallor",
+            "wan",
+            "pale white"
+          ]
+        },
+        {
+          "text": "Pure white",
+          "count": 8,
+          "aliases": [
+            "pure"
+          ]
+        },
+        {
+          "text": "Bright white",
+          "count": 8,
+          "aliases": [
+            "brilliant white",
+            "optic white",
+            "optical white",
+            "super white",
+            "extra white",
+            "ultra white"
+          ]
+        },
+        {
+          "text": "Antique white",
+          "count": 6,
+          "aliases": [
+            "antique"
+          ]
+        },
+        {
+          "text": "Ecru",
+          "count": 6,
+          "aliases": [
+            "ecru white"
+          ]
+        },
+        {
+          "text": "Titanium white",
+          "count": 5,
+          "aliases": [
+            "titanium"
+          ]
+        },
+        {
+          "text": "Frost",
+          "count": 5,
+          "aliases": [
+            "frosty",
+            "frosted",
+            "frost white"
+          ]
+        },
+        {
+          "text": "Blanc",
+          "count": 4,
+          "aliases": [
+            "blanco",
+            "blanca",
+            "bianco",
+            "branco",
+            "blanche"
+          ]
+        },
+        {
+          "text": "Cotton",
+          "count": 4,
+          "aliases": [
+            "cotton white"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 4,
+          "aliases": [
+            "coconut white"
+          ]
+        },
+        {
+          "text": "Paper",
+          "count": 4,
+          "aliases": [
+            "paper white"
+          ]
+        },
+        {
+          "text": "Platinum",
+          "count": 3,
+          "aliases": [
+            "platinum white",
+            "platinum blonde"
+          ]
+        },
+        {
+          "text": "Ashen",
+          "count": 3,
+          "aliases": [
+            "ashy",
+            "ash white"
+          ]
+        },
+        {
+          "text": "Lily-white",
+          "count": 3,
+          "aliases": [
+            "lily",
+            "lilywhite"
+          ]
+        },
+        {
+          "text": "Magnolia",
+          "count": 3,
+          "aliases": [
+            "magnolia white"
+          ]
+        },
+        {
+          "text": "Cloud",
+          "count": 3,
+          "aliases": [
+            "cloud white",
+            "cloudy white"
+          ]
+        },
+        {
+          "text": "Bleached",
+          "count": 3,
+          "aliases": [
+            "bleach",
+            "bleach white"
+          ]
+        },
+        {
+          "text": "Ice",
+          "count": 3,
+          "aliases": [
+            "icy",
+            "ice white"
+          ]
+        },
+        {
+          "text": "Pasty",
+          "count": 3,
+          "aliases": [
+            "pasty white"
+          ]
+        },
+        {
+          "text": "Albino",
+          "count": 2,
+          "aliases": [
+            "albinism"
+          ]
+        },
+        {
+          "text": "Seashell",
+          "count": 2,
+          "aliases": [
+            "sea shell"
+          ]
+        },
+        {
+          "text": "Whitewash",
+          "count": 2,
+          "aliases": [
+            "white wash",
+            "whitewashed"
+          ]
+        },
+        {
+          "text": "White smoke",
+          "count": 2,
+          "aliases": [
+            "whitesmoke",
+            "smoke white"
+          ]
+        },
+        {
+          "text": "Swan",
+          "count": 2,
+          "aliases": [
+            "swan white"
+          ]
+        },
+        {
+          "text": "Dove",
+          "count": 2,
+          "aliases": [
+            "dove white",
+            "white dove"
+          ]
+        },
+        {
+          "text": "Marshmallow",
+          "count": 2,
+          "aliases": [
+            "marshmallow white"
+          ]
+        },
+        {
+          "text": "Sugar",
+          "count": 2,
+          "aliases": [
+            "sugar white"
+          ]
+        },
+        {
+          "text": "Hollywood white",
+          "count": 2,
+          "aliases": [
+            "hollywood"
+          ]
+        },
+        {
+          "text": "Winter white",
+          "count": 2,
+          "aliases": [
+            "winter"
+          ]
+        },
+        {
+          "text": "Arctic white",
+          "count": 2,
+          "aliases": [
+            "arctic"
+          ]
+        },
+        {
+          "text": "Parchment",
+          "count": 2,
+          "aliases": [
+            "parchment white"
+          ]
+        },
+        {
+          "text": "Silk",
+          "count": 2,
+          "aliases": [
+            "silk white",
+            "silky"
+          ]
+        },
+        {
+          "text": "Almond",
+          "count": 2,
+          "aliases": [
+            "almond white"
+          ]
+        },
+        {
+          "text": "Oyster",
+          "count": 2,
+          "aliases": [
+            "oyster white"
+          ]
+        },
+        {
+          "text": "Weiss",
+          "count": 1,
+          "aliases": [
+            "weiß",
+            "weis"
+          ]
+        },
+        {
+          "text": "Shiro",
+          "count": 1,
+          "aliases": [
+            "shiroi"
+          ]
+        },
+        {
+          "text": "Floral white",
+          "count": 1,
+          "aliases": [
+            "floral"
+          ]
+        },
+        {
+          "text": "Old lace",
+          "count": 1,
+          "aliases": [
+            "lace"
+          ]
+        },
+        {
+          "text": "Navajo white",
+          "count": 1,
+          "aliases": [
+            "navajo"
+          ]
+        },
+        {
+          "text": "Mint cream",
+          "count": 1,
+          "aliases": [
+            "mintcream"
+          ]
+        },
+        {
+          "text": "Chantilly lace",
+          "count": 1,
+          "aliases": [
+            "chantilly"
+          ]
+        },
+        {
+          "text": "Blanched",
+          "count": 1,
+          "aliases": [
+            "blanch"
+          ]
+        },
+        {
+          "text": "Opal",
+          "count": 1,
+          "aliases": [
+            "opal white",
+            "opaline"
+          ]
+        },
+        {
+          "text": "Salt",
+          "count": 1,
+          "aliases": [
+            "salt white"
+          ]
+        },
+        {
+          "text": "Rice",
+          "count": 1,
+          "aliases": [
+            "rice white"
+          ]
+        },
+        {
+          "text": "Flour",
+          "count": 1,
+          "aliases": [
+            "flour white"
+          ]
+        },
+        {
+          "text": "Zinc white",
+          "count": 1,
+          "aliases": [
+            "zinc",
+            "chinese white"
+          ]
+        },
+        {
+          "text": "Lead white",
+          "count": 1,
+          "aliases": [
+            "flake white",
+            "flake",
+            "cremnitz white"
+          ]
+        },
+        {
+          "text": "Hoary",
+          "count": 1,
+          "aliases": [
+            "hoar"
+          ]
+        },
+        {
+          "text": "Argent",
+          "count": 1,
+          "aliases": [
+            "argent white"
+          ]
+        },
+        {
+          "text": "Niveous",
+          "count": 1,
+          "aliases": [
+            "nivean"
+          ]
+        },
+        {
+          "text": "Albescent",
+          "count": 1,
+          "aliases": [
+            "albescence"
+          ]
+        },
+        {
+          "text": "Lactescent",
+          "count": 1,
+          "aliases": [
+            "lacteous"
+          ]
+        },
+        {
+          "text": "Canvas",
+          "count": 1,
+          "aliases": [
+            "canvas white"
+          ]
+        },
+        {
+          "text": "Satin",
+          "count": 1,
+          "aliases": [
+            "satin white"
+          ]
+        },
+        {
+          "text": "Gardenia",
+          "count": 1,
+          "aliases": [
+            "gardenia white"
+          ]
+        },
+        {
+          "text": "Daisy",
+          "count": 1,
+          "aliases": [
+            "daisy white"
+          ]
+        },
+        {
+          "text": "Polar white",
+          "count": 1,
+          "aliases": [
+            "polar"
+          ]
+        },
+        {
+          "text": "Glacier white",
+          "count": 1,
+          "aliases": [
+            "glacier"
+          ]
+        },
+        {
+          "text": "Diamond white",
+          "count": 1,
+          "aliases": [
+            "diamond"
+          ]
+        },
+        {
+          "text": "Isabelline",
+          "count": 1,
+          "aliases": [
+            "isabella",
+            "isabelline white"
+          ]
+        },
+        {
+          "text": "B1",
+          "count": 1,
+          "aliases": [
+            "vita b1",
+            "b1 shade"
+          ]
+        },
+        {
+          "text": "Champagne",
+          "count": 1
+        },
+        {
+          "text": "Bisque",
+          "count": 1,
+          "aliases": [
+            "bisque white"
+          ]
+        },
+        {
+          "text": "Muslin",
+          "count": 1
+        },
+        {
+          "text": "Biscuit",
+          "count": 1
+        },
+        {
+          "text": "Candid",
+          "count": 1
+        },
+        {
+          "text": "Whitish",
+          "count": 1,
+          "aliases": [
+            "whiteish"
+          ]
+        },
+        {
+          "text": "Fair",
+          "count": 1,
+          "aliases": [
+            "fair skinned"
+          ]
+        },
+        {
+          "text": "Waxen",
+          "count": 1,
+          "aliases": [
+            "waxy"
+          ]
+        },
+        {
+          "text": "Swiss coffee",
+          "count": 1
+        },
+        {
+          "text": "Alpine white",
+          "count": 1,
+          "aliases": [
+            "alpine"
+          ]
+        },
+        {
+          "text": "Buttermilk",
+          "count": 1
+        },
+        {
+          "text": "China white",
+          "count": 1,
+          "aliases": [
+            "china",
+            "bone china"
+          ]
+        },
+        {
+          "text": "Lavender blush",
+          "count": 1
+        },
+        {
+          "text": "Honeydew",
+          "count": 1
+        },
+        {
+          "text": "Bleach shade",
+          "count": 1,
+          "aliases": [
+            "bl1",
+            "bl2",
+            "bl3",
+            "bl4"
+          ]
+        },
+        {
+          "text": "Safed",
+          "count": 1,
+          "aliases": [
+            "safaid"
+          ]
+        },
+        {
+          "text": "Simply white",
+          "count": 1
+        },
+        {
+          "text": "Cosmic latte",
+          "count": 1
+        },
+        {
+          "text": "Baby powder",
+          "count": 1,
+          "aliases": [
+            "powder white",
+            "baby powder white"
+          ]
+        },
+        {
+          "text": "Anti-flash white",
+          "count": 1,
+          "aliases": [
+            "antiflash white"
+          ]
+        },
+        {
+          "text": "Soft white",
+          "count": 1,
+          "aliases": [
+            "warm white"
+          ]
+        },
+        {
+          "text": "Cool white",
+          "count": 1,
+          "aliases": [
+            "daylight white",
+            "daylight"
+          ]
+        },
+        {
+          "text": "Marble",
+          "count": 1,
+          "aliases": [
+            "marble white"
+          ]
+        },
+        {
+          "text": "Plaster",
+          "count": 1,
+          "aliases": [
+            "plaster white"
+          ]
+        },
+        {
+          "text": "Vellum",
+          "count": 1,
+          "aliases": [
+            "vellum white"
+          ]
+        },
+        {
+          "text": "Etiolated",
+          "count": 1,
+          "aliases": [
+            "etiolation"
+          ]
+        },
+        {
+          "text": "A1",
+          "count": 1,
+          "aliases": [
+            "vita a1",
+            "a1 shade"
+          ]
+        },
+        {
+          "text": "Bai",
+          "count": 1,
+          "aliases": [
+            "bái"
+          ]
+        },
+        {
+          "text": "Bely",
+          "count": 1,
+          "aliases": [
+            "belyi",
+            "belyy",
+            "beliy"
+          ]
+        },
+        {
+          "text": "Abyad",
+          "count": 1,
+          "aliases": [
+            "abiad"
+          ]
+        },
+        {
+          "text": "Beyaz",
+          "count": 1
+        },
+        {
+          "text": "Putih",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

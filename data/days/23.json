@@ -1,0 +1,5866 @@
+{
+  "day": 23,
+  "prompts": [
+    {
+      "id": "d23p1",
+      "prompt": "Name a store where you can buy toothpaste",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Walmart",
+          "count": 210,
+          "aliases": [
+            "wal-mart",
+            "walmart supercenter",
+            "walmart neighborhood market",
+            "wallmart"
+          ]
+        },
+        {
+          "text": "Target",
+          "count": 132,
+          "aliases": [
+            "targe",
+            "tarjay",
+            "targett"
+          ]
+        },
+        {
+          "text": "CVS",
+          "count": 118,
+          "aliases": [
+            "cvs pharmacy",
+            "cvs health"
+          ]
+        },
+        {
+          "text": "Walgreens",
+          "count": 108,
+          "aliases": [
+            "walgreens pharmacy",
+            "walgreen drugstore"
+          ]
+        },
+        {
+          "text": "Costco",
+          "count": 65,
+          "aliases": [
+            "cosco",
+            "costco wholesale"
+          ]
+        },
+        {
+          "text": "Rite Aid",
+          "count": 35,
+          "aliases": [
+            "riteaid",
+            "right aid"
+          ]
+        },
+        {
+          "text": "Kroger",
+          "count": 32
+        },
+        {
+          "text": "Amazon",
+          "count": 32,
+          "aliases": [
+            "amazon.com",
+            "amazoncom",
+            "amazon fresh",
+            "online",
+            "amazon prime"
+          ]
+        },
+        {
+          "text": "Dollar Tree",
+          "count": 22,
+          "aliases": [
+            "dollartree"
+          ]
+        },
+        {
+          "text": "Grocery store",
+          "count": 20,
+          "aliases": [
+            "grocery",
+            "supermarket",
+            "market",
+            "food store",
+            "grocer"
+          ]
+        },
+        {
+          "text": "Dollar General",
+          "count": 16,
+          "aliases": [
+            "dollar gen",
+            "dg"
+          ]
+        },
+        {
+          "text": "Pharmacy",
+          "count": 16,
+          "aliases": [
+            "drugstore",
+            "drug store",
+            "chemist",
+            "apothecary"
+          ]
+        },
+        {
+          "text": "Sam's Club",
+          "count": 10,
+          "aliases": [
+            "sams"
+          ]
+        },
+        {
+          "text": "Publix",
+          "count": 8,
+          "aliases": [
+            "publix supermarket"
+          ]
+        },
+        {
+          "text": "H-E-B",
+          "count": 6,
+          "aliases": [
+            "heb"
+          ]
+        },
+        {
+          "text": "Safeway",
+          "count": 6,
+          "aliases": [
+            "safeway grocery"
+          ]
+        },
+        {
+          "text": "Meijer",
+          "count": 6
+        },
+        {
+          "text": "Convenience store",
+          "count": 5,
+          "aliases": [
+            "corner store",
+            "bodega",
+            "c-store",
+            "mini mart",
+            "minimart",
+            "corner shop"
+          ]
+        },
+        {
+          "text": "Whole Foods",
+          "count": 5,
+          "aliases": [
+            "whole foods market",
+            "whole paycheck"
+          ]
+        },
+        {
+          "text": "Aldi",
+          "count": 5,
+          "aliases": [
+            "aldis"
+          ]
+        },
+        {
+          "text": "Gas station",
+          "count": 4,
+          "aliases": [
+            "gas station store",
+            "truck stop",
+            "shell",
+            "chevron",
+            "exxon",
+            "mobil",
+            "bp",
+            "arco",
+            "ampm",
+            "valero"
+          ]
+        },
+        {
+          "text": "Dollar store",
+          "count": 4,
+          "aliases": [
+            "pound shop",
+            "pound store"
+          ]
+        },
+        {
+          "text": "BJ's",
+          "count": 4,
+          "aliases": [
+            "bjs wholesale",
+            "bj's wholesale club"
+          ]
+        },
+        {
+          "text": "Albertsons",
+          "count": 4
+        },
+        {
+          "text": "Trader Joe's",
+          "count": 4,
+          "aliases": [
+            "tjs"
+          ]
+        },
+        {
+          "text": "Family Dollar",
+          "count": 4,
+          "aliases": [
+            "family dollar store"
+          ]
+        },
+        {
+          "text": "Wegmans",
+          "count": 3
+        },
+        {
+          "text": "Duane Reade",
+          "count": 3,
+          "aliases": [
+            "duane reed"
+          ]
+        },
+        {
+          "text": "7-Eleven",
+          "count": 3,
+          "aliases": [
+            "seven eleven",
+            "711",
+            "7/11"
+          ]
+        },
+        {
+          "text": "Dentist office",
+          "count": 3,
+          "aliases": [
+            "dentist",
+            "dental office",
+            "dentists office",
+            "orthodontist"
+          ]
+        },
+        {
+          "text": "Lidl",
+          "count": 2,
+          "aliases": [
+            "lidl grocery"
+          ]
+        },
+        {
+          "text": "Food Lion",
+          "count": 2,
+          "aliases": [
+            "foodlion"
+          ]
+        },
+        {
+          "text": "ShopRite",
+          "count": 2,
+          "aliases": [
+            "shop rite"
+          ]
+        },
+        {
+          "text": "Stop & Shop",
+          "count": 2
+        },
+        {
+          "text": "Giant",
+          "count": 2,
+          "aliases": [
+            "giant food",
+            "giant food stores"
+          ]
+        },
+        {
+          "text": "Hy-Vee",
+          "count": 2,
+          "aliases": [
+            "hyvee"
+          ]
+        },
+        {
+          "text": "Kmart",
+          "count": 2,
+          "aliases": [
+            "k-mart"
+          ]
+        },
+        {
+          "text": "Boots",
+          "count": 2,
+          "aliases": [
+            "boots pharmacy"
+          ]
+        },
+        {
+          "text": "Tesco",
+          "count": 2,
+          "aliases": [
+            "tesco express"
+          ]
+        },
+        {
+          "text": "Shoppers Drug Mart",
+          "count": 2,
+          "aliases": [
+            "shoppers",
+            "shoppers drugmart",
+            "pharmaprix"
+          ]
+        },
+        {
+          "text": "Wawa",
+          "count": 2,
+          "aliases": [
+            "wawa store"
+          ]
+        },
+        {
+          "text": "Instacart",
+          "count": 2,
+          "aliases": [
+            "insta cart"
+          ]
+        },
+        {
+          "text": "Giant Eagle",
+          "count": 1,
+          "aliases": [
+            "gianteagle"
+          ]
+        },
+        {
+          "text": "Winn-Dixie",
+          "count": 1,
+          "aliases": [
+            "win dixie"
+          ]
+        },
+        {
+          "text": "Vons",
+          "count": 1,
+          "aliases": [
+            "vons grocery"
+          ]
+        },
+        {
+          "text": "Ralphs",
+          "count": 1
+        },
+        {
+          "text": "Fred Meyer",
+          "count": 1,
+          "aliases": [
+            "freddys"
+          ]
+        },
+        {
+          "text": "Harris Teeter",
+          "count": 1,
+          "aliases": [
+            "harris teeter grocery"
+          ]
+        },
+        {
+          "text": "Sprouts",
+          "count": 1,
+          "aliases": [
+            "sprouts farmers market"
+          ]
+        },
+        {
+          "text": "Jewel-Osco",
+          "count": 1,
+          "aliases": [
+            "jewel",
+            "osco"
+          ]
+        },
+        {
+          "text": "King Soopers",
+          "count": 1,
+          "aliases": [
+            "king supers"
+          ]
+        },
+        {
+          "text": "Smith's",
+          "count": 1,
+          "aliases": [
+            "smiths food and drug"
+          ]
+        },
+        {
+          "text": "Fry's",
+          "count": 1,
+          "aliases": [
+            "frys food"
+          ]
+        },
+        {
+          "text": "Big Lots",
+          "count": 1,
+          "aliases": [
+            "biglots"
+          ]
+        },
+        {
+          "text": "Five Below",
+          "count": 1,
+          "aliases": [
+            "5 below"
+          ]
+        },
+        {
+          "text": "TJ Maxx",
+          "count": 1,
+          "aliases": [
+            "tjmaxx",
+            "t j maxx"
+          ]
+        },
+        {
+          "text": "Marshalls",
+          "count": 1
+        },
+        {
+          "text": "Ross",
+          "count": 1,
+          "aliases": [
+            "ross dress for less"
+          ]
+        },
+        {
+          "text": "Superdrug",
+          "count": 1,
+          "aliases": [
+            "super drug"
+          ]
+        },
+        {
+          "text": "Sainsbury's",
+          "count": 1
+        },
+        {
+          "text": "Asda",
+          "count": 1,
+          "aliases": [
+            "asda supermarket"
+          ]
+        },
+        {
+          "text": "London Drugs",
+          "count": 1,
+          "aliases": [
+            "londondrugs"
+          ]
+        },
+        {
+          "text": "Loblaws",
+          "count": 1
+        },
+        {
+          "text": "Woolworths",
+          "count": 1,
+          "aliases": [
+            "woolies"
+          ]
+        },
+        {
+          "text": "Coles",
+          "count": 1,
+          "aliases": [
+            "coles supermarket"
+          ]
+        },
+        {
+          "text": "Chemist Warehouse",
+          "count": 1,
+          "aliases": [
+            "chemist warehouse pharmacy"
+          ]
+        },
+        {
+          "text": "Save-A-Lot",
+          "count": 1,
+          "aliases": [
+            "savealot"
+          ]
+        },
+        {
+          "text": "Piggly Wiggly",
+          "count": 1,
+          "aliases": [
+            "pigglywiggly"
+          ]
+        },
+        {
+          "text": "WinCo",
+          "count": 1,
+          "aliases": [
+            "winco foods"
+          ]
+        },
+        {
+          "text": "Food 4 Less",
+          "count": 1,
+          "aliases": [
+            "food4less",
+            "food for less"
+          ]
+        },
+        {
+          "text": "Stater Bros",
+          "count": 1,
+          "aliases": [
+            "stater brothers"
+          ]
+        },
+        {
+          "text": "Market Basket",
+          "count": 1,
+          "aliases": [
+            "marketbasket"
+          ]
+        },
+        {
+          "text": "Price Chopper",
+          "count": 1,
+          "aliases": [
+            "pricechopper"
+          ]
+        },
+        {
+          "text": "Hannaford",
+          "count": 1
+        },
+        {
+          "text": "Ingles",
+          "count": 1,
+          "aliases": [
+            "ingles markets"
+          ]
+        },
+        {
+          "text": "Acme",
+          "count": 1,
+          "aliases": [
+            "acme markets"
+          ]
+        },
+        {
+          "text": "Smart & Final",
+          "count": 1
+        },
+        {
+          "text": "Grocery Outlet",
+          "count": 1,
+          "aliases": [
+            "grocery outlet bargain market"
+          ]
+        },
+        {
+          "text": "99 Cents Only",
+          "count": 1,
+          "aliases": [
+            "99 cent store",
+            "99 cents only store",
+            "99 cent only"
+          ]
+        },
+        {
+          "text": "Bartell Drugs",
+          "count": 1,
+          "aliases": [
+            "bartells"
+          ]
+        },
+        {
+          "text": "Kinney Drugs",
+          "count": 1,
+          "aliases": [
+            "kinney"
+          ]
+        },
+        {
+          "text": "Longs Drugs",
+          "count": 1,
+          "aliases": [
+            "longs"
+          ]
+        },
+        {
+          "text": "Navarro",
+          "count": 1,
+          "aliases": [
+            "farmacia navarro"
+          ]
+        },
+        {
+          "text": "Thrive Market",
+          "count": 1,
+          "aliases": [
+            "thrive"
+          ]
+        },
+        {
+          "text": "Boxed",
+          "count": 1,
+          "aliases": [
+            "boxed.com"
+          ]
+        },
+        {
+          "text": "eBay",
+          "count": 1
+        },
+        {
+          "text": "Hudson News",
+          "count": 1,
+          "aliases": [
+            "hudson",
+            "airport shop",
+            "airport store",
+            "airport newsstand"
+          ]
+        },
+        {
+          "text": "Hotel gift shop",
+          "count": 1,
+          "aliases": [
+            "gift shop",
+            "hotel shop",
+            "hotel lobby shop"
+          ]
+        },
+        {
+          "text": "Commissary",
+          "count": 1,
+          "aliases": [
+            "military commissary",
+            "px",
+            "base exchange",
+            "bx"
+          ]
+        },
+        {
+          "text": "Sheetz",
+          "count": 1,
+          "aliases": [
+            "sheets"
+          ]
+        },
+        {
+          "text": "Circle K",
+          "count": 1,
+          "aliases": [
+            "circlek"
+          ]
+        },
+        {
+          "text": "QuikTrip",
+          "count": 1,
+          "aliases": [
+            "qt",
+            "quick trip"
+          ]
+        },
+        {
+          "text": "Casey's",
+          "count": 1
+        },
+        {
+          "text": "Raley's",
+          "count": 1
+        },
+        {
+          "text": "Schnucks",
+          "count": 1
+        },
+        {
+          "text": "H Mart",
+          "count": 1,
+          "aliases": [
+            "hmart"
+          ]
+        },
+        {
+          "text": "99 Ranch",
+          "count": 1,
+          "aliases": [
+            "99 ranch market",
+            "ranch 99"
+          ]
+        },
+        {
+          "text": "Speedway",
+          "count": 1
+        },
+        {
+          "text": "Kum & Go",
+          "count": 1,
+          "aliases": [
+            "kum and go"
+          ]
+        },
+        {
+          "text": "Love's",
+          "count": 1,
+          "aliases": [
+            "loves travel stop",
+            "loves travel stops"
+          ]
+        },
+        {
+          "text": "Pilot Flying J",
+          "count": 1,
+          "aliases": [
+            "pilot",
+            "flying j"
+          ]
+        },
+        {
+          "text": "Buc-ee's",
+          "count": 1,
+          "aliases": [
+            "bucees",
+            "buc ees"
+          ]
+        },
+        {
+          "text": "Ulta",
+          "count": 1,
+          "aliases": [
+            "ulta beauty"
+          ]
+        },
+        {
+          "text": "Bed Bath & Beyond",
+          "count": 1,
+          "aliases": [
+            "bed bath and beyond",
+            "bbb"
+          ]
+        },
+        {
+          "text": "Dillons",
+          "count": 1
+        },
+        {
+          "text": "QFC",
+          "count": 1,
+          "aliases": [
+            "quality food centers"
+          ]
+        },
+        {
+          "text": "Mariano's",
+          "count": 1
+        },
+        {
+          "text": "Pick 'n Save",
+          "count": 1,
+          "aliases": [
+            "pick n save"
+          ]
+        },
+        {
+          "text": "Shaw's",
+          "count": 1
+        },
+        {
+          "text": "Tom Thumb",
+          "count": 1
+        },
+        {
+          "text": "Randalls",
+          "count": 1
+        },
+        {
+          "text": "Weis",
+          "count": 1,
+          "aliases": [
+            "weis markets"
+          ]
+        },
+        {
+          "text": "Food City",
+          "count": 1
+        },
+        {
+          "text": "Lowes Foods",
+          "count": 1
+        },
+        {
+          "text": "Fareway",
+          "count": 1
+        },
+        {
+          "text": "Cub Foods",
+          "count": 1,
+          "aliases": [
+            "cub"
+          ]
+        },
+        {
+          "text": "Brookshire's",
+          "count": 1
+        },
+        {
+          "text": "Gelson's",
+          "count": 1
+        },
+        {
+          "text": "Tops",
+          "count": 1,
+          "aliases": [
+            "tops markets",
+            "tops friendly markets"
+          ]
+        },
+        {
+          "text": "Morrisons",
+          "count": 1
+        },
+        {
+          "text": "Waitrose",
+          "count": 1
+        },
+        {
+          "text": "Co-op",
+          "count": 1,
+          "aliases": [
+            "coop",
+            "co op food"
+          ]
+        },
+        {
+          "text": "Real Canadian Superstore",
+          "count": 1,
+          "aliases": [
+            "superstore",
+            "real canadian"
+          ]
+        },
+        {
+          "text": "Sobeys",
+          "count": 1
+        },
+        {
+          "text": "Metro",
+          "count": 1,
+          "aliases": [
+            "metro grocery"
+          ]
+        },
+        {
+          "text": "Jean Coutu",
+          "count": 1,
+          "aliases": [
+            "pharmacie jean coutu"
+          ]
+        },
+        {
+          "text": "Rexall",
+          "count": 1
+        },
+        {
+          "text": "No Frills",
+          "count": 1,
+          "aliases": [
+            "nofrills"
+          ]
+        },
+        {
+          "text": "Priceline Pharmacy",
+          "count": 1,
+          "aliases": [
+            "priceline"
+          ]
+        },
+        {
+          "text": "Big W",
+          "count": 1
+        },
+        {
+          "text": "Carrefour",
+          "count": 1
+        },
+        {
+          "text": "Oxxo",
+          "count": 1
+        },
+        {
+          "text": "Watsons",
+          "count": 1
+        },
+        {
+          "text": "Daiso",
+          "count": 1
+        },
+        {
+          "text": "dm-drogerie markt",
+          "count": 1,
+          "aliases": [
+            "dm",
+            "dm drogerie"
+          ]
+        },
+        {
+          "text": "Rossmann",
+          "count": 1,
+          "aliases": [
+            "rossman"
+          ]
+        },
+        {
+          "text": "Spar",
+          "count": 1,
+          "aliases": [
+            "eurospar"
+          ]
+        },
+        {
+          "text": "Chewy",
+          "count": 1,
+          "aliases": [
+            "chewy.com"
+          ]
+        },
+        {
+          "text": "Petco",
+          "count": 1
+        },
+        {
+          "text": "PetSmart",
+          "count": 1,
+          "aliases": [
+            "pet smart"
+          ]
+        },
+        {
+          "text": "Campus store",
+          "count": 1,
+          "aliases": [
+            "bookstore",
+            "campus bookstore",
+            "student store",
+            "college bookstore",
+            "university store"
+          ]
+        },
+        {
+          "text": "Ollie's",
+          "count": 1,
+          "aliases": [
+            "ollies bargain outlet"
+          ]
+        },
+        {
+          "text": "Department store",
+          "count": 1,
+          "aliases": [
+            "big box store",
+            "big box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p2",
+      "prompt": "Name a complication that can happen during or after a dental procedure",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Dry socket",
+          "count": 218,
+          "aliases": [
+            "drysocket",
+            "alveolar osteitis",
+            "fibrinolytic alveolitis",
+            "dry socket pain",
+            "lost blood clot",
+            "clot dislodged",
+            "clot fell out",
+            "dislodged clot"
+          ]
+        },
+        {
+          "text": "Infection",
+          "count": 141,
+          "aliases": [
+            "infected",
+            "post-op infection",
+            "postoperative infection",
+            "post operative infection",
+            "infected socket",
+            "infected site"
+          ]
+        },
+        {
+          "text": "Bleeding",
+          "count": 96,
+          "aliases": [
+            "hemorrhage",
+            "haemorrhage",
+            "excessive bleeding",
+            "postoperative bleeding",
+            "post-op bleeding",
+            "bleed",
+            "prolonged bleeding",
+            "post operative bleeding",
+            "bleeding gums"
+          ]
+        },
+        {
+          "text": "Nerve damage",
+          "count": 65,
+          "aliases": [
+            "nerve injury",
+            "paresthesia",
+            "paraesthesia",
+            "permanent numbness",
+            "lingual nerve injury",
+            "ian injury",
+            "inferior alveolar nerve injury",
+            "lingual nerve damage",
+            "damaged nerve"
+          ]
+        },
+        {
+          "text": "Swelling",
+          "count": 60,
+          "aliases": [
+            "edema",
+            "oedema",
+            "swollen",
+            "facial swelling",
+            "swollen face",
+            "swollen cheek"
+          ]
+        },
+        {
+          "text": "Pain",
+          "count": 40,
+          "aliases": [
+            "post-op pain",
+            "postoperative pain",
+            "soreness",
+            "sore",
+            "post operative pain",
+            "ache",
+            "aches"
+          ]
+        },
+        {
+          "text": "Allergic reaction",
+          "count": 32,
+          "aliases": [
+            "allergy",
+            "allergic",
+            "latex allergy",
+            "anesthetic allergy",
+            "allergic to anesthetic"
+          ]
+        },
+        {
+          "text": "Numbness",
+          "count": 30,
+          "aliases": [
+            "numb",
+            "prolonged numbness",
+            "numb lip",
+            "lip numbness",
+            "numb tongue"
+          ]
+        },
+        {
+          "text": "Sensitivity",
+          "count": 25,
+          "aliases": [
+            "tooth sensitivity",
+            "postoperative sensitivity",
+            "post-op sensitivity",
+            "sensitive tooth",
+            "cold sensitivity",
+            "hypersensitivity",
+            "dentin hypersensitivity"
+          ]
+        },
+        {
+          "text": "Fainting",
+          "count": 16,
+          "aliases": [
+            "syncope",
+            "passing out",
+            "vasovagal syncope",
+            "vasovagal",
+            "fainted",
+            "pass out"
+          ]
+        },
+        {
+          "text": "Abscess",
+          "count": 15,
+          "aliases": [
+            "tooth abscess",
+            "dental abscess",
+            "abcess",
+            "abscessed tooth"
+          ]
+        },
+        {
+          "text": "Trismus",
+          "count": 15,
+          "aliases": [
+            "lockjaw",
+            "limited opening",
+            "jaw stiffness",
+            "stiff jaw",
+            "cant open mouth",
+            "lock jaw"
+          ]
+        },
+        {
+          "text": "Tooth fracture",
+          "count": 12,
+          "aliases": [
+            "cracked tooth",
+            "broken tooth",
+            "fractured tooth",
+            "tooth broke",
+            "crown fracture",
+            "chipped tooth"
+          ]
+        },
+        {
+          "text": "Bruising",
+          "count": 10,
+          "aliases": [
+            "bruise",
+            "ecchymosis",
+            "bruised",
+            "black eye"
+          ]
+        },
+        {
+          "text": "Implant failure",
+          "count": 10,
+          "aliases": [
+            "failed implant",
+            "implant rejection",
+            "implant loosening",
+            "implant fail"
+          ]
+        },
+        {
+          "text": "Perforation",
+          "count": 8,
+          "aliases": [
+            "root perforation",
+            "furcation perforation",
+            "perforated root",
+            "strip perforation"
+          ]
+        },
+        {
+          "text": "Sinus perforation",
+          "count": 8,
+          "aliases": [
+            "oroantral communication",
+            "oroantral fistula",
+            "oac",
+            "oaf",
+            "sinus exposure",
+            "hole in sinus",
+            "sinus communication",
+            "perforated sinus",
+            "sinus membrane tear",
+            "schneiderian membrane tear",
+            "membrane perforation",
+            "sinus membrane perforation"
+          ]
+        },
+        {
+          "text": "TMJ pain",
+          "count": 8,
+          "aliases": [
+            "jaw pain",
+            "sore jaw",
+            "tmj",
+            "tmd",
+            "jaw soreness",
+            "tmj flare up"
+          ]
+        },
+        {
+          "text": "Broken instrument",
+          "count": 6,
+          "aliases": [
+            "separated file",
+            "file separation",
+            "broken file",
+            "separated instrument",
+            "instrument separation",
+            "broken bur"
+          ]
+        },
+        {
+          "text": "Anaphylaxis",
+          "count": 6,
+          "aliases": [
+            "anaphylactic shock",
+            "anaphylactic reaction"
+          ]
+        },
+        {
+          "text": "Jaw fracture",
+          "count": 6,
+          "aliases": [
+            "broken jaw",
+            "mandible fracture",
+            "mandibular fracture",
+            "fractured jaw"
+          ]
+        },
+        {
+          "text": "Hematoma",
+          "count": 6,
+          "aliases": [
+            "haematoma",
+            "hematoma formation"
+          ]
+        },
+        {
+          "text": "Osteonecrosis",
+          "count": 6,
+          "aliases": [
+            "mronj",
+            "bronj",
+            "onj",
+            "osteonecrosis of the jaw",
+            "bisphosphonate osteonecrosis",
+            "medication related osteonecrosis",
+            "dead jaw bone",
+            "jaw bone death"
+          ]
+        },
+        {
+          "text": "Lip biting",
+          "count": 6,
+          "aliases": [
+            "biting lip",
+            "bit lip",
+            "cheek biting",
+            "chewed lip",
+            "bitten lip",
+            "chewed cheek",
+            "lip chewing",
+            "traumatic lip ulcer",
+            "bit tongue",
+            "tongue biting"
+          ]
+        },
+        {
+          "text": "Failed root canal",
+          "count": 6,
+          "aliases": [
+            "root canal failure",
+            "reinfection",
+            "reinfected root canal",
+            "retreatment"
+          ]
+        },
+        {
+          "text": "Crown came off",
+          "count": 6,
+          "aliases": [
+            "crown fell off",
+            "loose crown",
+            "dislodged crown",
+            "debonded crown",
+            "crown debond",
+            "lost crown",
+            "debonding",
+            "restoration came off"
+          ]
+        },
+        {
+          "text": "High bite",
+          "count": 6,
+          "aliases": [
+            "bite feels off",
+            "high filling",
+            "high spot",
+            "bite off",
+            "uneven bite"
+          ]
+        },
+        {
+          "text": "Filling fell out",
+          "count": 5,
+          "aliases": [
+            "lost filling",
+            "filling came out",
+            "loose filling",
+            "broken filling",
+            "fractured filling"
+          ]
+        },
+        {
+          "text": "Root tip fracture",
+          "count": 4,
+          "aliases": [
+            "broken root",
+            "root fracture",
+            "retained root",
+            "retained root tip",
+            "root tip left behind",
+            "fractured root tip"
+          ]
+        },
+        {
+          "text": "Swallowed object",
+          "count": 4,
+          "aliases": [
+            "ingestion",
+            "swallowed tooth",
+            "swallowed crown",
+            "swallowed instrument",
+            "ingested crown",
+            "foreign body ingestion",
+            "swallowed filling"
+          ]
+        },
+        {
+          "text": "Aspiration",
+          "count": 4,
+          "aliases": [
+            "aspirated tooth",
+            "inhaled object",
+            "aspirated crown",
+            "aspirated object",
+            "inhaled crown",
+            "foreign body aspiration",
+            "choking"
+          ]
+        },
+        {
+          "text": "Peri-implantitis",
+          "count": 4,
+          "aliases": [
+            "periimplantitis"
+          ]
+        },
+        {
+          "text": "Cellulitis",
+          "count": 4,
+          "aliases": [
+            "facial cellulitis"
+          ]
+        },
+        {
+          "text": "Laceration",
+          "count": 4,
+          "aliases": [
+            "cut lip",
+            "cut cheek",
+            "soft tissue injury",
+            "tissue tear",
+            "cut tongue",
+            "torn tissue",
+            "cut gums"
+          ]
+        },
+        {
+          "text": "Nausea",
+          "count": 4,
+          "aliases": [
+            "vomiting",
+            "throwing up",
+            "nausea and vomiting",
+            "sick to stomach"
+          ]
+        },
+        {
+          "text": "Damage to adjacent tooth",
+          "count": 3,
+          "aliases": [
+            "adjacent tooth damage",
+            "damaged neighboring tooth",
+            "nicked tooth",
+            "damaged neighbor tooth"
+          ]
+        },
+        {
+          "text": "TMJ dislocation",
+          "count": 3,
+          "aliases": [
+            "dislocated jaw",
+            "jaw dislocation",
+            "open lock",
+            "jaw subluxation"
+          ]
+        },
+        {
+          "text": "Osteomyelitis",
+          "count": 3,
+          "aliases": [
+            "bone infection",
+            "jaw bone infection"
+          ]
+        },
+        {
+          "text": "Sinusitis",
+          "count": 3,
+          "aliases": [
+            "sinus infection",
+            "maxillary sinusitis"
+          ]
+        },
+        {
+          "text": "Endocarditis",
+          "count": 3,
+          "aliases": [
+            "infective endocarditis",
+            "bacterial endocarditis",
+            "heart infection"
+          ]
+        },
+        {
+          "text": "Burn",
+          "count": 3,
+          "aliases": [
+            "burned lip",
+            "lip burn",
+            "handpiece burn",
+            "thermal burn",
+            "hot handpiece burn",
+            "burnt lip",
+            "chemical burn",
+            "gum burn",
+            "whitening burn",
+            "etch burn",
+            "bleach burn"
+          ]
+        },
+        {
+          "text": "Sodium hypochlorite accident",
+          "count": 3,
+          "aliases": [
+            "hypochlorite accident",
+            "bleach accident",
+            "naocl accident",
+            "hypochlorite extrusion",
+            "bleach injection"
+          ]
+        },
+        {
+          "text": "Seizure",
+          "count": 3,
+          "aliases": [
+            "convulsion"
+          ]
+        },
+        {
+          "text": "Gum recession",
+          "count": 3,
+          "aliases": [
+            "recession",
+            "receding gums",
+            "gingival recession"
+          ]
+        },
+        {
+          "text": "Discoloration",
+          "count": 3,
+          "aliases": [
+            "tooth discoloration",
+            "gray tooth",
+            "grey tooth",
+            "dark tooth",
+            "discolored tooth",
+            "staining"
+          ]
+        },
+        {
+          "text": "Recurrent decay",
+          "count": 3,
+          "aliases": [
+            "secondary caries",
+            "recurrent caries",
+            "new cavity",
+            "decay under filling"
+          ]
+        },
+        {
+          "text": "Cracked lips",
+          "count": 3,
+          "aliases": [
+            "chapped lips",
+            "split lip corners",
+            "angular cheilitis",
+            "sore lip corners",
+            "lip cracks",
+            "cracked lip corners"
+          ]
+        },
+        {
+          "text": "Headache",
+          "count": 3,
+          "aliases": [
+            "headaches",
+            "migraine"
+          ]
+        },
+        {
+          "text": "Delayed healing",
+          "count": 3,
+          "aliases": [
+            "slow healing",
+            "poor healing",
+            "impaired healing",
+            "delayed wound healing"
+          ]
+        },
+        {
+          "text": "Tooth loss",
+          "count": 3,
+          "aliases": [
+            "lost tooth",
+            "losing a tooth",
+            "losing the tooth"
+          ]
+        },
+        {
+          "text": "Wrong tooth extracted",
+          "count": 3,
+          "aliases": [
+            "wrong tooth",
+            "wrong site surgery",
+            "pulled wrong tooth",
+            "wrong tooth pulled",
+            "wrong tooth removed"
+          ]
+        },
+        {
+          "text": "Needle breakage",
+          "count": 2,
+          "aliases": [
+            "broken needle",
+            "needle break",
+            "needle broke"
+          ]
+        },
+        {
+          "text": "Tooth displaced into sinus",
+          "count": 2,
+          "aliases": [
+            "root in sinus",
+            "tooth in sinus",
+            "displaced root",
+            "displaced tooth",
+            "root pushed into sinus"
+          ]
+        },
+        {
+          "text": "Subcutaneous emphysema",
+          "count": 2,
+          "aliases": [
+            "emphysema",
+            "air emphysema",
+            "tissue emphysema",
+            "air under skin"
+          ]
+        },
+        {
+          "text": "Ludwig's angina",
+          "count": 2,
+          "aliases": [
+            "ludwig angina"
+          ]
+        },
+        {
+          "text": "Sepsis",
+          "count": 2,
+          "aliases": [
+            "septicemia",
+            "blood infection",
+            "bacteremia"
+          ]
+        },
+        {
+          "text": "Overfill",
+          "count": 2,
+          "aliases": [
+            "overextension",
+            "overfilled root canal",
+            "sealer extrusion",
+            "gutta percha extrusion"
+          ]
+        },
+        {
+          "text": "Missed canal",
+          "count": 2
+        },
+        {
+          "text": "Facial nerve paralysis",
+          "count": 2,
+          "aliases": [
+            "facial palsy",
+            "bells palsy",
+            "transient facial nerve paralysis",
+            "facial paralysis",
+            "drooping face"
+          ]
+        },
+        {
+          "text": "Local anesthetic toxicity",
+          "count": 2,
+          "aliases": [
+            "anesthetic overdose",
+            "lidocaine toxicity",
+            "local anesthetic systemic toxicity",
+            "overdose"
+          ]
+        },
+        {
+          "text": "Intravascular injection",
+          "count": 2,
+          "aliases": [
+            "injected into blood vessel",
+            "positive aspiration",
+            "epinephrine reaction",
+            "racing heart",
+            "tachycardia",
+            "palpitations"
+          ]
+        },
+        {
+          "text": "Heart attack",
+          "count": 2,
+          "aliases": [
+            "myocardial infarction",
+            "mi",
+            "cardiac arrest"
+          ]
+        },
+        {
+          "text": "Angina",
+          "count": 2,
+          "aliases": [
+            "chest pain"
+          ]
+        },
+        {
+          "text": "Hyperventilation",
+          "count": 2,
+          "aliases": [
+            "panic attack",
+            "anxiety attack"
+          ]
+        },
+        {
+          "text": "Hypoglycemia",
+          "count": 2,
+          "aliases": [
+            "low blood sugar",
+            "diabetic emergency"
+          ]
+        },
+        {
+          "text": "Asthma attack",
+          "count": 2,
+          "aliases": [
+            "bronchospasm",
+            "asthma"
+          ]
+        },
+        {
+          "text": "Taste change",
+          "count": 2,
+          "aliases": [
+            "dysgeusia",
+            "altered taste",
+            "metallic taste",
+            "loss of taste"
+          ]
+        },
+        {
+          "text": "Sore throat",
+          "count": 2,
+          "aliases": [
+            "throat irritation"
+          ]
+        },
+        {
+          "text": "Fistula",
+          "count": 2,
+          "aliases": [
+            "sinus tract",
+            "gum boil",
+            "parulis"
+          ]
+        },
+        {
+          "text": "Bone spur",
+          "count": 2,
+          "aliases": [
+            "bone fragment",
+            "bone sequestrum",
+            "sequestrum",
+            "bony spicule",
+            "bone spicule",
+            "bone chips",
+            "bone sliver"
+          ]
+        },
+        {
+          "text": "Food impaction",
+          "count": 2,
+          "aliases": [
+            "food trap",
+            "open contact",
+            "food getting stuck"
+          ]
+        },
+        {
+          "text": "Gum irritation",
+          "count": 2,
+          "aliases": [
+            "gingival irritation",
+            "gum inflammation",
+            "irritated gums"
+          ]
+        },
+        {
+          "text": "Pulpitis",
+          "count": 2,
+          "aliases": [
+            "irreversible pulpitis",
+            "inflamed pulp",
+            "pulp necrosis",
+            "pulp death",
+            "tooth died"
+          ]
+        },
+        {
+          "text": "Pulp exposure",
+          "count": 2,
+          "aliases": [
+            "exposed pulp",
+            "nerve exposure",
+            "exposed nerve",
+            "pulpal exposure"
+          ]
+        },
+        {
+          "text": "Dizziness",
+          "count": 2,
+          "aliases": [
+            "dizzy",
+            "lightheaded",
+            "lightheadedness",
+            "light headed",
+            "vertigo"
+          ]
+        },
+        {
+          "text": "Mouth ulcer",
+          "count": 2,
+          "aliases": [
+            "canker sore",
+            "ulcer",
+            "traumatic ulcer",
+            "sore spot",
+            "denture sore",
+            "mouth sore"
+          ]
+        },
+        {
+          "text": "Osteoradionecrosis",
+          "count": 1,
+          "aliases": [
+            "orn"
+          ]
+        },
+        {
+          "text": "Ledge",
+          "count": 1,
+          "aliases": [
+            "ledging",
+            "ledge formation"
+          ]
+        },
+        {
+          "text": "Canal transportation",
+          "count": 1,
+          "aliases": [
+            "transportation",
+            "zip",
+            "zipping",
+            "elbow"
+          ]
+        },
+        {
+          "text": "Diplopia",
+          "count": 1,
+          "aliases": [
+            "double vision",
+            "blurred vision",
+            "temporary blindness"
+          ]
+        },
+        {
+          "text": "Methemoglobinemia",
+          "count": 1,
+          "aliases": [
+            "methemoglobin"
+          ]
+        },
+        {
+          "text": "Stroke",
+          "count": 1,
+          "aliases": [
+            "cva"
+          ]
+        },
+        {
+          "text": "Respiratory depression",
+          "count": 1,
+          "aliases": [
+            "breathing problems",
+            "oversedation",
+            "over sedation",
+            "sedation complication"
+          ]
+        },
+        {
+          "text": "Low blood pressure",
+          "count": 1,
+          "aliases": [
+            "hypotension",
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "text": "High blood pressure",
+          "count": 1,
+          "aliases": [
+            "hypertension",
+            "hypertensive crisis"
+          ]
+        },
+        {
+          "text": "Root resorption",
+          "count": 1,
+          "aliases": [
+            "resorption",
+            "external resorption"
+          ]
+        },
+        {
+          "text": "Oral thrush",
+          "count": 1,
+          "aliases": [
+            "thrush",
+            "yeast infection",
+            "candidiasis"
+          ]
+        },
+        {
+          "text": "Eye injury",
+          "count": 1,
+          "aliases": [
+            "splatter in eye",
+            "eye splash",
+            "something in eye"
+          ]
+        },
+        {
+          "text": "Bad breath",
+          "count": 1,
+          "aliases": [
+            "halitosis",
+            "bad taste",
+            "foul taste",
+            "bad smell",
+            "bad taste in mouth"
+          ]
+        },
+        {
+          "text": "Wound dehiscence",
+          "count": 1,
+          "aliases": [
+            "stitches came out",
+            "suture failure",
+            "torn stitches",
+            "dehiscence",
+            "wound opening",
+            "incision opened",
+            "stitches fell out",
+            "broken stitches"
+          ]
+        },
+        {
+          "text": "Graft failure",
+          "count": 1,
+          "aliases": [
+            "failed graft",
+            "bone graft failure",
+            "gum graft failure",
+            "graft rejection",
+            "failed bone graft"
+          ]
+        },
+        {
+          "text": "Tuberosity fracture",
+          "count": 1,
+          "aliases": [
+            "fractured tuberosity",
+            "maxillary tuberosity fracture"
+          ]
+        },
+        {
+          "text": "Alveolar fracture",
+          "count": 1,
+          "aliases": [
+            "alveolar bone fracture",
+            "buccal plate fracture",
+            "cortical plate fracture"
+          ]
+        },
+        {
+          "text": "Tooth mobility",
+          "count": 1,
+          "aliases": [
+            "loose tooth",
+            "loose teeth",
+            "mobile tooth",
+            "wobbly tooth"
+          ]
+        },
+        {
+          "text": "Black triangles",
+          "count": 1,
+          "aliases": [
+            "black triangle",
+            "open embrasures",
+            "open gingival embrasure"
+          ]
+        },
+        {
+          "text": "Orthodontic relapse",
+          "count": 1,
+          "aliases": [
+            "relapse",
+            "teeth shifting",
+            "teeth moving back",
+            "shifting teeth",
+            "ortho relapse"
+          ]
+        },
+        {
+          "text": "Gagging",
+          "count": 1,
+          "aliases": [
+            "gag",
+            "gag reflex",
+            "gagged"
+          ]
+        },
+        {
+          "text": "Fever",
+          "count": 1,
+          "aliases": [
+            "post op fever",
+            "temperature",
+            "high temperature"
+          ]
+        },
+        {
+          "text": "Nosebleed",
+          "count": 1,
+          "aliases": [
+            "nose bleed",
+            "epistaxis",
+            "bloody nose"
+          ]
+        },
+        {
+          "text": "Dysphagia",
+          "count": 1,
+          "aliases": [
+            "difficulty swallowing",
+            "trouble swallowing",
+            "painful swallowing"
+          ]
+        },
+        {
+          "text": "Speech changes",
+          "count": 1,
+          "aliases": [
+            "lisp",
+            "lisping",
+            "speech problems",
+            "slurred speech",
+            "speech difficulty"
+          ]
+        },
+        {
+          "text": "Amalgam tattoo",
+          "count": 1,
+          "aliases": [
+            "silver tattoo",
+            "gray spot on gum"
+          ]
+        },
+        {
+          "text": "Open margin",
+          "count": 1,
+          "aliases": [
+            "poor fit",
+            "bad fit",
+            "ill fitting crown",
+            "poor margin",
+            "overhang",
+            "overhanging filling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p3",
+      "prompt": "Name a fast-food dessert",
+      "category": "general",
+      "answers": [
+        {
+          "text": "McFlurry",
+          "count": 204,
+          "aliases": [
+            "mc flurry",
+            "oreo mcflurry",
+            "mcflurry oreo",
+            "m&m mcflurry",
+            "mcflury"
+          ]
+        },
+        {
+          "text": "Frosty",
+          "count": 141,
+          "aliases": [
+            "wendys frosty",
+            "frostie",
+            "chocolate frosty",
+            "vanilla frosty"
+          ]
+        },
+        {
+          "text": "Milkshake",
+          "count": 116,
+          "aliases": [
+            "shake",
+            "milk shake",
+            "chocolate shake",
+            "vanilla shake",
+            "strawberry shake",
+            "oreo shake",
+            "malt",
+            "malted",
+            "malt shake",
+            "malted milkshake",
+            "hand spun shake"
+          ]
+        },
+        {
+          "text": "Apple pie",
+          "count": 101,
+          "aliases": [
+            "baked apple pie",
+            "mcdonalds apple pie",
+            "fried apple pie",
+            "hot apple pie",
+            "apple pies"
+          ]
+        },
+        {
+          "text": "Blizzard",
+          "count": 71,
+          "aliases": [
+            "dq blizzard",
+            "dairy queen blizzard",
+            "oreo blizzard"
+          ]
+        },
+        {
+          "text": "Ice cream cone",
+          "count": 51,
+          "aliases": [
+            "cone",
+            "soft serve",
+            "soft serve cone",
+            "vanilla cone",
+            "ice cream",
+            "softserve",
+            "kiddie cone"
+          ]
+        },
+        {
+          "text": "Sundae",
+          "count": 45,
+          "aliases": [
+            "hot fudge sundae",
+            "caramel sundae",
+            "strawberry sundae",
+            "sunday",
+            "hot fudge",
+            "brownie sundae"
+          ]
+        },
+        {
+          "text": "Cookie",
+          "count": 40,
+          "aliases": [
+            "cookies",
+            "chocolate chip cookie",
+            "chocolate chip cookies",
+            "sugar cookie",
+            "oatmeal cookie",
+            "snickerdoodle",
+            "white chocolate macadamia cookie"
+          ]
+        },
+        {
+          "text": "Churros",
+          "count": 30,
+          "aliases": [
+            "mini churros",
+            "chorros"
+          ]
+        },
+        {
+          "text": "Cinnamon twists",
+          "count": 25,
+          "aliases": [
+            "taco bell cinnamon twists",
+            "twists"
+          ]
+        },
+        {
+          "text": "Cinnabon Delights",
+          "count": 20,
+          "aliases": [
+            "cinnabon bites",
+            "cinnamon delights",
+            "cinnabon"
+          ]
+        },
+        {
+          "text": "Donut",
+          "count": 15,
+          "aliases": [
+            "doughnut",
+            "krispy kreme",
+            "dunkin donuts"
+          ]
+        },
+        {
+          "text": "Brownie",
+          "count": 15,
+          "aliases": [
+            "brownies",
+            "chocolate brownie",
+            "fudge brownie"
+          ]
+        },
+        {
+          "text": "Dipped cone",
+          "count": 8,
+          "aliases": [
+            "dip cone",
+            "chocolate dipped cone",
+            "dip top cone"
+          ]
+        },
+        {
+          "text": "Shamrock Shake",
+          "count": 8,
+          "aliases": [
+            "shamrock"
+          ]
+        },
+        {
+          "text": "Cheesecake",
+          "count": 6,
+          "aliases": [
+            "new york cheesecake",
+            "cheese cake",
+            "cheesecake bites"
+          ]
+        },
+        {
+          "text": "Cinnamon roll",
+          "count": 6,
+          "aliases": [
+            "cinnamon bun",
+            "minibon"
+          ]
+        },
+        {
+          "text": "Pie",
+          "count": 6,
+          "aliases": [
+            "pies",
+            "fried pie",
+            "hand pie",
+            "cherry pie",
+            "pecan pie",
+            "sweet potato pie",
+            "pumpkin pie",
+            "key lime pie",
+            "lemon meringue pie",
+            "fried pies",
+            "hand pies",
+            "pecan pies"
+          ]
+        },
+        {
+          "text": "Dilly Bar",
+          "count": 5,
+          "aliases": [
+            "dilly"
+          ]
+        },
+        {
+          "text": "Banana split",
+          "count": 5
+        },
+        {
+          "text": "Peanut Buster Parfait",
+          "count": 4,
+          "aliases": [
+            "pbp",
+            "peanut buster"
+          ]
+        },
+        {
+          "text": "Chocolate cake",
+          "count": 4,
+          "aliases": [
+            "chocolate chip cake",
+            "chocolate lava cake",
+            "lava cake",
+            "molten lava cake",
+            "chocolate lava crunch cake",
+            "molten cake"
+          ]
+        },
+        {
+          "text": "Concrete",
+          "count": 4,
+          "aliases": [
+            "frozen custard",
+            "custard",
+            "concrete mixer"
+          ]
+        },
+        {
+          "text": "Turnover",
+          "count": 4,
+          "aliases": [
+            "apple turnover",
+            "cherry turnover"
+          ]
+        },
+        {
+          "text": "Choco Taco",
+          "count": 4,
+          "aliases": [
+            "chocotaco"
+          ]
+        },
+        {
+          "text": "Sonic Blast",
+          "count": 4,
+          "aliases": [
+            "blast",
+            "master blast"
+          ]
+        },
+        {
+          "text": "Ice cream cake",
+          "count": 3,
+          "aliases": [
+            "dq cake",
+            "dairy queen cake",
+            "blizzard cake"
+          ]
+        },
+        {
+          "text": "Holiday Pie",
+          "count": 3,
+          "aliases": [
+            "holiday pies"
+          ]
+        },
+        {
+          "text": "Funnel cake fries",
+          "count": 3,
+          "aliases": [
+            "funnel cake"
+          ]
+        },
+        {
+          "text": "Caramel Apple Empanada",
+          "count": 3,
+          "aliases": [
+            "empanada",
+            "apple empanada"
+          ]
+        },
+        {
+          "text": "Icedream",
+          "count": 3,
+          "aliases": [
+            "ice dream",
+            "icedream cone",
+            "chick fil a ice cream"
+          ]
+        },
+        {
+          "text": "Frosted Lemonade",
+          "count": 3,
+          "aliases": [
+            "frosted coffee"
+          ]
+        },
+        {
+          "text": "Munchkins",
+          "count": 3,
+          "aliases": [
+            "donut holes",
+            "timbits",
+            "doughnut holes"
+          ]
+        },
+        {
+          "text": "Cinnamon sticks",
+          "count": 3,
+          "aliases": [
+            "cinnamon bread sticks",
+            "cinnamon breadsticks",
+            "cinnamon bread twists",
+            "cinnastix",
+            "cinnamon bread"
+          ]
+        },
+        {
+          "text": "Slushie",
+          "count": 3,
+          "aliases": [
+            "slush",
+            "icee",
+            "slurpee",
+            "arctic rush",
+            "mister misty",
+            "slushy"
+          ]
+        },
+        {
+          "text": "Float",
+          "count": 3,
+          "aliases": [
+            "root beer float",
+            "coke float",
+            "frosty float",
+            "ice cream float"
+          ]
+        },
+        {
+          "text": "Cake pop",
+          "count": 3
+        },
+        {
+          "text": "Parfait",
+          "count": 3,
+          "aliases": [
+            "fruit parfait",
+            "yogurt parfait",
+            "fruit and yogurt parfait"
+          ]
+        },
+        {
+          "text": "Buster Bar",
+          "count": 2
+        },
+        {
+          "text": "Hershey's Sundae Pie",
+          "count": 2,
+          "aliases": [
+            "hersheys pie",
+            "sundae pie"
+          ]
+        },
+        {
+          "text": "Dessert pizza",
+          "count": 2,
+          "aliases": [
+            "cinnamon pizza",
+            "chocolate pizza",
+            "smores pizza"
+          ]
+        },
+        {
+          "text": "Cobbler",
+          "count": 2,
+          "aliases": [
+            "peach cobbler",
+            "apple cobbler"
+          ]
+        },
+        {
+          "text": "Sopapillas",
+          "count": 2,
+          "aliases": [
+            "sopaipilla"
+          ]
+        },
+        {
+          "text": "McDonaldland cookies",
+          "count": 2,
+          "aliases": [
+            "mcdonaldland cookie"
+          ]
+        },
+        {
+          "text": "Ice cream sandwich",
+          "count": 2,
+          "aliases": [
+            "chipwich"
+          ]
+        },
+        {
+          "text": "Banana pudding",
+          "count": 2,
+          "aliases": [
+            "banana puddin",
+            "pudding"
+          ]
+        },
+        {
+          "text": "Chocodilla",
+          "count": 1,
+          "aliases": [
+            "chocoladilla"
+          ]
+        },
+        {
+          "text": "Strawberry & creme pie",
+          "count": 1,
+          "aliases": [
+            "strawberries and creme pie",
+            "strawberry creme pie",
+            "strawberry and cream pie"
+          ]
+        },
+        {
+          "text": "Taro pie",
+          "count": 1,
+          "aliases": [
+            "taro pies"
+          ]
+        },
+        {
+          "text": "Bo-Berry Biscuit",
+          "count": 1,
+          "aliases": [
+            "boberry biscuit"
+          ]
+        },
+        {
+          "text": "Beignets",
+          "count": 1
+        },
+        {
+          "text": "Waffle cone",
+          "count": 1
+        },
+        {
+          "text": "Frozen yogurt",
+          "count": 1,
+          "aliases": [
+            "froyo",
+            "fro yo"
+          ]
+        },
+        {
+          "text": "Fried Oreos",
+          "count": 1,
+          "aliases": [
+            "deep fried oreos",
+            "fried oreo cookies"
+          ]
+        },
+        {
+          "text": "Muffin",
+          "count": 1,
+          "aliases": [
+            "blueberry muffin",
+            "chocolate chip muffin"
+          ]
+        },
+        {
+          "text": "Fried ice cream",
+          "count": 1,
+          "aliases": [
+            "fried icecream"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p4",
+      "prompt": "Name a part of the nose or sinuses",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Nostril",
+          "count": 210,
+          "aliases": [
+            "nare",
+            "naris",
+            "nasal opening",
+            "nostral"
+          ]
+        },
+        {
+          "text": "Septum",
+          "count": 178,
+          "aliases": [
+            "nasal septum",
+            "septem",
+            "septum nasi"
+          ]
+        },
+        {
+          "text": "Bridge",
+          "count": 89,
+          "aliases": [
+            "nasal bridge",
+            "bridge of the nose",
+            "bridge of nose"
+          ]
+        },
+        {
+          "text": "Maxillary sinus",
+          "count": 67,
+          "aliases": [
+            "maxillary",
+            "maxillary antrum",
+            "antrum",
+            "antrum of highmore",
+            "cheek sinus",
+            "maxilary sinus"
+          ]
+        },
+        {
+          "text": "Frontal sinus",
+          "count": 50,
+          "aliases": [
+            "frontal",
+            "frontal sinuses"
+          ]
+        },
+        {
+          "text": "Turbinate",
+          "count": 39,
+          "aliases": [
+            "concha",
+            "conchae",
+            "nasal concha",
+            "nasal conchae",
+            "inferior turbinate",
+            "middle turbinate",
+            "superior turbinate",
+            "inferior concha",
+            "middle concha",
+            "superior concha",
+            "turbinate bones",
+            "supreme turbinate",
+            "supreme concha"
+          ]
+        },
+        {
+          "text": "Nasal cavity",
+          "count": 33,
+          "aliases": [
+            "nasal passage",
+            "nasal canal"
+          ]
+        },
+        {
+          "text": "Ethmoid sinus",
+          "count": 28,
+          "aliases": [
+            "ethmoid",
+            "ethmoid air cells",
+            "ethmoidal sinus",
+            "ethmoid cells",
+            "ethmoidal air cells",
+            "ethmoid sinuses"
+          ]
+        },
+        {
+          "text": "Sphenoid sinus",
+          "count": 28,
+          "aliases": [
+            "sphenoid",
+            "sphenoidal sinus",
+            "sphenoid sinuses"
+          ]
+        },
+        {
+          "text": "Nasal bone",
+          "count": 28
+        },
+        {
+          "text": "Cartilage",
+          "count": 28,
+          "aliases": [
+            "nasal cartilage",
+            "nose cartilage"
+          ]
+        },
+        {
+          "text": "Nose hair",
+          "count": 24,
+          "aliases": [
+            "vibrissae",
+            "nasal hair",
+            "nostril hair"
+          ]
+        },
+        {
+          "text": "Paranasal sinuses",
+          "count": 22,
+          "aliases": [
+            "sinus",
+            "sinuses",
+            "paranasal sinus",
+            "sinus cavity"
+          ]
+        },
+        {
+          "text": "Tip",
+          "count": 20,
+          "aliases": [
+            "nose tip",
+            "nasal tip",
+            "apex",
+            "tip of the nose",
+            "pronasale",
+            "lobule"
+          ]
+        },
+        {
+          "text": "Ala",
+          "count": 17,
+          "aliases": [
+            "alae",
+            "nasal ala",
+            "alar",
+            "wing",
+            "wings of the nose",
+            "nose wing",
+            "alar wing",
+            "wing of the nose"
+          ]
+        },
+        {
+          "text": "Mucous membrane",
+          "count": 12,
+          "aliases": [
+            "mucosa",
+            "nasal mucosa",
+            "mucus membrane",
+            "nasal mucous membrane",
+            "respiratory epithelium",
+            "nasal lining"
+          ]
+        },
+        {
+          "text": "Cilia",
+          "count": 10,
+          "aliases": [
+            "nasal cilia"
+          ]
+        },
+        {
+          "text": "Columella",
+          "count": 10,
+          "aliases": [
+            "columela",
+            "collumella"
+          ]
+        },
+        {
+          "text": "Nasal vestibule",
+          "count": 6,
+          "aliases": [
+            "vestibule"
+          ]
+        },
+        {
+          "text": "Olfactory epithelium",
+          "count": 6,
+          "aliases": [
+            "olfactory receptors",
+            "olfactory region",
+            "smell receptors",
+            "olfactory mucosa",
+            "olfactory cells",
+            "olfactory receptor neurons",
+            "olfactory area"
+          ]
+        },
+        {
+          "text": "Olfactory nerve",
+          "count": 6,
+          "aliases": [
+            "cranial nerve 1",
+            "cn 1",
+            "cn i",
+            "first cranial nerve"
+          ]
+        },
+        {
+          "text": "Cribriform plate",
+          "count": 6,
+          "aliases": [
+            "cribiform plate",
+            "cribriform"
+          ]
+        },
+        {
+          "text": "Vomer",
+          "count": 5,
+          "aliases": [
+            "vomer bone"
+          ]
+        },
+        {
+          "text": "Dorsum",
+          "count": 5,
+          "aliases": [
+            "nasal dorsum",
+            "dorsum of nose",
+            "dorsum of the nose",
+            "nasal ridge",
+            "ridge",
+            "nasal hump",
+            "hump",
+            "dorsal hump"
+          ]
+        },
+        {
+          "text": "Meatus",
+          "count": 4,
+          "aliases": [
+            "meatuses",
+            "inferior meatus",
+            "middle meatus",
+            "superior meatus",
+            "nasal meatus",
+            "meati"
+          ]
+        },
+        {
+          "text": "Ethmoid bone",
+          "count": 4,
+          "aliases": [
+            "perpendicular plate",
+            "perpendicular plate of ethmoid"
+          ]
+        },
+        {
+          "text": "Nasolacrimal duct",
+          "count": 4,
+          "aliases": [
+            "tear duct",
+            "nasolacrimal canal",
+            "lacrimal duct"
+          ]
+        },
+        {
+          "text": "Alar cartilage",
+          "count": 4,
+          "aliases": [
+            "major alar cartilage",
+            "lower lateral cartilage",
+            "greater alar cartilage",
+            "lower lateral"
+          ]
+        },
+        {
+          "text": "Schneiderian membrane",
+          "count": 4,
+          "aliases": [
+            "sinus membrane",
+            "sinus lining",
+            "schneiderian",
+            "sinus mucosa"
+          ]
+        },
+        {
+          "text": "Ostium",
+          "count": 3,
+          "aliases": [
+            "ostia",
+            "sinus ostium",
+            "maxillary ostium",
+            "sinus opening"
+          ]
+        },
+        {
+          "text": "Choana",
+          "count": 3,
+          "aliases": [
+            "choanae",
+            "posterior nasal aperture",
+            "posterior nares",
+            "internal nares",
+            "internal naris"
+          ]
+        },
+        {
+          "text": "Kiesselbach's plexus",
+          "count": 3,
+          "aliases": [
+            "kiesselbach",
+            "kiesselbachs area",
+            "littles area",
+            "kiesselbach plexus",
+            "kiesselbach area"
+          ]
+        },
+        {
+          "text": "Septal cartilage",
+          "count": 3,
+          "aliases": [
+            "quadrangular cartilage",
+            "quadrilateral cartilage"
+          ]
+        },
+        {
+          "text": "Nasion",
+          "count": 3,
+          "aliases": [
+            "nasion point"
+          ]
+        },
+        {
+          "text": "Anterior nasal spine",
+          "count": 3,
+          "aliases": [
+            "ans",
+            "nasal spine"
+          ]
+        },
+        {
+          "text": "Osteomeatal complex",
+          "count": 2,
+          "aliases": [
+            "ostiomeatal complex",
+            "omc",
+            "ostiomeatal unit",
+            "omu"
+          ]
+        },
+        {
+          "text": "Upper lateral cartilage",
+          "count": 2,
+          "aliases": [
+            "lateral cartilage",
+            "lateral nasal cartilage",
+            "upper lateral"
+          ]
+        },
+        {
+          "text": "Nasal valve",
+          "count": 2,
+          "aliases": [
+            "internal nasal valve",
+            "external nasal valve"
+          ]
+        },
+        {
+          "text": "Piriform aperture",
+          "count": 2,
+          "aliases": [
+            "pyriform aperture",
+            "anterior nasal aperture",
+            "piriform",
+            "pyriform"
+          ]
+        },
+        {
+          "text": "Uncinate process",
+          "count": 2,
+          "aliases": [
+            "uncinate"
+          ]
+        },
+        {
+          "text": "Sinus floor",
+          "count": 2,
+          "aliases": [
+            "floor of the maxillary sinus",
+            "maxillary sinus floor"
+          ]
+        },
+        {
+          "text": "Goblet cells",
+          "count": 2,
+          "aliases": [
+            "mucous glands",
+            "nasal glands",
+            "mucus glands"
+          ]
+        },
+        {
+          "text": "Nasopharynx",
+          "count": 2,
+          "aliases": [
+            "postnasal space",
+            "post nasal space",
+            "back of the nose"
+          ]
+        },
+        {
+          "text": "Olfactory bulb",
+          "count": 2,
+          "aliases": [
+            "olfactory bulbs"
+          ]
+        },
+        {
+          "text": "Sphenopalatine artery",
+          "count": 1,
+          "aliases": [
+            "sphenopalatine"
+          ]
+        },
+        {
+          "text": "Nasopalatine nerve",
+          "count": 1,
+          "aliases": [
+            "nasopalatine"
+          ]
+        },
+        {
+          "text": "Radix",
+          "count": 1,
+          "aliases": [
+            "nasal root",
+            "root of the nose"
+          ]
+        },
+        {
+          "text": "Rhinion",
+          "count": 1,
+          "aliases": [
+            "rhinion point"
+          ]
+        },
+        {
+          "text": "Supratip",
+          "count": 1,
+          "aliases": [
+            "supratip break",
+            "supratip area"
+          ]
+        },
+        {
+          "text": "Soft triangle",
+          "count": 1,
+          "aliases": [
+            "soft tissue triangle",
+            "facet"
+          ]
+        },
+        {
+          "text": "Nasal sill",
+          "count": 1,
+          "aliases": [
+            "sill",
+            "nostril sill"
+          ]
+        },
+        {
+          "text": "Alar crease",
+          "count": 1,
+          "aliases": [
+            "alar groove",
+            "alar sulcus",
+            "alar base"
+          ]
+        },
+        {
+          "text": "Ethmoid bulla",
+          "count": 1,
+          "aliases": [
+            "bulla ethmoidalis",
+            "ethmoidal bulla"
+          ]
+        },
+        {
+          "text": "Hiatus semilunaris",
+          "count": 1,
+          "aliases": [
+            "semilunar hiatus"
+          ]
+        },
+        {
+          "text": "Agger nasi",
+          "count": 1,
+          "aliases": [
+            "agger nasi cell"
+          ]
+        },
+        {
+          "text": "Concha bullosa",
+          "count": 1,
+          "aliases": [
+            "conchae bullosa"
+          ]
+        },
+        {
+          "text": "Haller cell",
+          "count": 1,
+          "aliases": [
+            "infraorbital ethmoid cell"
+          ]
+        },
+        {
+          "text": "Onodi cell",
+          "count": 1,
+          "aliases": [
+            "sphenoethmoidal cell"
+          ]
+        },
+        {
+          "text": "Underwood's septa",
+          "count": 1,
+          "aliases": [
+            "underwood septa",
+            "sinus septa",
+            "maxillary sinus septa"
+          ]
+        },
+        {
+          "text": "Frontal recess",
+          "count": 1,
+          "aliases": [
+            "frontonasal duct",
+            "nasofrontal duct"
+          ]
+        },
+        {
+          "text": "Sphenoethmoidal recess",
+          "count": 1,
+          "aliases": [
+            "spheno ethmoidal recess"
+          ]
+        },
+        {
+          "text": "Vomeronasal organ",
+          "count": 1,
+          "aliases": [
+            "jacobsons organ",
+            "vno"
+          ]
+        },
+        {
+          "text": "Olfactory cleft",
+          "count": 1,
+          "aliases": [
+            "olfactory fissure"
+          ]
+        },
+        {
+          "text": "Erectile tissue",
+          "count": 1,
+          "aliases": [
+            "swell bodies",
+            "nasal erectile tissue",
+            "cavernous tissue"
+          ]
+        },
+        {
+          "text": "Lateral nasal wall",
+          "count": 1,
+          "aliases": [
+            "lateral wall"
+          ]
+        },
+        {
+          "text": "Crura",
+          "count": 1,
+          "aliases": [
+            "crus",
+            "medial crus",
+            "medial crura",
+            "lateral crus",
+            "lateral crura",
+            "middle crus",
+            "middle crura"
+          ]
+        },
+        {
+          "text": "Sesamoid cartilage",
+          "count": 1,
+          "aliases": [
+            "accessory cartilage",
+            "minor alar cartilage",
+            "accessory nasal cartilage"
+          ]
+        },
+        {
+          "text": "Sphenoid bone",
+          "count": 1,
+          "aliases": [
+            "body of sphenoid"
+          ]
+        },
+        {
+          "text": "Maxilla",
+          "count": 1,
+          "aliases": [
+            "maxillary bone",
+            "frontal process of the maxilla"
+          ]
+        },
+        {
+          "text": "Palatine bone",
+          "count": 1,
+          "aliases": [
+            "palatine",
+            "hard palate",
+            "palate"
+          ]
+        },
+        {
+          "text": "Nasal floor",
+          "count": 1,
+          "aliases": [
+            "floor of nose",
+            "floor of the nose",
+            "floor of the nasal cavity"
+          ]
+        },
+        {
+          "text": "Lacrimal bone",
+          "count": 1,
+          "aliases": [
+            "lacrimal"
+          ]
+        },
+        {
+          "text": "Ethmoidal arteries",
+          "count": 1,
+          "aliases": [
+            "anterior ethmoidal artery",
+            "posterior ethmoidal artery",
+            "ethmoid artery",
+            "ethmoidal artery"
+          ]
+        },
+        {
+          "text": "Keystone area",
+          "count": 1,
+          "aliases": [
+            "keystone"
+          ]
+        },
+        {
+          "text": "Ethmoid infundibulum",
+          "count": 1,
+          "aliases": [
+            "infundibulum",
+            "ethmoidal infundibulum"
+          ]
+        },
+        {
+          "text": "Lamina papyracea",
+          "count": 1,
+          "aliases": [
+            "orbital plate of ethmoid"
+          ]
+        },
+        {
+          "text": "Limen nasi",
+          "count": 1,
+          "aliases": [
+            "limen vestibuli",
+            "limen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p5",
+      "prompt": "Name a cosmetic or beauty procedure",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Botox",
+          "count": 206,
+          "aliases": [
+            "botox injection",
+            "botulinum toxin",
+            "neurotoxin",
+            "dysport",
+            "xeomin",
+            "jeuveau",
+            "baby botox",
+            "tox",
+            "botax",
+            "masseter botox",
+            "jaw botox",
+            "trap botox",
+            "traptox"
+          ]
+        },
+        {
+          "text": "Lip filler",
+          "count": 71,
+          "aliases": [
+            "lip injections",
+            "lip augmentation",
+            "lip plumping",
+            "lip job"
+          ]
+        },
+        {
+          "text": "Facelift",
+          "count": 71,
+          "aliases": [
+            "face lift",
+            "rhytidectomy"
+          ]
+        },
+        {
+          "text": "Nose job",
+          "count": 62,
+          "aliases": [
+            "rhinoplasty",
+            "nosejob",
+            "nose surgery",
+            "nose reshaping",
+            "rhinoplasy"
+          ]
+        },
+        {
+          "text": "Filler",
+          "count": 53,
+          "aliases": [
+            "dermal filler",
+            "injectables",
+            "juvederm",
+            "restylane",
+            "hyaluronic acid filler",
+            "cheek filler",
+            "chin filler",
+            "jawline filler",
+            "tear trough filler",
+            "under eye filler",
+            "undereye filler"
+          ]
+        },
+        {
+          "text": "Breast augmentation",
+          "count": 49,
+          "aliases": [
+            "boob job",
+            "breast implants",
+            "breast enlargement",
+            "implants",
+            "augmentation",
+            "breast aug",
+            "boob implants"
+          ]
+        },
+        {
+          "text": "Liposuction",
+          "count": 44,
+          "aliases": [
+            "lipo",
+            "liposculpture",
+            "lipoplasty",
+            "lipo 360",
+            "chin lipo",
+            "arm lipo",
+            "neck lipo"
+          ]
+        },
+        {
+          "text": "Tummy tuck",
+          "count": 27,
+          "aliases": [
+            "abdominoplasty",
+            "tummytuck"
+          ]
+        },
+        {
+          "text": "BBL",
+          "count": 22,
+          "aliases": [
+            "brazilian butt lift",
+            "butt lift",
+            "fat transfer to butt",
+            "butt augmentation"
+          ]
+        },
+        {
+          "text": "Chemical peel",
+          "count": 22,
+          "aliases": [
+            "peel",
+            "facial peel",
+            "skin peel"
+          ]
+        },
+        {
+          "text": "Laser hair removal",
+          "count": 20,
+          "aliases": [
+            "laser hair",
+            "laser removal",
+            "hair removal"
+          ]
+        },
+        {
+          "text": "Teeth whitening",
+          "count": 18,
+          "aliases": [
+            "tooth whitening",
+            "whitening",
+            "bleaching",
+            "teeth bleaching",
+            "tooth bleaching"
+          ]
+        },
+        {
+          "text": "Veneers",
+          "count": 16,
+          "aliases": [
+            "porcelain veneers",
+            "composite veneers",
+            "lumineers"
+          ]
+        },
+        {
+          "text": "Facial",
+          "count": 13,
+          "aliases": [
+            "european facial",
+            "deep cleansing facial"
+          ]
+        },
+        {
+          "text": "Microblading",
+          "count": 12,
+          "aliases": [
+            "micro blading",
+            "eyebrow microblading"
+          ]
+        },
+        {
+          "text": "Eyelash extensions",
+          "count": 12,
+          "aliases": [
+            "lash extensions",
+            "lashes",
+            "fake lashes"
+          ]
+        },
+        {
+          "text": "Manicure",
+          "count": 12,
+          "aliases": [
+            "mani",
+            "nails",
+            "mani pedi",
+            "nail polish",
+            "painting nails"
+          ]
+        },
+        {
+          "text": "Microdermabrasion",
+          "count": 10,
+          "aliases": [
+            "micro dermabrasion",
+            "microderm"
+          ]
+        },
+        {
+          "text": "Waxing",
+          "count": 10,
+          "aliases": [
+            "wax",
+            "eyebrow wax",
+            "brazilian wax",
+            "bikini wax",
+            "body waxing",
+            "eyebrow waxing",
+            "eyebrow shaping",
+            "brow shaping"
+          ]
+        },
+        {
+          "text": "Microneedling",
+          "count": 10,
+          "aliases": [
+            "micro needling",
+            "collagen induction therapy",
+            "dermarolling",
+            "derma rolling",
+            "dermaroller"
+          ]
+        },
+        {
+          "text": "Eyelid surgery",
+          "count": 10,
+          "aliases": [
+            "blepharoplasty",
+            "eye lift",
+            "eyelid lift",
+            "bleph",
+            "eye job"
+          ]
+        },
+        {
+          "text": "Spray tan",
+          "count": 8,
+          "aliases": [
+            "spray tanning",
+            "sunless tanning",
+            "airbrush tan",
+            "fake tan"
+          ]
+        },
+        {
+          "text": "Hair dye",
+          "count": 8,
+          "aliases": [
+            "hair coloring",
+            "hair colouring",
+            "hair color",
+            "dye hair",
+            "dyeing hair",
+            "dye job"
+          ]
+        },
+        {
+          "text": "Hair transplant",
+          "count": 8,
+          "aliases": [
+            "hair transplantation",
+            "fue",
+            "fut",
+            "hair plugs",
+            "hair restoration"
+          ]
+        },
+        {
+          "text": "CoolSculpting",
+          "count": 8,
+          "aliases": [
+            "cool sculpting",
+            "cryolipolysis",
+            "fat freezing",
+            "coolsculpt"
+          ]
+        },
+        {
+          "text": "Breast lift",
+          "count": 8,
+          "aliases": [
+            "mastopexy",
+            "boob lift"
+          ]
+        },
+        {
+          "text": "Pedicure",
+          "count": 6,
+          "aliases": [
+            "pedi"
+          ]
+        },
+        {
+          "text": "Brow lift",
+          "count": 6,
+          "aliases": [
+            "forehead lift",
+            "browlift",
+            "eyebrow lift"
+          ]
+        },
+        {
+          "text": "Laser resurfacing",
+          "count": 6,
+          "aliases": [
+            "laser facial",
+            "fraxel",
+            "co2 laser",
+            "laser skin resurfacing",
+            "fractional laser",
+            "laser treatment",
+            "halo laser",
+            "laser peel",
+            "clear and brilliant"
+          ]
+        },
+        {
+          "text": "Buccal fat removal",
+          "count": 6,
+          "aliases": [
+            "buccal fat",
+            "buccal fat reduction",
+            "buccal lipectomy"
+          ]
+        },
+        {
+          "text": "Hair extensions",
+          "count": 5,
+          "aliases": [
+            "extensions",
+            "weave",
+            "sew in",
+            "clip ins",
+            "tape ins"
+          ]
+        },
+        {
+          "text": "Breast reduction",
+          "count": 5,
+          "aliases": [
+            "reduction mammoplasty",
+            "reduction mammaplasty",
+            "boob reduction"
+          ]
+        },
+        {
+          "text": "Threading",
+          "count": 4,
+          "aliases": [
+            "eyebrow threading",
+            "brow threading"
+          ]
+        },
+        {
+          "text": "Tanning",
+          "count": 4,
+          "aliases": [
+            "tanning bed",
+            "sunbed",
+            "tanning salon"
+          ]
+        },
+        {
+          "text": "Perm",
+          "count": 4,
+          "aliases": [
+            "permanent wave"
+          ]
+        },
+        {
+          "text": "Keratin treatment",
+          "count": 4,
+          "aliases": [
+            "keratin",
+            "brazilian blowout",
+            "hair smoothing"
+          ]
+        },
+        {
+          "text": "Tattoo",
+          "count": 4,
+          "aliases": [
+            "tattooing"
+          ]
+        },
+        {
+          "text": "Neck lift",
+          "count": 4,
+          "aliases": [
+            "necklift",
+            "platysmaplasty"
+          ]
+        },
+        {
+          "text": "Vampire facial",
+          "count": 4,
+          "aliases": [
+            "prp facial",
+            "prp",
+            "platelet rich plasma",
+            "vampire facelift"
+          ]
+        },
+        {
+          "text": "Thread lift",
+          "count": 4,
+          "aliases": [
+            "pdo threads",
+            "thread facelift",
+            "threads",
+            "pdo thread lift"
+          ]
+        },
+        {
+          "text": "Chin implant",
+          "count": 4,
+          "aliases": [
+            "chin augmentation",
+            "genioplasty",
+            "mentoplasty"
+          ]
+        },
+        {
+          "text": "Otoplasty",
+          "count": 4,
+          "aliases": [
+            "ear pinning",
+            "ear surgery",
+            "ear pinback",
+            "ear reshaping"
+          ]
+        },
+        {
+          "text": "HydraFacial",
+          "count": 4,
+          "aliases": [
+            "hydra facial"
+          ]
+        },
+        {
+          "text": "Lash lift",
+          "count": 4,
+          "aliases": [
+            "eyelash lift",
+            "lash perm",
+            "eyelash perm",
+            "lash lift and tint"
+          ]
+        },
+        {
+          "text": "Acrylic nails",
+          "count": 4,
+          "aliases": [
+            "acrylics",
+            "fake nails",
+            "nail extensions"
+          ]
+        },
+        {
+          "text": "Highlights",
+          "count": 3,
+          "aliases": [
+            "balayage",
+            "ombre",
+            "foils",
+            "lowlights"
+          ]
+        },
+        {
+          "text": "Tattoo removal",
+          "count": 3,
+          "aliases": [
+            "laser tattoo removal"
+          ]
+        },
+        {
+          "text": "Permanent makeup",
+          "count": 3,
+          "aliases": [
+            "cosmetic tattoo",
+            "cosmetic tattooing",
+            "semi permanent makeup",
+            "eyeliner tattoo",
+            "micropigmentation",
+            "ombre brows",
+            "powder brows",
+            "microshading",
+            "nano brows"
+          ]
+        },
+        {
+          "text": "Dermabrasion",
+          "count": 3,
+          "aliases": [
+            "derma abrasion"
+          ]
+        },
+        {
+          "text": "Mommy makeover",
+          "count": 3,
+          "aliases": [
+            "mommy make over"
+          ]
+        },
+        {
+          "text": "Body contouring",
+          "count": 3,
+          "aliases": [
+            "body sculpting",
+            "body lift"
+          ]
+        },
+        {
+          "text": "Kybella",
+          "count": 3,
+          "aliases": [
+            "double chin injection",
+            "deoxycholic acid",
+            "fat dissolving injections"
+          ]
+        },
+        {
+          "text": "IPL",
+          "count": 3,
+          "aliases": [
+            "photofacial",
+            "intense pulsed light",
+            "ipl photofacial",
+            "sun spot removal",
+            "age spot removal",
+            "dark spot removal",
+            "sunspot removal"
+          ]
+        },
+        {
+          "text": "Cheek implants",
+          "count": 3,
+          "aliases": [
+            "cheek augmentation"
+          ]
+        },
+        {
+          "text": "Lip lift",
+          "count": 3,
+          "aliases": [
+            "bullhorn lip lift",
+            "subnasal lip lift"
+          ]
+        },
+        {
+          "text": "Lip flip",
+          "count": 3,
+          "aliases": [
+            "botox lip flip"
+          ]
+        },
+        {
+          "text": "Dermaplaning",
+          "count": 3,
+          "aliases": [
+            "derma planing"
+          ]
+        },
+        {
+          "text": "Brow lamination",
+          "count": 3,
+          "aliases": [
+            "eyebrow lamination",
+            "brow lam"
+          ]
+        },
+        {
+          "text": "Gel nails",
+          "count": 3,
+          "aliases": [
+            "gel manicure",
+            "shellac",
+            "gel polish",
+            "gel"
+          ]
+        },
+        {
+          "text": "Haircut",
+          "count": 3,
+          "aliases": [
+            "hair cut",
+            "trim",
+            "hairstyle",
+            "haircut and style"
+          ]
+        },
+        {
+          "text": "Makeup",
+          "count": 3,
+          "aliases": [
+            "makeup application",
+            "make up",
+            "makeover"
+          ]
+        },
+        {
+          "text": "Clear aligners",
+          "count": 3,
+          "aliases": [
+            "invisalign",
+            "aligners"
+          ]
+        },
+        {
+          "text": "Braces",
+          "count": 3,
+          "aliases": [
+            "metal braces",
+            "dental braces"
+          ]
+        },
+        {
+          "text": "Butt implants",
+          "count": 2,
+          "aliases": [
+            "buttock implants",
+            "gluteal implants"
+          ]
+        },
+        {
+          "text": "Arm lift",
+          "count": 2,
+          "aliases": [
+            "brachioplasty"
+          ]
+        },
+        {
+          "text": "Thigh lift",
+          "count": 2,
+          "aliases": [
+            "thighplasty"
+          ]
+        },
+        {
+          "text": "Emsculpt",
+          "count": 2,
+          "aliases": [
+            "em sculpt",
+            "emsculpt neo"
+          ]
+        },
+        {
+          "text": "RF microneedling",
+          "count": 2,
+          "aliases": [
+            "morpheus8",
+            "morpheus 8",
+            "radiofrequency microneedling",
+            "rf micro needling"
+          ]
+        },
+        {
+          "text": "Ultherapy",
+          "count": 2,
+          "aliases": [
+            "ultrasound lift",
+            "ulthera",
+            "hifu"
+          ]
+        },
+        {
+          "text": "Sculptra",
+          "count": 2,
+          "aliases": [
+            "poly l lactic acid",
+            "biostimulator"
+          ]
+        },
+        {
+          "text": "Hair straightening",
+          "count": 2,
+          "aliases": [
+            "japanese straightening",
+            "thermal reconditioning",
+            "relaxer",
+            "chemical straightening",
+            "rebonding"
+          ]
+        },
+        {
+          "text": "Blowout",
+          "count": 2,
+          "aliases": [
+            "blow dry",
+            "blow out"
+          ]
+        },
+        {
+          "text": "Electrolysis",
+          "count": 2,
+          "aliases": [
+            "electrolysis hair removal",
+            "permanent hair removal"
+          ]
+        },
+        {
+          "text": "Double eyelid surgery",
+          "count": 2,
+          "aliases": [
+            "asian blepharoplasty",
+            "double eyelid",
+            "eyelid crease surgery"
+          ]
+        },
+        {
+          "text": "Sclerotherapy",
+          "count": 2,
+          "aliases": [
+            "spider vein removal",
+            "vein treatment",
+            "spider veins"
+          ]
+        },
+        {
+          "text": "Mole removal",
+          "count": 2,
+          "aliases": [
+            "skin tag removal",
+            "mole and skin tag removal"
+          ]
+        },
+        {
+          "text": "Gum contouring",
+          "count": 2,
+          "aliases": [
+            "gum lift",
+            "gum reshaping",
+            "gingivectomy",
+            "gum lift surgery"
+          ]
+        },
+        {
+          "text": "Dental bonding",
+          "count": 2,
+          "aliases": [
+            "bonding",
+            "tooth bonding",
+            "cosmetic bonding"
+          ]
+        },
+        {
+          "text": "Fat transfer",
+          "count": 2,
+          "aliases": [
+            "fat grafting",
+            "facial fat transfer",
+            "fat injection"
+          ]
+        },
+        {
+          "text": "Piercing",
+          "count": 2,
+          "aliases": [
+            "ear piercing",
+            "nose piercing",
+            "body piercing",
+            "belly button piercing"
+          ]
+        },
+        {
+          "text": "Sugaring",
+          "count": 1,
+          "aliases": [
+            "sugar wax",
+            "body sugaring"
+          ]
+        },
+        {
+          "text": "Lip blush",
+          "count": 1,
+          "aliases": [
+            "lip blushing",
+            "lip tattoo"
+          ]
+        },
+        {
+          "text": "Lash tint",
+          "count": 1,
+          "aliases": [
+            "eyelash tint",
+            "brow tint",
+            "eyebrow tint",
+            "tinting"
+          ]
+        },
+        {
+          "text": "Dip powder",
+          "count": 1,
+          "aliases": [
+            "dip nails",
+            "sns",
+            "dip powder nails"
+          ]
+        },
+        {
+          "text": "Nail art",
+          "count": 1,
+          "aliases": [
+            "nail design"
+          ]
+        },
+        {
+          "text": "Thermage",
+          "count": 1,
+          "aliases": [
+            "thermage flx",
+            "skin tightening",
+            "radiofrequency skin tightening",
+            "rf skin tightening"
+          ]
+        },
+        {
+          "text": "Gynecomastia surgery",
+          "count": 1,
+          "aliases": [
+            "male breast reduction",
+            "gyno surgery"
+          ]
+        },
+        {
+          "text": "Fox eye lift",
+          "count": 1,
+          "aliases": [
+            "fox eye",
+            "canthoplasty",
+            "cat eye surgery",
+            "canthopexy"
+          ]
+        },
+        {
+          "text": "Dimpleplasty",
+          "count": 1,
+          "aliases": [
+            "dimple surgery",
+            "dimple creation"
+          ]
+        },
+        {
+          "text": "Labiaplasty",
+          "count": 1,
+          "aliases": [
+            "vaginal rejuvenation",
+            "labioplasty"
+          ]
+        },
+        {
+          "text": "Scalp micropigmentation",
+          "count": 1,
+          "aliases": [
+            "smp",
+            "scalp tattoo"
+          ]
+        },
+        {
+          "text": "Smile makeover",
+          "count": 1,
+          "aliases": [
+            "smile design"
+          ]
+        },
+        {
+          "text": "Calf implants",
+          "count": 1
+        },
+        {
+          "text": "Belly button surgery",
+          "count": 1,
+          "aliases": [
+            "umbilicoplasty",
+            "navel surgery"
+          ]
+        },
+        {
+          "text": "Facial feminization surgery",
+          "count": 1,
+          "aliases": [
+            "ffs",
+            "facial feminization"
+          ]
+        },
+        {
+          "text": "LED therapy",
+          "count": 1,
+          "aliases": [
+            "led light therapy",
+            "red light therapy",
+            "led facial"
+          ]
+        },
+        {
+          "text": "Oxygen facial",
+          "count": 1,
+          "aliases": [
+            "intraceutical"
+          ]
+        },
+        {
+          "text": "Eyebrow transplant",
+          "count": 1,
+          "aliases": [
+            "brow transplant"
+          ]
+        },
+        {
+          "text": "Lip reduction",
+          "count": 1,
+          "aliases": [
+            "lip reduction surgery",
+            "cheiloplasty"
+          ]
+        },
+        {
+          "text": "Jaw reduction",
+          "count": 1,
+          "aliases": [
+            "v line surgery",
+            "jaw shaving",
+            "jawline surgery",
+            "mandible reduction",
+            "jaw contouring",
+            "jawline contouring"
+          ]
+        },
+        {
+          "text": "Forehead reduction",
+          "count": 1,
+          "aliases": [
+            "hairline lowering",
+            "hairline lowering surgery"
+          ]
+        },
+        {
+          "text": "Earlobe repair",
+          "count": 1,
+          "aliases": [
+            "earlobe reduction",
+            "torn earlobe repair",
+            "earlobe surgery"
+          ]
+        },
+        {
+          "text": "Gum depigmentation",
+          "count": 1,
+          "aliases": [
+            "gum bleaching",
+            "gum lightening",
+            "gingival depigmentation"
+          ]
+        },
+        {
+          "text": "Tooth gems",
+          "count": 1,
+          "aliases": [
+            "tooth gem",
+            "tooth jewelry",
+            "tooth jewel"
+          ]
+        },
+        {
+          "text": "Tooth contouring",
+          "count": 1,
+          "aliases": [
+            "enameloplasty",
+            "tooth reshaping",
+            "enamel shaping",
+            "odontoplasty",
+            "enamel contouring"
+          ]
+        },
+        {
+          "text": "Skin lightening",
+          "count": 1,
+          "aliases": [
+            "skin bleaching",
+            "skin whitening"
+          ]
+        },
+        {
+          "text": "Body wrap",
+          "count": 1,
+          "aliases": [
+            "body wraps"
+          ]
+        },
+        {
+          "text": "Mesotherapy",
+          "count": 1,
+          "aliases": [
+            "meso therapy"
+          ]
+        },
+        {
+          "text": "Cryofacial",
+          "count": 1,
+          "aliases": [
+            "cryotherapy",
+            "cryo facial"
+          ]
+        },
+        {
+          "text": "Lymphatic drainage",
+          "count": 1,
+          "aliases": [
+            "lymphatic massage",
+            "lymphatic drainage massage"
+          ]
+        },
+        {
+          "text": "Liquid rhinoplasty",
+          "count": 1,
+          "aliases": [
+            "non surgical rhinoplasty",
+            "nonsurgical rhinoplasty",
+            "nonsurgical nose job",
+            "non surgical nose job",
+            "liquid nose job"
+          ]
+        },
+        {
+          "text": "Breast implant removal",
+          "count": 1,
+          "aliases": [
+            "explant",
+            "breast explant",
+            "explant surgery"
+          ]
+        },
+        {
+          "text": "Paraffin treatment",
+          "count": 1,
+          "aliases": [
+            "paraffin dip",
+            "paraffin",
+            "paraffin wax treatment",
+            "paraffin wax"
+          ]
+        },
+        {
+          "text": "Skin booster",
+          "count": 1,
+          "aliases": [
+            "skin boosters",
+            "profhilo"
+          ]
+        },
+        {
+          "text": "Limb lengthening",
+          "count": 1,
+          "aliases": [
+            "leg lengthening",
+            "limb lengthening surgery",
+            "height surgery",
+            "leg lengthening surgery"
+          ]
+        },
+        {
+          "text": "Eye color change",
+          "count": 1,
+          "aliases": [
+            "keratopigmentation",
+            "iris implant",
+            "eye color change surgery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p6",
+      "prompt": "Name a jaw movement or occlusion term",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Overbite",
+          "count": 128,
+          "aliases": [
+            "over bite",
+            "vertical overlap"
+          ]
+        },
+        {
+          "text": "Underbite",
+          "count": 87,
+          "aliases": [
+            "under bite",
+            "reverse overjet",
+            "negative overjet"
+          ]
+        },
+        {
+          "text": "Crossbite",
+          "count": 68,
+          "aliases": [
+            "cross bite",
+            "posterior crossbite",
+            "anterior crossbite"
+          ]
+        },
+        {
+          "text": "Overjet",
+          "count": 50,
+          "aliases": [
+            "over jet",
+            "horizontal overlap"
+          ]
+        },
+        {
+          "text": "Open bite",
+          "count": 50,
+          "aliases": [
+            "openbite",
+            "anterior open bite",
+            "posterior open bite"
+          ]
+        },
+        {
+          "text": "Protrusion",
+          "count": 45,
+          "aliases": [
+            "protrusive",
+            "protrusive movement",
+            "protract",
+            "protraction",
+            "jutting jaw"
+          ]
+        },
+        {
+          "text": "Centric occlusion",
+          "count": 40,
+          "aliases": [
+            "co",
+            "habitual occlusion",
+            "acquired occlusion",
+            "habitual bite"
+          ]
+        },
+        {
+          "text": "Opening",
+          "count": 30,
+          "aliases": [
+            "open",
+            "mouth opening",
+            "jaw opening"
+          ]
+        },
+        {
+          "text": "Lateral excursion",
+          "count": 30,
+          "aliases": [
+            "lateral movement",
+            "laterotrusion",
+            "side to side",
+            "lateral",
+            "excursion",
+            "excursive movement",
+            "lateral excursive",
+            "laterotrusive",
+            "side-to-side movement"
+          ]
+        },
+        {
+          "text": "Chewing",
+          "count": 30,
+          "aliases": [
+            "mastication",
+            "masticate",
+            "chew",
+            "chewing cycle",
+            "masticatory cycle"
+          ]
+        },
+        {
+          "text": "Grinding",
+          "count": 30,
+          "aliases": [
+            "bruxism",
+            "teeth grinding",
+            "grind",
+            "brux",
+            "bruxing"
+          ]
+        },
+        {
+          "text": "Centric relation",
+          "count": 30,
+          "aliases": [
+            "cr",
+            "centric",
+            "centric relation position"
+          ]
+        },
+        {
+          "text": "Malocclusion",
+          "count": 30,
+          "aliases": [
+            "bad bite"
+          ]
+        },
+        {
+          "text": "Occlusion",
+          "count": 25,
+          "aliases": [
+            "bite",
+            "normal occlusion",
+            "ideal occlusion"
+          ]
+        },
+        {
+          "text": "Retrusion",
+          "count": 20,
+          "aliases": [
+            "retrusive",
+            "retrusive movement",
+            "retraction",
+            "retract"
+          ]
+        },
+        {
+          "text": "Elevation",
+          "count": 20,
+          "aliases": [
+            "elevate",
+            "raising the jaw",
+            "jaw elevation"
+          ]
+        },
+        {
+          "text": "Closing",
+          "count": 15,
+          "aliases": [
+            "close",
+            "mouth closing",
+            "jaw closing"
+          ]
+        },
+        {
+          "text": "Depression",
+          "count": 15,
+          "aliases": [
+            "depress",
+            "lowering the jaw",
+            "jaw depression"
+          ]
+        },
+        {
+          "text": "Clenching",
+          "count": 15,
+          "aliases": [
+            "clench",
+            "jaw clenching",
+            "teeth clenching"
+          ]
+        },
+        {
+          "text": "Deep bite",
+          "count": 15,
+          "aliases": [
+            "deepbite",
+            "deep overbite",
+            "impinging overbite"
+          ]
+        },
+        {
+          "text": "Maximum intercuspation",
+          "count": 10,
+          "aliases": [
+            "mip",
+            "maximum intercuspal position",
+            "icp",
+            "intercuspal position",
+            "max intercuspation",
+            "mi",
+            "intercuspation"
+          ]
+        },
+        {
+          "text": "Canine guidance",
+          "count": 10,
+          "aliases": [
+            "cuspid guidance",
+            "canine rise",
+            "canine protected occlusion",
+            "canine-guided occlusion",
+            "cuspid protected occlusion",
+            "canine disclusion"
+          ]
+        },
+        {
+          "text": "Curve of Spee",
+          "count": 10,
+          "aliases": [
+            "spee",
+            "spee curve"
+          ]
+        },
+        {
+          "text": "Class II",
+          "count": 8,
+          "aliases": [
+            "class 2",
+            "angle class ii",
+            "class two",
+            "distocclusion",
+            "retrognathic",
+            "retrognathia",
+            "class ii division 1",
+            "class ii division 2",
+            "class 2 division 1",
+            "class 2 division 2"
+          ]
+        },
+        {
+          "text": "Angle classification",
+          "count": 8,
+          "aliases": [
+            "angles classification",
+            "molar relationship",
+            "angle class",
+            "angle's class",
+            "canine relationship",
+            "cuspid relationship"
+          ]
+        },
+        {
+          "text": "Vertical dimension",
+          "count": 8,
+          "aliases": [
+            "vdo",
+            "vertical dimension of occlusion",
+            "vertical dimension of rest",
+            "vdr",
+            "occlusal vertical dimension",
+            "ovd"
+          ]
+        },
+        {
+          "text": "Class I",
+          "count": 6,
+          "aliases": [
+            "class 1",
+            "angle class i",
+            "angle class 1",
+            "class one",
+            "neutrocclusion"
+          ]
+        },
+        {
+          "text": "Class III",
+          "count": 6,
+          "aliases": [
+            "class 3",
+            "angle class iii",
+            "class three",
+            "mesiocclusion",
+            "prognathic",
+            "prognathism"
+          ]
+        },
+        {
+          "text": "Edge-to-edge",
+          "count": 6,
+          "aliases": [
+            "end to end",
+            "end-on",
+            "edge to edge bite",
+            "tip to tip"
+          ]
+        },
+        {
+          "text": "Group function",
+          "count": 6,
+          "aliases": [
+            "group function occlusion",
+            "unilateral balanced occlusion"
+          ]
+        },
+        {
+          "text": "Anterior guidance",
+          "count": 6,
+          "aliases": [
+            "incisal guidance",
+            "incisal guide"
+          ]
+        },
+        {
+          "text": "Working side",
+          "count": 6,
+          "aliases": [
+            "working",
+            "working side contact"
+          ]
+        },
+        {
+          "text": "Midline shift",
+          "count": 6,
+          "aliases": [
+            "midline discrepancy",
+            "midline deviation",
+            "shifted midline"
+          ]
+        },
+        {
+          "text": "Clicking",
+          "count": 6,
+          "aliases": [
+            "jaw clicking",
+            "popping",
+            "jaw popping",
+            "click",
+            "tmj click",
+            "reciprocal click"
+          ]
+        },
+        {
+          "text": "Rotation",
+          "count": 5,
+          "aliases": [
+            "rotational movement",
+            "rotate",
+            "hinge rotation"
+          ]
+        },
+        {
+          "text": "Nonworking side",
+          "count": 5,
+          "aliases": [
+            "non working side",
+            "balancing side",
+            "nonworking",
+            "balancing",
+            "nonworking interference"
+          ]
+        },
+        {
+          "text": "Curve of Wilson",
+          "count": 5,
+          "aliases": [
+            "wilson curve",
+            "wilson"
+          ]
+        },
+        {
+          "text": "Freeway space",
+          "count": 5,
+          "aliases": [
+            "interocclusal rest space",
+            "interocclusal distance",
+            "free way space",
+            "freeway",
+            "ifs"
+          ]
+        },
+        {
+          "text": "Interference",
+          "count": 5,
+          "aliases": [
+            "occlusal interference",
+            "working interference",
+            "prematurity",
+            "premature contact",
+            "deflective contact",
+            "supracontact",
+            "occlusal prematurity"
+          ]
+        },
+        {
+          "text": "Occlusal plane",
+          "count": 5,
+          "aliases": [
+            "plane of occlusion",
+            "occlusal plain"
+          ]
+        },
+        {
+          "text": "Bennett movement",
+          "count": 4,
+          "aliases": [
+            "bennett angle",
+            "bennett shift",
+            "side shift",
+            "immediate side shift",
+            "bennett",
+            "progressive side shift"
+          ]
+        },
+        {
+          "text": "Posselt's envelope",
+          "count": 4,
+          "aliases": [
+            "envelope of motion",
+            "posselt",
+            "border movements",
+            "posselt diagram",
+            "envelope of function"
+          ]
+        },
+        {
+          "text": "Hinge axis",
+          "count": 4,
+          "aliases": [
+            "terminal hinge axis",
+            "hinge",
+            "terminal hinge",
+            "hinge movement",
+            "transverse horizontal axis"
+          ]
+        },
+        {
+          "text": "Translation",
+          "count": 4,
+          "aliases": [
+            "translational movement",
+            "gliding",
+            "glide",
+            "translate",
+            "sliding movement",
+            "condylar translation"
+          ]
+        },
+        {
+          "text": "Rest position",
+          "count": 4,
+          "aliases": [
+            "physiologic rest position",
+            "postural position",
+            "mandibular rest position"
+          ]
+        },
+        {
+          "text": "Deviation",
+          "count": 4,
+          "aliases": [
+            "mandibular deviation",
+            "jaw deviation",
+            "deflection",
+            "jaw shift"
+          ]
+        },
+        {
+          "text": "Condylar guidance",
+          "count": 3,
+          "aliases": [
+            "condylar inclination",
+            "condylar path",
+            "condylar guidance angle"
+          ]
+        },
+        {
+          "text": "Mutually protected occlusion",
+          "count": 3,
+          "aliases": [
+            "mutually protected",
+            "organic occlusion"
+          ]
+        },
+        {
+          "text": "Balanced occlusion",
+          "count": 3,
+          "aliases": [
+            "bilateral balanced occlusion",
+            "bilateral balance",
+            "balanced articulation"
+          ]
+        },
+        {
+          "text": "Mediotrusion",
+          "count": 3,
+          "aliases": [
+            "mediotrusive",
+            "mediotrusive movement"
+          ]
+        },
+        {
+          "text": "Scissor bite",
+          "count": 3,
+          "aliases": [
+            "scissors bite",
+            "brodie bite",
+            "buccal crossbite"
+          ]
+        },
+        {
+          "text": "Trismus",
+          "count": 3,
+          "aliases": [
+            "lockjaw",
+            "limited opening"
+          ]
+        },
+        {
+          "text": "Dislocation",
+          "count": 3,
+          "aliases": [
+            "jaw dislocation",
+            "open lock",
+            "subluxation",
+            "tmj dislocation"
+          ]
+        },
+        {
+          "text": "Occlusal trauma",
+          "count": 3,
+          "aliases": [
+            "traumatic occlusion",
+            "trauma from occlusion",
+            "tfo",
+            "occlusal traumatism"
+          ]
+        },
+        {
+          "text": "Equilibration",
+          "count": 3,
+          "aliases": [
+            "occlusal adjustment",
+            "occlusal equilibration",
+            "bite adjustment",
+            "selective grinding"
+          ]
+        },
+        {
+          "text": "Swallowing",
+          "count": 3,
+          "aliases": [
+            "deglutition",
+            "swallow"
+          ]
+        },
+        {
+          "text": "Yawning",
+          "count": 3,
+          "aliases": [
+            "yawn"
+          ]
+        },
+        {
+          "text": "Curve of Monson",
+          "count": 2,
+          "aliases": [
+            "sphere of monson",
+            "monson curve",
+            "monson"
+          ]
+        },
+        {
+          "text": "Slide in centric",
+          "count": 2,
+          "aliases": [
+            "cr-co slide",
+            "centric slide",
+            "long centric",
+            "freedom in centric"
+          ]
+        },
+        {
+          "text": "Crepitus",
+          "count": 2,
+          "aliases": [
+            "grating",
+            "crepitation"
+          ]
+        },
+        {
+          "text": "Closed lock",
+          "count": 2,
+          "aliases": [
+            "closedlock"
+          ]
+        },
+        {
+          "text": "Overclosure",
+          "count": 2,
+          "aliases": [
+            "collapsed bite",
+            "bite collapse",
+            "loss of vertical dimension",
+            "over closure",
+            "posterior bite collapse"
+          ]
+        },
+        {
+          "text": "Fremitus",
+          "count": 2,
+          "aliases": [
+            "occlusal fremitus"
+          ]
+        },
+        {
+          "text": "Wear facet",
+          "count": 2,
+          "aliases": [
+            "attrition facet",
+            "attrition"
+          ]
+        },
+        {
+          "text": "Bite registration",
+          "count": 2,
+          "aliases": [
+            "bite reg",
+            "interocclusal record",
+            "bite record"
+          ]
+        },
+        {
+          "text": "Articulator",
+          "count": 2,
+          "aliases": [
+            "semi adjustable articulator"
+          ]
+        },
+        {
+          "text": "Disclusion",
+          "count": 2,
+          "aliases": [
+            "disocclusion"
+          ]
+        },
+        {
+          "text": "Jaw thrust",
+          "count": 2,
+          "aliases": [
+            "jaw thrust maneuver"
+          ]
+        },
+        {
+          "text": "Crowding",
+          "count": 2,
+          "aliases": [
+            "crowded teeth",
+            "dental crowding"
+          ]
+        },
+        {
+          "text": "Biting",
+          "count": 2,
+          "aliases": [
+            "incising",
+            "biting down"
+          ]
+        },
+        {
+          "text": "Lingualized occlusion",
+          "count": 1,
+          "aliases": [
+            "lingualized"
+          ]
+        },
+        {
+          "text": "Facebow",
+          "count": 1,
+          "aliases": [
+            "face bow",
+            "earbow"
+          ]
+        },
+        {
+          "text": "Gothic arch tracing",
+          "count": 1,
+          "aliases": [
+            "arrow point tracing",
+            "gothic arch",
+            "needle point tracing"
+          ]
+        },
+        {
+          "text": "Christensen phenomenon",
+          "count": 1,
+          "aliases": [
+            "christensen"
+          ]
+        },
+        {
+          "text": "Terminal plane relationship",
+          "count": 1,
+          "aliases": [
+            "flush terminal plane",
+            "mesial step",
+            "distal step",
+            "terminal plane"
+          ]
+        },
+        {
+          "text": "Cusp-fossa relationship",
+          "count": 1,
+          "aliases": [
+            "cusp to fossa",
+            "cusp fossa",
+            "cusp marginal ridge",
+            "cusp to marginal ridge"
+          ]
+        },
+        {
+          "text": "Compensating curve",
+          "count": 1,
+          "aliases": [
+            "compensation curve"
+          ]
+        },
+        {
+          "text": "Diastema",
+          "count": 1,
+          "aliases": [
+            "spacing",
+            "gap teeth",
+            "gap between teeth",
+            "spaced teeth",
+            "midline diastema"
+          ]
+        },
+        {
+          "text": "Bimaxillary protrusion",
+          "count": 1,
+          "aliases": [
+            "bimax protrusion",
+            "bimaxillary"
+          ]
+        },
+        {
+          "text": "Andrews' six keys",
+          "count": 1,
+          "aliases": [
+            "six keys",
+            "six keys to normal occlusion",
+            "andrews six keys",
+            "andrews keys"
+          ]
+        },
+        {
+          "text": "Fischer angle",
+          "count": 1,
+          "aliases": [
+            "fisher angle"
+          ]
+        },
+        {
+          "text": "Surtrusion",
+          "count": 1,
+          "aliases": [
+            "surtrusive"
+          ]
+        },
+        {
+          "text": "Detrusion",
+          "count": 1,
+          "aliases": [
+            "detrusive"
+          ]
+        },
+        {
+          "text": "Lateroprotrusion",
+          "count": 1,
+          "aliases": [
+            "lateroprotrusive"
+          ]
+        },
+        {
+          "text": "Cusp height",
+          "count": 1,
+          "aliases": [
+            "cusp angle",
+            "cuspal inclination",
+            "cusp inclination"
+          ]
+        },
+        {
+          "text": "Speaking",
+          "count": 1,
+          "aliases": [
+            "speech",
+            "talking"
+          ]
+        },
+        {
+          "text": "Interarch distance",
+          "count": 1,
+          "aliases": [
+            "interarch space",
+            "interridge distance",
+            "interarch"
+          ]
+        },
+        {
+          "text": "Maximum opening",
+          "count": 1,
+          "aliases": [
+            "maximal opening",
+            "maximum mouth opening",
+            "maximal incisal opening",
+            "mio",
+            "interincisal opening"
+          ]
+        },
+        {
+          "text": "Point centric",
+          "count": 1
+        },
+        {
+          "text": "Supporting cusps",
+          "count": 1,
+          "aliases": [
+            "centric stops",
+            "stamp cusps",
+            "functional cusps",
+            "holding cusps",
+            "centric holding cusps"
+          ]
+        },
+        {
+          "text": "Occlusal contact",
+          "count": 1,
+          "aliases": [
+            "contact",
+            "tooth contact"
+          ]
+        },
+        {
+          "text": "Articulating paper",
+          "count": 1,
+          "aliases": [
+            "bite paper",
+            "marking paper",
+            "articulating film",
+            "shimstock"
+          ]
+        },
+        {
+          "text": "Hanau's quint",
+          "count": 1,
+          "aliases": [
+            "hanau quint",
+            "quint"
+          ]
+        },
+        {
+          "text": "Disc displacement",
+          "count": 1,
+          "aliases": [
+            "anterior disc displacement",
+            "disc displacement with reduction",
+            "disc displacement without reduction",
+            "displaced disc",
+            "disk displacement",
+            "internal derangement"
+          ]
+        },
+        {
+          "text": "Hypermobility",
+          "count": 1,
+          "aliases": [
+            "jaw hypermobility",
+            "tmj hypermobility"
+          ]
+        },
+        {
+          "text": "Supraeruption",
+          "count": 1,
+          "aliases": [
+            "overeruption",
+            "over eruption",
+            "extrusion",
+            "supra eruption"
+          ]
+        },
+        {
+          "text": "Mesial drift",
+          "count": 1,
+          "aliases": [
+            "drifting",
+            "tooth migration",
+            "tipping",
+            "mesial migration",
+            "tooth drifting"
+          ]
+        },
+        {
+          "text": "Bonwill triangle",
+          "count": 1,
+          "aliases": [
+            "bonwills triangle",
+            "bonwill"
+          ]
+        },
+        {
+          "text": "Balkwill angle",
+          "count": 1,
+          "aliases": [
+            "balkwill"
+          ]
+        },
+        {
+          "text": "Camper's plane",
+          "count": 1,
+          "aliases": [
+            "campers line",
+            "ala tragus line"
+          ]
+        },
+        {
+          "text": "Frankfort horizontal",
+          "count": 1,
+          "aliases": [
+            "frankfort plane",
+            "frankfort horizontal plane",
+            "fh plane"
+          ]
+        },
+        {
+          "text": "Abfraction",
+          "count": 1,
+          "aliases": [
+            "abfraction lesion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d23p7",
+      "prompt": "Name something you could use dental floss for besides flossing",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Cut cake",
+          "count": 196,
+          "aliases": [
+            "cutting cake",
+            "slice cake",
+            "slicing cake",
+            "cake",
+            "cake cutter",
+            "cutting cake layers",
+            "cake layers",
+            "level cake",
+            "slice a cake",
+            "cut a cake"
+          ]
+        },
+        {
+          "text": "Cut cheese",
+          "count": 157,
+          "aliases": [
+            "cutting cheese",
+            "slice cheese",
+            "slicing cheese",
+            "cheese",
+            "cheese cutter",
+            "cheese slicer",
+            "cut goat cheese",
+            "goat cheese",
+            "slice goat cheese"
+          ]
+        },
+        {
+          "text": "Sewing",
+          "count": 143,
+          "aliases": [
+            "sew",
+            "thread",
+            "sewing thread",
+            "stitch",
+            "needle and thread",
+            "sewing buttons",
+            "sew a button",
+            "button",
+            "sew on a button",
+            "fix a button",
+            "sew clothes",
+            "hem",
+            "hem pants",
+            "thread a needle",
+            "sew a hem"
+          ]
+        },
+        {
+          "text": "Fishing line",
+          "count": 91,
+          "aliases": [
+            "fishing",
+            "fish line",
+            "fishing wire",
+            "fishing string",
+            "fly tying",
+            "fishing lure",
+            "tie a fly",
+            "tie a hook"
+          ]
+        },
+        {
+          "text": "Shoelace",
+          "count": 64,
+          "aliases": [
+            "shoe lace",
+            "laces",
+            "replace shoelace",
+            "shoe string",
+            "shoestring"
+          ]
+        },
+        {
+          "text": "Tie things",
+          "count": 49,
+          "aliases": [
+            "tie",
+            "string",
+            "tying",
+            "tie things together",
+            "twine",
+            "tying things",
+            "tie stuff",
+            "bundle cables",
+            "tie cords",
+            "tie down",
+            "secure a tarp",
+            "cable tie",
+            "ties",
+            "cable ties"
+          ]
+        },
+        {
+          "text": "Bracelet",
+          "count": 44,
+          "aliases": [
+            "friendship bracelet",
+            "jewelry",
+            "necklace",
+            "beading",
+            "stringing beads",
+            "bead necklace",
+            "make jewelry",
+            "beads",
+            "jewellery"
+          ]
+        },
+        {
+          "text": "Cut cinnamon rolls",
+          "count": 34,
+          "aliases": [
+            "cinnamon rolls",
+            "slice cinnamon rolls",
+            "cutting cinnamon rolls",
+            "cut dough",
+            "cutting dough",
+            "slice dough",
+            "cookie dough",
+            "slice cookie dough",
+            "cut bread dough",
+            "roll dough"
+          ]
+        },
+        {
+          "text": "Clothesline",
+          "count": 30,
+          "aliases": [
+            "clothes line",
+            "drying line",
+            "hang clothes",
+            "hang laundry"
+          ]
+        },
+        {
+          "text": "Pull a loose tooth",
+          "count": 25,
+          "aliases": [
+            "pull a tooth",
+            "pull tooth",
+            "tooth pulling",
+            "loose tooth",
+            "tie tooth to doorknob",
+            "doorknob",
+            "pulling a tooth"
+          ]
+        },
+        {
+          "text": "Hanging pictures",
+          "count": 22,
+          "aliases": [
+            "hang pictures",
+            "picture hanging",
+            "hang a picture",
+            "picture wire",
+            "hang photos",
+            "hang a frame",
+            "hanging frames",
+            "hang art"
+          ]
+        },
+        {
+          "text": "Cut hard-boiled eggs",
+          "count": 20,
+          "aliases": [
+            "slice eggs",
+            "cut eggs",
+            "egg slicer",
+            "slicing eggs",
+            "hard boiled eggs",
+            "eggs",
+            "cutting eggs",
+            "boiled eggs"
+          ]
+        },
+        {
+          "text": "Cut cheesecake",
+          "count": 12,
+          "aliases": [
+            "cheesecake",
+            "slice cheesecake",
+            "cutting cheesecake"
+          ]
+        },
+        {
+          "text": "Remove a stuck ring",
+          "count": 12,
+          "aliases": [
+            "stuck ring",
+            "ring removal",
+            "get a ring off",
+            "remove ring",
+            "ring off finger",
+            "ring stuck",
+            "remove a ring"
+          ]
+        },
+        {
+          "text": "Cut soft food",
+          "count": 8,
+          "aliases": [
+            "cut food",
+            "slicing food",
+            "slice food",
+            "food cutter",
+            "cut butter",
+            "slice butter",
+            "cut brownies",
+            "cut fudge",
+            "cut polenta",
+            "cut sushi",
+            "slice sushi rolls",
+            "cut mozzarella",
+            "cut bread",
+            "slice bread",
+            "cut tomatoes",
+            "slice tomatoes",
+            "slice bananas",
+            "cut sandwich",
+            "cut meatloaf"
+          ]
+        },
+        {
+          "text": "Kite string",
+          "count": 8,
+          "aliases": [
+            "kite",
+            "fly a kite",
+            "kite line"
+          ]
+        },
+        {
+          "text": "Garden ties",
+          "count": 8,
+          "aliases": [
+            "tie plants",
+            "tie up plants",
+            "tie tomato plants",
+            "stake plants",
+            "tie up tomatoes",
+            "plant ties",
+            "garden twine",
+            "support plants",
+            "train vines",
+            "gardening"
+          ]
+        },
+        {
+          "text": "Hang things",
+          "count": 6,
+          "aliases": [
+            "hanging things",
+            "hang decorations",
+            "hang a bird feeder",
+            "hang wind chimes",
+            "hang plants",
+            "hang a mobile",
+            "mobile",
+            "hang herbs to dry",
+            "dry herbs",
+            "hang a sign"
+          ]
+        },
+        {
+          "text": "Lift cookies off a pan",
+          "count": 4,
+          "aliases": [
+            "lift cookies",
+            "remove cookies from pan",
+            "cookie lifter",
+            "remove stuck cookies",
+            "unstick cookies"
+          ]
+        },
+        {
+          "text": "Trussing poultry",
+          "count": 4,
+          "aliases": [
+            "truss a turkey",
+            "truss chicken",
+            "tie a turkey",
+            "trussing",
+            "tie a roast",
+            "cooking twine",
+            "butchers twine",
+            "kitchen twine",
+            "tie meat",
+            "truss"
+          ]
+        },
+        {
+          "text": "Popcorn garland",
+          "count": 4,
+          "aliases": [
+            "string popcorn",
+            "popcorn string",
+            "christmas garland",
+            "cranberry garland",
+            "garland"
+          ]
+        },
+        {
+          "text": "Fix glasses",
+          "count": 4,
+          "aliases": [
+            "glasses repair",
+            "eyeglass repair",
+            "fix eyeglasses",
+            "tie glasses together",
+            "fix sunglasses"
+          ]
+        },
+        {
+          "text": "Repair gear",
+          "count": 4,
+          "aliases": [
+            "fix a backpack",
+            "fix a tent",
+            "repair a tent",
+            "sew a backpack",
+            "mend gear",
+            "fix shoes",
+            "repair shoes",
+            "sew leather",
+            "fix a bag",
+            "mending",
+            "mend",
+            "repair clothes",
+            "mend clothes"
+          ]
+        },
+        {
+          "text": "Cat toy",
+          "count": 4,
+          "aliases": [
+            "toy for cat",
+            "cat string",
+            "play with cat",
+            "cat teaser",
+            "string for cat",
+            "play with the cat"
+          ]
+        },
+        {
+          "text": "Separate stuck photos",
+          "count": 3,
+          "aliases": [
+            "separate photos",
+            "unstick photos",
+            "stuck photos",
+            "photos stuck together"
+          ]
+        },
+        {
+          "text": "Hang ornaments",
+          "count": 3,
+          "aliases": [
+            "ornament hanger",
+            "ornaments",
+            "hang christmas ornaments"
+          ]
+        },
+        {
+          "text": "Sutures",
+          "count": 3,
+          "aliases": [
+            "emergency stitches",
+            "emergency suture",
+            "stitch a wound",
+            "stitch up a cut"
+          ]
+        },
+        {
+          "text": "Survival rope",
+          "count": 3,
+          "aliases": [
+            "rope",
+            "survival kit",
+            "braided rope",
+            "escape rope",
+            "prison escape",
+            "make a rope",
+            "cordage",
+            "guy line",
+            "guyline",
+            "tent line"
+          ]
+        },
+        {
+          "text": "Tripwire",
+          "count": 3,
+          "aliases": [
+            "trip wire",
+            "booby trap",
+            "trap",
+            "snare",
+            "snare trap"
+          ]
+        },
+        {
+          "text": "Cut clay",
+          "count": 3,
+          "aliases": [
+            "clay cutter",
+            "cutting clay",
+            "pottery",
+            "slice clay"
+          ]
+        },
+        {
+          "text": "Measuring",
+          "count": 3,
+          "aliases": [
+            "measure",
+            "measure things",
+            "measure wrist",
+            "ring size",
+            "measure ring size"
+          ]
+        },
+        {
+          "text": "Cut soap",
+          "count": 2,
+          "aliases": [
+            "cutting soap",
+            "soap cutter",
+            "slice soap",
+            "soap making"
+          ]
+        },
+        {
+          "text": "Puppet strings",
+          "count": 2,
+          "aliases": [
+            "puppet",
+            "marionette"
+          ]
+        },
+        {
+          "text": "Hair tie",
+          "count": 2,
+          "aliases": [
+            "tie hair",
+            "ponytail",
+            "tie up hair",
+            "hair ties"
+          ]
+        },
+        {
+          "text": "Zipper pull",
+          "count": 2,
+          "aliases": [
+            "fix a zipper",
+            "zipper",
+            "replace zipper pull",
+            "broken zipper"
+          ]
+        },
+        {
+          "text": "Drawstring",
+          "count": 2,
+          "aliases": [
+            "replace a drawstring",
+            "hoodie string",
+            "drawstring bag",
+            "replace hoodie string"
+          ]
+        },
+        {
+          "text": "Clean tight spaces",
+          "count": 2,
+          "aliases": [
+            "clean keyboard",
+            "clean crevices",
+            "cleaning",
+            "clean jewelry",
+            "clean small gaps",
+            "clean grout",
+            "clean a comb",
+            "clean between keys",
+            "clean phone",
+            "clean charging port",
+            "clean phone port"
+          ]
+        },
+        {
+          "text": "Tie a bag shut",
+          "count": 2,
+          "aliases": [
+            "close a bag",
+            "bag tie",
+            "tie bags",
+            "tie a trash bag",
+            "seal a bag",
+            "twist tie",
+            "bag ties",
+            "twist ties"
+          ]
+        },
+        {
+          "text": "String telephone",
+          "count": 2,
+          "aliases": [
+            "tin can phone",
+            "tin can telephone",
+            "cup phone",
+            "string phone"
+          ]
+        },
+        {
+          "text": "Wrap a gift",
+          "count": 2,
+          "aliases": [
+            "gift wrap",
+            "tie a present",
+            "ribbon",
+            "wrap presents",
+            "gift ribbon"
+          ]
+        },
+        {
+          "text": "Tie a balloon",
+          "count": 2,
+          "aliases": [
+            "balloon string",
+            "tie balloons",
+            "balloon"
+          ]
+        },
+        {
+          "text": "Crafts",
+          "count": 2,
+          "aliases": [
+            "crafting",
+            "dreamcatcher",
+            "dream catcher",
+            "string art",
+            "macrame",
+            "craft projects",
+            "embroidery",
+            "cross stitch"
+          ]
+        },
+        {
+          "text": "Plumb line",
+          "count": 1,
+          "aliases": [
+            "chalk line",
+            "level line",
+            "straight line"
+          ]
+        },
+        {
+          "text": "Mark garden rows",
+          "count": 1,
+          "aliases": [
+            "garden row line",
+            "row marker",
+            "marking rows"
+          ]
+        },
+        {
+          "text": "Tie a tag",
+          "count": 1,
+          "aliases": [
+            "luggage tag",
+            "tie a label",
+            "price tag",
+            "gift tag"
+          ]
+        },
+        {
+          "text": "Yo-yo string",
+          "count": 1,
+          "aliases": [
+            "yoyo string",
+            "yo yo",
+            "yoyo"
+          ]
+        },
+        {
+          "text": "Tie off a skin tag",
+          "count": 1,
+          "aliases": [
+            "skin tag",
+            "remove skin tag",
+            "skin tag removal",
+            "tie off skin tag",
+            "wart removal"
+          ]
+        },
+        {
+          "text": "Bowstring",
+          "count": 1,
+          "aliases": [
+            "bow string"
+          ]
+        },
+        {
+          "text": "Lanyard",
+          "count": 1,
+          "aliases": [
+            "keychain",
+            "key chain",
+            "key ring",
+            "keyring"
+          ]
+        },
+        {
+          "text": "Bookbinding",
+          "count": 1,
+          "aliases": [
+            "book binding",
+            "bind a book",
+            "sew a book",
+            "binding books"
+          ]
+        }
+      ]
+    }
+  ]
+}

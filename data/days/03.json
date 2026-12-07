@@ -1,0 +1,6196 @@
+{
+  "day": 3,
+  "prompts": [
+    {
+      "id": "d03p1",
+      "prompt": "Name something you'd find in a dentist's waiting room",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Magazines",
+          "count": 238,
+          "aliases": [
+            "old magazines",
+            "outdated magazines",
+            "magazine rack",
+            "reading material",
+            "highlights",
+            "highlights magazine",
+            "people magazine",
+            "national geographic",
+            "time magazine",
+            "readers digest",
+            "parenting magazine"
+          ]
+        },
+        {
+          "text": "Chairs",
+          "count": 125,
+          "aliases": [
+            "seats",
+            "seating",
+            "armchairs",
+            "waiting room chairs",
+            "stools",
+            "waiting chairs",
+            "plastic chairs"
+          ]
+        },
+        {
+          "text": "Fish tank",
+          "count": 63,
+          "aliases": [
+            "aquarium",
+            "fish",
+            "fishtank",
+            "fishbowl",
+            "fish bowl",
+            "goldfish",
+            "tropical fish"
+          ]
+        },
+        {
+          "text": "TV",
+          "count": 63,
+          "aliases": [
+            "television",
+            "tv screen",
+            "flat screen",
+            "hgtv",
+            "news",
+            "netflix"
+          ]
+        },
+        {
+          "text": "Receptionist",
+          "count": 40,
+          "aliases": [
+            "secretary",
+            "front desk person",
+            "front desk staff",
+            "office staff",
+            "scheduler",
+            "front office",
+            "secretary at the desk"
+          ]
+        },
+        {
+          "text": "Toys",
+          "count": 36,
+          "aliases": [
+            "kids toys",
+            "toy box",
+            "childrens toys"
+          ]
+        },
+        {
+          "text": "Forms",
+          "count": 33,
+          "aliases": [
+            "paperwork",
+            "intake forms",
+            "new patient forms",
+            "patient forms",
+            "medical history form",
+            "insurance forms",
+            "consent forms",
+            "medical history",
+            "hipaa form",
+            "health questionnaire"
+          ]
+        },
+        {
+          "text": "Front desk",
+          "count": 22,
+          "aliases": [
+            "reception desk",
+            "check in desk",
+            "reception",
+            "reception window",
+            "check in window"
+          ]
+        },
+        {
+          "text": "Plants",
+          "count": 22,
+          "aliases": [
+            "potted plant",
+            "fake plants"
+          ]
+        },
+        {
+          "text": "Patients",
+          "count": 22,
+          "aliases": [
+            "people",
+            "other patients",
+            "strangers",
+            "old people",
+            "elderly",
+            "parents",
+            "moms",
+            "dads",
+            "mothers"
+          ]
+        },
+        {
+          "text": "Pamphlets",
+          "count": 22,
+          "aliases": [
+            "brochures",
+            "leaflets",
+            "flyers",
+            "brochure rack"
+          ]
+        },
+        {
+          "text": "Clipboard",
+          "count": 15,
+          "aliases": [
+            "clip board"
+          ]
+        },
+        {
+          "text": "Water cooler",
+          "count": 12,
+          "aliases": [
+            "water dispenser",
+            "water",
+            "water fountain",
+            "water bottles",
+            "water jug",
+            "cups of water"
+          ]
+        },
+        {
+          "text": "Kids",
+          "count": 12,
+          "aliases": [
+            "children",
+            "child"
+          ]
+        },
+        {
+          "text": "Clock",
+          "count": 12,
+          "aliases": [
+            "wall clock",
+            "ticking clock"
+          ]
+        },
+        {
+          "text": "Hand sanitizer",
+          "count": 12,
+          "aliases": [
+            "sanitizer",
+            "purell"
+          ]
+        },
+        {
+          "text": "Posters",
+          "count": 12,
+          "aliases": [
+            "dental posters",
+            "tooth posters"
+          ]
+        },
+        {
+          "text": "Books",
+          "count": 10,
+          "aliases": [
+            "childrens books",
+            "picture books"
+          ]
+        },
+        {
+          "text": "Crying kids",
+          "count": 10,
+          "aliases": [
+            "crying children",
+            "crying baby",
+            "screaming kid",
+            "crying child"
+          ]
+        },
+        {
+          "text": "Music",
+          "count": 10,
+          "aliases": [
+            "radio",
+            "elevator music",
+            "background music",
+            "soft music"
+          ]
+        },
+        {
+          "text": "Sound of drilling",
+          "count": 8,
+          "aliases": [
+            "drill sound",
+            "drilling noise",
+            "drill",
+            "drilling",
+            "drill noise",
+            "sound of the drill"
+          ]
+        },
+        {
+          "text": "Coffee machine",
+          "count": 8,
+          "aliases": [
+            "coffee",
+            "keurig",
+            "coffee maker"
+          ]
+        },
+        {
+          "text": "Couch",
+          "count": 8,
+          "aliases": [
+            "sofa",
+            "bench",
+            "loveseat"
+          ]
+        },
+        {
+          "text": "Newspaper",
+          "count": 8
+        },
+        {
+          "text": "Sign-in sheet",
+          "count": 8,
+          "aliases": [
+            "sign in",
+            "sign in clipboard"
+          ]
+        },
+        {
+          "text": "Tissues",
+          "count": 7,
+          "aliases": [
+            "kleenex",
+            "tissue box",
+            "box of tissues"
+          ]
+        },
+        {
+          "text": "Artwork",
+          "count": 6,
+          "aliases": [
+            "art",
+            "paintings",
+            "pictures",
+            "pictures on the wall",
+            "framed pictures",
+            "framed art",
+            "wall art"
+          ]
+        },
+        {
+          "text": "Bathroom",
+          "count": 6,
+          "aliases": [
+            "restroom",
+            "toilet",
+            "washroom"
+          ]
+        },
+        {
+          "text": "Hygienist",
+          "count": 6,
+          "aliases": [
+            "dental hygienist"
+          ]
+        },
+        {
+          "text": "Dentist",
+          "count": 5,
+          "aliases": [
+            "doctor"
+          ]
+        },
+        {
+          "text": "Bead maze",
+          "count": 5,
+          "aliases": [
+            "bead toy",
+            "wire bead maze",
+            "roller coaster toy",
+            "bead roller coaster",
+            "abacus toy"
+          ]
+        },
+        {
+          "text": "Table",
+          "count": 5,
+          "aliases": [
+            "coffee table",
+            "side table",
+            "end table"
+          ]
+        },
+        {
+          "text": "Pens",
+          "count": 5,
+          "aliases": [
+            "pen on a chain"
+          ]
+        },
+        {
+          "text": "Phone",
+          "count": 5,
+          "aliases": [
+            "telephone",
+            "cell phone",
+            "ringing phone"
+          ]
+        },
+        {
+          "text": "Video games",
+          "count": 5,
+          "aliases": [
+            "game console",
+            "nintendo",
+            "xbox",
+            "playstation",
+            "arcade game",
+            "games"
+          ]
+        },
+        {
+          "text": "Coloring books",
+          "count": 5,
+          "aliases": [
+            "colouring book",
+            "coloring pages"
+          ]
+        },
+        {
+          "text": "Stickers",
+          "count": 5
+        },
+        {
+          "text": "Tooth models",
+          "count": 5,
+          "aliases": [
+            "giant tooth",
+            "model teeth",
+            "big toothbrush",
+            "tooth statue"
+          ]
+        },
+        {
+          "text": "Anxiety",
+          "count": 5,
+          "aliases": [
+            "fear",
+            "nervous people",
+            "nervousness",
+            "anxious patients",
+            "nerves"
+          ]
+        },
+        {
+          "text": "Toothbrushes",
+          "count": 5,
+          "aliases": [
+            "free toothbrushes"
+          ]
+        },
+        {
+          "text": "Wi-Fi",
+          "count": 4,
+          "aliases": [
+            "wifi",
+            "wifi password"
+          ]
+        },
+        {
+          "text": "Masks",
+          "count": 4,
+          "aliases": [
+            "face masks"
+          ]
+        },
+        {
+          "text": "Tablet",
+          "count": 4,
+          "aliases": [
+            "ipad"
+          ]
+        },
+        {
+          "text": "Free samples",
+          "count": 4,
+          "aliases": [
+            "samples",
+            "toothpaste samples",
+            "toothpaste"
+          ]
+        },
+        {
+          "text": "Diplomas",
+          "count": 4,
+          "aliases": [
+            "certificates",
+            "degrees",
+            "framed diplomas"
+          ]
+        },
+        {
+          "text": "Treasure chest",
+          "count": 4,
+          "aliases": [
+            "prize box",
+            "prize chest",
+            "toy chest"
+          ]
+        },
+        {
+          "text": "Play area",
+          "count": 4,
+          "aliases": [
+            "kids corner",
+            "play corner",
+            "kids area",
+            "playroom",
+            "kids play area"
+          ]
+        },
+        {
+          "text": "Appointment cards",
+          "count": 3,
+          "aliases": [
+            "reminder cards"
+          ]
+        },
+        {
+          "text": "Coat rack",
+          "count": 3,
+          "aliases": [
+            "coat hooks",
+            "coat hanger",
+            "coat stand"
+          ]
+        },
+        {
+          "text": "Trash can",
+          "count": 3,
+          "aliases": [
+            "garbage can",
+            "bin",
+            "wastebasket",
+            "trash"
+          ]
+        },
+        {
+          "text": "Lamp",
+          "count": 3
+        },
+        {
+          "text": "Window",
+          "count": 3
+        },
+        {
+          "text": "Bulletin board",
+          "count": 3,
+          "aliases": [
+            "cork board",
+            "corkboard",
+            "notice board"
+          ]
+        },
+        {
+          "text": "Weird smell",
+          "count": 3,
+          "aliases": [
+            "smell",
+            "dental smell",
+            "clove smell",
+            "antiseptic smell",
+            "mint smell",
+            "smell of fluoride",
+            "fluoride smell",
+            "disinfectant smell"
+          ]
+        },
+        {
+          "text": "Cartoons",
+          "count": 3,
+          "aliases": [
+            "kids shows",
+            "kid shows"
+          ]
+        },
+        {
+          "text": "Check-in kiosk",
+          "count": 3,
+          "aliases": [
+            "kiosk"
+          ]
+        },
+        {
+          "text": "Lollipops",
+          "count": 3,
+          "aliases": [
+            "suckers"
+          ]
+        },
+        {
+          "text": "Candy",
+          "count": 3,
+          "aliases": [
+            "candy bowl",
+            "candy dish"
+          ]
+        },
+        {
+          "text": "Air freshener",
+          "count": 2
+        },
+        {
+          "text": "Mints",
+          "count": 2,
+          "aliases": [
+            "breath mints"
+          ]
+        },
+        {
+          "text": "Rug",
+          "count": 2,
+          "aliases": [
+            "carpet",
+            "doormat",
+            "mat",
+            "welcome mat"
+          ]
+        },
+        {
+          "text": "Puzzles",
+          "count": 2,
+          "aliases": [
+            "jigsaw puzzle"
+          ]
+        },
+        {
+          "text": "Lego",
+          "count": 2
+        },
+        {
+          "text": "Crayons",
+          "count": 2
+        },
+        {
+          "text": "Screaming",
+          "count": 2,
+          "aliases": [
+            "screams",
+            "yelling"
+          ]
+        },
+        {
+          "text": "Dental assistant",
+          "count": 2,
+          "aliases": [
+            "assistant",
+            "nurse",
+            "dental nurse"
+          ]
+        },
+        {
+          "text": "Calendar",
+          "count": 2
+        },
+        {
+          "text": "Mirror",
+          "count": 2
+        },
+        {
+          "text": "Air purifier",
+          "count": 2
+        },
+        {
+          "text": "Credit card machine",
+          "count": 2,
+          "aliases": [
+            "card reader",
+            "payment terminal"
+          ]
+        },
+        {
+          "text": "Business cards",
+          "count": 2
+        },
+        {
+          "text": "Floss",
+          "count": 2,
+          "aliases": [
+            "dental floss"
+          ]
+        },
+        {
+          "text": "Flowers",
+          "count": 2,
+          "aliases": [
+            "fresh flowers",
+            "vase",
+            "fake flowers"
+          ]
+        },
+        {
+          "text": "Before and after photos",
+          "count": 2,
+          "aliases": [
+            "before and after pictures",
+            "smile photos",
+            "smile gallery"
+          ]
+        },
+        {
+          "text": "Computer",
+          "count": 2,
+          "aliases": [
+            "monitor"
+          ]
+        },
+        {
+          "text": "Insurance card",
+          "count": 1
+        },
+        {
+          "text": "Cookies",
+          "count": 1,
+          "aliases": [
+            "snacks",
+            "cookie"
+          ]
+        },
+        {
+          "text": "Tea",
+          "count": 1
+        },
+        {
+          "text": "Fireplace",
+          "count": 1
+        },
+        {
+          "text": "Vending machine",
+          "count": 1
+        },
+        {
+          "text": "Therapy dog",
+          "count": 1,
+          "aliases": [
+            "dog"
+          ]
+        },
+        {
+          "text": "Umbrella stand",
+          "count": 1
+        },
+        {
+          "text": "Kids table",
+          "count": 1,
+          "aliases": [
+            "small table",
+            "childrens table"
+          ]
+        },
+        {
+          "text": "Desk bell",
+          "count": 1,
+          "aliases": [
+            "front desk bell",
+            "bell"
+          ]
+        },
+        {
+          "text": "Fan",
+          "count": 1,
+          "aliases": [
+            "ceiling fan"
+          ]
+        },
+        {
+          "text": "Stroller",
+          "count": 1
+        },
+        {
+          "text": "Charging station",
+          "count": 1,
+          "aliases": [
+            "phone charger",
+            "charger",
+            "outlet",
+            "usb charger"
+          ]
+        },
+        {
+          "text": "Board games",
+          "count": 1
+        },
+        {
+          "text": "Printer",
+          "count": 1
+        },
+        {
+          "text": "Office manager",
+          "count": 1
+        },
+        {
+          "text": "Fire extinguisher",
+          "count": 1
+        },
+        {
+          "text": "Bookshelf",
+          "count": 1,
+          "aliases": [
+            "shelf",
+            "bookcase",
+            "shelves"
+          ]
+        },
+        {
+          "text": "Plexiglass",
+          "count": 1,
+          "aliases": [
+            "plexiglass barrier",
+            "sneeze guard",
+            "glass partition"
+          ]
+        },
+        {
+          "text": "Building blocks",
+          "count": 1,
+          "aliases": [
+            "blocks",
+            "toy blocks"
+          ]
+        },
+        {
+          "text": "Stuffed animals",
+          "count": 1,
+          "aliases": [
+            "teddy bear",
+            "plush toys"
+          ]
+        },
+        {
+          "text": "Whiteboard",
+          "count": 1,
+          "aliases": [
+            "chalkboard",
+            "dry erase board"
+          ]
+        },
+        {
+          "text": "Boredom",
+          "count": 1,
+          "aliases": [
+            "bored people",
+            "waiting",
+            "long wait"
+          ]
+        },
+        {
+          "text": "Coughing",
+          "count": 1,
+          "aliases": [
+            "sick people",
+            "coughing people"
+          ]
+        },
+        {
+          "text": "Massage chair",
+          "count": 1
+        },
+        {
+          "text": "Bean bags",
+          "count": 1,
+          "aliases": [
+            "bean bag chair"
+          ]
+        },
+        {
+          "text": "Wheelchair",
+          "count": 1
+        },
+        {
+          "text": "Silence",
+          "count": 1,
+          "aliases": [
+            "quiet"
+          ]
+        },
+        {
+          "text": "Door",
+          "count": 1,
+          "aliases": [
+            "front door",
+            "entrance",
+            "fire exit",
+            "exit"
+          ]
+        },
+        {
+          "text": "Signs",
+          "count": 1,
+          "aliases": [
+            "no cell phone sign",
+            "insurance sign",
+            "exit sign",
+            "hipaa notice",
+            "no cell phones sign"
+          ]
+        },
+        {
+          "text": "Lights",
+          "count": 1,
+          "aliases": [
+            "lighting",
+            "fluorescent lights"
+          ]
+        },
+        {
+          "text": "Blinds",
+          "count": 1,
+          "aliases": [
+            "curtains",
+            "window blinds"
+          ]
+        },
+        {
+          "text": "Thermostat",
+          "count": 1,
+          "aliases": [
+            "air conditioning",
+            "ac",
+            "heater"
+          ]
+        },
+        {
+          "text": "Bills",
+          "count": 1,
+          "aliases": [
+            "invoice",
+            "billing statement",
+            "billing"
+          ]
+        },
+        {
+          "text": "Security camera",
+          "count": 1,
+          "aliases": [
+            "camera",
+            "cctv"
+          ]
+        },
+        {
+          "text": "Elevator",
+          "count": 1
+        },
+        {
+          "text": "Mouthwash",
+          "count": 1,
+          "aliases": [
+            "mouth rinse",
+            "mouthwash samples"
+          ]
+        },
+        {
+          "text": "Pillows",
+          "count": 1,
+          "aliases": [
+            "cushions",
+            "throw pillows"
+          ]
+        },
+        {
+          "text": "Price list",
+          "count": 1,
+          "aliases": [
+            "fee schedule",
+            "price sheet"
+          ]
+        },
+        {
+          "text": "Wallpaper",
+          "count": 1
+        },
+        {
+          "text": "Remote",
+          "count": 1,
+          "aliases": [
+            "tv remote",
+            "remote control"
+          ]
+        },
+        {
+          "text": "Smoke detector",
+          "count": 1,
+          "aliases": [
+            "smoke alarm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03p2",
+      "prompt": "Name a dental procedure",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Root canal",
+          "count": 190,
+          "aliases": [
+            "root canal therapy",
+            "root canal treatment",
+            "rct",
+            "endodontic treatment",
+            "endodontic therapy",
+            "rootcanal"
+          ]
+        },
+        {
+          "text": "Filling",
+          "count": 140,
+          "aliases": [
+            "cavity filling",
+            "restoration",
+            "composite filling",
+            "amalgam filling",
+            "tooth filling",
+            "filling a cavity",
+            "fill",
+            "cavity",
+            "fix a cavity",
+            "cavity fill",
+            "drilling",
+            "drill and fill",
+            "composite",
+            "white filling",
+            "silver filling"
+          ]
+        },
+        {
+          "text": "Cleaning",
+          "count": 120,
+          "aliases": [
+            "teeth cleaning",
+            "dental cleaning",
+            "prophylaxis",
+            "prophy",
+            "tooth cleaning"
+          ]
+        },
+        {
+          "text": "Extraction",
+          "count": 90,
+          "aliases": [
+            "tooth extraction",
+            "pulling a tooth",
+            "pulling teeth",
+            "tooth pulling",
+            "pulled tooth",
+            "removal",
+            "exodontia",
+            "tooth removal",
+            "pull a tooth",
+            "tooth pull",
+            "simple extraction"
+          ]
+        },
+        {
+          "text": "Crown",
+          "count": 60,
+          "aliases": [
+            "dental crown",
+            "crown placement",
+            "cap",
+            "temporary crown",
+            "temp crown",
+            "crown prep",
+            "zirconia crown",
+            "porcelain crown",
+            "onlay crown"
+          ]
+        },
+        {
+          "text": "Whitening",
+          "count": 45,
+          "aliases": [
+            "teeth whitening",
+            "bleaching",
+            "tooth whitening",
+            "teeth bleaching",
+            "zoom whitening",
+            "teeth bleaching treatment",
+            "laser whitening"
+          ]
+        },
+        {
+          "text": "Wisdom tooth removal",
+          "count": 35,
+          "aliases": [
+            "wisdom teeth removal",
+            "wisdom tooth extraction",
+            "wisdom teeth extraction",
+            "third molar extraction",
+            "wisdom teeth",
+            "wisdom tooth surgery"
+          ]
+        },
+        {
+          "text": "Implant",
+          "count": 30,
+          "aliases": [
+            "dental implant",
+            "implant placement",
+            "mini implant",
+            "implant surgery",
+            "tooth implant"
+          ]
+        },
+        {
+          "text": "Braces",
+          "count": 22,
+          "aliases": [
+            "orthodontics",
+            "orthodontic treatment",
+            "getting braces",
+            "clear braces",
+            "ceramic braces",
+            "lingual braces",
+            "braces tightening",
+            "tightening braces",
+            "teeth straightening",
+            "braces placement",
+            "putting on braces",
+            "ortho"
+          ]
+        },
+        {
+          "text": "Scaling and root planing",
+          "count": 20,
+          "aliases": [
+            "deep cleaning",
+            "srp",
+            "root planing",
+            "scaling and root planning",
+            "scaling",
+            "periodontal therapy",
+            "gum disease treatment"
+          ]
+        },
+        {
+          "text": "X-rays",
+          "count": 18,
+          "aliases": [
+            "xray",
+            "radiographs",
+            "dental x rays",
+            "bitewings",
+            "cbct",
+            "cone beam ct",
+            "panoramic x ray",
+            "pano"
+          ]
+        },
+        {
+          "text": "Veneers",
+          "count": 18,
+          "aliases": [
+            "porcelain veneers",
+            "lumineers",
+            "composite veneers"
+          ]
+        },
+        {
+          "text": "Fluoride treatment",
+          "count": 15,
+          "aliases": [
+            "fluoride",
+            "fluoride varnish",
+            "fluoride application"
+          ]
+        },
+        {
+          "text": "Bridge",
+          "count": 12,
+          "aliases": [
+            "dental bridge",
+            "fixed bridge",
+            "maryland bridge",
+            "resin bonded bridge",
+            "implant bridge"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 12,
+          "aliases": [
+            "false teeth",
+            "partial",
+            "partial denture",
+            "full denture",
+            "immediate denture",
+            "complete denture",
+            "denture fitting"
+          ]
+        },
+        {
+          "text": "Sealants",
+          "count": 12,
+          "aliases": [
+            "dental sealants",
+            "fissure sealant"
+          ]
+        },
+        {
+          "text": "Exam",
+          "count": 10,
+          "aliases": [
+            "checkup",
+            "check up",
+            "dental exam",
+            "examination",
+            "oral exam",
+            "dental checkup",
+            "consultation",
+            "consult",
+            "periodic exam",
+            "new patient exam",
+            "comprehensive exam"
+          ]
+        },
+        {
+          "text": "Bonding",
+          "count": 8,
+          "aliases": [
+            "dental bonding",
+            "composite bonding",
+            "tooth bonding"
+          ]
+        },
+        {
+          "text": "Invisalign",
+          "count": 6,
+          "aliases": [
+            "clear aligners",
+            "aligners",
+            "clearcorrect"
+          ]
+        },
+        {
+          "text": "Gum graft",
+          "count": 5,
+          "aliases": [
+            "gingival graft",
+            "soft tissue graft",
+            "connective tissue graft",
+            "free gingival graft"
+          ]
+        },
+        {
+          "text": "Bone graft",
+          "count": 5,
+          "aliases": [
+            "bone grafting"
+          ]
+        },
+        {
+          "text": "Apicoectomy",
+          "count": 5,
+          "aliases": [
+            "apico",
+            "root end resection",
+            "root end surgery",
+            "endodontic surgery",
+            "root end filling"
+          ]
+        },
+        {
+          "text": "Pulpotomy",
+          "count": 5,
+          "aliases": [
+            "baby root canal"
+          ]
+        },
+        {
+          "text": "Frenectomy",
+          "count": 5,
+          "aliases": [
+            "frenulectomy",
+            "tongue tie release",
+            "frenotomy",
+            "tongue tie surgery",
+            "frenuloplasty",
+            "lip tie release"
+          ]
+        },
+        {
+          "text": "Gingivectomy",
+          "count": 4,
+          "aliases": [
+            "gum lift"
+          ]
+        },
+        {
+          "text": "Crown lengthening",
+          "count": 4
+        },
+        {
+          "text": "Polishing",
+          "count": 4,
+          "aliases": [
+            "tooth polishing",
+            "polish",
+            "coronal polishing"
+          ]
+        },
+        {
+          "text": "Impressions",
+          "count": 4,
+          "aliases": [
+            "mold",
+            "dental impression",
+            "teeth molds",
+            "intraoral scan",
+            "digital impression",
+            "digital scan",
+            "scan"
+          ]
+        },
+        {
+          "text": "Sinus lift",
+          "count": 3,
+          "aliases": [
+            "sinus augmentation",
+            "sinus graft"
+          ]
+        },
+        {
+          "text": "Inlay",
+          "count": 3
+        },
+        {
+          "text": "Onlay",
+          "count": 3
+        },
+        {
+          "text": "Pulpectomy",
+          "count": 3
+        },
+        {
+          "text": "Surgical extraction",
+          "count": 3
+        },
+        {
+          "text": "Biopsy",
+          "count": 3,
+          "aliases": [
+            "oral biopsy"
+          ]
+        },
+        {
+          "text": "Debridement",
+          "count": 3,
+          "aliases": [
+            "full mouth debridement"
+          ]
+        },
+        {
+          "text": "Oral cancer screening",
+          "count": 3,
+          "aliases": [
+            "cancer screening",
+            "oral cancer exam"
+          ]
+        },
+        {
+          "text": "Pulp capping",
+          "count": 3,
+          "aliases": [
+            "pulp cap",
+            "direct pulp cap",
+            "indirect pulp cap",
+            "direct pulp capping"
+          ]
+        },
+        {
+          "text": "Gum surgery",
+          "count": 3,
+          "aliases": [
+            "periodontal surgery",
+            "flap surgery",
+            "osseous surgery",
+            "pocket reduction surgery"
+          ]
+        },
+        {
+          "text": "Local anesthetic injection",
+          "count": 3,
+          "aliases": [
+            "numbing",
+            "anesthesia",
+            "novocaine shot",
+            "injection",
+            "local anesthesia",
+            "numbing shot",
+            "nerve block",
+            "inferior alveolar nerve block",
+            "numbing injection",
+            "anesthetic shot"
+          ]
+        },
+        {
+          "text": "Retainer",
+          "count": 3,
+          "aliases": [
+            "retainer fitting"
+          ]
+        },
+        {
+          "text": "Sedation",
+          "count": 2,
+          "aliases": [
+            "sedation dentistry",
+            "iv sedation",
+            "conscious sedation",
+            "laughing gas",
+            "nitrous",
+            "nitrous oxide",
+            "gas",
+            "sleep dentistry",
+            "oral sedation"
+          ]
+        },
+        {
+          "text": "All-on-4",
+          "count": 2,
+          "aliases": [
+            "all on four"
+          ]
+        },
+        {
+          "text": "Orthognathic surgery",
+          "count": 2,
+          "aliases": [
+            "jaw surgery",
+            "corrective jaw surgery"
+          ]
+        },
+        {
+          "text": "Post and core",
+          "count": 2,
+          "aliases": [
+            "post",
+            "core buildup",
+            "buildup"
+          ]
+        },
+        {
+          "text": "Incision and drainage",
+          "count": 2,
+          "aliases": [
+            "i and d",
+            "abscess drainage",
+            "draining an abscess"
+          ]
+        },
+        {
+          "text": "Retreatment",
+          "count": 2,
+          "aliases": [
+            "root canal retreatment"
+          ]
+        },
+        {
+          "text": "Night guard",
+          "count": 2,
+          "aliases": [
+            "occlusal guard",
+            "custom mouthguard",
+            "mouth guard",
+            "sports guard"
+          ]
+        },
+        {
+          "text": "Denture reline",
+          "count": 2,
+          "aliases": [
+            "reline",
+            "rebase",
+            "denture rebase"
+          ]
+        },
+        {
+          "text": "Gingivoplasty",
+          "count": 2,
+          "aliases": [
+            "gum contouring"
+          ]
+        },
+        {
+          "text": "Tooth contouring",
+          "count": 2,
+          "aliases": [
+            "enameloplasty",
+            "odontoplasty",
+            "reshaping",
+            "tooth reshaping",
+            "cosmetic contouring",
+            "tooth shaping"
+          ]
+        },
+        {
+          "text": "Space maintainer",
+          "count": 2
+        },
+        {
+          "text": "Stainless steel crown",
+          "count": 2,
+          "aliases": [
+            "ssc"
+          ]
+        },
+        {
+          "text": "Splinting",
+          "count": 2,
+          "aliases": [
+            "splint",
+            "tooth splinting"
+          ]
+        },
+        {
+          "text": "Bite adjustment",
+          "count": 2,
+          "aliases": [
+            "occlusal adjustment",
+            "equilibration",
+            "occlusal equilibration"
+          ]
+        },
+        {
+          "text": "Palatal expander",
+          "count": 2,
+          "aliases": [
+            "palate expansion",
+            "rapid palatal expansion",
+            "rpe",
+            "expander"
+          ]
+        },
+        {
+          "text": "Socket preservation",
+          "count": 2,
+          "aliases": [
+            "ridge preservation"
+          ]
+        },
+        {
+          "text": "Alveoloplasty",
+          "count": 2,
+          "aliases": [
+            "alveolectomy"
+          ]
+        },
+        {
+          "text": "Oral surgery",
+          "count": 2
+        },
+        {
+          "text": "Silver diamine fluoride",
+          "count": 2,
+          "aliases": [
+            "sdf"
+          ]
+        },
+        {
+          "text": "Periodontal charting",
+          "count": 2,
+          "aliases": [
+            "perio charting",
+            "gum measuring",
+            "probing",
+            "periodontal probing",
+            "pocket measurement"
+          ]
+        },
+        {
+          "text": "Apexification",
+          "count": 1
+        },
+        {
+          "text": "Regenerative endodontics",
+          "count": 1,
+          "aliases": [
+            "revascularization",
+            "regenerative endo"
+          ]
+        },
+        {
+          "text": "Hemisection",
+          "count": 1
+        },
+        {
+          "text": "Root amputation",
+          "count": 1
+        },
+        {
+          "text": "Reimplantation",
+          "count": 1,
+          "aliases": [
+            "replantation",
+            "tooth replantation",
+            "intentional replantation",
+            "reimplant"
+          ]
+        },
+        {
+          "text": "Desensitizing",
+          "count": 1,
+          "aliases": [
+            "desensitization",
+            "desensitizing treatment"
+          ]
+        },
+        {
+          "text": "Microabrasion",
+          "count": 1
+        },
+        {
+          "text": "Interproximal reduction",
+          "count": 1,
+          "aliases": [
+            "ipr"
+          ]
+        },
+        {
+          "text": "Botox",
+          "count": 1,
+          "aliases": [
+            "botox for tmj"
+          ]
+        },
+        {
+          "text": "LANAP",
+          "count": 1,
+          "aliases": [
+            "laser gum surgery"
+          ]
+        },
+        {
+          "text": "Tooth gem",
+          "count": 1,
+          "aliases": [
+            "tooth jewelry"
+          ]
+        },
+        {
+          "text": "Periodontal maintenance",
+          "count": 1,
+          "aliases": [
+            "perio maintenance"
+          ]
+        },
+        {
+          "text": "Arthrocentesis",
+          "count": 1,
+          "aliases": [
+            "tmj arthrocentesis"
+          ]
+        },
+        {
+          "text": "Coronectomy",
+          "count": 1
+        },
+        {
+          "text": "Ridge augmentation",
+          "count": 1
+        },
+        {
+          "text": "Operculectomy",
+          "count": 1
+        },
+        {
+          "text": "Laser dentistry",
+          "count": 1,
+          "aliases": [
+            "laser treatment",
+            "laser therapy"
+          ]
+        },
+        {
+          "text": "Air abrasion",
+          "count": 1
+        },
+        {
+          "text": "Smile makeover",
+          "count": 1
+        },
+        {
+          "text": "Stitches",
+          "count": 1,
+          "aliases": [
+            "suturing",
+            "sutures"
+          ]
+        },
+        {
+          "text": "Overdenture",
+          "count": 1,
+          "aliases": [
+            "implant denture",
+            "snap on dentures",
+            "implant supported denture"
+          ]
+        },
+        {
+          "text": "Pulp vitality testing",
+          "count": 1,
+          "aliases": [
+            "pulp testing",
+            "vitality test",
+            "cold test",
+            "electric pulp test"
+          ]
+        },
+        {
+          "text": "Sleep apnea appliance",
+          "count": 1,
+          "aliases": [
+            "snore guard",
+            "mandibular advancement device",
+            "sleep apnea device",
+            "anti snoring device"
+          ]
+        },
+        {
+          "text": "Denture repair",
+          "count": 1
+        },
+        {
+          "text": "Crown recementation",
+          "count": 1,
+          "aliases": [
+            "recement crown",
+            "recementing a crown",
+            "recement"
+          ]
+        },
+        {
+          "text": "Temporary filling",
+          "count": 1,
+          "aliases": [
+            "temp filling"
+          ]
+        },
+        {
+          "text": "Resin infiltration",
+          "count": 1,
+          "aliases": [
+            "icon"
+          ]
+        },
+        {
+          "text": "Headgear",
+          "count": 1
+        },
+        {
+          "text": "Braces removal",
+          "count": 1,
+          "aliases": [
+            "debonding",
+            "debond",
+            "getting braces off"
+          ]
+        },
+        {
+          "text": "Local antibiotic therapy",
+          "count": 1,
+          "aliases": [
+            "arestin",
+            "local antibiotics"
+          ]
+        },
+        {
+          "text": "Guided tissue regeneration",
+          "count": 1,
+          "aliases": [
+            "gtr"
+          ]
+        },
+        {
+          "text": "Tori removal",
+          "count": 1,
+          "aliases": [
+            "torus removal",
+            "torectomy",
+            "exostosis removal"
+          ]
+        },
+        {
+          "text": "Vestibuloplasty",
+          "count": 1
+        },
+        {
+          "text": "Cleft palate repair",
+          "count": 1,
+          "aliases": [
+            "cleft lip repair",
+            "cleft repair"
+          ]
+        },
+        {
+          "text": "Expose and bond",
+          "count": 1,
+          "aliases": [
+            "exposure and bonding",
+            "canine exposure"
+          ]
+        },
+        {
+          "text": "Autotransplantation",
+          "count": 1,
+          "aliases": [
+            "tooth transplant",
+            "tooth autotransplantation"
+          ]
+        },
+        {
+          "text": "Amalgam removal",
+          "count": 1,
+          "aliases": [
+            "mercury filling removal",
+            "silver filling removal"
+          ]
+        },
+        {
+          "text": "Dry socket treatment",
+          "count": 1,
+          "aliases": [
+            "dry socket",
+            "dry socket packing"
+          ]
+        },
+        {
+          "text": "Apexogenesis",
+          "count": 1
+        },
+        {
+          "text": "Bicuspidization",
+          "count": 1,
+          "aliases": [
+            "premolarization",
+            "root separation"
+          ]
+        },
+        {
+          "text": "Implant uncovering",
+          "count": 1,
+          "aliases": [
+            "second stage surgery",
+            "implant exposure",
+            "healing abutment placement"
+          ]
+        },
+        {
+          "text": "Zygomatic implants",
+          "count": 1,
+          "aliases": [
+            "zygoma implants"
+          ]
+        },
+        {
+          "text": "Full mouth reconstruction",
+          "count": 1,
+          "aliases": [
+            "full mouth rehabilitation",
+            "full mouth restoration"
+          ]
+        },
+        {
+          "text": "Pinhole surgery",
+          "count": 1,
+          "aliases": [
+            "pinhole gum rejuvenation",
+            "chao pinhole technique"
+          ]
+        },
+        {
+          "text": "Atraumatic restorative treatment",
+          "count": 1,
+          "aliases": [
+            "art",
+            "atraumatic restoration"
+          ]
+        },
+        {
+          "text": "Preventive resin restoration",
+          "count": 1,
+          "aliases": [
+            "prr"
+          ]
+        },
+        {
+          "text": "Hall technique",
+          "count": 1,
+          "aliases": [
+            "hall crown"
+          ]
+        },
+        {
+          "text": "Strip crown",
+          "count": 1,
+          "aliases": [
+            "strip crowns",
+            "zirconia baby crown"
+          ]
+        },
+        {
+          "text": "Genioplasty",
+          "count": 1,
+          "aliases": [
+            "chin surgery"
+          ]
+        },
+        {
+          "text": "TMJ surgery",
+          "count": 1,
+          "aliases": [
+            "tmj replacement",
+            "joint replacement",
+            "tmj arthroplasty"
+          ]
+        },
+        {
+          "text": "TMJ arthroscopy",
+          "count": 1,
+          "aliases": [
+            "arthroscopy"
+          ]
+        },
+        {
+          "text": "Cyst removal",
+          "count": 1,
+          "aliases": [
+            "cyst enucleation",
+            "enucleation"
+          ]
+        },
+        {
+          "text": "Marsupialization",
+          "count": 1
+        },
+        {
+          "text": "Jaw fracture repair",
+          "count": 1,
+          "aliases": [
+            "orif",
+            "jaw wiring",
+            "wiring the jaw",
+            "imf",
+            "maxillomandibular fixation"
+          ]
+        },
+        {
+          "text": "Distraction osteogenesis",
+          "count": 1
+        },
+        {
+          "text": "PRF",
+          "count": 1,
+          "aliases": [
+            "platelet rich fibrin",
+            "prp",
+            "platelet rich plasma"
+          ]
+        },
+        {
+          "text": "Gum depigmentation",
+          "count": 1,
+          "aliases": [
+            "gum bleaching",
+            "gingival depigmentation"
+          ]
+        },
+        {
+          "text": "Denture adjustment",
+          "count": 1,
+          "aliases": [
+            "denture adjustments",
+            "sore spot adjustment"
+          ]
+        },
+        {
+          "text": "Herbst appliance",
+          "count": 1,
+          "aliases": [
+            "herbst"
+          ]
+        },
+        {
+          "text": "Internal bleaching",
+          "count": 1,
+          "aliases": [
+            "walking bleach",
+            "non vital bleaching"
+          ]
+        },
+        {
+          "text": "General anesthesia",
+          "count": 1,
+          "aliases": [
+            "general anaesthesia",
+            "being put under"
+          ]
+        },
+        {
+          "text": "Tooth fragment reattachment",
+          "count": 1,
+          "aliases": [
+            "fragment reattachment",
+            "tooth reattachment"
+          ]
+        },
+        {
+          "text": "Lesion excision",
+          "count": 1,
+          "aliases": [
+            "excision",
+            "mucocele removal",
+            "fibroma removal",
+            "soft tissue excision"
+          ]
+        },
+        {
+          "text": "Implant removal",
+          "count": 1
+        },
+        {
+          "text": "Crown removal",
+          "count": 1,
+          "aliases": [
+            "crown sectioning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03p3",
+      "prompt": "Name a sour candy",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Sour Patch Kids",
+          "count": 288,
+          "aliases": [
+            "sour patch",
+            "sour patch watermelon",
+            "sour patch kids watermelon",
+            "sourpatch",
+            "sour patch kids extreme",
+            "sour patch tropical",
+            "sour patch blue raspberry",
+            "sour patch kids berries"
+          ]
+        },
+        {
+          "text": "Warheads",
+          "count": 235,
+          "aliases": [
+            "mega warheads",
+            "war heads",
+            "warheads sour spray",
+            "atomic warheads",
+            "warheads chewy cubes",
+            "warheads cubes",
+            "warheads extreme sour",
+            "warheads sour jelly beans"
+          ]
+        },
+        {
+          "text": "Sour Skittles",
+          "count": 65,
+          "aliases": [
+            "skittles sour"
+          ]
+        },
+        {
+          "text": "Sour gummy worms",
+          "count": 62,
+          "aliases": [
+            "sour worms",
+            "sour gummies",
+            "sour neon worms",
+            "neon worms",
+            "sour gummi worms",
+            "sour snakes",
+            "sour gummy snakes"
+          ]
+        },
+        {
+          "text": "Toxic Waste",
+          "count": 33,
+          "aliases": [
+            "toxic waste candy",
+            "toxic waste nuclear sludge"
+          ]
+        },
+        {
+          "text": "Lemonheads",
+          "count": 32,
+          "aliases": [
+            "lemon heads"
+          ]
+        },
+        {
+          "text": "Sour Punch",
+          "count": 32,
+          "aliases": [
+            "sour punch straws",
+            "sour punch bites",
+            "sour punch twists",
+            "sour punch strawberry"
+          ]
+        },
+        {
+          "text": "Airheads Xtremes",
+          "count": 27,
+          "aliases": [
+            "airheads extreme",
+            "airhead extremes",
+            "sour airheads",
+            "airheads sour belts"
+          ]
+        },
+        {
+          "text": "SweeTarts",
+          "count": 24,
+          "aliases": [
+            "sweet tarts"
+          ]
+        },
+        {
+          "text": "Sour belts",
+          "count": 21,
+          "aliases": [
+            "rainbow belts",
+            "sour ribbons",
+            "sour rainbow belts",
+            "sour tape",
+            "sour apple belts"
+          ]
+        },
+        {
+          "text": "Sour Brite Crawlers",
+          "count": 15,
+          "aliases": [
+            "trolli sour brite crawlers",
+            "trolli",
+            "brite crawlers",
+            "trolli crawlers"
+          ]
+        },
+        {
+          "text": "Lemon drops",
+          "count": 14,
+          "aliases": [
+            "lemon candy"
+          ]
+        },
+        {
+          "text": "Sour peach rings",
+          "count": 12,
+          "aliases": [
+            "peach rings",
+            "sour peaches",
+            "fuzzy peach",
+            "sour rings"
+          ]
+        },
+        {
+          "text": "Cry Baby",
+          "count": 10,
+          "aliases": [
+            "crybaby",
+            "cry baby gum",
+            "cry baby extra sour",
+            "cry baby tears",
+            "tear jerkers"
+          ]
+        },
+        {
+          "text": "Juicy Drop Pop",
+          "count": 10,
+          "aliases": [
+            "juicy drop",
+            "juicy drop gummies"
+          ]
+        },
+        {
+          "text": "Sour balls",
+          "count": 10
+        },
+        {
+          "text": "Sour gummy bears",
+          "count": 8,
+          "aliases": [
+            "sour bears",
+            "sour gummi bears"
+          ]
+        },
+        {
+          "text": "Nerds",
+          "count": 8,
+          "aliases": [
+            "nerds rope",
+            "nerds gummy clusters",
+            "sour nerds",
+            "nerds candy"
+          ]
+        },
+        {
+          "text": "Sour Starburst",
+          "count": 6,
+          "aliases": [
+            "starburst sour"
+          ]
+        },
+        {
+          "text": "Jolly Rancher",
+          "count": 6,
+          "aliases": [
+            "sour apple jolly rancher",
+            "green apple jolly rancher",
+            "sour jolly rancher",
+            "jolly rancher sours",
+            "jolly rancher gummies sours"
+          ]
+        },
+        {
+          "text": "Fun Dip",
+          "count": 6,
+          "aliases": [
+            "lik m aid"
+          ]
+        },
+        {
+          "text": "Pixy Stix",
+          "count": 6,
+          "aliases": [
+            "pixie sticks",
+            "pixy sticks",
+            "pixie stix"
+          ]
+        },
+        {
+          "text": "Zotz",
+          "count": 5,
+          "aliases": [
+            "zots"
+          ]
+        },
+        {
+          "text": "Sour Power",
+          "count": 5,
+          "aliases": [
+            "sour power straws",
+            "sour power belts"
+          ]
+        },
+        {
+          "text": "Sour Strips",
+          "count": 5,
+          "aliases": [
+            "sour strips candy"
+          ]
+        },
+        {
+          "text": "Sour straws",
+          "count": 4,
+          "aliases": [
+            "sour sticks"
+          ]
+        },
+        {
+          "text": "Sour cherries",
+          "count": 4,
+          "aliases": [
+            "sour cherry balls"
+          ]
+        },
+        {
+          "text": "Sour watermelon",
+          "count": 4,
+          "aliases": [
+            "sour watermelon slices",
+            "watermelon slices"
+          ]
+        },
+        {
+          "text": "Altoids Sours",
+          "count": 3,
+          "aliases": [
+            "altoid sours"
+          ]
+        },
+        {
+          "text": "Haribo Tangfastics",
+          "count": 3,
+          "aliases": [
+            "tangfastics",
+            "haribo sour",
+            "haribo sour sghetti",
+            "haribo sour candy"
+          ]
+        },
+        {
+          "text": "Smarties",
+          "count": 3,
+          "aliases": [
+            "rockets",
+            "smartie"
+          ]
+        },
+        {
+          "text": "Sour licorice",
+          "count": 3,
+          "aliases": [
+            "sour twists",
+            "sour twizzlers",
+            "sour licorice twists"
+          ]
+        },
+        {
+          "text": "Pulparindo",
+          "count": 3
+        },
+        {
+          "text": "Tamarind candy",
+          "count": 3,
+          "aliases": [
+            "tamarindo",
+            "tamarind"
+          ]
+        },
+        {
+          "text": "Lucas",
+          "count": 3,
+          "aliases": [
+            "lucas powder",
+            "lucas muecas",
+            "salsagheti",
+            "lucas gusano",
+            "lucas candy",
+            "lucas skwinkles"
+          ]
+        },
+        {
+          "text": "Shock Tarts",
+          "count": 2,
+          "aliases": [
+            "shocktarts"
+          ]
+        },
+        {
+          "text": "Sour Gushers",
+          "count": 2,
+          "aliases": [
+            "gushers sour"
+          ]
+        },
+        {
+          "text": "Sour jelly beans",
+          "count": 2,
+          "aliases": [
+            "sour jelly belly",
+            "sour jellybeans"
+          ]
+        },
+        {
+          "text": "Pelon Pelo Rico",
+          "count": 2,
+          "aliases": [
+            "pelon"
+          ]
+        },
+        {
+          "text": "Brain Blasterz",
+          "count": 2,
+          "aliases": [
+            "brain blasters"
+          ]
+        },
+        {
+          "text": "Sour cola bottles",
+          "count": 2,
+          "aliases": [
+            "fizzy cola bottles",
+            "cola bottles",
+            "sour cola"
+          ]
+        },
+        {
+          "text": "Sherbet lemons",
+          "count": 2,
+          "aliases": [
+            "sherbert lemons",
+            "lemon sherbet"
+          ]
+        },
+        {
+          "text": "Sour Spray",
+          "count": 2,
+          "aliases": [
+            "candy spray",
+            "spray candy"
+          ]
+        },
+        {
+          "text": "Sour apple rings",
+          "count": 2,
+          "aliases": [
+            "green apple rings",
+            "apple rings"
+          ]
+        },
+        {
+          "text": "Chamoy candy",
+          "count": 2,
+          "aliases": [
+            "chamoy",
+            "chamoy gummies"
+          ]
+        },
+        {
+          "text": "Sour Swedish Fish",
+          "count": 2,
+          "aliases": [
+            "swedish fish sour",
+            "sour patch swedish fish"
+          ]
+        },
+        {
+          "text": "Sour lollipops",
+          "count": 1,
+          "aliases": [
+            "sour pops"
+          ]
+        },
+        {
+          "text": "Brain Licker",
+          "count": 1
+        },
+        {
+          "text": "Sour Life Savers",
+          "count": 1,
+          "aliases": [
+            "life savers sours",
+            "sour lifesavers",
+            "life savers gummies sours"
+          ]
+        },
+        {
+          "text": "Mike and Ike Sours",
+          "count": 1,
+          "aliases": [
+            "sour mike and ike"
+          ]
+        },
+        {
+          "text": "Sour gumballs",
+          "count": 1,
+          "aliases": [
+            "sour gum",
+            "sour bubble tape",
+            "sour bubble gum"
+          ]
+        },
+        {
+          "text": "Hi-Chew Sours",
+          "count": 1,
+          "aliases": [
+            "sour hi chew"
+          ]
+        },
+        {
+          "text": "Li hing mui",
+          "count": 1,
+          "aliases": [
+            "salted plum",
+            "sour plum candy",
+            "li hing"
+          ]
+        },
+        {
+          "text": "Sour Cherry Blasters",
+          "count": 1,
+          "aliases": [
+            "cherry blasters"
+          ]
+        },
+        {
+          "text": "Sour Keys",
+          "count": 1
+        },
+        {
+          "text": "Now and Later Extreme Sour",
+          "count": 1,
+          "aliases": [
+            "now and later",
+            "now and later sour"
+          ]
+        },
+        {
+          "text": "Slime Licker",
+          "count": 1
+        },
+        {
+          "text": "Shockers",
+          "count": 1,
+          "aliases": [
+            "sweetarts shockers"
+          ]
+        },
+        {
+          "text": "Sour spaghetti",
+          "count": 1,
+          "aliases": [
+            "sour sghetti",
+            "sour spaghetti strings",
+            "sour strings"
+          ]
+        },
+        {
+          "text": "Center Shock",
+          "count": 1,
+          "aliases": [
+            "center shock gum"
+          ]
+        },
+        {
+          "text": "Refreshers",
+          "count": 1,
+          "aliases": [
+            "swizzels refreshers"
+          ]
+        },
+        {
+          "text": "Sherbet powder",
+          "count": 1,
+          "aliases": [
+            "sherbet",
+            "sherbet fountain",
+            "dip dab",
+            "sherbet dip"
+          ]
+        },
+        {
+          "text": "Sour Push Pop",
+          "count": 1,
+          "aliases": [
+            "push pop sour"
+          ]
+        },
+        {
+          "text": "Sour Bombs",
+          "count": 1,
+          "aliases": [
+            "sour bomb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03p4",
+      "prompt": "Name a blood vessel of the head or neck",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Carotid artery",
+          "count": 255,
+          "aliases": [
+            "carotid",
+            "common carotid",
+            "common carotid artery",
+            "carotid sinus",
+            "carotid bulb"
+          ]
+        },
+        {
+          "text": "Jugular vein",
+          "count": 175,
+          "aliases": [
+            "jugular",
+            "internal jugular vein",
+            "internal jugular",
+            "ij",
+            "ijv",
+            "jugular bulb"
+          ]
+        },
+        {
+          "text": "Facial artery",
+          "count": 65,
+          "aliases": [
+            "facial"
+          ]
+        },
+        {
+          "text": "Maxillary artery",
+          "count": 64,
+          "aliases": [
+            "internal maxillary artery",
+            "maxillary",
+            "internal maxillary"
+          ]
+        },
+        {
+          "text": "External carotid artery",
+          "count": 40,
+          "aliases": [
+            "external carotid",
+            "eca"
+          ]
+        },
+        {
+          "text": "Internal carotid artery",
+          "count": 40,
+          "aliases": [
+            "internal carotid",
+            "ica"
+          ]
+        },
+        {
+          "text": "Vertebral artery",
+          "count": 33,
+          "aliases": [
+            "vertebral"
+          ]
+        },
+        {
+          "text": "Lingual artery",
+          "count": 30,
+          "aliases": [
+            "lingual"
+          ]
+        },
+        {
+          "text": "External jugular vein",
+          "count": 20,
+          "aliases": [
+            "external jugular",
+            "ej",
+            "ejv"
+          ]
+        },
+        {
+          "text": "Superficial temporal artery",
+          "count": 17,
+          "aliases": [
+            "temporal artery"
+          ]
+        },
+        {
+          "text": "Inferior alveolar artery",
+          "count": 15
+        },
+        {
+          "text": "Circle of Willis",
+          "count": 10,
+          "aliases": [
+            "circle of willis arteries"
+          ]
+        },
+        {
+          "text": "Facial vein",
+          "count": 10
+        },
+        {
+          "text": "Pterygoid plexus",
+          "count": 10,
+          "aliases": [
+            "pterygoid venous plexus"
+          ]
+        },
+        {
+          "text": "Middle cerebral artery",
+          "count": 8,
+          "aliases": [
+            "mca",
+            "middle cerebral"
+          ]
+        },
+        {
+          "text": "Subclavian artery",
+          "count": 8
+        },
+        {
+          "text": "Superior thyroid artery",
+          "count": 8,
+          "aliases": [
+            "thyroid artery",
+            "thyroid"
+          ]
+        },
+        {
+          "text": "Basilar artery",
+          "count": 8,
+          "aliases": [
+            "basilar"
+          ]
+        },
+        {
+          "text": "Cavernous sinus",
+          "count": 8
+        },
+        {
+          "text": "Middle meningeal artery",
+          "count": 8,
+          "aliases": [
+            "middle meningeal",
+            "meningeal artery",
+            "meningeal"
+          ]
+        },
+        {
+          "text": "Ophthalmic artery",
+          "count": 6,
+          "aliases": [
+            "ophthalmic"
+          ]
+        },
+        {
+          "text": "Retromandibular vein",
+          "count": 6,
+          "aliases": [
+            "posterior facial vein",
+            "retromandibular",
+            "posterior facial"
+          ]
+        },
+        {
+          "text": "Occipital artery",
+          "count": 5
+        },
+        {
+          "text": "Posterior superior alveolar artery",
+          "count": 4,
+          "aliases": [
+            "psa artery",
+            "posterior superior alveolar"
+          ]
+        },
+        {
+          "text": "Sphenopalatine artery",
+          "count": 4,
+          "aliases": [
+            "sphenopalatine"
+          ]
+        },
+        {
+          "text": "Greater palatine artery",
+          "count": 4,
+          "aliases": [
+            "palatine artery",
+            "greater palatine",
+            "palatine"
+          ]
+        },
+        {
+          "text": "Anterior cerebral artery",
+          "count": 4,
+          "aliases": [
+            "aca",
+            "anterior cerebral"
+          ]
+        },
+        {
+          "text": "Superior sagittal sinus",
+          "count": 4,
+          "aliases": [
+            "sagittal sinus"
+          ]
+        },
+        {
+          "text": "Lingual vein",
+          "count": 4
+        },
+        {
+          "text": "Superior labial artery",
+          "count": 3
+        },
+        {
+          "text": "Posterior auricular artery",
+          "count": 3
+        },
+        {
+          "text": "Ascending pharyngeal artery",
+          "count": 3,
+          "aliases": [
+            "ascending pharyngeal",
+            "pharyngeal artery"
+          ]
+        },
+        {
+          "text": "Posterior cerebral artery",
+          "count": 3,
+          "aliases": [
+            "pca",
+            "posterior cerebral"
+          ]
+        },
+        {
+          "text": "Inferior thyroid artery",
+          "count": 3,
+          "aliases": [
+            "inferior thyroid"
+          ]
+        },
+        {
+          "text": "Infraorbital artery",
+          "count": 3
+        },
+        {
+          "text": "Maxillary vein",
+          "count": 3
+        },
+        {
+          "text": "Inferior labial artery",
+          "count": 2
+        },
+        {
+          "text": "Anterior jugular vein",
+          "count": 2,
+          "aliases": [
+            "anterior jugular"
+          ]
+        },
+        {
+          "text": "Brachiocephalic vein",
+          "count": 2,
+          "aliases": [
+            "brachiocephalic"
+          ]
+        },
+        {
+          "text": "Thyrocervical trunk",
+          "count": 2
+        },
+        {
+          "text": "Mental artery",
+          "count": 2,
+          "aliases": [
+            "mental"
+          ]
+        },
+        {
+          "text": "Angular artery",
+          "count": 2
+        },
+        {
+          "text": "Submental artery",
+          "count": 2
+        },
+        {
+          "text": "Superior ophthalmic vein",
+          "count": 2,
+          "aliases": [
+            "superior ophthalmic"
+          ]
+        },
+        {
+          "text": "Superficial temporal vein",
+          "count": 2,
+          "aliases": [
+            "temporal vein"
+          ]
+        },
+        {
+          "text": "Sigmoid sinus",
+          "count": 2
+        },
+        {
+          "text": "Transverse sinus",
+          "count": 2
+        },
+        {
+          "text": "Inferior alveolar vein",
+          "count": 2
+        },
+        {
+          "text": "Central retinal artery",
+          "count": 2,
+          "aliases": [
+            "retinal artery",
+            "central retinal",
+            "retinal"
+          ]
+        },
+        {
+          "text": "Buccal artery",
+          "count": 1,
+          "aliases": [
+            "buccal"
+          ]
+        },
+        {
+          "text": "Masseteric artery",
+          "count": 1,
+          "aliases": [
+            "masseteric"
+          ]
+        },
+        {
+          "text": "Deep temporal arteries",
+          "count": 1,
+          "aliases": [
+            "deep temporal"
+          ]
+        },
+        {
+          "text": "Descending palatine artery",
+          "count": 1,
+          "aliases": [
+            "descending palatine"
+          ]
+        },
+        {
+          "text": "Anterior communicating artery",
+          "count": 1,
+          "aliases": [
+            "acom",
+            "anterior communicating"
+          ]
+        },
+        {
+          "text": "Posterior communicating artery",
+          "count": 1,
+          "aliases": [
+            "pcom",
+            "posterior communicating"
+          ]
+        },
+        {
+          "text": "Posterior inferior cerebellar artery",
+          "count": 1,
+          "aliases": [
+            "pica",
+            "posterior inferior cerebellar"
+          ]
+        },
+        {
+          "text": "Anterior inferior cerebellar artery",
+          "count": 1,
+          "aliases": [
+            "aica",
+            "anterior inferior cerebellar"
+          ]
+        },
+        {
+          "text": "Superior cerebellar artery",
+          "count": 1,
+          "aliases": [
+            "superior cerebellar"
+          ]
+        },
+        {
+          "text": "Labyrinthine artery",
+          "count": 1,
+          "aliases": [
+            "labyrinthine"
+          ]
+        },
+        {
+          "text": "Supraorbital artery",
+          "count": 1
+        },
+        {
+          "text": "Supratrochlear artery",
+          "count": 1
+        },
+        {
+          "text": "Incisive artery",
+          "count": 1,
+          "aliases": [
+            "incisive"
+          ]
+        },
+        {
+          "text": "Nasopalatine artery",
+          "count": 1,
+          "aliases": [
+            "nasopalatine"
+          ]
+        },
+        {
+          "text": "Tonsillar artery",
+          "count": 1,
+          "aliases": [
+            "tonsillar"
+          ]
+        },
+        {
+          "text": "Ascending palatine artery",
+          "count": 1,
+          "aliases": [
+            "ascending palatine"
+          ]
+        },
+        {
+          "text": "Transverse facial artery",
+          "count": 1,
+          "aliases": [
+            "transverse facial"
+          ]
+        },
+        {
+          "text": "Common facial vein",
+          "count": 1,
+          "aliases": [
+            "common facial"
+          ]
+        },
+        {
+          "text": "Straight sinus",
+          "count": 1
+        },
+        {
+          "text": "Inferior petrosal sinus",
+          "count": 1
+        },
+        {
+          "text": "Superior petrosal sinus",
+          "count": 1
+        },
+        {
+          "text": "Vertebral vein",
+          "count": 1
+        },
+        {
+          "text": "Superior thyroid vein",
+          "count": 1
+        },
+        {
+          "text": "Emissary veins",
+          "count": 1,
+          "aliases": [
+            "emissary"
+          ]
+        },
+        {
+          "text": "Deep lingual vein",
+          "count": 1,
+          "aliases": [
+            "ranine vein"
+          ]
+        },
+        {
+          "text": "Sublingual artery",
+          "count": 1
+        },
+        {
+          "text": "Accessory meningeal artery",
+          "count": 1,
+          "aliases": [
+            "accessory meningeal"
+          ]
+        },
+        {
+          "text": "Subclavian vein",
+          "count": 1
+        },
+        {
+          "text": "Thyroid ima artery",
+          "count": 1,
+          "aliases": [
+            "arteria thyroidea ima",
+            "thyroid ima"
+          ]
+        },
+        {
+          "text": "Superior laryngeal artery",
+          "count": 1,
+          "aliases": [
+            "superior laryngeal"
+          ]
+        },
+        {
+          "text": "Transverse cervical artery",
+          "count": 1
+        },
+        {
+          "text": "Ascending cervical artery",
+          "count": 1,
+          "aliases": [
+            "ascending cervical"
+          ]
+        },
+        {
+          "text": "Brachiocephalic trunk",
+          "count": 1,
+          "aliases": [
+            "brachiocephalic artery",
+            "innominate artery",
+            "innominate"
+          ]
+        },
+        {
+          "text": "Dorsal nasal artery",
+          "count": 1,
+          "aliases": [
+            "dorsal nasal"
+          ]
+        },
+        {
+          "text": "Lateral nasal artery",
+          "count": 1,
+          "aliases": [
+            "lateral nasal"
+          ]
+        },
+        {
+          "text": "Anterior ethmoidal artery",
+          "count": 1,
+          "aliases": [
+            "anterior ethmoidal"
+          ]
+        },
+        {
+          "text": "Posterior ethmoidal artery",
+          "count": 1,
+          "aliases": [
+            "posterior ethmoidal"
+          ]
+        },
+        {
+          "text": "Lacrimal artery",
+          "count": 1,
+          "aliases": [
+            "lacrimal"
+          ]
+        },
+        {
+          "text": "Mylohyoid artery",
+          "count": 1,
+          "aliases": [
+            "mylohyoid"
+          ]
+        },
+        {
+          "text": "Anterior superior alveolar artery",
+          "count": 1,
+          "aliases": [
+            "anterior superior alveolar"
+          ]
+        },
+        {
+          "text": "Middle superior alveolar artery",
+          "count": 1,
+          "aliases": [
+            "middle superior alveolar"
+          ]
+        },
+        {
+          "text": "Dorsal lingual artery",
+          "count": 1
+        },
+        {
+          "text": "Deep lingual artery",
+          "count": 1,
+          "aliases": [
+            "profunda linguae artery",
+            "ranine artery",
+            "profunda linguae"
+          ]
+        },
+        {
+          "text": "Costocervical trunk",
+          "count": 1
+        },
+        {
+          "text": "Deep cervical artery",
+          "count": 1
+        },
+        {
+          "text": "Suprascapular artery",
+          "count": 1
+        },
+        {
+          "text": "Anterior spinal artery",
+          "count": 1,
+          "aliases": [
+            "anterior spinal"
+          ]
+        },
+        {
+          "text": "Anterior choroidal artery",
+          "count": 1,
+          "aliases": [
+            "anterior choroidal"
+          ]
+        },
+        {
+          "text": "Pontine arteries",
+          "count": 1,
+          "aliases": [
+            "pontine"
+          ]
+        },
+        {
+          "text": "Lenticulostriate arteries",
+          "count": 1,
+          "aliases": [
+            "lenticulostriate"
+          ]
+        },
+        {
+          "text": "Inferior sagittal sinus",
+          "count": 1
+        },
+        {
+          "text": "Occipital sinus",
+          "count": 1
+        },
+        {
+          "text": "Sphenoparietal sinus",
+          "count": 1
+        },
+        {
+          "text": "Confluence of sinuses",
+          "count": 1,
+          "aliases": [
+            "torcular herophili"
+          ]
+        },
+        {
+          "text": "Great cerebral vein",
+          "count": 1,
+          "aliases": [
+            "vein of galen",
+            "great cerebral"
+          ]
+        },
+        {
+          "text": "Diploic veins",
+          "count": 1,
+          "aliases": [
+            "diploic"
+          ]
+        },
+        {
+          "text": "Inferior ophthalmic vein",
+          "count": 1,
+          "aliases": [
+            "inferior ophthalmic"
+          ]
+        },
+        {
+          "text": "Angular vein",
+          "count": 1
+        },
+        {
+          "text": "Occipital vein",
+          "count": 1
+        },
+        {
+          "text": "Posterior auricular vein",
+          "count": 1
+        },
+        {
+          "text": "Middle thyroid vein",
+          "count": 1,
+          "aliases": [
+            "middle thyroid"
+          ]
+        },
+        {
+          "text": "Inferior thyroid vein",
+          "count": 1
+        },
+        {
+          "text": "Sublingual vein",
+          "count": 1
+        },
+        {
+          "text": "Submental vein",
+          "count": 1
+        },
+        {
+          "text": "Dural venous sinuses",
+          "count": 1,
+          "aliases": [
+            "dural sinuses",
+            "venous sinuses"
+          ]
+        },
+        {
+          "text": "Posterior external jugular vein",
+          "count": 1,
+          "aliases": [
+            "posterior external jugular"
+          ]
+        },
+        {
+          "text": "Deep facial vein",
+          "count": 1,
+          "aliases": [
+            "deep facial"
+          ]
+        },
+        {
+          "text": "Middle temporal artery",
+          "count": 1,
+          "aliases": [
+            "middle temporal"
+          ]
+        },
+        {
+          "text": "Zygomatico-orbital artery",
+          "count": 1,
+          "aliases": [
+            "zygomaticoorbital artery",
+            "zygomatico orbital",
+            "zygomaticoorbital"
+          ]
+        },
+        {
+          "text": "Anterior tympanic artery",
+          "count": 1,
+          "aliases": [
+            "anterior tympanic"
+          ]
+        },
+        {
+          "text": "Deep auricular artery",
+          "count": 1,
+          "aliases": [
+            "deep auricular"
+          ]
+        },
+        {
+          "text": "Stylomastoid artery",
+          "count": 1,
+          "aliases": [
+            "stylomastoid"
+          ]
+        },
+        {
+          "text": "Artery of the pterygoid canal",
+          "count": 1,
+          "aliases": [
+            "vidian artery",
+            "vidian"
+          ]
+        },
+        {
+          "text": "Kiesselbach's plexus",
+          "count": 1,
+          "aliases": [
+            "kiesselbach plexus",
+            "kiesselbachs area",
+            "littles area"
+          ]
+        },
+        {
+          "text": "Lesser palatine artery",
+          "count": 1,
+          "aliases": [
+            "lesser palatine"
+          ]
+        },
+        {
+          "text": "Cricothyroid artery",
+          "count": 1,
+          "aliases": [
+            "cricothyroid"
+          ]
+        },
+        {
+          "text": "Sternocleidomastoid artery",
+          "count": 1,
+          "aliases": [
+            "sternocleidomastoid"
+          ]
+        },
+        {
+          "text": "Inferior laryngeal artery",
+          "count": 1,
+          "aliases": [
+            "inferior laryngeal"
+          ]
+        },
+        {
+          "text": "Pterygoid arteries",
+          "count": 1,
+          "aliases": [
+            "pterygoid branches",
+            "pterygoid"
+          ]
+        },
+        {
+          "text": "Ciliary arteries",
+          "count": 1,
+          "aliases": [
+            "posterior ciliary arteries",
+            "long posterior ciliary artery",
+            "short posterior ciliary arteries",
+            "ciliary",
+            "posterior ciliary",
+            "long posterior ciliary",
+            "short posterior ciliary"
+          ]
+        },
+        {
+          "text": "Medial palpebral artery",
+          "count": 1,
+          "aliases": [
+            "medial palpebral"
+          ]
+        },
+        {
+          "text": "Hypophyseal arteries",
+          "count": 1,
+          "aliases": [
+            "superior hypophyseal artery",
+            "inferior hypophyseal artery",
+            "hypophyseal",
+            "superior hypophyseal",
+            "inferior hypophyseal"
+          ]
+        },
+        {
+          "text": "Posterior spinal artery",
+          "count": 1,
+          "aliases": [
+            "posterior spinal"
+          ]
+        },
+        {
+          "text": "Basal vein of Rosenthal",
+          "count": 1,
+          "aliases": [
+            "basal vein",
+            "basal"
+          ]
+        },
+        {
+          "text": "Internal cerebral veins",
+          "count": 1,
+          "aliases": [
+            "internal cerebral vein",
+            "internal cerebral"
+          ]
+        },
+        {
+          "text": "Superior cerebral veins",
+          "count": 1,
+          "aliases": [
+            "superior cerebral"
+          ]
+        },
+        {
+          "text": "Superficial middle cerebral vein",
+          "count": 1,
+          "aliases": [
+            "superficial middle cerebral"
+          ]
+        },
+        {
+          "text": "Vein of Trolard",
+          "count": 1,
+          "aliases": [
+            "superior anastomotic vein",
+            "superior anastomotic"
+          ]
+        },
+        {
+          "text": "Vein of Labbé",
+          "count": 1,
+          "aliases": [
+            "vein of labbe",
+            "inferior anastomotic vein",
+            "inferior anastomotic"
+          ]
+        },
+        {
+          "text": "Bridging veins",
+          "count": 1,
+          "aliases": [
+            "bridging"
+          ]
+        },
+        {
+          "text": "Basilar plexus",
+          "count": 1
+        },
+        {
+          "text": "Intercavernous sinus",
+          "count": 1
+        },
+        {
+          "text": "Jugular venous arch",
+          "count": 1
+        },
+        {
+          "text": "Supraorbital vein",
+          "count": 1
+        },
+        {
+          "text": "Supratrochlear vein",
+          "count": 1
+        },
+        {
+          "text": "Infraorbital vein",
+          "count": 1
+        },
+        {
+          "text": "Labial veins",
+          "count": 1,
+          "aliases": [
+            "superior labial vein",
+            "inferior labial vein",
+            "labial"
+          ]
+        },
+        {
+          "text": "Dorsal lingual veins",
+          "count": 1
+        },
+        {
+          "text": "Pharyngeal venous plexus",
+          "count": 1,
+          "aliases": [
+            "pharyngeal veins"
+          ]
+        },
+        {
+          "text": "Suboccipital venous plexus",
+          "count": 1
+        },
+        {
+          "text": "Deep cervical vein",
+          "count": 1
+        },
+        {
+          "text": "Transverse cervical vein",
+          "count": 1
+        },
+        {
+          "text": "Suprascapular vein",
+          "count": 1
+        },
+        {
+          "text": "Posterior meningeal artery",
+          "count": 1,
+          "aliases": [
+            "posterior meningeal"
+          ]
+        },
+        {
+          "text": "Recurrent artery of Heubner",
+          "count": 1,
+          "aliases": [
+            "heubner artery",
+            "heubner"
+          ]
+        },
+        {
+          "text": "Pericallosal artery",
+          "count": 1,
+          "aliases": [
+            "pericallosal"
+          ]
+        },
+        {
+          "text": "Callosomarginal artery",
+          "count": 1,
+          "aliases": [
+            "callosomarginal"
+          ]
+        },
+        {
+          "text": "Artery of Percheron",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d03p5",
+      "prompt": "Name a musical instrument you play with your mouth",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Harmonica",
+          "count": 185,
+          "aliases": [
+            "mouth organ",
+            "blues harp",
+            "harmonika",
+            "mouth harp",
+            "chromatic harmonica",
+            "blues harmonica",
+            "diatonic harmonica"
+          ]
+        },
+        {
+          "text": "Trumpet",
+          "count": 155,
+          "aliases": [
+            "pocket trumpet",
+            "bass trumpet",
+            "trumpit"
+          ]
+        },
+        {
+          "text": "Flute",
+          "count": 122,
+          "aliases": [
+            "alto flute",
+            "bass flute",
+            "concert flute",
+            "transverse flute",
+            "western concert flute"
+          ]
+        },
+        {
+          "text": "Saxophone",
+          "count": 92,
+          "aliases": [
+            "sax",
+            "alto sax",
+            "tenor sax",
+            "alto saxophone",
+            "tenor saxophone",
+            "baritone sax",
+            "bari sax",
+            "soprano sax",
+            "saxaphone",
+            "bass saxophone",
+            "soprano saxophone",
+            "baritone saxophone",
+            "sopranino sax",
+            "c melody sax"
+          ]
+        },
+        {
+          "text": "Clarinet",
+          "count": 60,
+          "aliases": [
+            "b flat clarinet",
+            "e flat clarinet",
+            "clarinette"
+          ]
+        },
+        {
+          "text": "Trombone",
+          "count": 45,
+          "aliases": [
+            "bass trombone",
+            "valve trombone",
+            "tenor trombone"
+          ]
+        },
+        {
+          "text": "Kazoo",
+          "count": 36
+        },
+        {
+          "text": "Tuba",
+          "count": 30
+        },
+        {
+          "text": "French horn",
+          "count": 22,
+          "aliases": [
+            "horn"
+          ]
+        },
+        {
+          "text": "Recorder",
+          "count": 22
+        },
+        {
+          "text": "Oboe",
+          "count": 18
+        },
+        {
+          "text": "Bagpipes",
+          "count": 15,
+          "aliases": [
+            "pipes",
+            "highland bagpipes",
+            "gaita",
+            "gaida",
+            "zampogna",
+            "smallpipes"
+          ]
+        },
+        {
+          "text": "Didgeridoo",
+          "count": 15,
+          "aliases": [
+            "didjeridu",
+            "didgeridu",
+            "didgerydoo",
+            "digeridoo"
+          ]
+        },
+        {
+          "text": "Piccolo",
+          "count": 12
+        },
+        {
+          "text": "Bassoon",
+          "count": 12
+        },
+        {
+          "text": "Ocarina",
+          "count": 12,
+          "aliases": [
+            "sweet potato",
+            "ocarina of time"
+          ]
+        },
+        {
+          "text": "Pan flute",
+          "count": 10,
+          "aliases": [
+            "pan pipes",
+            "panpipes",
+            "panflute",
+            "syrinx",
+            "zampona",
+            "siku",
+            "antara"
+          ]
+        },
+        {
+          "text": "Whistle",
+          "count": 10,
+          "aliases": [
+            "tin whistle",
+            "penny whistle",
+            "irish whistle",
+            "whistling",
+            "bird whistle",
+            "train whistle",
+            "referee whistle",
+            "dog whistle",
+            "sports whistle",
+            "coach whistle",
+            "lip whistle"
+          ]
+        },
+        {
+          "text": "Jaw harp",
+          "count": 8,
+          "aliases": [
+            "jews harp",
+            "jaws harp",
+            "juice harp",
+            "jew harp",
+            "morsing",
+            "vargan"
+          ]
+        },
+        {
+          "text": "Melodica",
+          "count": 8,
+          "aliases": [
+            "pianica"
+          ]
+        },
+        {
+          "text": "Cornet",
+          "count": 8
+        },
+        {
+          "text": "Bugle",
+          "count": 8
+        },
+        {
+          "text": "Voice",
+          "count": 6,
+          "aliases": [
+            "singing",
+            "vocals",
+            "human voice",
+            "vocal cords",
+            "throat singing",
+            "humming",
+            "yodeling"
+          ]
+        },
+        {
+          "text": "Flugelhorn",
+          "count": 6,
+          "aliases": [
+            "flugel horn"
+          ]
+        },
+        {
+          "text": "Euphonium",
+          "count": 6
+        },
+        {
+          "text": "Sousaphone",
+          "count": 6
+        },
+        {
+          "text": "Vuvuzela",
+          "count": 5
+        },
+        {
+          "text": "Beatboxing",
+          "count": 4,
+          "aliases": [
+            "beatbox",
+            "beat boxing"
+          ]
+        },
+        {
+          "text": "Slide whistle",
+          "count": 4,
+          "aliases": [
+            "swanee whistle",
+            "swannee whistle",
+            "piston whistle"
+          ]
+        },
+        {
+          "text": "Fife",
+          "count": 4
+        },
+        {
+          "text": "Shofar",
+          "count": 4
+        },
+        {
+          "text": "Baritone horn",
+          "count": 3,
+          "aliases": [
+            "baritone"
+          ]
+        },
+        {
+          "text": "English horn",
+          "count": 3,
+          "aliases": [
+            "cor anglais"
+          ]
+        },
+        {
+          "text": "Alphorn",
+          "count": 3,
+          "aliases": [
+            "alpenhorn"
+          ]
+        },
+        {
+          "text": "Jug",
+          "count": 3,
+          "aliases": [
+            "jug band"
+          ]
+        },
+        {
+          "text": "Shakuhachi",
+          "count": 3
+        },
+        {
+          "text": "Mellophone",
+          "count": 2
+        },
+        {
+          "text": "Bass clarinet",
+          "count": 2
+        },
+        {
+          "text": "Duduk",
+          "count": 2
+        },
+        {
+          "text": "Bansuri",
+          "count": 2
+        },
+        {
+          "text": "Comb and paper",
+          "count": 2,
+          "aliases": [
+            "comb"
+          ]
+        },
+        {
+          "text": "Conch",
+          "count": 2,
+          "aliases": [
+            "conch shell",
+            "shell trumpet"
+          ]
+        },
+        {
+          "text": "Contrabassoon",
+          "count": 1,
+          "aliases": [
+            "double bassoon"
+          ]
+        },
+        {
+          "text": "Alto horn",
+          "count": 1,
+          "aliases": [
+            "tenor horn"
+          ]
+        },
+        {
+          "text": "Hulusi",
+          "count": 1
+        },
+        {
+          "text": "Zurna",
+          "count": 1
+        },
+        {
+          "text": "Sheng",
+          "count": 1
+        },
+        {
+          "text": "Shehnai",
+          "count": 1
+        },
+        {
+          "text": "Suona",
+          "count": 1
+        },
+        {
+          "text": "Serpent",
+          "count": 1
+        },
+        {
+          "text": "Sackbut",
+          "count": 1
+        },
+        {
+          "text": "Crumhorn",
+          "count": 1
+        },
+        {
+          "text": "Native American flute",
+          "count": 1
+        },
+        {
+          "text": "Quena",
+          "count": 1
+        },
+        {
+          "text": "Khene",
+          "count": 1,
+          "aliases": [
+            "khaen"
+          ]
+        },
+        {
+          "text": "Mouth bow",
+          "count": 1,
+          "aliases": [
+            "musical bow"
+          ]
+        },
+        {
+          "text": "Grass whistle",
+          "count": 1,
+          "aliases": [
+            "blade of grass"
+          ]
+        },
+        {
+          "text": "Bottle",
+          "count": 1,
+          "aliases": [
+            "blowing a bottle",
+            "glass bottle"
+          ]
+        },
+        {
+          "text": "Ney",
+          "count": 1
+        },
+        {
+          "text": "Dizi",
+          "count": 1
+        },
+        {
+          "text": "Fujara",
+          "count": 1
+        },
+        {
+          "text": "Cornett",
+          "count": 1,
+          "aliases": [
+            "zink"
+          ]
+        },
+        {
+          "text": "Piccolo trumpet",
+          "count": 1
+        },
+        {
+          "text": "Wagner tuba",
+          "count": 1
+        },
+        {
+          "text": "Electronic wind instrument",
+          "count": 1,
+          "aliases": [
+            "ewi"
+          ]
+        },
+        {
+          "text": "Talk box",
+          "count": 1,
+          "aliases": [
+            "talkbox"
+          ]
+        },
+        {
+          "text": "Pitch pipe",
+          "count": 1
+        },
+        {
+          "text": "Nose flute",
+          "count": 1
+        },
+        {
+          "text": "Bawu",
+          "count": 1
+        },
+        {
+          "text": "Xiao",
+          "count": 1
+        },
+        {
+          "text": "Hichiriki",
+          "count": 1
+        },
+        {
+          "text": "Shō",
+          "count": 1
+        },
+        {
+          "text": "Piri",
+          "count": 1
+        },
+        {
+          "text": "Daegeum",
+          "count": 1
+        },
+        {
+          "text": "Nadaswaram",
+          "count": 1,
+          "aliases": [
+            "nagaswaram"
+          ]
+        },
+        {
+          "text": "Pungi",
+          "count": 1,
+          "aliases": [
+            "been",
+            "snake charmer flute"
+          ]
+        },
+        {
+          "text": "Kaval",
+          "count": 1
+        },
+        {
+          "text": "Tárogató",
+          "count": 1
+        },
+        {
+          "text": "Mizmar",
+          "count": 1
+        },
+        {
+          "text": "Launeddas",
+          "count": 1
+        },
+        {
+          "text": "Bombarde",
+          "count": 1
+        },
+        {
+          "text": "Shawm",
+          "count": 1
+        },
+        {
+          "text": "Ophicleide",
+          "count": 1
+        },
+        {
+          "text": "Cimbasso",
+          "count": 1
+        },
+        {
+          "text": "Helicon",
+          "count": 1
+        },
+        {
+          "text": "Lur",
+          "count": 1
+        },
+        {
+          "text": "Hunting horn",
+          "count": 1,
+          "aliases": [
+            "post horn"
+          ]
+        },
+        {
+          "text": "Saxhorn",
+          "count": 1
+        },
+        {
+          "text": "Sarrusophone",
+          "count": 1
+        },
+        {
+          "text": "Oboe d'amore",
+          "count": 1
+        },
+        {
+          "text": "Basset horn",
+          "count": 1
+        },
+        {
+          "text": "Chalumeau",
+          "count": 1
+        },
+        {
+          "text": "Flageolet",
+          "count": 1
+        },
+        {
+          "text": "Gemshorn",
+          "count": 1
+        },
+        {
+          "text": "Contrabass clarinet",
+          "count": 1
+        },
+        {
+          "text": "Alto clarinet",
+          "count": 1
+        },
+        {
+          "text": "Bazooka",
+          "count": 1,
+          "aliases": [
+            "bazooka instrument"
+          ]
+        },
+        {
+          "text": "Hornpipe",
+          "count": 1,
+          "aliases": [
+            "pibgorn"
+          ]
+        },
+        {
+          "text": "Natural horn",
+          "count": 1
+        },
+        {
+          "text": "Cornu",
+          "count": 1
+        },
+        {
+          "text": "Buccina",
+          "count": 1
+        },
+        {
+          "text": "Carnyx",
+          "count": 1
+        },
+        {
+          "text": "Aulos",
+          "count": 1,
+          "aliases": [
+            "tibia"
+          ]
+        },
+        {
+          "text": "Pipe and tabor",
+          "count": 1,
+          "aliases": [
+            "tabor pipe",
+            "three hole pipe",
+            "galoubet"
+          ]
+        },
+        {
+          "text": "Xun",
+          "count": 1
+        },
+        {
+          "text": "Venu",
+          "count": 1
+        },
+        {
+          "text": "Tonette",
+          "count": 1
+        },
+        {
+          "text": "Willow flute",
+          "count": 1,
+          "aliases": [
+            "seljefloyte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03p6",
+      "prompt": "Name a syndrome or genetic disorder with dental or craniofacial features",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Down syndrome",
+          "count": 220,
+          "aliases": [
+            "downs syndrome",
+            "trisomy 21",
+            "downs",
+            "down syndrom",
+            "downs syndrom"
+          ]
+        },
+        {
+          "text": "Treacher Collins syndrome",
+          "count": 80,
+          "aliases": [
+            "treacher collins",
+            "mandibulofacial dysostosis",
+            "treacher collins franceschetti syndrome",
+            "franceschetti syndrome",
+            "treacher collins franceschetti",
+            "franceschetti"
+          ]
+        },
+        {
+          "text": "Ectodermal dysplasia",
+          "count": 64,
+          "aliases": [
+            "hypohidrotic ectodermal dysplasia",
+            "anhidrotic ectodermal dysplasia",
+            "christ siemens touraine syndrome",
+            "christ siemens touraine"
+          ]
+        },
+        {
+          "text": "Pierre Robin sequence",
+          "count": 58,
+          "aliases": [
+            "pierre robin",
+            "pierre robin syndrome",
+            "robin sequence",
+            "pierre robin anomaly"
+          ]
+        },
+        {
+          "text": "Sjögren's syndrome",
+          "count": 48,
+          "aliases": [
+            "sjogren syndrome",
+            "sjogrens",
+            "sicca syndrome",
+            "sicca"
+          ]
+        },
+        {
+          "text": "Cleidocranial dysplasia",
+          "count": 42,
+          "aliases": [
+            "cleidocranial dysostosis",
+            "cleidocranial"
+          ]
+        },
+        {
+          "text": "Fetal alcohol syndrome",
+          "count": 27,
+          "aliases": [
+            "fas",
+            "fetal alcohol spectrum disorder",
+            "fasd",
+            "fetal alcohol"
+          ]
+        },
+        {
+          "text": "Gardner syndrome",
+          "count": 25,
+          "aliases": [
+            "gardners syndrome",
+            "gardner",
+            "familial adenomatous polyposis",
+            "fap"
+          ]
+        },
+        {
+          "text": "Crouzon syndrome",
+          "count": 25,
+          "aliases": [
+            "crouzon"
+          ]
+        },
+        {
+          "text": "Apert syndrome",
+          "count": 22,
+          "aliases": [
+            "apert",
+            "acrocephalosyndactyly"
+          ]
+        },
+        {
+          "text": "Burning mouth syndrome",
+          "count": 20,
+          "aliases": [
+            "bms",
+            "burning mouth"
+          ]
+        },
+        {
+          "text": "Marfan syndrome",
+          "count": 18,
+          "aliases": [
+            "marfan"
+          ]
+        },
+        {
+          "text": "Gorlin syndrome",
+          "count": 15,
+          "aliases": [
+            "gorlin goltz syndrome",
+            "nevoid basal cell carcinoma syndrome",
+            "basal cell nevus syndrome",
+            "gorlin",
+            "nbccs",
+            "gorlin goltz",
+            "nevoid basal cell carcinoma",
+            "basal cell nevus"
+          ]
+        },
+        {
+          "text": "Ehlers-Danlos syndrome",
+          "count": 14,
+          "aliases": [
+            "ehlers danlos",
+            "eds"
+          ]
+        },
+        {
+          "text": "Cracked tooth syndrome",
+          "count": 12,
+          "aliases": [
+            "cracked tooth"
+          ]
+        },
+        {
+          "text": "TMJ syndrome",
+          "count": 12,
+          "aliases": [
+            "tmj",
+            "tmd",
+            "tmj disorder",
+            "temporomandibular joint syndrome",
+            "costen syndrome",
+            "costens syndrome",
+            "myofascial pain dysfunction syndrome",
+            "mpds",
+            "temporomandibular joint",
+            "costen",
+            "myofascial pain dysfunction"
+          ]
+        },
+        {
+          "text": "Peutz-Jeghers syndrome",
+          "count": 10,
+          "aliases": [
+            "peutz jeghers",
+            "pjs"
+          ]
+        },
+        {
+          "text": "Papillon-Lefèvre syndrome",
+          "count": 10,
+          "aliases": [
+            "papillon lefevre"
+          ]
+        },
+        {
+          "text": "Goldenhar syndrome",
+          "count": 10,
+          "aliases": [
+            "goldenhar",
+            "oculoauriculovertebral syndrome",
+            "oculo auriculo vertebral spectrum",
+            "oav",
+            "oculoauriculovertebral"
+          ]
+        },
+        {
+          "text": "Velocardiofacial syndrome",
+          "count": 10,
+          "aliases": [
+            "vcfs",
+            "22q11 deletion syndrome",
+            "22q11.2 deletion syndrome",
+            "digeorge syndrome",
+            "digeorge",
+            "22q",
+            "shprintzen syndrome",
+            "velocardiofacial",
+            "22q11 deletion",
+            "22q11 2 deletion",
+            "shprintzen"
+          ]
+        },
+        {
+          "text": "Eagle syndrome",
+          "count": 8,
+          "aliases": [
+            "eagles syndrome",
+            "elongated styloid process",
+            "eagle"
+          ]
+        },
+        {
+          "text": "Van der Woude syndrome",
+          "count": 8,
+          "aliases": [
+            "van der woude",
+            "lip pits"
+          ]
+        },
+        {
+          "text": "Williams syndrome",
+          "count": 8,
+          "aliases": [
+            "williams beuren syndrome",
+            "williams-beuren",
+            "williams"
+          ]
+        },
+        {
+          "text": "Stevens-Johnson syndrome",
+          "count": 8,
+          "aliases": [
+            "stevens johnson",
+            "sjs"
+          ]
+        },
+        {
+          "text": "Sturge-Weber syndrome",
+          "count": 8,
+          "aliases": [
+            "sturge weber"
+          ]
+        },
+        {
+          "text": "Frey syndrome",
+          "count": 6,
+          "aliases": [
+            "freys syndrome",
+            "gustatory sweating",
+            "auriculotemporal syndrome",
+            "frey",
+            "auriculotemporal"
+          ]
+        },
+        {
+          "text": "Stickler syndrome",
+          "count": 6,
+          "aliases": [
+            "stickler"
+          ]
+        },
+        {
+          "text": "Pfeiffer syndrome",
+          "count": 6,
+          "aliases": [
+            "pfeiffer"
+          ]
+        },
+        {
+          "text": "Beckwith-Wiedemann syndrome",
+          "count": 6,
+          "aliases": [
+            "beckwith wiedemann",
+            "bws"
+          ]
+        },
+        {
+          "text": "Behçet's disease",
+          "count": 6,
+          "aliases": [
+            "behcets",
+            "behcet syndrome",
+            "behcets syndrome",
+            "behcet disease"
+          ]
+        },
+        {
+          "text": "Hemifacial microsomia",
+          "count": 5,
+          "aliases": [
+            "craniofacial microsomia"
+          ]
+        },
+        {
+          "text": "Turner syndrome",
+          "count": 4,
+          "aliases": [
+            "turners syndrome",
+            "turner"
+          ]
+        },
+        {
+          "text": "Ellis-van Creveld syndrome",
+          "count": 4,
+          "aliases": [
+            "ellis van creveld",
+            "chondroectodermal dysplasia"
+          ]
+        },
+        {
+          "text": "Melkersson-Rosenthal syndrome",
+          "count": 4,
+          "aliases": [
+            "melkersson rosenthal"
+          ]
+        },
+        {
+          "text": "Ramsay Hunt syndrome",
+          "count": 4,
+          "aliases": [
+            "ramsay hunt"
+          ]
+        },
+        {
+          "text": "Moebius syndrome",
+          "count": 4,
+          "aliases": [
+            "mobius syndrome",
+            "moebius",
+            "mobius"
+          ]
+        },
+        {
+          "text": "McCune-Albright syndrome",
+          "count": 4,
+          "aliases": [
+            "mccune albright",
+            "albright syndrome",
+            "albright"
+          ]
+        },
+        {
+          "text": "Cowden syndrome",
+          "count": 4,
+          "aliases": [
+            "multiple hamartoma syndrome",
+            "cowden",
+            "multiple hamartoma"
+          ]
+        },
+        {
+          "text": "Amelogenesis imperfecta",
+          "count": 4,
+          "aliases": [
+            "ai",
+            "amelogenesis"
+          ]
+        },
+        {
+          "text": "Dentinogenesis imperfecta",
+          "count": 4,
+          "aliases": [
+            "di",
+            "dentinogenesis",
+            "hereditary opalescent dentin",
+            "opalescent teeth"
+          ]
+        },
+        {
+          "text": "Cri du chat syndrome",
+          "count": 3,
+          "aliases": [
+            "cri du chat",
+            "5p minus syndrome",
+            "5p minus"
+          ]
+        },
+        {
+          "text": "Prader-Willi syndrome",
+          "count": 3,
+          "aliases": [
+            "prader willi"
+          ]
+        },
+        {
+          "text": "Noonan syndrome",
+          "count": 3,
+          "aliases": [
+            "noonan"
+          ]
+        },
+        {
+          "text": "Fragile X syndrome",
+          "count": 3,
+          "aliases": [
+            "fragile x"
+          ]
+        },
+        {
+          "text": "Hurler syndrome",
+          "count": 3,
+          "aliases": [
+            "mps i",
+            "hurler",
+            "gargoylism"
+          ]
+        },
+        {
+          "text": "Patau syndrome",
+          "count": 3,
+          "aliases": [
+            "trisomy 13",
+            "patau"
+          ]
+        },
+        {
+          "text": "Lesch-Nyhan syndrome",
+          "count": 3,
+          "aliases": [
+            "lesch nyhan"
+          ]
+        },
+        {
+          "text": "Progeria",
+          "count": 3,
+          "aliases": [
+            "hutchinson gilford progeria syndrome",
+            "hutchinson gilford",
+            "hutchinson gilford progeria"
+          ]
+        },
+        {
+          "text": "MEN 2B",
+          "count": 3,
+          "aliases": [
+            "multiple endocrine neoplasia type 2b",
+            "men2b",
+            "multiple endocrine neoplasia 2b"
+          ]
+        },
+        {
+          "text": "Oral-facial-digital syndrome",
+          "count": 3,
+          "aliases": [
+            "orofaciodigital syndrome",
+            "ofd syndrome",
+            "ofd",
+            "mohr syndrome",
+            "oral facial digital",
+            "orofaciodigital",
+            "mohr"
+          ]
+        },
+        {
+          "text": "Parry-Romberg syndrome",
+          "count": 3,
+          "aliases": [
+            "parry romberg",
+            "progressive hemifacial atrophy",
+            "romberg syndrome",
+            "romberg"
+          ]
+        },
+        {
+          "text": "Plummer-Vinson syndrome",
+          "count": 3,
+          "aliases": [
+            "plummer vinson",
+            "paterson kelly syndrome",
+            "paterson kelly"
+          ]
+        },
+        {
+          "text": "Baby bottle syndrome",
+          "count": 3,
+          "aliases": [
+            "nursing bottle syndrome",
+            "baby bottle tooth decay",
+            "nursing caries",
+            "bottle rot",
+            "baby bottle",
+            "nursing bottle"
+          ]
+        },
+        {
+          "text": "Osteogenesis imperfecta",
+          "count": 3,
+          "aliases": [
+            "oi",
+            "brittle bone disease"
+          ]
+        },
+        {
+          "text": "Edwards syndrome",
+          "count": 2,
+          "aliases": [
+            "trisomy 18",
+            "edwards"
+          ]
+        },
+        {
+          "text": "Klinefelter syndrome",
+          "count": 2,
+          "aliases": [
+            "klinefelter",
+            "47 xxy"
+          ]
+        },
+        {
+          "text": "Saethre-Chotzen syndrome",
+          "count": 2,
+          "aliases": [
+            "saethre chotzen"
+          ]
+        },
+        {
+          "text": "Angelman syndrome",
+          "count": 2,
+          "aliases": [
+            "angelman"
+          ]
+        },
+        {
+          "text": "Rubinstein-Taybi syndrome",
+          "count": 2,
+          "aliases": [
+            "rubinstein taybi"
+          ]
+        },
+        {
+          "text": "Incontinentia pigmenti",
+          "count": 2,
+          "aliases": [
+            "bloch sulzberger syndrome",
+            "bloch sulzberger"
+          ]
+        },
+        {
+          "text": "Kabuki syndrome",
+          "count": 2,
+          "aliases": [
+            "kabuki"
+          ]
+        },
+        {
+          "text": "CHARGE syndrome",
+          "count": 2,
+          "aliases": [
+            "charge"
+          ]
+        },
+        {
+          "text": "Cornelia de Lange syndrome",
+          "count": 2,
+          "aliases": [
+            "de lange syndrome",
+            "cdls",
+            "cornelia de lange",
+            "de lange"
+          ]
+        },
+        {
+          "text": "Chediak-Higashi syndrome",
+          "count": 2,
+          "aliases": [
+            "chediak higashi"
+          ]
+        },
+        {
+          "text": "Hunter syndrome",
+          "count": 2,
+          "aliases": [
+            "mps ii",
+            "hunter"
+          ]
+        },
+        {
+          "text": "Axenfeld-Rieger syndrome",
+          "count": 2,
+          "aliases": [
+            "rieger syndrome",
+            "axenfeld rieger",
+            "rieger"
+          ]
+        },
+        {
+          "text": "Waardenburg syndrome",
+          "count": 2,
+          "aliases": [
+            "waardenburg"
+          ]
+        },
+        {
+          "text": "Kawasaki disease",
+          "count": 2,
+          "aliases": [
+            "mucocutaneous lymph node syndrome",
+            "kawasaki",
+            "mucocutaneous lymph node"
+          ]
+        },
+        {
+          "text": "Long face syndrome",
+          "count": 2,
+          "aliases": [
+            "vertical maxillary excess",
+            "long face"
+          ]
+        },
+        {
+          "text": "Cushing syndrome",
+          "count": 2,
+          "aliases": [
+            "cushings syndrome",
+            "cushings"
+          ]
+        },
+        {
+          "text": "Tuberous sclerosis",
+          "count": 2,
+          "aliases": [
+            "tuberous sclerosis complex",
+            "tsc",
+            "bourneville disease"
+          ]
+        },
+        {
+          "text": "Neurofibromatosis",
+          "count": 2,
+          "aliases": [
+            "nf1",
+            "von recklinghausen disease",
+            "neurofibromatosis type 1"
+          ]
+        },
+        {
+          "text": "Hereditary hemorrhagic telangiectasia",
+          "count": 2,
+          "aliases": [
+            "osler weber rendu syndrome",
+            "osler weber rendu",
+            "hht"
+          ]
+        },
+        {
+          "text": "Congenital syphilis",
+          "count": 2,
+          "aliases": [
+            "hutchinsons triad",
+            "hutchinson triad",
+            "hutchinsons teeth",
+            "mulberry molars"
+          ]
+        },
+        {
+          "text": "Hypophosphatasia",
+          "count": 2,
+          "aliases": [
+            "hpp"
+          ]
+        },
+        {
+          "text": "Cherubism",
+          "count": 2
+        },
+        {
+          "text": "Scleroderma",
+          "count": 2,
+          "aliases": [
+            "systemic sclerosis",
+            "crest syndrome",
+            "crest"
+          ]
+        },
+        {
+          "text": "Achondroplasia",
+          "count": 2,
+          "aliases": [
+            "dwarfism"
+          ]
+        },
+        {
+          "text": "First arch syndrome",
+          "count": 1,
+          "aliases": [
+            "first arch"
+          ]
+        },
+        {
+          "text": "Nager syndrome",
+          "count": 1,
+          "aliases": [
+            "nager"
+          ]
+        },
+        {
+          "text": "Miller syndrome",
+          "count": 1,
+          "aliases": [
+            "miller"
+          ]
+        },
+        {
+          "text": "Hallermann-Streiff syndrome",
+          "count": 1,
+          "aliases": [
+            "hallermann streiff"
+          ]
+        },
+        {
+          "text": "Wolf-Hirschhorn syndrome",
+          "count": 1,
+          "aliases": [
+            "wolf hirschhorn"
+          ]
+        },
+        {
+          "text": "Silver-Russell syndrome",
+          "count": 1,
+          "aliases": [
+            "russell silver syndrome",
+            "silver russell",
+            "russell silver"
+          ]
+        },
+        {
+          "text": "Coffin-Lowry syndrome",
+          "count": 1,
+          "aliases": [
+            "coffin lowry"
+          ]
+        },
+        {
+          "text": "Smith-Magenis syndrome",
+          "count": 1,
+          "aliases": [
+            "smith magenis"
+          ]
+        },
+        {
+          "text": "Haim-Munk syndrome",
+          "count": 1,
+          "aliases": [
+            "haim munk"
+          ]
+        },
+        {
+          "text": "Carpenter syndrome",
+          "count": 1,
+          "aliases": [
+            "carpenter"
+          ]
+        },
+        {
+          "text": "Antley-Bixler syndrome",
+          "count": 1,
+          "aliases": [
+            "antley bixler"
+          ]
+        },
+        {
+          "text": "Muenke syndrome",
+          "count": 1,
+          "aliases": [
+            "muenke"
+          ]
+        },
+        {
+          "text": "Morquio syndrome",
+          "count": 1,
+          "aliases": [
+            "mps iv",
+            "morquio"
+          ]
+        },
+        {
+          "text": "Ascher syndrome",
+          "count": 1,
+          "aliases": [
+            "double lip",
+            "ascher"
+          ]
+        },
+        {
+          "text": "Witkop syndrome",
+          "count": 1,
+          "aliases": [
+            "tooth and nail syndrome",
+            "witkop",
+            "tooth and nail"
+          ]
+        },
+        {
+          "text": "Tricho-dento-osseous syndrome",
+          "count": 1,
+          "aliases": [
+            "tdo syndrome",
+            "tricho dento osseous"
+          ]
+        },
+        {
+          "text": "Fetal hydantoin syndrome",
+          "count": 1,
+          "aliases": [
+            "fetal hydantoin"
+          ]
+        },
+        {
+          "text": "Proteus syndrome",
+          "count": 1,
+          "aliases": [
+            "proteus"
+          ]
+        },
+        {
+          "text": "Kindler syndrome",
+          "count": 1,
+          "aliases": [
+            "kindler"
+          ]
+        },
+        {
+          "text": "Sotos syndrome",
+          "count": 1,
+          "aliases": [
+            "sotos"
+          ]
+        },
+        {
+          "text": "Short face syndrome",
+          "count": 1,
+          "aliases": [
+            "short face"
+          ]
+        },
+        {
+          "text": "Binder syndrome",
+          "count": 1,
+          "aliases": [
+            "maxillonasal dysplasia",
+            "binder"
+          ]
+        },
+        {
+          "text": "Zimmermann-Laband syndrome",
+          "count": 1,
+          "aliases": [
+            "laband syndrome",
+            "zimmermann laband",
+            "laband"
+          ]
+        },
+        {
+          "text": "EEC syndrome",
+          "count": 1,
+          "aliases": [
+            "ectrodactyly ectodermal dysplasia cleft syndrome",
+            "ectrodactyly ectodermal dysplasia cleft"
+          ]
+        },
+        {
+          "text": "Hay-Wells syndrome",
+          "count": 1,
+          "aliases": [
+            "aec syndrome",
+            "hay wells"
+          ]
+        },
+        {
+          "text": "Robinow syndrome",
+          "count": 1,
+          "aliases": [
+            "robinow"
+          ]
+        },
+        {
+          "text": "Smith-Lemli-Opitz syndrome",
+          "count": 1,
+          "aliases": [
+            "slos",
+            "smith lemli opitz"
+          ]
+        },
+        {
+          "text": "Seckel syndrome",
+          "count": 1,
+          "aliases": [
+            "seckel"
+          ]
+        },
+        {
+          "text": "Costello syndrome",
+          "count": 1,
+          "aliases": [
+            "costello"
+          ]
+        },
+        {
+          "text": "Nance-Horan syndrome",
+          "count": 1,
+          "aliases": [
+            "nance horan"
+          ]
+        },
+        {
+          "text": "Kallmann syndrome",
+          "count": 1,
+          "aliases": [
+            "kallmann"
+          ]
+        },
+        {
+          "text": "Bardet-Biedl syndrome",
+          "count": 1,
+          "aliases": [
+            "bardet biedl"
+          ]
+        },
+        {
+          "text": "Coffin-Siris syndrome",
+          "count": 1,
+          "aliases": [
+            "coffin siris"
+          ]
+        },
+        {
+          "text": "Branchio-oto-renal syndrome",
+          "count": 1,
+          "aliases": [
+            "bor syndrome",
+            "branchio oto renal"
+          ]
+        },
+        {
+          "text": "Freeman-Sheldon syndrome",
+          "count": 1,
+          "aliases": [
+            "whistling face syndrome",
+            "freeman sheldon",
+            "whistling face"
+          ]
+        },
+        {
+          "text": "Jackson-Weiss syndrome",
+          "count": 1,
+          "aliases": [
+            "jackson weiss"
+          ]
+        },
+        {
+          "text": "Hajdu-Cheney syndrome",
+          "count": 1,
+          "aliases": [
+            "hajdu cheney"
+          ]
+        },
+        {
+          "text": "Goltz syndrome",
+          "count": 1,
+          "aliases": [
+            "focal dermal hypoplasia",
+            "goltz"
+          ]
+        },
+        {
+          "text": "Laugier-Hunziker syndrome",
+          "count": 1,
+          "aliases": [
+            "laugier hunziker"
+          ]
+        },
+        {
+          "text": "Heerfordt syndrome",
+          "count": 1,
+          "aliases": [
+            "uveoparotid fever",
+            "heerfordt"
+          ]
+        },
+        {
+          "text": "Mikulicz syndrome",
+          "count": 1,
+          "aliases": [
+            "mikulicz"
+          ]
+        },
+        {
+          "text": "Horner syndrome",
+          "count": 1,
+          "aliases": [
+            "horners syndrome",
+            "horner"
+          ]
+        },
+        {
+          "text": "Lemierre syndrome",
+          "count": 1,
+          "aliases": [
+            "lemierre"
+          ]
+        },
+        {
+          "text": "Reiter syndrome",
+          "count": 1,
+          "aliases": [
+            "reiters syndrome",
+            "reactive arthritis",
+            "reiter"
+          ]
+        },
+        {
+          "text": "Crocodile tears syndrome",
+          "count": 1,
+          "aliases": [
+            "bogorad syndrome",
+            "crocodile tears",
+            "bogorad"
+          ]
+        },
+        {
+          "text": "Trigeminal trophic syndrome",
+          "count": 1,
+          "aliases": [
+            "trigeminal trophic"
+          ]
+        },
+        {
+          "text": "Sanfilippo syndrome",
+          "count": 1,
+          "aliases": [
+            "mps iii",
+            "sanfilippo"
+          ]
+        },
+        {
+          "text": "Maroteaux-Lamy syndrome",
+          "count": 1,
+          "aliases": [
+            "mps vi",
+            "maroteaux lamy"
+          ]
+        },
+        {
+          "text": "Rett syndrome",
+          "count": 1,
+          "aliases": [
+            "rett"
+          ]
+        },
+        {
+          "text": "Fetal valproate syndrome",
+          "count": 1,
+          "aliases": [
+            "fetal valproate"
+          ]
+        },
+        {
+          "text": "Fetal warfarin syndrome",
+          "count": 1,
+          "aliases": [
+            "fetal warfarin"
+          ]
+        },
+        {
+          "text": "Congenital rubella syndrome",
+          "count": 1,
+          "aliases": [
+            "congenital rubella"
+          ]
+        },
+        {
+          "text": "Hyper-IgE syndrome",
+          "count": 1,
+          "aliases": [
+            "job syndrome",
+            "jobs syndrome",
+            "hyper ige",
+            "jobs"
+          ]
+        },
+        {
+          "text": "Kostmann syndrome",
+          "count": 1,
+          "aliases": [
+            "severe congenital neutropenia",
+            "kostmann"
+          ]
+        },
+        {
+          "text": "Klippel-Feil syndrome",
+          "count": 1,
+          "aliases": [
+            "klippel feil"
+          ]
+        },
+        {
+          "text": "Cohen syndrome",
+          "count": 1,
+          "aliases": [
+            "cohen"
+          ]
+        },
+        {
+          "text": "Cockayne syndrome",
+          "count": 1,
+          "aliases": [
+            "cockayne"
+          ]
+        },
+        {
+          "text": "Aarskog syndrome",
+          "count": 1,
+          "aliases": [
+            "aarskog"
+          ]
+        },
+        {
+          "text": "Otopalatodigital syndrome",
+          "count": 1,
+          "aliases": [
+            "otopalatodigital"
+          ]
+        },
+        {
+          "text": "Loeys-Dietz syndrome",
+          "count": 1,
+          "aliases": [
+            "loeys dietz"
+          ]
+        },
+        {
+          "text": "Hypoglossia-hypodactyly syndrome",
+          "count": 1,
+          "aliases": [
+            "aglossia adactylia",
+            "hypoglossia hypodactyly"
+          ]
+        },
+        {
+          "text": "X-linked hypophosphatemia",
+          "count": 1,
+          "aliases": [
+            "xlh",
+            "hypophosphatemic rickets",
+            "vitamin d resistant rickets"
+          ]
+        },
+        {
+          "text": "Pycnodysostosis",
+          "count": 1,
+          "aliases": [
+            "pyknodysostosis"
+          ]
+        },
+        {
+          "text": "Osteopetrosis",
+          "count": 1,
+          "aliases": [
+            "marble bone disease",
+            "albers schonberg disease"
+          ]
+        },
+        {
+          "text": "Dubowitz syndrome",
+          "count": 1,
+          "aliases": [
+            "dubowitz"
+          ]
+        },
+        {
+          "text": "Opitz G/BBB syndrome",
+          "count": 1,
+          "aliases": [
+            "opitz syndrome",
+            "opitz g bbb",
+            "opitz"
+          ]
+        },
+        {
+          "text": "Oculodentodigital dysplasia",
+          "count": 1,
+          "aliases": [
+            "oculodentodigital syndrome",
+            "odd syndrome",
+            "oculodentodigital"
+          ]
+        },
+        {
+          "text": "Rapp-Hodgkin syndrome",
+          "count": 1,
+          "aliases": [
+            "rapp hodgkin"
+          ]
+        },
+        {
+          "text": "Johanson-Blizzard syndrome",
+          "count": 1,
+          "aliases": [
+            "johanson blizzard"
+          ]
+        },
+        {
+          "text": "Marshall syndrome",
+          "count": 1,
+          "aliases": [
+            "marshall"
+          ]
+        },
+        {
+          "text": "Larsen syndrome",
+          "count": 1,
+          "aliases": [
+            "larsen"
+          ]
+        },
+        {
+          "text": "Cyclic neutropenia",
+          "count": 1
+        },
+        {
+          "text": "Leukocyte adhesion deficiency",
+          "count": 1,
+          "aliases": [
+            "lad"
+          ]
+        },
+        {
+          "text": "Langerhans cell histiocytosis",
+          "count": 1,
+          "aliases": [
+            "histiocytosis x",
+            "hand schuller christian disease",
+            "lch"
+          ]
+        },
+        {
+          "text": "Riley-Day syndrome",
+          "count": 1,
+          "aliases": [
+            "familial dysautonomia",
+            "riley day"
+          ]
+        },
+        {
+          "text": "Zellweger syndrome",
+          "count": 1,
+          "aliases": [
+            "zellweger"
+          ]
+        },
+        {
+          "text": "Weaver syndrome",
+          "count": 1,
+          "aliases": [
+            "weaver"
+          ]
+        },
+        {
+          "text": "Tricho-rhino-phalangeal syndrome",
+          "count": 1,
+          "aliases": [
+            "trps",
+            "tricho rhino phalangeal"
+          ]
+        },
+        {
+          "text": "Thalassemia",
+          "count": 1,
+          "aliases": [
+            "beta thalassemia",
+            "thalassemia major",
+            "cooleys anemia",
+            "thalassaemia"
+          ]
+        },
+        {
+          "text": "Dentin dysplasia",
+          "count": 1,
+          "aliases": [
+            "rootless teeth",
+            "dentine dysplasia"
+          ]
+        },
+        {
+          "text": "Hereditary gingival fibromatosis",
+          "count": 1,
+          "aliases": [
+            "gingival fibromatosis"
+          ]
+        },
+        {
+          "text": "Cleft lip and palate",
+          "count": 22,
+          "aliases": [
+            "cleft palate",
+            "cleft lip",
+            "cleft lip palate",
+            "orofacial cleft",
+            "cleft lip or palate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03p7",
+      "prompt": "Name something that has teeth but isn't an animal",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Comb",
+          "count": 246,
+          "aliases": [
+            "hair comb",
+            "fine tooth comb",
+            "wide tooth comb",
+            "lice comb",
+            "nit comb",
+            "flea comb",
+            "curry comb",
+            "cake comb",
+            "icing comb",
+            "pocket comb"
+          ]
+        },
+        {
+          "text": "Saw",
+          "count": 185,
+          "aliases": [
+            "hand saw",
+            "handsaw",
+            "hacksaw",
+            "hack saw",
+            "saw blade",
+            "jigsaw",
+            "circular saw",
+            "band saw",
+            "bandsaw",
+            "table saw",
+            "miter saw",
+            "coping saw",
+            "bow saw",
+            "bone saw",
+            "hole saw",
+            "keyhole saw",
+            "sawmill",
+            "pruning saw",
+            "crosscut saw",
+            "rip saw"
+          ]
+        },
+        {
+          "text": "Zipper",
+          "count": 110,
+          "aliases": [
+            "zip",
+            "zip fastener"
+          ]
+        },
+        {
+          "text": "Gear",
+          "count": 70,
+          "aliases": [
+            "cog",
+            "cogwheel",
+            "cog wheel",
+            "gear wheel",
+            "gearwheel",
+            "gearbox",
+            "transmission"
+          ]
+        },
+        {
+          "text": "Rake",
+          "count": 45,
+          "aliases": [
+            "garden rake",
+            "leaf rake",
+            "hay rake"
+          ]
+        },
+        {
+          "text": "Key",
+          "count": 32,
+          "aliases": [
+            "house key",
+            "car key"
+          ]
+        },
+        {
+          "text": "Chainsaw",
+          "count": 32,
+          "aliases": [
+            "chain saw"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 30,
+          "aliases": [
+            "false teeth",
+            "fake teeth"
+          ]
+        },
+        {
+          "text": "Knife",
+          "count": 17,
+          "aliases": [
+            "serrated knife",
+            "bread knife",
+            "steak knife",
+            "knives",
+            "tomato knife",
+            "electric knife"
+          ]
+        },
+        {
+          "text": "Tape dispenser",
+          "count": 17,
+          "aliases": [
+            "tape",
+            "scotch tape dispenser",
+            "tape cutter",
+            "packing tape dispenser",
+            "tape gun"
+          ]
+        },
+        {
+          "text": "Venus flytrap",
+          "count": 15,
+          "aliases": [
+            "venus fly trap",
+            "flytrap",
+            "fly trap",
+            "carnivorous plant",
+            "flytrap plant"
+          ]
+        },
+        {
+          "text": "Jack-o'-lantern",
+          "count": 15,
+          "aliases": [
+            "pumpkin",
+            "carved pumpkin",
+            "jackolantern"
+          ]
+        },
+        {
+          "text": "Plastic wrap box",
+          "count": 10,
+          "aliases": [
+            "plastic wrap",
+            "cling wrap",
+            "saran wrap",
+            "cling film",
+            "foil box",
+            "aluminum foil",
+            "tin foil",
+            "foil",
+            "aluminium foil"
+          ]
+        },
+        {
+          "text": "Excavator",
+          "count": 10,
+          "aliases": [
+            "backhoe",
+            "digger",
+            "bulldozer",
+            "excavator bucket",
+            "steam shovel",
+            "front loader",
+            "loader bucket"
+          ]
+        },
+        {
+          "text": "Bear trap",
+          "count": 10,
+          "aliases": [
+            "trap",
+            "animal trap",
+            "leghold trap",
+            "steel trap",
+            "mousetrap",
+            "mouse trap",
+            "rat trap",
+            "snap trap"
+          ]
+        },
+        {
+          "text": "Sprocket",
+          "count": 8,
+          "aliases": [
+            "bike sprocket",
+            "chainring",
+            "bicycle gear"
+          ]
+        },
+        {
+          "text": "Vampire",
+          "count": 8,
+          "aliases": [
+            "dracula"
+          ]
+        },
+        {
+          "text": "Nutcracker",
+          "count": 8,
+          "aliases": [
+            "nutcracker doll",
+            "nut cracker"
+          ]
+        },
+        {
+          "text": "Hair clip",
+          "count": 8,
+          "aliases": [
+            "claw clip",
+            "hair claw",
+            "banana clip",
+            "barrette",
+            "jaw clip"
+          ]
+        },
+        {
+          "text": "Zip tie",
+          "count": 8,
+          "aliases": [
+            "cable tie",
+            "zip ties",
+            "cable ties"
+          ]
+        },
+        {
+          "text": "Staple remover",
+          "count": 8,
+          "aliases": [
+            "staple puller"
+          ]
+        },
+        {
+          "text": "Pinking shears",
+          "count": 8,
+          "aliases": [
+            "pinking scissors"
+          ]
+        },
+        {
+          "text": "Leaf",
+          "count": 8,
+          "aliases": [
+            "leaves",
+            "serrated leaf",
+            "toothed leaf",
+            "maple leaf"
+          ]
+        },
+        {
+          "text": "Alligator clip",
+          "count": 6,
+          "aliases": [
+            "crocodile clip",
+            "gator clip"
+          ]
+        },
+        {
+          "text": "Monster",
+          "count": 6,
+          "aliases": [
+            "werewolf",
+            "godzilla",
+            "dragon",
+            "goblin",
+            "troll",
+            "ogre",
+            "alien"
+          ]
+        },
+        {
+          "text": "Dandelion",
+          "count": 6,
+          "aliases": [
+            "lions tooth"
+          ]
+        },
+        {
+          "text": "Pipe wrench",
+          "count": 6,
+          "aliases": [
+            "wrench",
+            "monkey wrench",
+            "stillson wrench"
+          ]
+        },
+        {
+          "text": "Afro pick",
+          "count": 6,
+          "aliases": [
+            "hair pick",
+            "pick",
+            "afro comb"
+          ]
+        },
+        {
+          "text": "Law",
+          "count": 5,
+          "aliases": [
+            "legislation",
+            "policy",
+            "regulation",
+            "law with teeth",
+            "contract",
+            "rule"
+          ]
+        },
+        {
+          "text": "Skull",
+          "count": 4,
+          "aliases": [
+            "skeleton",
+            "fossil"
+          ]
+        },
+        {
+          "text": "Pliers",
+          "count": 4,
+          "aliases": [
+            "locking pliers",
+            "vise grip",
+            "needle nose pliers"
+          ]
+        },
+        {
+          "text": "Hair clippers",
+          "count": 4,
+          "aliases": [
+            "clippers",
+            "beard trimmer",
+            "trimmer",
+            "electric clippers"
+          ]
+        },
+        {
+          "text": "Ratchet",
+          "count": 4,
+          "aliases": [
+            "ratchet wrench",
+            "ratchet strap",
+            "socket wrench"
+          ]
+        },
+        {
+          "text": "Grater",
+          "count": 3,
+          "aliases": [
+            "cheese grater"
+          ]
+        },
+        {
+          "text": "File",
+          "count": 3,
+          "aliases": [
+            "metal file",
+            "rasp",
+            "wood file"
+          ]
+        },
+        {
+          "text": "Stamp",
+          "count": 3,
+          "aliases": [
+            "postage stamp",
+            "perforated edge",
+            "perforation"
+          ]
+        },
+        {
+          "text": "Holly",
+          "count": 3,
+          "aliases": [
+            "holly leaf",
+            "holly leaves"
+          ]
+        },
+        {
+          "text": "Timing belt",
+          "count": 3,
+          "aliases": [
+            "toothed belt",
+            "cam belt"
+          ]
+        },
+        {
+          "text": "Paper shredder",
+          "count": 3,
+          "aliases": [
+            "shredder"
+          ]
+        },
+        {
+          "text": "Meat tenderizer",
+          "count": 3,
+          "aliases": [
+            "tenderizer",
+            "meat mallet"
+          ]
+        },
+        {
+          "text": "Hedge trimmer",
+          "count": 3,
+          "aliases": [
+            "hedge cutter"
+          ]
+        },
+        {
+          "text": "Jaw",
+          "count": 3,
+          "aliases": [
+            "jaws",
+            "jawbone",
+            "mandible",
+            "mouth",
+            "smile"
+          ]
+        },
+        {
+          "text": "Zombie",
+          "count": 2,
+          "aliases": [
+            "zombies"
+          ]
+        },
+        {
+          "text": "Harrow",
+          "count": 2,
+          "aliases": [
+            "spike harrow"
+          ]
+        },
+        {
+          "text": "Rack and pinion",
+          "count": 2,
+          "aliases": [
+            "rack",
+            "pinion"
+          ]
+        },
+        {
+          "text": "Sickle",
+          "count": 2,
+          "aliases": [
+            "serrated sickle"
+          ]
+        },
+        {
+          "text": "Aloe",
+          "count": 2,
+          "aliases": [
+            "aloe vera",
+            "agave"
+          ]
+        },
+        {
+          "text": "Tooth fungus",
+          "count": 2,
+          "aliases": [
+            "hedgehog mushroom",
+            "lions mane",
+            "tooth mushroom",
+            "mushroom"
+          ]
+        },
+        {
+          "text": "Comb headband",
+          "count": 2,
+          "aliases": [
+            "headband"
+          ]
+        },
+        {
+          "text": "Gargoyle",
+          "count": 2
+        },
+        {
+          "text": "Clock",
+          "count": 2,
+          "aliases": [
+            "clockwork",
+            "watch"
+          ]
+        },
+        {
+          "text": "Bicycle",
+          "count": 2,
+          "aliases": [
+            "bike"
+          ]
+        },
+        {
+          "text": "Fork",
+          "count": 2,
+          "aliases": [
+            "pitchfork"
+          ]
+        },
+        {
+          "text": "Can opener",
+          "count": 2,
+          "aliases": [
+            "tin opener"
+          ]
+        },
+        {
+          "text": "Chattering teeth toy",
+          "count": 2,
+          "aliases": [
+            "wind up teeth",
+            "chattering teeth",
+            "joke teeth"
+          ]
+        },
+        {
+          "text": "Moss",
+          "count": 1,
+          "aliases": [
+            "moss capsule"
+          ]
+        },
+        {
+          "text": "Wind",
+          "count": 1,
+          "aliases": [
+            "gale",
+            "storm"
+          ]
+        },
+        {
+          "text": "Ice skates",
+          "count": 1,
+          "aliases": [
+            "figure skates",
+            "toe pick"
+          ]
+        },
+        {
+          "text": "Music box",
+          "count": 1,
+          "aliases": [
+            "music box comb"
+          ]
+        },
+        {
+          "text": "Combine harvester",
+          "count": 1,
+          "aliases": [
+            "combine",
+            "harvester",
+            "sickle bar mower"
+          ]
+        },
+        {
+          "text": "Trencher",
+          "count": 1,
+          "aliases": [
+            "ditch witch"
+          ]
+        },
+        {
+          "text": "Thinning shears",
+          "count": 1,
+          "aliases": [
+            "thinning scissors",
+            "texturizing shears"
+          ]
+        },
+        {
+          "text": "Wool carder",
+          "count": 1,
+          "aliases": [
+            "carder",
+            "carding comb",
+            "hackle"
+          ]
+        },
+        {
+          "text": "Grapefruit spoon",
+          "count": 1
+        },
+        {
+          "text": "Crampons",
+          "count": 1
+        },
+        {
+          "text": "Vise",
+          "count": 1,
+          "aliases": [
+            "vice",
+            "bench vise"
+          ]
+        },
+        {
+          "text": "Saw palmetto",
+          "count": 1
+        },
+        {
+          "text": "Sawgrass",
+          "count": 1
+        },
+        {
+          "text": "Pineapple",
+          "count": 1,
+          "aliases": [
+            "pineapple leaves"
+          ]
+        },
+        {
+          "text": "Dental model",
+          "count": 1,
+          "aliases": [
+            "typodont",
+            "tooth model",
+            "jaw model"
+          ]
+        },
+        {
+          "text": "Halloween mask",
+          "count": 1,
+          "aliases": [
+            "mask",
+            "monster mask"
+          ]
+        },
+        {
+          "text": "Fake fangs",
+          "count": 1,
+          "aliases": [
+            "plastic fangs",
+            "vampire fangs"
+          ]
+        },
+        {
+          "text": "Grillz",
+          "count": 1,
+          "aliases": [
+            "grills"
+          ]
+        },
+        {
+          "text": "Piranha Plant",
+          "count": 1
+        },
+        {
+          "text": "Audrey II",
+          "count": 1,
+          "aliases": [
+            "audrey 2",
+            "audrey two"
+          ]
+        },
+        {
+          "text": "Stump grinder",
+          "count": 1
+        },
+        {
+          "text": "Escalator",
+          "count": 1
+        },
+        {
+          "text": "Spurs",
+          "count": 1,
+          "aliases": [
+            "rowel"
+          ]
+        },
+        {
+          "text": "Notched trowel",
+          "count": 1,
+          "aliases": [
+            "tile trowel"
+          ]
+        },
+        {
+          "text": "Bottle cap",
+          "count": 1,
+          "aliases": [
+            "crown cap",
+            "beer cap",
+            "crown cork"
+          ]
+        },
+        {
+          "text": "Tiller",
+          "count": 1,
+          "aliases": [
+            "rototiller",
+            "cultivator"
+          ]
+        },
+        {
+          "text": "Auger",
+          "count": 1,
+          "aliases": [
+            "ice auger",
+            "snow blower",
+            "snowblower"
+          ]
+        },
+        {
+          "text": "Tunnel boring machine",
+          "count": 1,
+          "aliases": [
+            "tbm",
+            "boring machine"
+          ]
+        },
+        {
+          "text": "Wood chipper",
+          "count": 1,
+          "aliases": [
+            "chipper"
+          ]
+        },
+        {
+          "text": "Mimic",
+          "count": 1,
+          "aliases": [
+            "mimic chest"
+          ]
+        },
+        {
+          "text": "Ripper",
+          "count": 1,
+          "aliases": [
+            "ripper tooth"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5576 @@
+{
+  "day": 12,
+  "prompts": [
+    {
+      "id": "d12p1",
+      "prompt": "Name a crunchy raw fruit or vegetable",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Carrot",
+          "count": 257,
+          "aliases": [
+            "baby carrots",
+            "carrot sticks",
+            "raw carrot",
+            "purple carrot",
+            "rainbow carrots"
+          ]
+        },
+        {
+          "text": "Apple",
+          "count": 170,
+          "aliases": [
+            "granny smith",
+            "honeycrisp",
+            "fuji apple",
+            "green apple",
+            "gala apple",
+            "red apple",
+            "pink lady",
+            "fuji",
+            "gala",
+            "crab apple",
+            "crabapple"
+          ]
+        },
+        {
+          "text": "Celery",
+          "count": 130,
+          "aliases": [
+            "celery sticks",
+            "celery stalk",
+            "celery hearts"
+          ]
+        },
+        {
+          "text": "Cucumber",
+          "count": 75,
+          "aliases": [
+            "cuke",
+            "english cucumber",
+            "persian cucumber"
+          ]
+        },
+        {
+          "text": "Bell pepper",
+          "count": 66,
+          "aliases": [
+            "pepper",
+            "capsicum",
+            "red pepper",
+            "green pepper",
+            "sweet pepper",
+            "yellow pepper",
+            "mini peppers",
+            "mini sweet peppers",
+            "orange pepper"
+          ]
+        },
+        {
+          "text": "Radish",
+          "count": 40,
+          "aliases": [
+            "red radish",
+            "watermelon radish",
+            "french breakfast radish"
+          ]
+        },
+        {
+          "text": "Snap peas",
+          "count": 35,
+          "aliases": [
+            "sugar snap peas",
+            "sugar snaps"
+          ]
+        },
+        {
+          "text": "Broccoli",
+          "count": 32,
+          "aliases": [
+            "raw broccoli",
+            "broccoli florets",
+            "broccoli stems",
+            "broccoli stalk"
+          ]
+        },
+        {
+          "text": "Jicama",
+          "count": 20,
+          "aliases": [
+            "yam bean",
+            "mexican turnip"
+          ]
+        },
+        {
+          "text": "Pear",
+          "count": 20,
+          "aliases": [
+            "bosc pear",
+            "bartlett pear",
+            "anjou pear"
+          ]
+        },
+        {
+          "text": "Cauliflower",
+          "count": 18,
+          "aliases": [
+            "raw cauliflower"
+          ]
+        },
+        {
+          "text": "Lettuce",
+          "count": 18,
+          "aliases": [
+            "iceberg",
+            "iceberg lettuce",
+            "romaine",
+            "romaine lettuce",
+            "head lettuce",
+            "butter lettuce",
+            "little gem"
+          ]
+        },
+        {
+          "text": "Cabbage",
+          "count": 10,
+          "aliases": [
+            "red cabbage",
+            "napa cabbage",
+            "green cabbage",
+            "savoy cabbage"
+          ]
+        },
+        {
+          "text": "Green beans",
+          "count": 8,
+          "aliases": [
+            "string beans",
+            "haricots verts",
+            "raw green beans"
+          ]
+        },
+        {
+          "text": "Snow peas",
+          "count": 6,
+          "aliases": [
+            "mangetout"
+          ]
+        },
+        {
+          "text": "Onion",
+          "count": 6,
+          "aliases": [
+            "red onion",
+            "raw onion",
+            "white onion"
+          ]
+        },
+        {
+          "text": "Grapes",
+          "count": 6,
+          "aliases": [
+            "green grapes",
+            "red grapes"
+          ]
+        },
+        {
+          "text": "Asian pear",
+          "count": 5,
+          "aliases": [
+            "nashi",
+            "nashi pear",
+            "apple pear",
+            "korean pear"
+          ]
+        },
+        {
+          "text": "Water chestnut",
+          "count": 4
+        },
+        {
+          "text": "Fennel",
+          "count": 4,
+          "aliases": [
+            "fennel bulb",
+            "finocchio"
+          ]
+        },
+        {
+          "text": "Corn",
+          "count": 4,
+          "aliases": [
+            "sweet corn",
+            "raw corn",
+            "corn on the cob"
+          ]
+        },
+        {
+          "text": "Watermelon",
+          "count": 4,
+          "aliases": [
+            "water melon"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 4,
+          "aliases": [
+            "coconut meat",
+            "fresh coconut"
+          ]
+        },
+        {
+          "text": "Peas",
+          "count": 4,
+          "aliases": [
+            "pea pods",
+            "garden peas",
+            "green peas"
+          ]
+        },
+        {
+          "text": "Kohlrabi",
+          "count": 3,
+          "aliases": [
+            "kohl rabi"
+          ]
+        },
+        {
+          "text": "Turnip",
+          "count": 3,
+          "aliases": [
+            "raw turnip"
+          ]
+        },
+        {
+          "text": "Beet",
+          "count": 3,
+          "aliases": [
+            "beetroot",
+            "raw beets"
+          ]
+        },
+        {
+          "text": "Asparagus",
+          "count": 3,
+          "aliases": [
+            "raw asparagus"
+          ]
+        },
+        {
+          "text": "Zucchini",
+          "count": 3,
+          "aliases": [
+            "courgette"
+          ]
+        },
+        {
+          "text": "Persimmon",
+          "count": 3,
+          "aliases": [
+            "fuyu persimmon",
+            "fuyu"
+          ]
+        },
+        {
+          "text": "Pomegranate seeds",
+          "count": 3,
+          "aliases": [
+            "pomegranate",
+            "pomegranate arils"
+          ]
+        },
+        {
+          "text": "Bok choy",
+          "count": 3,
+          "aliases": [
+            "pak choi",
+            "bok choi",
+            "baby bok choy"
+          ]
+        },
+        {
+          "text": "Daikon",
+          "count": 3,
+          "aliases": [
+            "daikon radish",
+            "mooli"
+          ]
+        },
+        {
+          "text": "Bean sprouts",
+          "count": 3,
+          "aliases": [
+            "mung bean sprouts"
+          ]
+        },
+        {
+          "text": "Chili pepper",
+          "count": 3,
+          "aliases": [
+            "jalapeno",
+            "serrano",
+            "chile pepper",
+            "chili",
+            "chile"
+          ]
+        },
+        {
+          "text": "Guava",
+          "count": 2
+        },
+        {
+          "text": "Green mango",
+          "count": 2,
+          "aliases": [
+            "unripe mango",
+            "raw mango"
+          ]
+        },
+        {
+          "text": "Endive",
+          "count": 2,
+          "aliases": [
+            "belgian endive"
+          ]
+        },
+        {
+          "text": "Starfruit",
+          "count": 2,
+          "aliases": [
+            "star fruit",
+            "carambola"
+          ]
+        },
+        {
+          "text": "Green onion",
+          "count": 2,
+          "aliases": [
+            "scallion",
+            "spring onion"
+          ]
+        },
+        {
+          "text": "Pickling cucumber",
+          "count": 2,
+          "aliases": [
+            "kirby cucumber",
+            "gherkin"
+          ]
+        },
+        {
+          "text": "Snap beans",
+          "count": 2,
+          "aliases": [
+            "wax beans",
+            "yellow beans"
+          ]
+        },
+        {
+          "text": "Green papaya",
+          "count": 1,
+          "aliases": [
+            "unripe papaya",
+            "papaya salad"
+          ]
+        },
+        {
+          "text": "Quince",
+          "count": 1
+        },
+        {
+          "text": "Parsnip",
+          "count": 1,
+          "aliases": [
+            "raw parsnip"
+          ]
+        },
+        {
+          "text": "Rutabaga",
+          "count": 1,
+          "aliases": [
+            "swede"
+          ]
+        },
+        {
+          "text": "Sunchoke",
+          "count": 1,
+          "aliases": [
+            "jerusalem artichoke"
+          ]
+        },
+        {
+          "text": "Celeriac",
+          "count": 1,
+          "aliases": [
+            "celery root"
+          ]
+        },
+        {
+          "text": "Radicchio",
+          "count": 1,
+          "aliases": [
+            "radicchio leaves"
+          ]
+        },
+        {
+          "text": "Chayote",
+          "count": 1,
+          "aliases": [
+            "chayote squash"
+          ]
+        },
+        {
+          "text": "Brussels sprouts",
+          "count": 1,
+          "aliases": [
+            "brussel sprouts"
+          ]
+        },
+        {
+          "text": "Lotus root",
+          "count": 1,
+          "aliases": [
+            "lotus"
+          ]
+        },
+        {
+          "text": "Kale",
+          "count": 1,
+          "aliases": [
+            "kale leaves"
+          ]
+        },
+        {
+          "text": "Tomatillo",
+          "count": 1
+        },
+        {
+          "text": "Okra",
+          "count": 1,
+          "aliases": [
+            "raw okra"
+          ]
+        },
+        {
+          "text": "Romanesco",
+          "aliases": [
+            "romanesco broccoli"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yellow squash",
+          "aliases": [
+            "summer squash"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sweet potato",
+          "aliases": [
+            "raw sweet potato"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baby corn",
+          "count": 1
+        },
+        {
+          "text": "Cranberries",
+          "aliases": [
+            "raw cranberries"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jujube",
+          "aliases": [
+            "chinese date",
+            "fresh jujube"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wax apple",
+          "aliases": [
+            "rose apple",
+            "java apple",
+            "water apple",
+            "chomphu"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Snake fruit",
+          "aliases": [
+            "salak"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amla",
+          "aliases": [
+            "indian gooseberry",
+            "gooseberry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bitter melon",
+          "aliases": [
+            "bitter gourd",
+            "karela"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p2",
+      "prompt": "Name a medical or dental specialty",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Orthodontics",
+          "count": 151,
+          "aliases": [
+            "orthodontist",
+            "orthodontia",
+            "orthodontics and dentofacial orthopedics",
+            "ortho"
+          ]
+        },
+        {
+          "text": "Cardiology",
+          "count": 85,
+          "aliases": [
+            "cardiologist",
+            "cardio",
+            "heart doctor"
+          ]
+        },
+        {
+          "text": "Pediatrics",
+          "count": 66,
+          "aliases": [
+            "pediatrician",
+            "paediatrics",
+            "peds",
+            "paediatrician",
+            "pediatric medicine"
+          ]
+        },
+        {
+          "text": "Dermatology",
+          "count": 64,
+          "aliases": [
+            "dermatologist",
+            "derm",
+            "skin doctor"
+          ]
+        },
+        {
+          "text": "Oral surgery",
+          "count": 45,
+          "aliases": [
+            "oral surgeon",
+            "oral and maxillofacial surgery",
+            "omfs",
+            "oral maxillofacial surgery",
+            "maxillofacial surgery",
+            "oms",
+            "oral and maxillofacial surgeon"
+          ]
+        },
+        {
+          "text": "Endodontics",
+          "count": 40,
+          "aliases": [
+            "endodontist",
+            "endo",
+            "endodontology"
+          ]
+        },
+        {
+          "text": "Periodontics",
+          "count": 40,
+          "aliases": [
+            "periodontist",
+            "perio",
+            "periodontology"
+          ]
+        },
+        {
+          "text": "Neurology",
+          "count": 35,
+          "aliases": [
+            "neurologist",
+            "neuro"
+          ]
+        },
+        {
+          "text": "Oncology",
+          "count": 35,
+          "aliases": [
+            "oncologist",
+            "onc",
+            "onco"
+          ]
+        },
+        {
+          "text": "Pediatric dentistry",
+          "count": 28,
+          "aliases": [
+            "pedodontics",
+            "pediatric dentist",
+            "pedodontist",
+            "pedo",
+            "paediatric dentistry",
+            "kids dentist",
+            "pediatric dental"
+          ]
+        },
+        {
+          "text": "Orthopedics",
+          "count": 28,
+          "aliases": [
+            "orthopaedics",
+            "orthopedic surgery",
+            "orthopedist",
+            "orthopedic surgeon",
+            "orthopaedic surgery",
+            "orthopaedic surgeon",
+            "ortho surgery"
+          ]
+        },
+        {
+          "text": "Prosthodontics",
+          "count": 22,
+          "aliases": [
+            "prosthodontist",
+            "prostho"
+          ]
+        },
+        {
+          "text": "Radiology",
+          "count": 22,
+          "aliases": [
+            "radiologist",
+            "rads",
+            "diagnostic radiology"
+          ]
+        },
+        {
+          "text": "Psychiatry",
+          "count": 22,
+          "aliases": [
+            "psychiatrist",
+            "psych"
+          ]
+        },
+        {
+          "text": "OB/GYN",
+          "count": 22,
+          "aliases": [
+            "obgyn",
+            "obstetrics and gynecology",
+            "gynecology",
+            "obstetrics",
+            "gynecologist",
+            "obstetrician",
+            "gynaecology",
+            "ob",
+            "obstetrics and gynaecology"
+          ]
+        },
+        {
+          "text": "General surgery",
+          "count": 18,
+          "aliases": [
+            "surgery",
+            "surgeon",
+            "general surgeon"
+          ]
+        },
+        {
+          "text": "Neurosurgery",
+          "count": 14,
+          "aliases": [
+            "neurosurgeon",
+            "brain surgery",
+            "brain surgeon",
+            "neurological surgery",
+            "neurosurg"
+          ]
+        },
+        {
+          "text": "Anesthesiology",
+          "count": 14,
+          "aliases": [
+            "anesthesia",
+            "anesthesiologist",
+            "anaesthesia",
+            "anaesthetics",
+            "anaesthesiology",
+            "anaesthetist"
+          ]
+        },
+        {
+          "text": "Ophthalmology",
+          "count": 14,
+          "aliases": [
+            "ophthalmologist",
+            "eye surgeon",
+            "opthalmology",
+            "ophtho",
+            "optho",
+            "eye doctor"
+          ]
+        },
+        {
+          "text": "Emergency medicine",
+          "count": 14,
+          "aliases": [
+            "er",
+            "emergency",
+            "er doctor",
+            "emergency room",
+            "emergency physician",
+            "em"
+          ]
+        },
+        {
+          "text": "Family medicine",
+          "count": 14,
+          "aliases": [
+            "family practice",
+            "general practice",
+            "gp",
+            "primary care",
+            "family doctor",
+            "general practitioner",
+            "fm"
+          ]
+        },
+        {
+          "text": "ENT",
+          "count": 14,
+          "aliases": [
+            "otolaryngology",
+            "otorhinolaryngology",
+            "ear nose and throat",
+            "otolaryngologist",
+            "ent doctor",
+            "ent surgeon",
+            "head and neck surgery",
+            "otolaryngology head and neck surgery"
+          ]
+        },
+        {
+          "text": "Internal medicine",
+          "count": 10,
+          "aliases": [
+            "internist",
+            "internal med",
+            "im"
+          ]
+        },
+        {
+          "text": "Plastic surgery",
+          "count": 10,
+          "aliases": [
+            "plastic surgeon",
+            "cosmetic surgery",
+            "reconstructive surgery",
+            "plastics"
+          ]
+        },
+        {
+          "text": "Gastroenterology",
+          "count": 9,
+          "aliases": [
+            "gastroenterologist",
+            "gi",
+            "gastro"
+          ]
+        },
+        {
+          "text": "Endocrinology",
+          "count": 9,
+          "aliases": [
+            "endocrinologist",
+            "endocrine"
+          ]
+        },
+        {
+          "text": "Urology",
+          "count": 9,
+          "aliases": [
+            "urologist",
+            "uro"
+          ]
+        },
+        {
+          "text": "General dentistry",
+          "count": 9,
+          "aliases": [
+            "general dentist",
+            "dentistry",
+            "family dentistry"
+          ]
+        },
+        {
+          "text": "Cosmetic dentistry",
+          "count": 8,
+          "aliases": [
+            "aesthetic dentistry",
+            "esthetic dentistry",
+            "cosmetic dentist"
+          ]
+        },
+        {
+          "text": "Pulmonology",
+          "count": 7,
+          "aliases": [
+            "pulmonologist",
+            "pulmonary medicine",
+            "pulm"
+          ]
+        },
+        {
+          "text": "Pathology",
+          "count": 7,
+          "aliases": [
+            "pathologist",
+            "path"
+          ]
+        },
+        {
+          "text": "Nephrology",
+          "count": 6,
+          "aliases": [
+            "nephrologist",
+            "renal",
+            "kidney doctor"
+          ]
+        },
+        {
+          "text": "Rheumatology",
+          "count": 6,
+          "aliases": [
+            "rheumatologist",
+            "rheum"
+          ]
+        },
+        {
+          "text": "Hematology",
+          "count": 5,
+          "aliases": [
+            "hematologist",
+            "haematology",
+            "hematology oncology",
+            "heme",
+            "heme onc"
+          ]
+        },
+        {
+          "text": "Allergy and immunology",
+          "count": 5,
+          "aliases": [
+            "allergist",
+            "immunology",
+            "allergy",
+            "immunologist"
+          ]
+        },
+        {
+          "text": "Oral pathology",
+          "count": 5,
+          "aliases": [
+            "oral and maxillofacial pathology",
+            "oral pathologist"
+          ]
+        },
+        {
+          "text": "Geriatrics",
+          "count": 5,
+          "aliases": [
+            "geriatric medicine",
+            "geriatrician"
+          ]
+        },
+        {
+          "text": "Podiatry",
+          "count": 5,
+          "aliases": [
+            "podiatrist",
+            "foot doctor"
+          ]
+        },
+        {
+          "text": "Cardiothoracic surgery",
+          "count": 5,
+          "aliases": [
+            "thoracic surgery",
+            "heart surgery",
+            "cardiac surgery",
+            "heart surgeon",
+            "cardiothoracic",
+            "cardiac surgeon",
+            "ct surgery"
+          ]
+        },
+        {
+          "text": "Infectious disease",
+          "count": 4,
+          "aliases": [
+            "id"
+          ]
+        },
+        {
+          "text": "Oral radiology",
+          "count": 4,
+          "aliases": [
+            "oral and maxillofacial radiology",
+            "dental radiology",
+            "oral radiologist"
+          ]
+        },
+        {
+          "text": "Sports medicine",
+          "count": 4,
+          "aliases": [
+            "sports med"
+          ]
+        },
+        {
+          "text": "Implantology",
+          "count": 4,
+          "aliases": [
+            "implant dentistry",
+            "implantologist"
+          ]
+        },
+        {
+          "text": "Dental public health",
+          "count": 3,
+          "aliases": [
+            "public health dentistry",
+            "community dentistry",
+            "public health"
+          ]
+        },
+        {
+          "text": "Dental anesthesiology",
+          "count": 3,
+          "aliases": [
+            "dental anesthesia",
+            "dental anesthesiologist"
+          ]
+        },
+        {
+          "text": "Oral medicine",
+          "count": 3,
+          "aliases": [
+            "oral medicine specialist"
+          ]
+        },
+        {
+          "text": "Orofacial pain",
+          "count": 3,
+          "aliases": [
+            "tmj specialist",
+            "orofacial pain specialist"
+          ]
+        },
+        {
+          "text": "Physical medicine and rehabilitation",
+          "count": 3,
+          "aliases": [
+            "pm&r",
+            "pmr",
+            "physiatry",
+            "physiatrist",
+            "rehab medicine",
+            "physical medicine"
+          ]
+        },
+        {
+          "text": "Neonatology",
+          "count": 3,
+          "aliases": [
+            "neonatologist",
+            "nicu"
+          ]
+        },
+        {
+          "text": "Vascular surgery",
+          "count": 3,
+          "aliases": [
+            "vascular surgeon"
+          ]
+        },
+        {
+          "text": "Critical care",
+          "count": 3,
+          "aliases": [
+            "intensive care",
+            "icu",
+            "critical care medicine",
+            "intensivist"
+          ]
+        },
+        {
+          "text": "Colorectal surgery",
+          "count": 2,
+          "aliases": [
+            "proctology",
+            "colorectal surgeon"
+          ]
+        },
+        {
+          "text": "Trauma surgery",
+          "count": 2,
+          "aliases": [
+            "trauma surgeon"
+          ]
+        },
+        {
+          "text": "Pediatric surgery",
+          "count": 2,
+          "aliases": [
+            "pediatric surgeon"
+          ]
+        },
+        {
+          "text": "Transplant surgery",
+          "count": 2,
+          "aliases": [
+            "transplant surgeon"
+          ]
+        },
+        {
+          "text": "Forensic odontology",
+          "count": 2,
+          "aliases": [
+            "forensic dentistry",
+            "forensic dentist"
+          ]
+        },
+        {
+          "text": "Nuclear medicine",
+          "count": 2,
+          "aliases": [
+            "nuclear medicine physician"
+          ]
+        },
+        {
+          "text": "Interventional radiology",
+          "count": 2,
+          "aliases": [
+            "ir",
+            "interventional radiologist"
+          ]
+        },
+        {
+          "text": "Palliative care",
+          "count": 2,
+          "aliases": [
+            "hospice",
+            "palliative medicine",
+            "hospice and palliative medicine"
+          ]
+        },
+        {
+          "text": "Pain medicine",
+          "count": 2,
+          "aliases": [
+            "pain management"
+          ]
+        },
+        {
+          "text": "Sleep medicine",
+          "count": 2,
+          "aliases": [
+            "sleep specialist"
+          ]
+        },
+        {
+          "text": "Medical genetics",
+          "count": 2,
+          "aliases": [
+            "genetics",
+            "geneticist"
+          ]
+        },
+        {
+          "text": "Hand surgery",
+          "count": 1,
+          "aliases": [
+            "hand surgeon"
+          ]
+        },
+        {
+          "text": "Bariatric surgery",
+          "count": 1,
+          "aliases": [
+            "bariatric surgeon",
+            "weight loss surgery"
+          ]
+        },
+        {
+          "text": "Maxillofacial prosthetics",
+          "count": 1,
+          "aliases": [
+            "maxillofacial prosthodontics"
+          ]
+        },
+        {
+          "text": "Occupational medicine",
+          "count": 1,
+          "aliases": [
+            "occupational health"
+          ]
+        },
+        {
+          "text": "Preventive medicine",
+          "count": 1,
+          "aliases": [
+            "preventive"
+          ]
+        },
+        {
+          "text": "Neuroradiology",
+          "count": 1,
+          "aliases": [
+            "neuroradiologist"
+          ]
+        },
+        {
+          "text": "Dermatopathology",
+          "count": 1,
+          "aliases": [
+            "dermatopathologist"
+          ]
+        },
+        {
+          "text": "Reproductive endocrinology",
+          "count": 1,
+          "aliases": [
+            "fertility",
+            "reproductive endocrinology and infertility",
+            "rei",
+            "fertility specialist"
+          ]
+        },
+        {
+          "text": "Maternal-fetal medicine",
+          "count": 1,
+          "aliases": [
+            "perinatology",
+            "mfm"
+          ]
+        },
+        {
+          "text": "Pediatric cardiology",
+          "count": 1,
+          "aliases": [
+            "pediatric cardiologist"
+          ]
+        },
+        {
+          "text": "Addiction medicine",
+          "count": 1,
+          "aliases": [
+            "addiction psychiatry"
+          ]
+        },
+        {
+          "text": "Toxicology",
+          "count": 1,
+          "aliases": [
+            "medical toxicology"
+          ]
+        },
+        {
+          "text": "Aerospace medicine",
+          "count": 1,
+          "aliases": [
+            "aviation medicine"
+          ]
+        },
+        {
+          "text": "Urogynecology",
+          "count": 1,
+          "aliases": [
+            "urogynecologist"
+          ]
+        },
+        {
+          "text": "Hepatology",
+          "count": 1,
+          "aliases": [
+            "hepatologist"
+          ]
+        },
+        {
+          "text": "Electrophysiology",
+          "count": 1,
+          "aliases": [
+            "electrophysiologist"
+          ]
+        },
+        {
+          "text": "Interventional cardiology",
+          "count": 1,
+          "aliases": [
+            "interventional cardiologist"
+          ]
+        },
+        {
+          "text": "Child psychiatry",
+          "count": 1,
+          "aliases": [
+            "child and adolescent psychiatry"
+          ]
+        },
+        {
+          "text": "Pediatric oncology",
+          "count": 1,
+          "aliases": [
+            "pediatric oncologist"
+          ]
+        },
+        {
+          "text": "Radiation oncology",
+          "count": 1,
+          "aliases": [
+            "radiation oncologist"
+          ]
+        },
+        {
+          "text": "Hospital medicine",
+          "count": 1,
+          "aliases": [
+            "hospitalist"
+          ]
+        },
+        {
+          "text": "Gynecologic oncology",
+          "aliases": [
+            "gyn onc",
+            "gynecologic oncologist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Surgical oncology",
+          "aliases": [
+            "surgical oncologist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Facial plastic surgery",
+          "aliases": [
+            "facial plastics"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mohs surgery",
+          "aliases": [
+            "mohs surgeon",
+            "micrographic surgery"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Forensic pathology",
+          "aliases": [
+            "forensic pathologist",
+            "medical examiner"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spine surgery",
+          "aliases": [
+            "spine surgeon",
+            "spinal surgery"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Craniofacial surgery",
+          "aliases": [
+            "craniofacial surgeon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Andrology",
+          "aliases": [
+            "andrologist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Obesity medicine",
+          "count": 1
+        },
+        {
+          "text": "Tropical medicine",
+          "count": 1
+        },
+        {
+          "text": "Clinical informatics",
+          "count": 1
+        },
+        {
+          "text": "Hyperbaric medicine",
+          "count": 1
+        },
+        {
+          "text": "Pediatric neurology",
+          "count": 1
+        },
+        {
+          "text": "Retina",
+          "aliases": [
+            "retina specialist",
+            "vitreoretinal surgery"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Special care dentistry",
+          "aliases": [
+            "special needs dentistry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Geriatric dentistry",
+          "aliases": [
+            "gerodontics",
+            "gerodontology"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Restorative dentistry",
+          "aliases": [
+            "restorative"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral microbiology",
+          "count": 1
+        },
+        {
+          "text": "Dental sleep medicine",
+          "count": 1
+        },
+        {
+          "text": "Sports dentistry",
+          "count": 1
+        },
+        {
+          "text": "Breast surgery",
+          "aliases": [
+            "breast surgeon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pediatric endocrinology",
+          "count": 1
+        },
+        {
+          "text": "Geriatric psychiatry",
+          "aliases": [
+            "geriatric psychiatrist"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p3",
+      "prompt": "Name a food that tends to get stuck in your teeth",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Popcorn",
+          "count": 258,
+          "aliases": [
+            "popcorn kernels",
+            "popcorn hulls",
+            "kernels",
+            "popcorn husk",
+            "kettle corn",
+            "microwave popcorn"
+          ]
+        },
+        {
+          "text": "Caramel",
+          "count": 65,
+          "aliases": [
+            "caramel candy",
+            "werthers",
+            "rolos"
+          ]
+        },
+        {
+          "text": "Spinach",
+          "count": 62,
+          "aliases": [
+            "spinach leaves"
+          ]
+        },
+        {
+          "text": "Corn on the cob",
+          "count": 45,
+          "aliases": [
+            "corn",
+            "corn cob",
+            "sweet corn"
+          ]
+        },
+        {
+          "text": "Steak",
+          "count": 35,
+          "aliases": [
+            "beef",
+            "steak fibers"
+          ]
+        },
+        {
+          "text": "Taffy",
+          "count": 33,
+          "aliases": [
+            "salt water taffy",
+            "saltwater taffy",
+            "laffy taffy"
+          ]
+        },
+        {
+          "text": "Peanut butter",
+          "count": 24,
+          "aliases": [
+            "pb",
+            "almond butter",
+            "nut butter",
+            "peanut butter cups",
+            "reeses"
+          ]
+        },
+        {
+          "text": "Gummy candy",
+          "count": 24,
+          "aliases": [
+            "gummy bears",
+            "gummies",
+            "gummy worms",
+            "gummy vitamins",
+            "gummy rings"
+          ]
+        },
+        {
+          "text": "Sesame seeds",
+          "count": 18,
+          "aliases": [
+            "sesame",
+            "sesame seed bagel"
+          ]
+        },
+        {
+          "text": "Poppy seeds",
+          "count": 15,
+          "aliases": [
+            "poppyseed",
+            "poppy seed bagel",
+            "poppy seed muffin"
+          ]
+        },
+        {
+          "text": "Seeds",
+          "count": 11
+        },
+        {
+          "text": "Meat",
+          "count": 11,
+          "aliases": [
+            "stringy meat",
+            "tough meat",
+            "pot roast",
+            "shredded beef",
+            "roast beef"
+          ]
+        },
+        {
+          "text": "Raspberries",
+          "count": 11,
+          "aliases": [
+            "raspberry seeds"
+          ]
+        },
+        {
+          "text": "Lettuce",
+          "count": 11,
+          "aliases": [
+            "salad",
+            "salad greens"
+          ]
+        },
+        {
+          "text": "Nuts",
+          "count": 11
+        },
+        {
+          "text": "Toffee",
+          "count": 11,
+          "aliases": [
+            "english toffee",
+            "heath bar"
+          ]
+        },
+        {
+          "text": "Fruit snacks",
+          "count": 11,
+          "aliases": [
+            "gushers",
+            "welchs fruit snacks",
+            "fruit gummies"
+          ]
+        },
+        {
+          "text": "Chips",
+          "count": 11,
+          "aliases": [
+            "potato chips",
+            "tortilla chips",
+            "doritos",
+            "corn chips",
+            "nachos"
+          ]
+        },
+        {
+          "text": "Strawberries",
+          "count": 10,
+          "aliases": [
+            "strawberry seeds"
+          ]
+        },
+        {
+          "text": "Kale",
+          "count": 7,
+          "aliases": [
+            "kale salad"
+          ]
+        },
+        {
+          "text": "Parsley",
+          "count": 7,
+          "aliases": [
+            "parsley flakes"
+          ]
+        },
+        {
+          "text": "Pulled pork",
+          "count": 7,
+          "aliases": [
+            "bbq pork",
+            "pork",
+            "shredded pork",
+            "carnitas"
+          ]
+        },
+        {
+          "text": "Chicken",
+          "count": 7,
+          "aliases": [
+            "stringy chicken",
+            "shredded chicken",
+            "chicken breast"
+          ]
+        },
+        {
+          "text": "Mango",
+          "count": 7,
+          "aliases": [
+            "mango fibers",
+            "mango strings"
+          ]
+        },
+        {
+          "text": "Celery",
+          "count": 7,
+          "aliases": [
+            "celery strings"
+          ]
+        },
+        {
+          "text": "Raisins",
+          "count": 7
+        },
+        {
+          "text": "Crackers",
+          "count": 7,
+          "aliases": [
+            "goldfish",
+            "cheez-its",
+            "ritz",
+            "saltines"
+          ]
+        },
+        {
+          "text": "Jerky",
+          "count": 7,
+          "aliases": [
+            "beef jerky"
+          ]
+        },
+        {
+          "text": "Ribs",
+          "count": 6,
+          "aliases": [
+            "bbq ribs",
+            "spare ribs",
+            "baby back ribs"
+          ]
+        },
+        {
+          "text": "Tootsie Rolls",
+          "count": 6
+        },
+        {
+          "text": "Starburst",
+          "count": 6
+        },
+        {
+          "text": "Fruit Roll-Ups",
+          "count": 6,
+          "aliases": [
+            "fruit roll up",
+            "fruit by the foot",
+            "fruit leather",
+            "fruit rollups"
+          ]
+        },
+        {
+          "text": "Oreos",
+          "count": 6
+        },
+        {
+          "text": "Bread",
+          "count": 6,
+          "aliases": [
+            "white bread",
+            "soft bread",
+            "wonder bread"
+          ]
+        },
+        {
+          "text": "Broccoli",
+          "count": 6,
+          "aliases": [
+            "broccoli florets"
+          ]
+        },
+        {
+          "text": "Chia seeds",
+          "count": 6,
+          "aliases": [
+            "chia",
+            "chia pudding"
+          ]
+        },
+        {
+          "text": "Blackberries",
+          "count": 4,
+          "aliases": [
+            "blackberry seeds"
+          ]
+        },
+        {
+          "text": "Cilantro",
+          "count": 4,
+          "aliases": [
+            "coriander"
+          ]
+        },
+        {
+          "text": "Almonds",
+          "count": 4
+        },
+        {
+          "text": "Peanuts",
+          "count": 4
+        },
+        {
+          "text": "Apple skin",
+          "count": 4,
+          "aliases": [
+            "apple",
+            "apple peel"
+          ]
+        },
+        {
+          "text": "Caramel apple",
+          "count": 4,
+          "aliases": [
+            "candy apple"
+          ]
+        },
+        {
+          "text": "Dried fruit",
+          "count": 4,
+          "aliases": [
+            "dried apricots",
+            "dried mango",
+            "dried cranberries",
+            "craisins"
+          ]
+        },
+        {
+          "text": "Cookies",
+          "count": 4,
+          "aliases": [
+            "cookie"
+          ]
+        },
+        {
+          "text": "Granola",
+          "count": 4,
+          "aliases": [
+            "granola clusters"
+          ]
+        },
+        {
+          "text": "Rice",
+          "count": 4,
+          "aliases": [
+            "sticky rice",
+            "rice grains"
+          ]
+        },
+        {
+          "text": "Quinoa",
+          "count": 4,
+          "aliases": [
+            "quinoa grains"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 4,
+          "aliases": [
+            "shredded coconut",
+            "coconut flakes",
+            "coconut shreds"
+          ]
+        },
+        {
+          "text": "Orange",
+          "count": 4,
+          "aliases": [
+            "orange pulp",
+            "orange fibers",
+            "citrus pulp"
+          ]
+        },
+        {
+          "text": "Pineapple",
+          "count": 4,
+          "aliases": [
+            "pineapple fibers"
+          ]
+        },
+        {
+          "text": "Pepper flakes",
+          "count": 4,
+          "aliases": [
+            "red pepper flakes",
+            "black pepper",
+            "pepper",
+            "chili flakes",
+            "crushed red pepper"
+          ]
+        },
+        {
+          "text": "Tomato skins",
+          "count": 4,
+          "aliases": [
+            "tomato",
+            "tomatoes"
+          ]
+        },
+        {
+          "text": "Brisket",
+          "count": 4,
+          "aliases": [
+            "bbq brisket"
+          ]
+        },
+        {
+          "text": "Bacon",
+          "count": 4,
+          "aliases": [
+            "bacon bits"
+          ]
+        },
+        {
+          "text": "Licorice",
+          "count": 4,
+          "aliases": [
+            "twizzlers",
+            "red vines",
+            "liquorice"
+          ]
+        },
+        {
+          "text": "Peanut brittle",
+          "count": 4,
+          "aliases": [
+            "brittle"
+          ]
+        },
+        {
+          "text": "Caramel corn",
+          "count": 4,
+          "aliases": [
+            "cracker jack",
+            "caramel popcorn"
+          ]
+        },
+        {
+          "text": "Marshmallows",
+          "count": 4,
+          "aliases": [
+            "peeps"
+          ]
+        },
+        {
+          "text": "Seaweed",
+          "count": 4,
+          "aliases": [
+            "nori",
+            "seaweed snacks"
+          ]
+        },
+        {
+          "text": "Sunflower seeds",
+          "count": 4
+        },
+        {
+          "text": "Skittles",
+          "count": 4
+        },
+        {
+          "text": "Snickers",
+          "count": 4,
+          "aliases": [
+            "snickers bar"
+          ]
+        },
+        {
+          "text": "Milk Duds",
+          "count": 4
+        },
+        {
+          "text": "Butterfinger",
+          "count": 4
+        },
+        {
+          "text": "Herbs",
+          "count": 3,
+          "aliases": [
+            "fresh herbs",
+            "leafy herbs",
+            "dill",
+            "oregano",
+            "thyme",
+            "rosemary",
+            "mint leaves"
+          ]
+        },
+        {
+          "text": "Walnuts",
+          "count": 3
+        },
+        {
+          "text": "Figs",
+          "count": 3,
+          "aliases": [
+            "fig seeds",
+            "fig newtons"
+          ]
+        },
+        {
+          "text": "Green beans",
+          "count": 3,
+          "aliases": [
+            "string beans"
+          ]
+        },
+        {
+          "text": "Kiwi",
+          "count": 3,
+          "aliases": [
+            "kiwi seeds",
+            "kiwifruit"
+          ]
+        },
+        {
+          "text": "Blueberries",
+          "count": 3,
+          "aliases": [
+            "blueberry skins"
+          ]
+        },
+        {
+          "text": "Mochi",
+          "count": 3,
+          "aliases": [
+            "mochi ice cream"
+          ]
+        },
+        {
+          "text": "Rice Krispies treats",
+          "count": 3,
+          "aliases": [
+            "rice crispy treats",
+            "rice krispie treat"
+          ]
+        },
+        {
+          "text": "Cheese",
+          "count": 3,
+          "aliases": [
+            "melted cheese",
+            "string cheese"
+          ]
+        },
+        {
+          "text": "Pizza",
+          "count": 3,
+          "aliases": [
+            "pizza crust"
+          ]
+        },
+        {
+          "text": "Cereal",
+          "count": 3,
+          "aliases": [
+            "capn crunch",
+            "captain crunch"
+          ]
+        },
+        {
+          "text": "Cotton candy",
+          "count": 3,
+          "aliases": [
+            "candy floss"
+          ]
+        },
+        {
+          "text": "Chocolate",
+          "count": 3,
+          "aliases": [
+            "chocolate bar"
+          ]
+        },
+        {
+          "text": "Flax seeds",
+          "count": 3,
+          "aliases": [
+            "flaxseed",
+            "flax",
+            "linseed"
+          ]
+        },
+        {
+          "text": "Granola bars",
+          "count": 3
+        },
+        {
+          "text": "Airheads",
+          "count": 3
+        },
+        {
+          "text": "Chicken wings",
+          "count": 3,
+          "aliases": [
+            "wings"
+          ]
+        },
+        {
+          "text": "Gum",
+          "count": 3,
+          "aliases": [
+            "chewing gum",
+            "bubble gum"
+          ]
+        },
+        {
+          "text": "Basil",
+          "count": 2,
+          "aliases": [
+            "basil leaves"
+          ]
+        },
+        {
+          "text": "Pecans",
+          "count": 2
+        },
+        {
+          "text": "Sugar Daddy",
+          "count": 2
+        },
+        {
+          "text": "Dates",
+          "count": 2
+        },
+        {
+          "text": "Grapes",
+          "count": 2,
+          "aliases": [
+            "grape skins"
+          ]
+        },
+        {
+          "text": "Nougat",
+          "count": 2,
+          "aliases": [
+            "nougat candy"
+          ]
+        },
+        {
+          "text": "Candy corn",
+          "count": 2,
+          "aliases": [
+            "candycorn"
+          ]
+        },
+        {
+          "text": "Fudge",
+          "count": 2,
+          "aliases": [
+            "fudge candy"
+          ]
+        },
+        {
+          "text": "Nutella",
+          "count": 2,
+          "aliases": [
+            "hazelnut spread"
+          ]
+        },
+        {
+          "text": "Arugula",
+          "count": 2,
+          "aliases": [
+            "rocket"
+          ]
+        },
+        {
+          "text": "Pumpkin seeds",
+          "count": 2,
+          "aliases": [
+            "pepitas"
+          ]
+        },
+        {
+          "text": "Trail mix",
+          "count": 2,
+          "aliases": [
+            "gorp"
+          ]
+        },
+        {
+          "text": "Prunes",
+          "count": 2
+        },
+        {
+          "text": "Twix",
+          "count": 2,
+          "aliases": [
+            "twix bar"
+          ]
+        },
+        {
+          "text": "Mike and Ike",
+          "count": 2
+        },
+        {
+          "text": "Jolly Ranchers",
+          "count": 2
+        },
+        {
+          "text": "Bit-O-Honey",
+          "count": 2
+        },
+        {
+          "text": "Hi-Chew",
+          "count": 2,
+          "aliases": [
+            "hichew"
+          ]
+        },
+        {
+          "text": "Bagels",
+          "count": 2,
+          "aliases": [
+            "everything bagel"
+          ]
+        },
+        {
+          "text": "Sugar Babies",
+          "count": 2
+        },
+        {
+          "text": "Bran flakes",
+          "count": 2,
+          "aliases": [
+            "bran"
+          ]
+        },
+        {
+          "text": "Pomegranate seeds",
+          "aliases": [
+            "pomegranate",
+            "pomegranate arils"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jelly beans",
+          "aliases": [
+            "jellybeans",
+            "jelly belly"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shredded wheat",
+          "count": 1,
+          "aliases": [
+            "frosted mini wheats"
+          ]
+        },
+        {
+          "text": "Ground beef",
+          "count": 1,
+          "aliases": [
+            "hamburger meat",
+            "burger"
+          ]
+        },
+        {
+          "text": "Coleslaw",
+          "count": 1,
+          "aliases": [
+            "slaw"
+          ]
+        },
+        {
+          "text": "Sauerkraut",
+          "count": 1,
+          "aliases": [
+            "kraut"
+          ]
+        },
+        {
+          "text": "Hemp seeds",
+          "aliases": [
+            "hemp hearts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cashews",
+          "count": 1
+        },
+        {
+          "text": "Pistachios",
+          "count": 1
+        },
+        {
+          "text": "Now and Later",
+          "aliases": [
+            "now n laters"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Charleston Chew",
+          "count": 1
+        },
+        {
+          "text": "Dots",
+          "aliases": [
+            "dots candy",
+            "gumdrops"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Swedish Fish",
+          "count": 1
+        },
+        {
+          "text": "Sour Patch Kids",
+          "aliases": [
+            "sour patch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Baklava",
+          "count": 1
+        },
+        {
+          "text": "Pralines",
+          "count": 1
+        },
+        {
+          "text": "Turkey",
+          "aliases": [
+            "turkey meat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Asparagus",
+          "count": 1
+        },
+        {
+          "text": "Green onions",
+          "aliases": [
+            "scallions",
+            "spring onions"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sprouts",
+          "aliases": [
+            "alfalfa sprouts",
+            "bean sprouts",
+            "microgreens"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dragon fruit",
+          "aliases": [
+            "pitaya"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Passion fruit",
+          "aliases": [
+            "passionfruit"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Guava",
+          "aliases": [
+            "guava seeds"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pepper skins",
+          "aliases": [
+            "bell pepper skin",
+            "roasted peppers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Taco shells",
+          "aliases": [
+            "hard shell tacos",
+            "tacos"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pretzels",
+          "count": 1
+        },
+        {
+          "text": "Couscous",
+          "count": 1
+        },
+        {
+          "text": "Beans",
+          "aliases": [
+            "bean skins",
+            "black beans"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Milky Way",
+          "count": 1
+        },
+        {
+          "text": "Baby Ruth",
+          "count": 1
+        },
+        {
+          "text": "Almond Joy",
+          "aliases": [
+            "mounds"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jujubes",
+          "aliases": [
+            "juju fruits",
+            "jujyfruits"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cabbage",
+          "aliases": [
+            "shredded cabbage"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p4",
+      "prompt": "Name an ingredient in toothpaste or mouthwash",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Fluoride",
+          "count": 292,
+          "aliases": [
+            "flouride",
+            "fluoride ion"
+          ]
+        },
+        {
+          "text": "Alcohol",
+          "count": 75,
+          "aliases": [
+            "ethanol",
+            "ethyl alcohol"
+          ]
+        },
+        {
+          "text": "Baking soda",
+          "count": 65,
+          "aliases": [
+            "sodium bicarbonate",
+            "bicarbonate",
+            "bicarb",
+            "bicarbonate of soda"
+          ]
+        },
+        {
+          "text": "Mint",
+          "count": 50,
+          "aliases": [
+            "mint flavor",
+            "mint oil",
+            "mint extract"
+          ]
+        },
+        {
+          "text": "Water",
+          "count": 35,
+          "aliases": [
+            "aqua"
+          ]
+        },
+        {
+          "text": "Sodium lauryl sulfate",
+          "count": 35,
+          "aliases": [
+            "sls",
+            "sodium laurel sulfate",
+            "sodium lauryl sulphate",
+            "sodium dodecyl sulfate"
+          ]
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "count": 35,
+          "aliases": [
+            "peroxide",
+            "h2o2"
+          ]
+        },
+        {
+          "text": "Menthol",
+          "count": 25,
+          "aliases": [
+            "menthol crystals"
+          ]
+        },
+        {
+          "text": "Xylitol",
+          "count": 25,
+          "aliases": [
+            "xylitol sweetener"
+          ]
+        },
+        {
+          "text": "Chlorhexidine",
+          "count": 25,
+          "aliases": [
+            "chx",
+            "chlorhexidine gluconate",
+            "peridex"
+          ]
+        },
+        {
+          "text": "Glycerin",
+          "count": 20,
+          "aliases": [
+            "glycerol",
+            "glycerine"
+          ]
+        },
+        {
+          "text": "Sodium fluoride",
+          "count": 18,
+          "aliases": [
+            "naf"
+          ]
+        },
+        {
+          "text": "Silica",
+          "count": 18,
+          "aliases": [
+            "hydrated silica",
+            "silicon dioxide"
+          ]
+        },
+        {
+          "text": "Stannous fluoride",
+          "count": 15,
+          "aliases": [
+            "snf2",
+            "tin fluoride",
+            "stannous"
+          ]
+        },
+        {
+          "text": "Peppermint oil",
+          "count": 15,
+          "aliases": [
+            "peppermint"
+          ]
+        },
+        {
+          "text": "Calcium carbonate",
+          "count": 12,
+          "aliases": [
+            "chalk"
+          ]
+        },
+        {
+          "text": "Flavoring",
+          "count": 12,
+          "aliases": [
+            "flavor",
+            "flavour",
+            "artificial flavor",
+            "natural flavor",
+            "flavouring"
+          ]
+        },
+        {
+          "text": "Cetylpyridinium chloride",
+          "count": 12,
+          "aliases": [
+            "cpc",
+            "cetylpyridinium"
+          ]
+        },
+        {
+          "text": "Potassium nitrate",
+          "count": 12,
+          "aliases": [
+            "kno3"
+          ]
+        },
+        {
+          "text": "Sorbitol",
+          "count": 8,
+          "aliases": [
+            "sorbitol solution"
+          ]
+        },
+        {
+          "text": "Saccharin",
+          "count": 8,
+          "aliases": [
+            "sodium saccharin"
+          ]
+        },
+        {
+          "text": "Triclosan",
+          "count": 6,
+          "aliases": [
+            "triclosan copolymer"
+          ]
+        },
+        {
+          "text": "Coloring",
+          "count": 6,
+          "aliases": [
+            "dye",
+            "food coloring",
+            "color",
+            "colour",
+            "blue dye",
+            "fd&c blue",
+            "colorant"
+          ]
+        },
+        {
+          "text": "Titanium dioxide",
+          "count": 6,
+          "aliases": [
+            "tio2"
+          ]
+        },
+        {
+          "text": "Eucalyptol",
+          "count": 6,
+          "aliases": [
+            "eucalyptus",
+            "eucalyptus oil"
+          ]
+        },
+        {
+          "text": "Thymol",
+          "count": 6,
+          "aliases": [
+            "thyme oil",
+            "thyme"
+          ]
+        },
+        {
+          "text": "Charcoal",
+          "count": 6,
+          "aliases": [
+            "activated charcoal"
+          ]
+        },
+        {
+          "text": "Essential oils",
+          "count": 6
+        },
+        {
+          "text": "Sodium monofluorophosphate",
+          "count": 5,
+          "aliases": [
+            "mfp",
+            "monofluorophosphate",
+            "smfp",
+            "sodium mfp"
+          ]
+        },
+        {
+          "text": "Sweetener",
+          "count": 5,
+          "aliases": [
+            "artificial sweetener"
+          ]
+        },
+        {
+          "text": "Methyl salicylate",
+          "count": 5,
+          "aliases": [
+            "wintergreen",
+            "wintergreen oil",
+            "oil of wintergreen"
+          ]
+        },
+        {
+          "text": "Spearmint",
+          "count": 4,
+          "aliases": [
+            "spearmint oil"
+          ]
+        },
+        {
+          "text": "Hydroxyapatite",
+          "count": 4,
+          "aliases": [
+            "nano-hydroxyapatite",
+            "nha",
+            "hap",
+            "nano ha"
+          ]
+        },
+        {
+          "text": "Cellulose gum",
+          "count": 4,
+          "aliases": [
+            "carboxymethylcellulose",
+            "cmc",
+            "sodium carboxymethylcellulose",
+            "carboxymethyl cellulose"
+          ]
+        },
+        {
+          "text": "Zinc",
+          "count": 4,
+          "aliases": [
+            "zinc citrate",
+            "zinc chloride",
+            "zinc lactate",
+            "zinc oxide"
+          ]
+        },
+        {
+          "text": "Sodium benzoate",
+          "count": 4,
+          "aliases": [
+            "benzoate",
+            "benzoic acid"
+          ]
+        },
+        {
+          "text": "Propylene glycol",
+          "count": 4,
+          "aliases": [
+            "propylene"
+          ]
+        },
+        {
+          "text": "Aloe vera",
+          "count": 4,
+          "aliases": [
+            "aloe"
+          ]
+        },
+        {
+          "text": "Abrasives",
+          "count": 4
+        },
+        {
+          "text": "Arginine",
+          "count": 3,
+          "aliases": [
+            "arginine bicarbonate"
+          ]
+        },
+        {
+          "text": "Tea tree oil",
+          "count": 3,
+          "aliases": [
+            "tea tree",
+            "melaleuca"
+          ]
+        },
+        {
+          "text": "Carrageenan",
+          "count": 3,
+          "aliases": [
+            "carrageenan gum"
+          ]
+        },
+        {
+          "text": "Xanthan gum",
+          "count": 3,
+          "aliases": [
+            "xanthan"
+          ]
+        },
+        {
+          "text": "Pyrophosphates",
+          "count": 3,
+          "aliases": [
+            "tetrasodium pyrophosphate",
+            "sodium pyrophosphate",
+            "tetrapotassium pyrophosphate"
+          ]
+        },
+        {
+          "text": "Parabens",
+          "count": 3,
+          "aliases": [
+            "methylparaben",
+            "propylparaben"
+          ]
+        },
+        {
+          "text": "Poloxamer 407",
+          "count": 3,
+          "aliases": [
+            "poloxamer"
+          ]
+        },
+        {
+          "text": "Calcium phosphate",
+          "count": 3,
+          "aliases": [
+            "dicalcium phosphate",
+            "calcium hydrogen phosphate",
+            "tricalcium phosphate",
+            "amorphous calcium phosphate",
+            "acp"
+          ]
+        },
+        {
+          "text": "Sucralose",
+          "count": 3,
+          "aliases": [
+            "splenda"
+          ]
+        },
+        {
+          "text": "Stevia",
+          "count": 3,
+          "aliases": [
+            "stevia extract"
+          ]
+        },
+        {
+          "text": "Cinnamon",
+          "count": 3,
+          "aliases": [
+            "cinnamaldehyde",
+            "cinnamal",
+            "cinnamon oil"
+          ]
+        },
+        {
+          "text": "Salt",
+          "count": 3,
+          "aliases": [
+            "sodium chloride"
+          ]
+        },
+        {
+          "text": "Surfactant",
+          "count": 3,
+          "aliases": [
+            "detergent",
+            "foaming agent",
+            "soap"
+          ]
+        },
+        {
+          "text": "Carbamide peroxide",
+          "count": 3,
+          "aliases": [
+            "urea peroxide"
+          ]
+        },
+        {
+          "text": "Chlorine dioxide",
+          "count": 3,
+          "aliases": [
+            "stabilized chlorine dioxide",
+            "sodium chlorite"
+          ]
+        },
+        {
+          "text": "Clove oil",
+          "count": 2,
+          "aliases": [
+            "clove",
+            "eugenol"
+          ]
+        },
+        {
+          "text": "Polyethylene glycol",
+          "count": 2,
+          "aliases": [
+            "peg",
+            "polyethylene glycol 400"
+          ]
+        },
+        {
+          "text": "Sodium hexametaphosphate",
+          "count": 2,
+          "aliases": [
+            "hexametaphosphate"
+          ]
+        },
+        {
+          "text": "NovaMin",
+          "count": 2,
+          "aliases": [
+            "calcium sodium phosphosilicate",
+            "bioactive glass"
+          ]
+        },
+        {
+          "text": "Strontium chloride",
+          "count": 2,
+          "aliases": [
+            "strontium",
+            "strontium acetate"
+          ]
+        },
+        {
+          "text": "Humectant",
+          "count": 2
+        },
+        {
+          "text": "Preservative",
+          "count": 2
+        },
+        {
+          "text": "Cocamidopropyl betaine",
+          "count": 2,
+          "aliases": [
+            "betaine"
+          ]
+        },
+        {
+          "text": "Polysorbate",
+          "count": 2,
+          "aliases": [
+            "polysorbate 20",
+            "polysorbate 80"
+          ]
+        },
+        {
+          "text": "Neem",
+          "count": 2,
+          "aliases": [
+            "neem extract"
+          ]
+        },
+        {
+          "text": "Myrrh",
+          "count": 2,
+          "aliases": [
+            "myrrh extract"
+          ]
+        },
+        {
+          "text": "Chamomile",
+          "count": 2,
+          "aliases": [
+            "chamomile extract"
+          ]
+        },
+        {
+          "text": "Sodium hydroxide",
+          "count": 2,
+          "aliases": [
+            "lye"
+          ]
+        },
+        {
+          "text": "Citric acid",
+          "count": 2
+        },
+        {
+          "text": "Microbeads",
+          "count": 2,
+          "aliases": [
+            "plastic microbeads",
+            "polyethylene",
+            "polyethylene beads"
+          ]
+        },
+        {
+          "text": "Erythritol",
+          "count": 2,
+          "aliases": [
+            "erythritol sweetener"
+          ]
+        },
+        {
+          "text": "Coconut oil",
+          "count": 2,
+          "aliases": [
+            "virgin coconut oil"
+          ]
+        },
+        {
+          "text": "Bentonite clay",
+          "count": 2,
+          "aliases": [
+            "clay",
+            "kaolin",
+            "bentonite"
+          ]
+        },
+        {
+          "text": "Amine fluoride",
+          "aliases": [
+            "olaflur"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sodium lauroyl sarcosinate",
+          "count": 1,
+          "aliases": [
+            "lauroyl sarcosinate"
+          ]
+        },
+        {
+          "text": "Mica",
+          "count": 1,
+          "aliases": [
+            "mica powder"
+          ]
+        },
+        {
+          "text": "Propolis",
+          "count": 1,
+          "aliases": [
+            "bee propolis"
+          ]
+        },
+        {
+          "text": "Green tea extract",
+          "count": 1,
+          "aliases": [
+            "green tea"
+          ]
+        },
+        {
+          "text": "Calcium peroxide",
+          "count": 1,
+          "aliases": [
+            "calcium peroxide whitener"
+          ]
+        },
+        {
+          "text": "Blue covarine",
+          "count": 1,
+          "aliases": [
+            "covarine"
+          ]
+        },
+        {
+          "text": "Delmopinol",
+          "count": 1,
+          "aliases": [
+            "delmopinol hydrochloride"
+          ]
+        },
+        {
+          "text": "Hexetidine",
+          "count": 1,
+          "aliases": [
+            "hexetidine rinse"
+          ]
+        },
+        {
+          "text": "Octenidine",
+          "count": 1,
+          "aliases": [
+            "octenidine dihydrochloride"
+          ]
+        },
+        {
+          "text": "Enzymes",
+          "count": 1,
+          "aliases": [
+            "lactoperoxidase",
+            "glucose oxidase",
+            "lysozyme",
+            "amyloglucosidase"
+          ]
+        },
+        {
+          "text": "Sodium citrate",
+          "count": 1,
+          "aliases": [
+            "trisodium citrate"
+          ]
+        },
+        {
+          "text": "Povidone-iodine",
+          "count": 1,
+          "aliases": [
+            "betadine"
+          ]
+        },
+        {
+          "text": "Benzyl alcohol",
+          "count": 1,
+          "aliases": [
+            "benzyl"
+          ]
+        },
+        {
+          "text": "Sodium phosphate",
+          "count": 1,
+          "aliases": [
+            "trisodium phosphate",
+            "disodium phosphate"
+          ]
+        },
+        {
+          "text": "Hydroxyethylcellulose",
+          "count": 1,
+          "aliases": [
+            "hec",
+            "hydroxyethyl cellulose"
+          ]
+        },
+        {
+          "text": "Lactoferrin",
+          "count": 1,
+          "aliases": [
+            "lactoferrin protein"
+          ]
+        },
+        {
+          "text": "Calcium glycerophosphate",
+          "count": 1,
+          "aliases": [
+            "glycerophosphate"
+          ]
+        },
+        {
+          "text": "Potassium citrate",
+          "count": 1
+        },
+        {
+          "text": "Alumina",
+          "aliases": [
+            "aluminum oxide",
+            "aluminium oxide",
+            "hydrated alumina",
+            "aluminum hydroxide"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Perlite",
+          "count": 1
+        },
+        {
+          "text": "Carbomer",
+          "aliases": [
+            "carbopol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sodium methyl cocoyl taurate",
+          "aliases": [
+            "cocoyl taurate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PVM/MA copolymer",
+          "aliases": [
+            "gantrez"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PAP",
+          "aliases": [
+            "phthalimidoperoxycaproic acid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Papain",
+          "aliases": [
+            "papaya enzyme"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bromelain",
+          "aliases": [
+            "pineapple enzyme"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Probiotics",
+          "count": 1
+        },
+        {
+          "text": "Miswak",
+          "aliases": [
+            "siwak",
+            "salvadora persica"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Licorice root",
+          "aliases": [
+            "licorice",
+            "glycyrrhiza"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sage",
+          "aliases": [
+            "sage extract"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Echinacea",
+          "count": 1
+        },
+        {
+          "text": "Rhatany",
+          "aliases": [
+            "ratanhia",
+            "krameria"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bloodroot",
+          "aliases": [
+            "sanguinarine",
+            "sanguinaria"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vitamin E",
+          "aliases": [
+            "tocopherol",
+            "tocopheryl acetate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Panthenol",
+          "aliases": [
+            "provitamin b5"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Allantoin",
+          "count": 1
+        },
+        {
+          "text": "Anethole",
+          "aliases": [
+            "anise",
+            "anise oil"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Limonene",
+          "count": 1
+        },
+        {
+          "text": "CPP-ACP",
+          "aliases": [
+            "recaldent",
+            "casein phosphopeptide",
+            "mi paste"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hyaluronic acid",
+          "aliases": [
+            "hyaluronan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thickener",
+          "aliases": [
+            "thickening agent",
+            "binder",
+            "binding agent"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stannous chloride",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p5",
+      "prompt": "Name a snack sold at a movie theater concession stand",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Popcorn",
+          "count": 380,
+          "aliases": [
+            "buttered popcorn",
+            "butter popcorn",
+            "pop corn",
+            "movie popcorn",
+            "cheese popcorn",
+            "popcorn with butter"
+          ]
+        },
+        {
+          "text": "Nachos",
+          "count": 70,
+          "aliases": [
+            "nachos and cheese",
+            "nacho cheese"
+          ]
+        },
+        {
+          "text": "Hot dog",
+          "count": 66,
+          "aliases": [
+            "hotdog",
+            "frank"
+          ]
+        },
+        {
+          "text": "Soft pretzel",
+          "count": 40,
+          "aliases": [
+            "pretzel",
+            "pretzel bites",
+            "hot pretzel",
+            "pretzel with cheese",
+            "pretzel and cheese"
+          ]
+        },
+        {
+          "text": "M&M's",
+          "count": 34,
+          "aliases": [
+            "mms",
+            "m n ms",
+            "peanut m&ms",
+            "m&m",
+            "eminems",
+            "pretzel m&ms"
+          ]
+        },
+        {
+          "text": "Candy",
+          "count": 33,
+          "aliases": [
+            "candy bar",
+            "boxed candy",
+            "box of candy",
+            "theater candy",
+            "sweets"
+          ]
+        },
+        {
+          "text": "Sour Patch Kids",
+          "count": 25,
+          "aliases": [
+            "sour patch"
+          ]
+        },
+        {
+          "text": "Twizzlers",
+          "count": 25
+        },
+        {
+          "text": "Junior Mints",
+          "count": 20,
+          "aliases": [
+            "jr mints"
+          ]
+        },
+        {
+          "text": "Milk Duds",
+          "count": 18
+        },
+        {
+          "text": "Skittles",
+          "count": 18,
+          "aliases": [
+            "sour skittles"
+          ]
+        },
+        {
+          "text": "Raisinets",
+          "count": 15,
+          "aliases": [
+            "chocolate covered raisins"
+          ]
+        },
+        {
+          "text": "Reese's Pieces",
+          "count": 15,
+          "aliases": [
+            "reese pieces"
+          ]
+        },
+        {
+          "text": "Gummy bears",
+          "count": 15,
+          "aliases": [
+            "gummies",
+            "gummy candy"
+          ]
+        },
+        {
+          "text": "Mike and Ike",
+          "count": 10,
+          "aliases": [
+            "mike n ike"
+          ]
+        },
+        {
+          "text": "Swedish Fish",
+          "count": 10,
+          "aliases": [
+            "swedish fish candy"
+          ]
+        },
+        {
+          "text": "Reese's Cups",
+          "count": 10,
+          "aliases": [
+            "reeses peanut butter cups",
+            "peanut butter cups",
+            "reese cups"
+          ]
+        },
+        {
+          "text": "Chicken tenders",
+          "count": 10,
+          "aliases": [
+            "chicken strips",
+            "chicken fingers",
+            "chicken nuggets",
+            "chicken tender basket"
+          ]
+        },
+        {
+          "text": "Pizza",
+          "count": 10,
+          "aliases": [
+            "pizza slice",
+            "personal pizza"
+          ]
+        },
+        {
+          "text": "Fries",
+          "count": 8,
+          "aliases": [
+            "french fries",
+            "cheese fries"
+          ]
+        },
+        {
+          "text": "Ice cream",
+          "count": 8,
+          "aliases": [
+            "ice cream bar",
+            "ice cream sandwich"
+          ]
+        },
+        {
+          "text": "Red Vines",
+          "count": 8
+        },
+        {
+          "text": "Sno-Caps",
+          "count": 6,
+          "aliases": [
+            "snocaps",
+            "snowcaps"
+          ]
+        },
+        {
+          "text": "Goobers",
+          "count": 6,
+          "aliases": [
+            "chocolate covered peanuts"
+          ]
+        },
+        {
+          "text": "Whoppers",
+          "count": 6,
+          "aliases": [
+            "malted milk balls"
+          ]
+        },
+        {
+          "text": "Gummy worms",
+          "count": 6,
+          "aliases": [
+            "sour gummy worms",
+            "sour worms"
+          ]
+        },
+        {
+          "text": "Hot Tamales",
+          "count": 6
+        },
+        {
+          "text": "Snickers",
+          "count": 6,
+          "aliases": [
+            "snickers bites"
+          ]
+        },
+        {
+          "text": "Dippin' Dots",
+          "count": 6,
+          "aliases": [
+            "dipping dots"
+          ]
+        },
+        {
+          "text": "Licorice",
+          "count": 6,
+          "aliases": [
+            "red licorice",
+            "liquorice"
+          ]
+        },
+        {
+          "text": "Buncha Crunch",
+          "count": 6,
+          "aliases": [
+            "bunch a crunch"
+          ]
+        },
+        {
+          "text": "Nerds",
+          "count": 5,
+          "aliases": [
+            "nerds rope",
+            "nerds gummy clusters",
+            "nerd clusters"
+          ]
+        },
+        {
+          "text": "Dots",
+          "count": 5,
+          "aliases": [
+            "gumdrops"
+          ]
+        },
+        {
+          "text": "Kit Kat",
+          "count": 5,
+          "aliases": [
+            "kitkat",
+            "kit kat bites"
+          ]
+        },
+        {
+          "text": "Mozzarella sticks",
+          "count": 5,
+          "aliases": [
+            "mozz sticks",
+            "cheese sticks"
+          ]
+        },
+        {
+          "text": "Churros",
+          "count": 5
+        },
+        {
+          "text": "Chocolate",
+          "count": 5,
+          "aliases": [
+            "chocolate bar"
+          ]
+        },
+        {
+          "text": "Cookies",
+          "count": 4,
+          "aliases": [
+            "cookie"
+          ]
+        },
+        {
+          "text": "Pickles",
+          "count": 4,
+          "aliases": [
+            "big pickle",
+            "dill pickle"
+          ]
+        },
+        {
+          "text": "Starburst",
+          "count": 4
+        },
+        {
+          "text": "Caramel corn",
+          "count": 4,
+          "aliases": [
+            "caramel popcorn"
+          ]
+        },
+        {
+          "text": "Chips",
+          "count": 4,
+          "aliases": [
+            "potato chips",
+            "pringles",
+            "chips and salsa"
+          ]
+        },
+        {
+          "text": "Cookie Dough Bites",
+          "count": 4,
+          "aliases": [
+            "cookie dough"
+          ]
+        },
+        {
+          "text": "Butterfinger",
+          "count": 3,
+          "aliases": [
+            "butterfinger bites"
+          ]
+        },
+        {
+          "text": "Cotton candy",
+          "count": 3,
+          "aliases": [
+            "candy floss"
+          ]
+        },
+        {
+          "text": "Popcorn chicken",
+          "count": 3,
+          "aliases": [
+            "popcorn chicken bites"
+          ]
+        },
+        {
+          "text": "Jujyfruits",
+          "count": 3,
+          "aliases": [
+            "jujy fruits"
+          ]
+        },
+        {
+          "text": "Haribo",
+          "count": 3,
+          "aliases": [
+            "haribo gold bears"
+          ]
+        },
+        {
+          "text": "Burgers",
+          "count": 3,
+          "aliases": [
+            "cheeseburger",
+            "hamburger",
+            "sliders"
+          ]
+        },
+        {
+          "text": "Maltesers",
+          "count": 3
+        },
+        {
+          "text": "Sour Punch Straws",
+          "count": 2,
+          "aliases": [
+            "sour straws",
+            "sour punch"
+          ]
+        },
+        {
+          "text": "Peanuts",
+          "count": 2,
+          "aliases": [
+            "roasted peanuts"
+          ]
+        },
+        {
+          "text": "Jujubes",
+          "count": 2
+        },
+        {
+          "text": "Good & Plenty",
+          "count": 2
+        },
+        {
+          "text": "Airheads",
+          "count": 2
+        },
+        {
+          "text": "Trolli",
+          "count": 2,
+          "aliases": [
+            "trolli gummies"
+          ]
+        },
+        {
+          "text": "Kettle corn",
+          "count": 2,
+          "aliases": [
+            "sweet and salty popcorn"
+          ]
+        },
+        {
+          "text": "Chicken wings",
+          "count": 2,
+          "aliases": [
+            "wings"
+          ]
+        },
+        {
+          "text": "Jalapeño poppers",
+          "count": 2,
+          "aliases": [
+            "poppers"
+          ]
+        },
+        {
+          "text": "Onion rings",
+          "count": 2
+        },
+        {
+          "text": "Brownies",
+          "count": 2,
+          "aliases": [
+            "brownie"
+          ]
+        },
+        {
+          "text": "Pick 'n' mix",
+          "count": 2,
+          "aliases": [
+            "pick and mix"
+          ]
+        },
+        {
+          "text": "Peanut butter M&M's",
+          "count": 2
+        },
+        {
+          "text": "Corn dog",
+          "aliases": [
+            "corndog"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hershey's",
+          "aliases": [
+            "hersheys bar",
+            "hershey bar"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Quesadilla",
+          "count": 1,
+          "aliases": [
+            "cheese quesadilla"
+          ]
+        },
+        {
+          "text": "Fruit snacks",
+          "count": 1,
+          "aliases": [
+            "gushers"
+          ]
+        },
+        {
+          "text": "Mini donuts",
+          "count": 1,
+          "aliases": [
+            "donuts",
+            "doughnuts"
+          ]
+        },
+        {
+          "text": "Cinnamon pretzel",
+          "count": 1,
+          "aliases": [
+            "cinnamon sugar pretzel"
+          ]
+        },
+        {
+          "text": "Sour gummies",
+          "count": 1,
+          "aliases": [
+            "sour candy"
+          ]
+        },
+        {
+          "text": "Mamba",
+          "count": 1,
+          "aliases": [
+            "mamba chews"
+          ]
+        },
+        {
+          "text": "Toblerone",
+          "count": 1,
+          "aliases": [
+            "toblerone bar"
+          ]
+        },
+        {
+          "text": "Jelly Belly",
+          "count": 1,
+          "aliases": [
+            "jelly beans"
+          ]
+        },
+        {
+          "text": "Lemonheads",
+          "count": 1,
+          "aliases": [
+            "lemon heads"
+          ]
+        },
+        {
+          "text": "Cracker Jack",
+          "count": 1
+        },
+        {
+          "text": "Milky Way",
+          "count": 1
+        },
+        {
+          "text": "3 Musketeers",
+          "aliases": [
+            "three musketeers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nestle Crunch",
+          "aliases": [
+            "crunch bar"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Twix",
+          "count": 1
+        },
+        {
+          "text": "Rolo",
+          "count": 1
+        },
+        {
+          "text": "Tater tots",
+          "aliases": [
+            "tots"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tacos",
+          "count": 1
+        },
+        {
+          "text": "Gobstoppers",
+          "aliases": [
+            "everlasting gobstoppers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "SweeTarts",
+          "aliases": [
+            "sweet tarts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Runts",
+          "count": 1
+        },
+        {
+          "text": "Sunflower seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p6",
+      "prompt": "Name a sound word like \"crunch\" or \"buzz\"",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Boom",
+          "count": 137,
+          "aliases": [
+            "booom",
+            "boom boom"
+          ]
+        },
+        {
+          "text": "Bang",
+          "count": 115,
+          "aliases": [
+            "bang bang"
+          ]
+        },
+        {
+          "text": "Pop",
+          "count": 75,
+          "aliases": [
+            "popping"
+          ]
+        },
+        {
+          "text": "Crash",
+          "count": 45,
+          "aliases": [
+            "crash bang"
+          ]
+        },
+        {
+          "text": "Splash",
+          "count": 35,
+          "aliases": [
+            "splish splash",
+            "splish"
+          ]
+        },
+        {
+          "text": "Sizzle",
+          "count": 35,
+          "aliases": [
+            "sizzling"
+          ]
+        },
+        {
+          "text": "Whoosh",
+          "count": 30,
+          "aliases": [
+            "woosh"
+          ]
+        },
+        {
+          "text": "Pow",
+          "count": 30,
+          "aliases": [
+            "powww"
+          ]
+        },
+        {
+          "text": "Hiss",
+          "count": 25,
+          "aliases": [
+            "hisss"
+          ]
+        },
+        {
+          "text": "Zap",
+          "count": 20,
+          "aliases": [
+            "zzap",
+            "bzzt"
+          ]
+        },
+        {
+          "text": "Meow",
+          "count": 20,
+          "aliases": [
+            "miaow",
+            "mew",
+            "meow meow"
+          ]
+        },
+        {
+          "text": "Woof",
+          "count": 18,
+          "aliases": [
+            "bark",
+            "woof woof"
+          ]
+        },
+        {
+          "text": "Moo",
+          "count": 18,
+          "aliases": [
+            "mooo"
+          ]
+        },
+        {
+          "text": "Thud",
+          "count": 18,
+          "aliases": [
+            "thudd"
+          ]
+        },
+        {
+          "text": "Snap",
+          "count": 16,
+          "aliases": [
+            "snap snap"
+          ]
+        },
+        {
+          "text": "Crackle",
+          "count": 13,
+          "aliases": [
+            "crackling"
+          ]
+        },
+        {
+          "text": "Ding",
+          "count": 13,
+          "aliases": [
+            "ding ding"
+          ]
+        },
+        {
+          "text": "Beep",
+          "count": 13,
+          "aliases": [
+            "beep beep"
+          ]
+        },
+        {
+          "text": "Vroom",
+          "count": 13,
+          "aliases": [
+            "vroom vroom",
+            "vrrm",
+            "vroom vroom vroom"
+          ]
+        },
+        {
+          "text": "Click",
+          "count": 10,
+          "aliases": [
+            "click click"
+          ]
+        },
+        {
+          "text": "Bam",
+          "count": 10,
+          "aliases": [
+            "bam bam"
+          ]
+        },
+        {
+          "text": "Zoom",
+          "count": 10,
+          "aliases": [
+            "zoom zoom"
+          ]
+        },
+        {
+          "text": "Tick-tock",
+          "count": 10,
+          "aliases": [
+            "ticktock",
+            "tick",
+            "tock"
+          ]
+        },
+        {
+          "text": "Buzz",
+          "count": 10,
+          "aliases": [
+            "bzz",
+            "bzzz",
+            "buzzing"
+          ]
+        },
+        {
+          "text": "Crunch",
+          "count": 10,
+          "aliases": [
+            "crunching"
+          ]
+        },
+        {
+          "text": "Wham",
+          "count": 7,
+          "aliases": [
+            "whammo"
+          ]
+        },
+        {
+          "text": "Kaboom",
+          "count": 7,
+          "aliases": [
+            "ka-boom"
+          ]
+        },
+        {
+          "text": "Boing",
+          "count": 7,
+          "aliases": [
+            "boinng",
+            "sproing"
+          ]
+        },
+        {
+          "text": "Squeak",
+          "count": 7,
+          "aliases": [
+            "squeaky"
+          ]
+        },
+        {
+          "text": "Splat",
+          "count": 7,
+          "aliases": [
+            "splatt"
+          ]
+        },
+        {
+          "text": "Slurp",
+          "count": 7,
+          "aliases": [
+            "sluurp"
+          ]
+        },
+        {
+          "text": "Oink",
+          "count": 7,
+          "aliases": [
+            "oink oink"
+          ]
+        },
+        {
+          "text": "Quack",
+          "count": 7,
+          "aliases": [
+            "quack quack"
+          ]
+        },
+        {
+          "text": "Fizz",
+          "count": 7,
+          "aliases": [
+            "fizzy",
+            "fizzle"
+          ]
+        },
+        {
+          "text": "Clang",
+          "count": 6,
+          "aliases": [
+            "clank"
+          ]
+        },
+        {
+          "text": "Honk",
+          "count": 6,
+          "aliases": [
+            "honk honk"
+          ]
+        },
+        {
+          "text": "Thump",
+          "count": 6,
+          "aliases": [
+            "thumping"
+          ]
+        },
+        {
+          "text": "Drip",
+          "count": 6,
+          "aliases": [
+            "drip drop",
+            "drip drip"
+          ]
+        },
+        {
+          "text": "Roar",
+          "count": 6,
+          "aliases": [
+            "rawr"
+          ]
+        },
+        {
+          "text": "Kapow",
+          "count": 4,
+          "aliases": [
+            "ka-pow"
+          ]
+        },
+        {
+          "text": "Creak",
+          "count": 4,
+          "aliases": [
+            "creaking"
+          ]
+        },
+        {
+          "text": "Plop",
+          "count": 4,
+          "aliases": [
+            "plopp"
+          ]
+        },
+        {
+          "text": "Gulp",
+          "count": 4,
+          "aliases": [
+            "gulping"
+          ]
+        },
+        {
+          "text": "Burp",
+          "count": 4,
+          "aliases": [
+            "belch"
+          ]
+        },
+        {
+          "text": "Achoo",
+          "count": 4,
+          "aliases": [
+            "ah-choo",
+            "atchoo",
+            "kerchoo",
+            "atishoo",
+            "ahchoo"
+          ]
+        },
+        {
+          "text": "Chomp",
+          "count": 4,
+          "aliases": [
+            "chomp chomp"
+          ]
+        },
+        {
+          "text": "Ribbit",
+          "count": 4,
+          "aliases": [
+            "ribbit ribbit"
+          ]
+        },
+        {
+          "text": "Tweet",
+          "count": 4,
+          "aliases": [
+            "tweet tweet"
+          ]
+        },
+        {
+          "text": "Crack",
+          "count": 4,
+          "aliases": [
+            "cracking"
+          ]
+        },
+        {
+          "text": "Growl",
+          "count": 3,
+          "aliases": [
+            "growling"
+          ]
+        },
+        {
+          "text": "Chirp",
+          "count": 3,
+          "aliases": [
+            "chirp chirp"
+          ]
+        },
+        {
+          "text": "Cock-a-doodle-doo",
+          "count": 3,
+          "aliases": [
+            "cockadoodledoo"
+          ]
+        },
+        {
+          "text": "Swish",
+          "count": 3,
+          "aliases": [
+            "swishh"
+          ]
+        },
+        {
+          "text": "Zip",
+          "count": 3,
+          "aliases": [
+            "zipp"
+          ]
+        },
+        {
+          "text": "Munch",
+          "count": 3,
+          "aliases": [
+            "munch munch"
+          ]
+        },
+        {
+          "text": "Knock",
+          "count": 3,
+          "aliases": [
+            "knock knock"
+          ]
+        },
+        {
+          "text": "Rumble",
+          "count": 3,
+          "aliases": [
+            "rumbling"
+          ]
+        },
+        {
+          "text": "Zzz",
+          "count": 3,
+          "aliases": [
+            "zzzz"
+          ]
+        },
+        {
+          "text": "Ding dong",
+          "count": 3,
+          "aliases": [
+            "dong"
+          ]
+        },
+        {
+          "text": "Baa",
+          "count": 2,
+          "aliases": [
+            "baaa"
+          ]
+        },
+        {
+          "text": "Neigh",
+          "count": 2,
+          "aliases": [
+            "neighh"
+          ]
+        },
+        {
+          "text": "Hoot",
+          "count": 2,
+          "aliases": [
+            "hoot hoot"
+          ]
+        },
+        {
+          "text": "Cluck",
+          "count": 2,
+          "aliases": [
+            "bawk",
+            "bock",
+            "cluck cluck"
+          ]
+        },
+        {
+          "text": "Purr",
+          "count": 2,
+          "aliases": [
+            "purring"
+          ]
+        },
+        {
+          "text": "Hum",
+          "count": 2,
+          "aliases": [
+            "humming"
+          ]
+        },
+        {
+          "text": "Whir",
+          "count": 2,
+          "aliases": [
+            "whirr"
+          ]
+        },
+        {
+          "text": "Swoosh",
+          "count": 2,
+          "aliases": [
+            "swooosh"
+          ]
+        },
+        {
+          "text": "Ring",
+          "count": 2,
+          "aliases": [
+            "ring ring",
+            "brring",
+            "ring a ding"
+          ]
+        },
+        {
+          "text": "Smack",
+          "count": 2,
+          "aliases": [
+            "smacking"
+          ]
+        },
+        {
+          "text": "Smooch",
+          "count": 2,
+          "aliases": [
+            "mwah"
+          ]
+        },
+        {
+          "text": "Clap",
+          "count": 2,
+          "aliases": [
+            "clapping"
+          ]
+        },
+        {
+          "text": "Whack",
+          "count": 2,
+          "aliases": [
+            "whacked"
+          ]
+        },
+        {
+          "text": "Hiccup",
+          "count": 2,
+          "aliases": [
+            "hic"
+          ]
+        },
+        {
+          "text": "Bonk",
+          "count": 2,
+          "aliases": [
+            "bonked"
+          ]
+        },
+        {
+          "text": "Clink",
+          "count": 2,
+          "aliases": [
+            "clinking"
+          ]
+        },
+        {
+          "text": "Clatter",
+          "count": 2,
+          "aliases": [
+            "clattering"
+          ]
+        },
+        {
+          "text": "Rattle",
+          "count": 2,
+          "aliases": [
+            "rattling"
+          ]
+        },
+        {
+          "text": "Shh",
+          "count": 2,
+          "aliases": [
+            "shush",
+            "hush",
+            "shhh"
+          ]
+        },
+        {
+          "text": "Choo-choo",
+          "count": 2
+        },
+        {
+          "text": "Rustle",
+          "count": 2,
+          "aliases": [
+            "rustling"
+          ]
+        },
+        {
+          "text": "Squish",
+          "count": 2,
+          "aliases": [
+            "squishy"
+          ]
+        },
+        {
+          "text": "Gurgle",
+          "count": 2,
+          "aliases": [
+            "gurgling"
+          ]
+        },
+        {
+          "text": "Slam",
+          "count": 2,
+          "aliases": [
+            "slammed"
+          ]
+        },
+        {
+          "text": "Ping",
+          "count": 2,
+          "aliases": [
+            "pinging"
+          ]
+        },
+        {
+          "text": "Tap",
+          "count": 2,
+          "aliases": [
+            "tap tap"
+          ]
+        },
+        {
+          "text": "Ka-ching",
+          "count": 2,
+          "aliases": [
+            "cha-ching",
+            "kaching",
+            "ching"
+          ]
+        },
+        {
+          "text": "Toot",
+          "aliases": [
+            "toot toot"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Skrrt",
+          "aliases": [
+            "skrt",
+            "skrrrt"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Smash",
+          "count": 2
+        },
+        {
+          "text": "Slap",
+          "count": 2
+        },
+        {
+          "text": "Gobble",
+          "aliases": [
+            "gobble gobble"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nom nom",
+          "aliases": [
+            "nom",
+            "om nom nom"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Croak",
+          "count": 1,
+          "aliases": [
+            "croaking"
+          ]
+        },
+        {
+          "text": "Thwack",
+          "count": 1,
+          "aliases": [
+            "thwak"
+          ]
+        },
+        {
+          "text": "Murmur",
+          "count": 1,
+          "aliases": [
+            "murmuring"
+          ]
+        },
+        {
+          "text": "Ha ha",
+          "count": 1,
+          "aliases": [
+            "haha",
+            "hahaha"
+          ]
+        },
+        {
+          "text": "Brr",
+          "count": 1,
+          "aliases": [
+            "brrr"
+          ]
+        },
+        {
+          "text": "Psst",
+          "count": 1,
+          "aliases": [
+            "pssst"
+          ]
+        },
+        {
+          "text": "Ahem",
+          "count": 1,
+          "aliases": [
+            "ahemm"
+          ]
+        },
+        {
+          "text": "Tsk",
+          "count": 1,
+          "aliases": [
+            "tsk tsk"
+          ]
+        },
+        {
+          "text": "Snore",
+          "count": 1,
+          "aliases": [
+            "snoring"
+          ]
+        },
+        {
+          "text": "Jingle",
+          "count": 1,
+          "aliases": [
+            "jingle jingle"
+          ]
+        },
+        {
+          "text": "Clip-clop",
+          "count": 1,
+          "aliases": [
+            "clippety clop"
+          ]
+        },
+        {
+          "text": "Pitter-patter",
+          "count": 1
+        },
+        {
+          "text": "Crinkle",
+          "count": 1,
+          "aliases": [
+            "crinkling"
+          ]
+        },
+        {
+          "text": "Squelch",
+          "count": 1,
+          "aliases": [
+            "squelching"
+          ]
+        },
+        {
+          "text": "Glug",
+          "count": 1,
+          "aliases": [
+            "glug glug"
+          ]
+        },
+        {
+          "text": "Clunk",
+          "count": 1,
+          "aliases": [
+            "clunky"
+          ]
+        },
+        {
+          "text": "Howl",
+          "count": 1,
+          "aliases": [
+            "awoo",
+            "aroo",
+            "owooo"
+          ]
+        },
+        {
+          "text": "Caw",
+          "count": 1,
+          "aliases": [
+            "caw caw"
+          ]
+        },
+        {
+          "text": "Yip",
+          "count": 1,
+          "aliases": [
+            "yap",
+            "yip yip"
+          ]
+        },
+        {
+          "text": "Cuckoo",
+          "count": 1,
+          "aliases": [
+            "cuckoo cuckoo"
+          ]
+        },
+        {
+          "text": "Boop",
+          "count": 1,
+          "aliases": [
+            "boop boop"
+          ]
+        },
+        {
+          "text": "Clack",
+          "count": 1,
+          "aliases": [
+            "clickety-clack"
+          ]
+        },
+        {
+          "text": "Rat-a-tat",
+          "count": 1,
+          "aliases": [
+            "ratatat",
+            "rat tat tat"
+          ]
+        },
+        {
+          "text": "Pew pew",
+          "count": 1,
+          "aliases": [
+            "pew"
+          ]
+        },
+        {
+          "text": "Screech",
+          "count": 1,
+          "aliases": [
+            "screeching"
+          ]
+        },
+        {
+          "text": "Squeal",
+          "count": 1,
+          "aliases": [
+            "squealing"
+          ]
+        },
+        {
+          "text": "Squawk",
+          "count": 1,
+          "aliases": [
+            "squawking"
+          ]
+        },
+        {
+          "text": "Gong",
+          "count": 1,
+          "aliases": [
+            "gonggg"
+          ]
+        },
+        {
+          "text": "Bong",
+          "count": 1,
+          "aliases": [
+            "bongg"
+          ]
+        },
+        {
+          "text": "Grr",
+          "count": 1,
+          "aliases": [
+            "grrr",
+            "grrrr"
+          ]
+        },
+        {
+          "text": "Pfft",
+          "count": 1,
+          "aliases": [
+            "pff"
+          ]
+        },
+        {
+          "text": "Arf",
+          "count": 1,
+          "aliases": [
+            "ruff",
+            "arf arf"
+          ]
+        },
+        {
+          "text": "Bow-wow",
+          "count": 1,
+          "aliases": [
+            "bowwow"
+          ]
+        },
+        {
+          "text": "Tinkle",
+          "count": 1,
+          "aliases": [
+            "tinkling"
+          ]
+        },
+        {
+          "text": "Plink",
+          "count": 1
+        },
+        {
+          "text": "Plunk",
+          "count": 1
+        },
+        {
+          "text": "Kerplunk",
+          "aliases": [
+            "ker-plunk"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Twang",
+          "count": 1
+        },
+        {
+          "text": "Zing",
+          "count": 1
+        },
+        {
+          "text": "Bleep",
+          "count": 1
+        },
+        {
+          "text": "Blip",
+          "count": 1
+        },
+        {
+          "text": "Whizz",
+          "aliases": [
+            "whiz"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ting",
+          "count": 1
+        },
+        {
+          "text": "Flap",
+          "aliases": [
+            "flap flap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stomp",
+          "count": 1
+        },
+        {
+          "text": "Bump",
+          "count": 1
+        },
+        {
+          "text": "Blam",
+          "count": 1
+        },
+        {
+          "text": "Biff",
+          "count": 1
+        },
+        {
+          "text": "Bop",
+          "count": 1
+        },
+        {
+          "text": "Thunk",
+          "count": 1
+        },
+        {
+          "text": "Bloop",
+          "count": 1
+        },
+        {
+          "text": "Doink",
+          "count": 1
+        },
+        {
+          "text": "Groan",
+          "count": 1
+        },
+        {
+          "text": "Sigh",
+          "count": 1
+        },
+        {
+          "text": "Gasp",
+          "count": 1
+        },
+        {
+          "text": "Cough",
+          "count": 1
+        },
+        {
+          "text": "Sniff",
+          "aliases": [
+            "sniffle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rip",
+          "aliases": [
+            "riiip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whinny",
+          "count": 1
+        },
+        {
+          "text": "Coo",
+          "count": 1
+        },
+        {
+          "text": "Hee-haw",
+          "aliases": [
+            "heehaw"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eek",
+          "count": 1
+        },
+        {
+          "text": "Hmm",
+          "aliases": [
+            "hmmm"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chugga chugga",
+          "aliases": [
+            "chugga"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Womp womp",
+          "aliases": [
+            "womp",
+            "wah wah"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d12p7",
+      "prompt": "Name a medical or dental term that starts with \"peri-\"",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Periodontitis",
+          "count": 194,
+          "aliases": [
+            "periodontal disease",
+            "peridontitis",
+            "periodontis",
+            "periodontitus"
+          ]
+        },
+        {
+          "text": "Periodontal",
+          "count": 90,
+          "aliases": [
+            "perio",
+            "periodontal pocket",
+            "periodontal treatment"
+          ]
+        },
+        {
+          "text": "Pericardium",
+          "count": 75,
+          "aliases": [
+            "pericardial",
+            "pericardial sac"
+          ]
+        },
+        {
+          "text": "Periodontist",
+          "count": 55,
+          "aliases": [
+            "peridontist",
+            "periodentist"
+          ]
+        },
+        {
+          "text": "Periodontics",
+          "count": 50,
+          "aliases": [
+            "periodontology"
+          ]
+        },
+        {
+          "text": "Periapical",
+          "count": 50,
+          "aliases": [
+            "periapical abscess",
+            "periapical lesion",
+            "periapical x-ray",
+            "periapical radiograph",
+            "periapical periodontitis",
+            "periapical infection",
+            "periapical granuloma"
+          ]
+        },
+        {
+          "text": "Perimenopause",
+          "count": 45,
+          "aliases": [
+            "perimenopausal"
+          ]
+        },
+        {
+          "text": "Periodontal ligament",
+          "count": 30,
+          "aliases": [
+            "periodontal membrane"
+          ]
+        },
+        {
+          "text": "Pericarditis",
+          "count": 30,
+          "aliases": [
+            "pericardits"
+          ]
+        },
+        {
+          "text": "Periosteum",
+          "count": 30,
+          "aliases": [
+            "periosteal",
+            "periosteal reaction"
+          ]
+        },
+        {
+          "text": "Perineum",
+          "count": 25,
+          "aliases": [
+            "perineal",
+            "perinium",
+            "perineal tear"
+          ]
+        },
+        {
+          "text": "Peritoneum",
+          "count": 22,
+          "aliases": [
+            "peritoneal",
+            "peritoneal cavity"
+          ]
+        },
+        {
+          "text": "Peripheral",
+          "count": 20,
+          "aliases": [
+            "peripheral nervous system",
+            "peripheral vision",
+            "peripheral nerves",
+            "peripheral iv",
+            "periphery",
+            "peripheral blood",
+            "peripheral smear",
+            "peripheral blood smear",
+            "peripheral edema",
+            "peripheral pulses"
+          ]
+        },
+        {
+          "text": "Peritonitis",
+          "count": 18,
+          "aliases": [
+            "peritonitus"
+          ]
+        },
+        {
+          "text": "Peri-implantitis",
+          "count": 18,
+          "aliases": [
+            "periimplantitis"
+          ]
+        },
+        {
+          "text": "Pericoronitis",
+          "count": 18,
+          "aliases": [
+            "pericoronal",
+            "pericoronal infection"
+          ]
+        },
+        {
+          "text": "Peristalsis",
+          "count": 18,
+          "aliases": [
+            "peristaltic"
+          ]
+        },
+        {
+          "text": "Periodontium",
+          "count": 15,
+          "aliases": [
+            "periodontia"
+          ]
+        },
+        {
+          "text": "Peripheral neuropathy",
+          "count": 12
+        },
+        {
+          "text": "Period",
+          "count": 12,
+          "aliases": [
+            "menstrual period"
+          ]
+        },
+        {
+          "text": "Perioperative",
+          "count": 12,
+          "aliases": [
+            "periop",
+            "peri-operative"
+          ]
+        },
+        {
+          "text": "Perinatal",
+          "count": 8,
+          "aliases": [
+            "perinatology",
+            "perinatologist"
+          ]
+        },
+        {
+          "text": "Periorbital",
+          "count": 6,
+          "aliases": [
+            "periorbital cellulitis",
+            "periorbital edema",
+            "periocular"
+          ]
+        },
+        {
+          "text": "Periodontal abscess",
+          "count": 6,
+          "aliases": [
+            "perio abscess"
+          ]
+        },
+        {
+          "text": "Peritonsillar abscess",
+          "count": 6,
+          "aliases": [
+            "peritonsillar"
+          ]
+        },
+        {
+          "text": "Periodontal probe",
+          "count": 6,
+          "aliases": [
+            "perio probe"
+          ]
+        },
+        {
+          "text": "Perioral",
+          "count": 5,
+          "aliases": [
+            "perioral dermatitis"
+          ]
+        },
+        {
+          "text": "Pericardial effusion",
+          "count": 5,
+          "aliases": [
+            "pericardial fluid"
+          ]
+        },
+        {
+          "text": "Periotome",
+          "count": 5
+        },
+        {
+          "text": "Perichondrium",
+          "count": 4,
+          "aliases": [
+            "perichondral"
+          ]
+        },
+        {
+          "text": "Pericardiocentesis",
+          "count": 4,
+          "aliases": [
+            "pericardial tap"
+          ]
+        },
+        {
+          "text": "Perikymata",
+          "count": 4,
+          "aliases": [
+            "perikymata grooves"
+          ]
+        },
+        {
+          "text": "Periradicular",
+          "count": 4,
+          "aliases": [
+            "periradicular surgery",
+            "periradicular lesion"
+          ]
+        },
+        {
+          "text": "Perianal",
+          "count": 4,
+          "aliases": [
+            "perianal abscess"
+          ]
+        },
+        {
+          "text": "Periosteal elevator",
+          "count": 4
+        },
+        {
+          "text": "Peripheral vascular disease",
+          "count": 4,
+          "aliases": [
+            "peripheral artery disease",
+            "peripheral arterial disease"
+          ]
+        },
+        {
+          "text": "Peritoneal dialysis",
+          "count": 4
+        },
+        {
+          "text": "Peri-implant mucositis",
+          "count": 3,
+          "aliases": [
+            "periimplant mucositis"
+          ]
+        },
+        {
+          "text": "Perimysium",
+          "count": 3,
+          "aliases": [
+            "perimysial"
+          ]
+        },
+        {
+          "text": "Perineurium",
+          "count": 3,
+          "aliases": [
+            "perineural",
+            "perineural invasion"
+          ]
+        },
+        {
+          "text": "Periostitis",
+          "count": 3,
+          "aliases": [
+            "periostitis of the jaw"
+          ]
+        },
+        {
+          "text": "Perilymph",
+          "count": 3,
+          "aliases": [
+            "perilymphatic"
+          ]
+        },
+        {
+          "text": "Peripartum",
+          "count": 3,
+          "aliases": [
+            "peripartum cardiomyopathy"
+          ]
+        },
+        {
+          "text": "Periumbilical",
+          "count": 3,
+          "aliases": [
+            "periumbilical pain"
+          ]
+        },
+        {
+          "text": "Periapical cyst",
+          "count": 3
+        },
+        {
+          "text": "Peritubular",
+          "count": 3,
+          "aliases": [
+            "peritubular dentin",
+            "peritubular capillaries",
+            "peritubular dentine"
+          ]
+        },
+        {
+          "text": "Periodontal charting",
+          "count": 3,
+          "aliases": [
+            "perio chart",
+            "perio charting",
+            "periodontal chart"
+          ]
+        },
+        {
+          "text": "Pericyte",
+          "count": 2
+        },
+        {
+          "text": "Perichondritis",
+          "count": 2,
+          "aliases": [
+            "auricular perichondritis"
+          ]
+        },
+        {
+          "text": "Pericardiectomy",
+          "count": 2
+        },
+        {
+          "text": "Perimylolysis",
+          "count": 2,
+          "aliases": [
+            "perimolysis"
+          ]
+        },
+        {
+          "text": "Perirectal",
+          "count": 2,
+          "aliases": [
+            "perirectal abscess"
+          ]
+        },
+        {
+          "text": "Perinephric",
+          "count": 2,
+          "aliases": [
+            "perirenal",
+            "perinephric abscess"
+          ]
+        },
+        {
+          "text": "Periarticular",
+          "count": 2,
+          "aliases": [
+            "periarticular injection"
+          ]
+        },
+        {
+          "text": "Periarthritis",
+          "count": 2,
+          "aliases": [
+            "periarthritis of the shoulder"
+          ]
+        },
+        {
+          "text": "Perivascular",
+          "count": 2,
+          "aliases": [
+            "perivascular space"
+          ]
+        },
+        {
+          "text": "Periventricular",
+          "count": 2,
+          "aliases": [
+            "periventricular leukomalacia"
+          ]
+        },
+        {
+          "text": "Periaqueductal gray",
+          "count": 2,
+          "aliases": [
+            "periaqueductal grey"
+          ]
+        },
+        {
+          "text": "Periungual",
+          "count": 2,
+          "aliases": [
+            "periungual warts"
+          ]
+        },
+        {
+          "text": "Perimetry",
+          "count": 2,
+          "aliases": [
+            "perimeter",
+            "visual field perimetry"
+          ]
+        },
+        {
+          "text": "Peripheral giant cell granuloma",
+          "count": 2,
+          "aliases": [
+            "peripheral giant cell lesion"
+          ]
+        },
+        {
+          "text": "Peripheral ossifying fibroma",
+          "count": 2
+        },
+        {
+          "text": "Periapical cemento-osseous dysplasia",
+          "count": 2,
+          "aliases": [
+            "periapical cemental dysplasia",
+            "periapical cementoma"
+          ]
+        },
+        {
+          "text": "Periodontal dressing",
+          "count": 2,
+          "aliases": [
+            "perio pack",
+            "periodontal pack",
+            "perio dressing"
+          ]
+        },
+        {
+          "text": "Periodontal maintenance",
+          "count": 2,
+          "aliases": [
+            "perio maintenance"
+          ]
+        },
+        {
+          "text": "Periodontal surgery",
+          "count": 2,
+          "aliases": [
+            "perio surgery",
+            "periodontal plastic surgery"
+          ]
+        },
+        {
+          "text": "PICC line",
+          "aliases": [
+            "picc",
+            "peripherally inserted central catheter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Periportal",
+          "count": 1,
+          "aliases": [
+            "periportal fibrosis"
+          ]
+        },
+        {
+          "text": "Perirhinal cortex",
+          "count": 1,
+          "aliases": [
+            "perirhinal"
+          ]
+        },
+        {
+          "text": "Perifollicular",
+          "count": 1,
+          "aliases": [
+            "perifolliculitis"
+          ]
+        },
+        {
+          "text": "Perioscopy",
+          "count": 1,
+          "aliases": [
+            "perioscope"
+          ]
+        },
+        {
+          "text": "Perihilar",
+          "count": 1,
+          "aliases": [
+            "perihilar cholangiocarcinoma"
+          ]
+        },
+        {
+          "text": "Perilunate dislocation",
+          "count": 1,
+          "aliases": [
+            "perilunate"
+          ]
+        },
+        {
+          "text": "Peristomal",
+          "count": 1,
+          "aliases": [
+            "peristomal skin"
+          ]
+        },
+        {
+          "text": "Periorificial dermatitis",
+          "count": 1,
+          "aliases": [
+            "periorificial"
+          ]
+        },
+        {
+          "text": "Pericementitis",
+          "count": 1,
+          "aliases": [
+            "pericementum"
+          ]
+        },
+        {
+          "text": "Peri-implant",
+          "count": 1,
+          "aliases": [
+            "peri-implant disease",
+            "periimplant tissue"
+          ]
+        },
+        {
+          "text": "Perimenstrual",
+          "count": 1,
+          "aliases": [
+            "perimenstrual symptoms"
+          ]
+        },
+        {
+          "text": "Periosteal flap",
+          "count": 1
+        },
+        {
+          "text": "Periodontal splint",
+          "count": 1,
+          "aliases": [
+            "perio splint"
+          ]
+        },
+        {
+          "text": "Perinatal depression",
+          "count": 1
+        },
+        {
+          "text": "Periodontal screening and recording",
+          "aliases": [
+            "psr",
+            "periodontal screening"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periodontosis",
+          "count": 1
+        },
+        {
+          "text": "Perikaryon",
+          "count": 1
+        },
+        {
+          "text": "Periplasm",
+          "aliases": [
+            "periplasmic space"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periodic acid-Schiff stain",
+          "aliases": [
+            "pas stain",
+            "periodic acid schiff"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pericholecystic fluid",
+          "aliases": [
+            "pericholecystic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Peripancreatic",
+          "aliases": [
+            "peripancreatic fluid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Peribronchial",
+          "aliases": [
+            "peribronchial cuffing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periprosthetic",
+          "aliases": [
+            "periprosthetic joint infection",
+            "periprosthetic fracture"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Perimembranous VSD",
+          "aliases": [
+            "perimembranous"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Peri-arrest",
+          "aliases": [
+            "periarrest"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Perimortem",
+          "aliases": [
+            "perimortem injury"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Periareolar",
+          "aliases": [
+            "periareolar incision"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Perineorrhaphy",
+          "count": 1
+        },
+        {
+          "text": "Pericardial window",
+          "count": 1
+        },
+        {
+          "text": "Peritendinitis",
+          "count": 1
+        },
+        {
+          "text": "Perimenarche",
+          "count": 1
+        },
+        {
+          "text": "Perineal massage",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

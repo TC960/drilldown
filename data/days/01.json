@@ -1,0 +1,5361 @@
+{
+  "day": 1,
+  "prompts": [
+    {
+      "id": "d01p1",
+      "prompt": "Name a food or drink that stains teeth",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Coffee",
+          "count": 219,
+          "aliases": [
+            "espresso",
+            "latte",
+            "cappuccino",
+            "iced coffee",
+            "cold brew",
+            "americano",
+            "black coffee",
+            "mocha",
+            "cofee",
+            "coffe",
+            "frappuccino",
+            "macchiato",
+            "flat white",
+            "coffee beans",
+            "starbucks",
+            "iced latte",
+            "instant coffee",
+            "turkish coffee"
+          ]
+        },
+        {
+          "text": "Red wine",
+          "count": 160,
+          "aliases": [
+            "wine",
+            "merlot",
+            "cabernet",
+            "cabernet sauvignon",
+            "pinot noir",
+            "shiraz",
+            "malbec",
+            "red whine",
+            "vino",
+            "zinfandel",
+            "chianti"
+          ]
+        },
+        {
+          "text": "Tea",
+          "count": 160,
+          "aliases": [
+            "black tea",
+            "iced tea",
+            "sweet tea",
+            "hot tea",
+            "earl grey",
+            "english breakfast",
+            "chai",
+            "chai tea",
+            "milk tea",
+            "ice tea",
+            "oolong",
+            "oolong tea",
+            "boba",
+            "bubble tea",
+            "darjeeling",
+            "assam",
+            "thai tea",
+            "pu erh",
+            "tea leaves"
+          ]
+        },
+        {
+          "text": "Soda",
+          "count": 70,
+          "aliases": [
+            "cola",
+            "coke",
+            "coca cola",
+            "pepsi",
+            "pop",
+            "soft drink",
+            "dark soda",
+            "diet coke",
+            "diet soda",
+            "dr pepper",
+            "root beer",
+            "fizzy drink",
+            "soda pop",
+            "grape soda",
+            "fanta",
+            "mountain dew",
+            "cherry soda",
+            "cola drinks",
+            "cherry coke",
+            "coke zero",
+            "pepsi max"
+          ]
+        },
+        {
+          "text": "Blueberries",
+          "count": 64,
+          "aliases": [
+            "blue berries"
+          ]
+        },
+        {
+          "text": "Curry",
+          "count": 40,
+          "aliases": [
+            "indian food",
+            "curry sauce",
+            "tikka masala",
+            "yellow curry",
+            "curry powder",
+            "masala",
+            "butter chicken",
+            "red curry",
+            "green curry"
+          ]
+        },
+        {
+          "text": "Tomato sauce",
+          "count": 34,
+          "aliases": [
+            "marinara",
+            "pasta sauce",
+            "spaghetti sauce",
+            "red sauce",
+            "tomato",
+            "tomatoes",
+            "pizza sauce",
+            "bolognese",
+            "spaghetti",
+            "pizza",
+            "tomato paste",
+            "tomato soup",
+            "arrabbiata",
+            "lasagna"
+          ]
+        },
+        {
+          "text": "Soy sauce",
+          "count": 33,
+          "aliases": [
+            "soy",
+            "shoyu"
+          ]
+        },
+        {
+          "text": "Berries",
+          "count": 22,
+          "aliases": [
+            "mixed berries",
+            "dark berries",
+            "dark fruit"
+          ]
+        },
+        {
+          "text": "Beets",
+          "count": 20,
+          "aliases": [
+            "beetroot",
+            "beet juice",
+            "beetroot juice"
+          ]
+        },
+        {
+          "text": "Turmeric",
+          "count": 17,
+          "aliases": [
+            "tumeric",
+            "turmeric latte",
+            "golden milk"
+          ]
+        },
+        {
+          "text": "Grape juice",
+          "count": 12,
+          "aliases": [
+            "grapes",
+            "purple grape juice",
+            "concord grape juice"
+          ]
+        },
+        {
+          "text": "Chocolate",
+          "count": 12,
+          "aliases": [
+            "dark chocolate",
+            "hot chocolate",
+            "cocoa",
+            "hot cocoa",
+            "cacao",
+            "chocolate milk",
+            "brownies",
+            "fudge",
+            "brownie"
+          ]
+        },
+        {
+          "text": "Balsamic vinegar",
+          "count": 12,
+          "aliases": [
+            "balsamic",
+            "balsamic glaze",
+            "balsamic dressing",
+            "vinegar",
+            "red wine vinegar"
+          ]
+        },
+        {
+          "text": "Blackberries",
+          "count": 9
+        },
+        {
+          "text": "Cherries",
+          "count": 9,
+          "aliases": [
+            "cherry juice",
+            "dark cherries"
+          ]
+        },
+        {
+          "text": "Candy",
+          "count": 8,
+          "aliases": [
+            "hard candy",
+            "colored candy",
+            "lollipop",
+            "dyed candy",
+            "skittles",
+            "sweets",
+            "gummies",
+            "gummy candy",
+            "cotton candy",
+            "jolly ranchers",
+            "blue candy",
+            "nerds",
+            "blow pop",
+            "gobstoppers"
+          ]
+        },
+        {
+          "text": "Cranberry juice",
+          "count": 8,
+          "aliases": [
+            "cranberry",
+            "cran juice",
+            "cranberry sauce",
+            "cranberries juice"
+          ]
+        },
+        {
+          "text": "Ketchup",
+          "count": 8,
+          "aliases": [
+            "catsup"
+          ]
+        },
+        {
+          "text": "Pomegranate",
+          "count": 7,
+          "aliases": [
+            "pomegranate juice",
+            "pom",
+            "pomegranate seeds"
+          ]
+        },
+        {
+          "text": "Sports drinks",
+          "count": 6,
+          "aliases": [
+            "gatorade",
+            "powerade"
+          ]
+        },
+        {
+          "text": "Popsicles",
+          "count": 6,
+          "aliases": [
+            "ice pop",
+            "freezer pop",
+            "ice lolly"
+          ]
+        },
+        {
+          "text": "Green tea",
+          "count": 6,
+          "aliases": [
+            "matcha",
+            "matcha latte"
+          ]
+        },
+        {
+          "text": "Food coloring",
+          "count": 5,
+          "aliases": [
+            "food dye",
+            "red dye",
+            "artificial coloring",
+            "dye",
+            "red 40",
+            "artificial dye",
+            "blue dye",
+            "red dye 40",
+            "food colouring"
+          ]
+        },
+        {
+          "text": "Energy drinks",
+          "count": 4,
+          "aliases": [
+            "red bull",
+            "monster energy"
+          ]
+        },
+        {
+          "text": "Kool-Aid",
+          "count": 4,
+          "aliases": [
+            "koolaid"
+          ]
+        },
+        {
+          "text": "Raspberries",
+          "count": 4
+        },
+        {
+          "text": "Dark beer",
+          "count": 4,
+          "aliases": [
+            "stout",
+            "guinness",
+            "porter",
+            "beer"
+          ]
+        },
+        {
+          "text": "Fruit juice",
+          "count": 4,
+          "aliases": [
+            "juice"
+          ]
+        },
+        {
+          "text": "Slushies",
+          "count": 3,
+          "aliases": [
+            "slushie",
+            "slurpee",
+            "icee"
+          ]
+        },
+        {
+          "text": "Acai",
+          "count": 3,
+          "aliases": [
+            "acai bowl",
+            "acai berries"
+          ]
+        },
+        {
+          "text": "Mustard",
+          "count": 3,
+          "aliases": [
+            "yellow mustard"
+          ]
+        },
+        {
+          "text": "Barbecue sauce",
+          "count": 3,
+          "aliases": [
+            "bbq sauce",
+            "bbq",
+            "barbeque sauce"
+          ]
+        },
+        {
+          "text": "Black licorice",
+          "count": 2,
+          "aliases": [
+            "licorice",
+            "liquorice"
+          ]
+        },
+        {
+          "text": "Kombucha",
+          "count": 2
+        },
+        {
+          "text": "Smoothies",
+          "count": 2,
+          "aliases": [
+            "smoothie",
+            "berry smoothie"
+          ]
+        },
+        {
+          "text": "Sangria",
+          "count": 2
+        },
+        {
+          "text": "Port",
+          "count": 2,
+          "aliases": [
+            "port wine"
+          ]
+        },
+        {
+          "text": "Saffron",
+          "count": 2
+        },
+        {
+          "text": "Blackcurrant",
+          "count": 2,
+          "aliases": [
+            "black currant",
+            "ribena",
+            "cassis"
+          ]
+        },
+        {
+          "text": "White wine",
+          "count": 2,
+          "aliases": [
+            "prosecco",
+            "champagne"
+          ]
+        },
+        {
+          "text": "Strawberries",
+          "count": 2
+        },
+        {
+          "text": "Salsa",
+          "count": 2
+        },
+        {
+          "text": "Hot sauce",
+          "count": 2,
+          "aliases": [
+            "sriracha",
+            "chili sauce",
+            "gochujang",
+            "harissa",
+            "chili oil"
+          ]
+        },
+        {
+          "text": "Betel nut",
+          "count": 2,
+          "aliases": [
+            "areca nut",
+            "paan",
+            "betel",
+            "betel quid",
+            "pan masala"
+          ]
+        },
+        {
+          "text": "Mulberries",
+          "count": 1
+        },
+        {
+          "text": "Yerba mate",
+          "count": 1,
+          "aliases": [
+            "mate"
+          ]
+        },
+        {
+          "text": "Hibiscus tea",
+          "count": 1,
+          "aliases": [
+            "hibiscus"
+          ]
+        },
+        {
+          "text": "Teriyaki sauce",
+          "count": 1,
+          "aliases": [
+            "teriyaki"
+          ]
+        },
+        {
+          "text": "Frosting",
+          "count": 1,
+          "aliases": [
+            "icing",
+            "colored frosting"
+          ]
+        },
+        {
+          "text": "Paprika",
+          "count": 1,
+          "aliases": [
+            "chili powder"
+          ]
+        },
+        {
+          "text": "Plums",
+          "count": 1,
+          "aliases": [
+            "prunes",
+            "prune juice"
+          ]
+        },
+        {
+          "text": "Fruit punch",
+          "count": 1,
+          "aliases": [
+            "punch",
+            "hawaiian punch",
+            "red punch"
+          ]
+        },
+        {
+          "text": "Dark liquor",
+          "count": 1,
+          "aliases": [
+            "whiskey",
+            "whisky",
+            "bourbon",
+            "rum",
+            "dark rum",
+            "brandy",
+            "cognac",
+            "dark spirits"
+          ]
+        },
+        {
+          "text": "Red cabbage",
+          "count": 1,
+          "aliases": [
+            "purple cabbage"
+          ]
+        },
+        {
+          "text": "Hoisin sauce",
+          "count": 1,
+          "aliases": [
+            "hoisin"
+          ]
+        },
+        {
+          "text": "Jam",
+          "count": 1,
+          "aliases": [
+            "jelly",
+            "grape jelly",
+            "berry jam",
+            "preserves"
+          ]
+        },
+        {
+          "text": "Squid ink",
+          "count": 1,
+          "aliases": [
+            "squid ink pasta",
+            "cuttlefish ink",
+            "black pasta"
+          ]
+        },
+        {
+          "text": "Rosé",
+          "count": 1,
+          "aliases": [
+            "rose wine",
+            "rosé wine",
+            "blush wine"
+          ]
+        },
+        {
+          "text": "Worcestershire sauce",
+          "count": 1,
+          "aliases": [
+            "worcestershire",
+            "worcester sauce"
+          ]
+        },
+        {
+          "text": "Jell-O",
+          "count": 1,
+          "aliases": [
+            "jello",
+            "gelatin",
+            "jelly dessert",
+            "gelatin dessert"
+          ]
+        },
+        {
+          "text": "Flamin Hot Cheetos",
+          "count": 1,
+          "aliases": [
+            "hot cheetos",
+            "flaming hot cheetos",
+            "takis",
+            "cheetos"
+          ]
+        },
+        {
+          "text": "Elderberry",
+          "count": 1,
+          "aliases": [
+            "elderberries",
+            "elderberry syrup"
+          ]
+        },
+        {
+          "text": "Molasses",
+          "count": 1,
+          "aliases": [
+            "treacle",
+            "black treacle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p2",
+      "prompt": "Name a dental instrument",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Mirror",
+          "count": 162,
+          "aliases": [
+            "mouth mirror",
+            "dental mirror",
+            "front surface mirror",
+            "magnifying mirror"
+          ]
+        },
+        {
+          "text": "Drill",
+          "count": 138,
+          "aliases": [
+            "dental drill"
+          ]
+        },
+        {
+          "text": "Explorer",
+          "count": 89,
+          "aliases": [
+            "dental explorer",
+            "shepherds hook",
+            "pick",
+            "dental pick",
+            "hook",
+            "sickle explorer",
+            "cowhorn explorer",
+            "cow horn explorer",
+            "23 explorer",
+            "number 23 explorer",
+            "odu 11 12",
+            "orban explorer",
+            "pigtail explorer",
+            "shepherd hook"
+          ]
+        },
+        {
+          "text": "Probe",
+          "count": 63,
+          "aliases": [
+            "periodontal probe",
+            "perio probe",
+            "williams probe",
+            "unc probe",
+            "unc 15",
+            "marquis probe",
+            "pocket probe",
+            "cpitn probe",
+            "who probe",
+            "michigan o probe",
+            "goldman fox probe",
+            "calibrated probe"
+          ]
+        },
+        {
+          "text": "Scaler",
+          "count": 63,
+          "aliases": [
+            "sickle scaler",
+            "hand scaler",
+            "sickle",
+            "scraper",
+            "tooth scraper",
+            "periodontal scaler",
+            "nevi scaler",
+            "morse scaler",
+            "h6 h7",
+            "towner scaler",
+            "anterior scaler",
+            "posterior scaler",
+            "tartar scraper",
+            "plaque scraper"
+          ]
+        },
+        {
+          "text": "Suction",
+          "count": 34,
+          "aliases": [
+            "high volume evacuator",
+            "hve",
+            "evacuator",
+            "vacuum",
+            "sucker",
+            "suction tip",
+            "high speed suction",
+            "yankauer",
+            "surgical suction",
+            "frazier tip",
+            "frazier suction",
+            "evac"
+          ]
+        },
+        {
+          "text": "Forceps",
+          "count": 34,
+          "aliases": [
+            "extraction forceps",
+            "tooth forceps",
+            "dental forceps",
+            "cowhorn forceps",
+            "bayonet forceps",
+            "150 forceps",
+            "151 forceps",
+            "upper universal forceps",
+            "lower universal forceps",
+            "ash forceps",
+            "extractor",
+            "tooth puller",
+            "pliers for teeth"
+          ]
+        },
+        {
+          "text": "Anesthetic syringe",
+          "count": 33,
+          "aliases": [
+            "syringe",
+            "needle",
+            "aspirating syringe",
+            "carpule syringe",
+            "dental syringe",
+            "novocaine needle",
+            "shot",
+            "injection",
+            "dental needle"
+          ]
+        },
+        {
+          "text": "Handpiece",
+          "count": 32,
+          "aliases": [
+            "high speed handpiece",
+            "high speed",
+            "slow speed handpiece",
+            "low speed handpiece",
+            "slow speed",
+            "low speed",
+            "contra angle",
+            "hand piece",
+            "surgical handpiece",
+            "straight handpiece",
+            "air turbine",
+            "turbine",
+            "electric handpiece",
+            "dental turbine"
+          ]
+        },
+        {
+          "text": "Curette",
+          "count": 22,
+          "aliases": [
+            "curet",
+            "universal curette",
+            "columbia curette",
+            "surgical curette",
+            "bone curette",
+            "barnhart curette",
+            "lucas curette",
+            "universal curet",
+            "columbia"
+          ]
+        },
+        {
+          "text": "Air/water syringe",
+          "count": 18,
+          "aliases": [
+            "three way syringe",
+            "3 way syringe",
+            "triplex syringe",
+            "air syringe",
+            "water syringe",
+            "air water",
+            "three in one syringe"
+          ]
+        },
+        {
+          "text": "Curing light",
+          "count": 16,
+          "aliases": [
+            "blue light",
+            "uv light",
+            "light cure",
+            "curing lamp",
+            "cure light",
+            "led curing light",
+            "light cure gun",
+            "curing gun",
+            "blue light gun",
+            "polymerization light"
+          ]
+        },
+        {
+          "text": "Saliva ejector",
+          "count": 15,
+          "aliases": [
+            "spit sucker",
+            "low volume suction",
+            "saliva sucker"
+          ]
+        },
+        {
+          "text": "Bur",
+          "count": 14,
+          "aliases": [
+            "burr",
+            "diamond bur",
+            "carbide bur",
+            "drill bit"
+          ]
+        },
+        {
+          "text": "Tweezers",
+          "count": 12,
+          "aliases": [
+            "cotton pliers",
+            "college pliers",
+            "dressing pliers",
+            "cotton forceps"
+          ]
+        },
+        {
+          "text": "Elevator",
+          "count": 12,
+          "aliases": [
+            "dental elevator",
+            "root elevator",
+            "straight elevator",
+            "cryer elevator",
+            "cryer",
+            "potts elevator",
+            "east west elevator",
+            "cogswell elevator",
+            "crane pick",
+            "apexo elevator",
+            "heidbrink elevator",
+            "coupland elevator",
+            "winter elevator"
+          ]
+        },
+        {
+          "text": "Ultrasonic scaler",
+          "count": 12,
+          "aliases": [
+            "cavitron",
+            "ultrasonic",
+            "piezo scaler",
+            "piezo",
+            "magnetostrictive scaler",
+            "ultrasonic scaler tip",
+            "cavitron tip",
+            "power scaler"
+          ]
+        },
+        {
+          "text": "Excavator",
+          "count": 12,
+          "aliases": [
+            "spoon excavator",
+            "spoon"
+          ]
+        },
+        {
+          "text": "Endodontic file",
+          "count": 12,
+          "aliases": [
+            "file",
+            "root canal file",
+            "endo file",
+            "k file",
+            "h file",
+            "hedstrom file",
+            "rotary file",
+            "protaper",
+            "nickel titanium file",
+            "niti file",
+            "waveone",
+            "reciproc",
+            "hedstroem",
+            "canal file"
+          ]
+        },
+        {
+          "text": "Scalpel",
+          "count": 11,
+          "aliases": [
+            "blade",
+            "bard parker",
+            "surgical blade",
+            "15 blade",
+            "number 15 blade"
+          ]
+        },
+        {
+          "text": "Rubber dam",
+          "count": 10,
+          "aliases": [
+            "dental dam"
+          ]
+        },
+        {
+          "text": "X-ray machine",
+          "count": 7,
+          "aliases": [
+            "x ray",
+            "xray",
+            "radiograph machine",
+            "panorex",
+            "pano",
+            "panoramic x ray",
+            "xray unit",
+            "x ray tube",
+            "radiograph"
+          ]
+        },
+        {
+          "text": "Burnisher",
+          "count": 7,
+          "aliases": [
+            "ball burnisher",
+            "beavertail burnisher",
+            "acorn burnisher",
+            "football burnisher"
+          ]
+        },
+        {
+          "text": "Impression tray",
+          "count": 6,
+          "aliases": [
+            "tray",
+            "triple tray",
+            "bite tray"
+          ]
+        },
+        {
+          "text": "Prophy angle",
+          "count": 6,
+          "aliases": [
+            "prophy cup",
+            "polisher",
+            "polishing cup",
+            "prophy",
+            "rubber cup"
+          ]
+        },
+        {
+          "text": "Amalgam carrier",
+          "count": 6,
+          "aliases": [
+            "carrier"
+          ]
+        },
+        {
+          "text": "Condenser",
+          "count": 6,
+          "aliases": [
+            "amalgam condenser",
+            "plugger"
+          ]
+        },
+        {
+          "text": "Matrix band",
+          "count": 6,
+          "aliases": [
+            "tofflemire",
+            "matrix retainer",
+            "matrix",
+            "sectional matrix",
+            "matrix system",
+            "garrison ring",
+            "palodent"
+          ]
+        },
+        {
+          "text": "Gracey curette",
+          "count": 6,
+          "aliases": [
+            "gracey",
+            "gracey curet",
+            "mini five",
+            "after five curette",
+            "area specific curette"
+          ]
+        },
+        {
+          "text": "Retractor",
+          "count": 6,
+          "aliases": [
+            "cheek retractor",
+            "minnesota retractor",
+            "lip retractor",
+            "tongue retractor",
+            "seldin retractor",
+            "austin retractor",
+            "flap retractor",
+            "weider retractor"
+          ]
+        },
+        {
+          "text": "Floss",
+          "count": 5,
+          "aliases": [
+            "dental floss"
+          ]
+        },
+        {
+          "text": "Carver",
+          "count": 5,
+          "aliases": [
+            "amalgam carver",
+            "discoid cleoid",
+            "hollenback carver",
+            "hollenback",
+            "le cron carver",
+            "lecron",
+            "tanner carver",
+            "ward carver",
+            "interproximal carver",
+            "half hollenback"
+          ]
+        },
+        {
+          "text": "Orthodontic pliers",
+          "count": 5,
+          "aliases": [
+            "pliers",
+            "bird beak pliers",
+            "weingart pliers",
+            "ortho pliers",
+            "crimping pliers",
+            "contouring pliers",
+            "how pliers",
+            "three prong pliers",
+            "utility pliers",
+            "mathieu pliers",
+            "tweed pliers",
+            "wire bender"
+          ]
+        },
+        {
+          "text": "Spatula",
+          "count": 4,
+          "aliases": [
+            "cement spatula",
+            "mixing spatula",
+            "wax spatula",
+            "alginate spatula"
+          ]
+        },
+        {
+          "text": "Laser",
+          "count": 4,
+          "aliases": [
+            "dental laser"
+          ]
+        },
+        {
+          "text": "Scissors",
+          "count": 4,
+          "aliases": [
+            "surgical scissors",
+            "suture scissors",
+            "crown scissors",
+            "crown and bridge scissors"
+          ]
+        },
+        {
+          "text": "Bite block",
+          "count": 4,
+          "aliases": [
+            "mouth prop",
+            "bite prop",
+            "molt mouth prop",
+            "mouth block"
+          ]
+        },
+        {
+          "text": "Rubber dam clamp",
+          "count": 4,
+          "aliases": [
+            "clamp"
+          ]
+        },
+        {
+          "text": "Plastic instrument",
+          "count": 4,
+          "aliases": [
+            "placement instrument",
+            "composite instrument",
+            "pfi",
+            "woodson"
+          ]
+        },
+        {
+          "text": "Needle holder",
+          "count": 4,
+          "aliases": [
+            "needle driver"
+          ]
+        },
+        {
+          "text": "Hemostat",
+          "count": 3,
+          "aliases": [
+            "mosquito forceps"
+          ]
+        },
+        {
+          "text": "Periosteal elevator",
+          "count": 3,
+          "aliases": [
+            "molt",
+            "periosteal"
+          ]
+        },
+        {
+          "text": "Root tip pick",
+          "count": 3,
+          "aliases": [
+            "root pick",
+            "apical pick"
+          ]
+        },
+        {
+          "text": "Chisel",
+          "count": 3,
+          "aliases": [
+            "enamel chisel",
+            "bone chisel",
+            "wedelstaedt chisel",
+            "binangle chisel",
+            "straight chisel"
+          ]
+        },
+        {
+          "text": "Apex locator",
+          "count": 3
+        },
+        {
+          "text": "Intraoral camera",
+          "count": 3,
+          "aliases": [
+            "intra oral camera"
+          ]
+        },
+        {
+          "text": "Tongue depressor",
+          "count": 3,
+          "aliases": [
+            "tongue blade"
+          ]
+        },
+        {
+          "text": "Cotton roll",
+          "count": 3
+        },
+        {
+          "text": "Articulating paper",
+          "count": 3,
+          "aliases": [
+            "bite paper",
+            "articulating forceps",
+            "miller forceps"
+          ]
+        },
+        {
+          "text": "Toothbrush",
+          "count": 3,
+          "aliases": [
+            "tooth brush",
+            "electric toothbrush"
+          ]
+        },
+        {
+          "text": "Rongeur",
+          "count": 2
+        },
+        {
+          "text": "Luxator",
+          "count": 2
+        },
+        {
+          "text": "Hatchet",
+          "count": 2,
+          "aliases": [
+            "enamel hatchet"
+          ]
+        },
+        {
+          "text": "Hoe",
+          "count": 2,
+          "aliases": [
+            "perio hoe"
+          ]
+        },
+        {
+          "text": "Gingival margin trimmer",
+          "count": 2,
+          "aliases": [
+            "gmt"
+          ]
+        },
+        {
+          "text": "Bone file",
+          "count": 2
+        },
+        {
+          "text": "Mallet",
+          "count": 2
+        },
+        {
+          "text": "Reamer",
+          "count": 2
+        },
+        {
+          "text": "Gates Glidden",
+          "count": 2,
+          "aliases": [
+            "gates glidden drill"
+          ]
+        },
+        {
+          "text": "Spreader",
+          "count": 2,
+          "aliases": [
+            "finger spreader"
+          ]
+        },
+        {
+          "text": "Barbed broach",
+          "count": 2,
+          "aliases": [
+            "broach"
+          ]
+        },
+        {
+          "text": "Rubber dam punch",
+          "count": 2
+        },
+        {
+          "text": "Dappen dish",
+          "count": 2
+        },
+        {
+          "text": "Periotome",
+          "count": 2
+        },
+        {
+          "text": "Film holder",
+          "count": 2,
+          "aliases": [
+            "xcp",
+            "rinn",
+            "sensor holder",
+            "snap a ray"
+          ]
+        },
+        {
+          "text": "X-ray sensor",
+          "count": 2,
+          "aliases": [
+            "sensor",
+            "digital sensor"
+          ]
+        },
+        {
+          "text": "Electrosurgery unit",
+          "count": 2,
+          "aliases": [
+            "electrocautery",
+            "bovie",
+            "cautery",
+            "electrosurge"
+          ]
+        },
+        {
+          "text": "Nabers probe",
+          "count": 2,
+          "aliases": [
+            "furcation probe",
+            "nabers"
+          ]
+        },
+        {
+          "text": "Wedge",
+          "count": 2,
+          "aliases": [
+            "wooden wedge"
+          ]
+        },
+        {
+          "text": "Bib clip",
+          "count": 2,
+          "aliases": [
+            "bib chain",
+            "napkin chain",
+            "napkin holder"
+          ]
+        },
+        {
+          "text": "Loupes",
+          "count": 2,
+          "aliases": [
+            "dental loupes",
+            "magnifying loupes",
+            "magnifiers"
+          ]
+        },
+        {
+          "text": "Shade guide",
+          "count": 2,
+          "aliases": [
+            "vita shade guide",
+            "shade tabs"
+          ]
+        },
+        {
+          "text": "Articulator",
+          "count": 2,
+          "aliases": [
+            "dental articulator"
+          ]
+        },
+        {
+          "text": "Intraoral scanner",
+          "count": 2,
+          "aliases": [
+            "itero",
+            "trios",
+            "digital scanner",
+            "scanner",
+            "3shape",
+            "primescan",
+            "cerec scanner",
+            "digital impression scanner"
+          ]
+        },
+        {
+          "text": "Jacquette scaler",
+          "count": 1,
+          "aliases": [
+            "jacquette"
+          ]
+        },
+        {
+          "text": "Boley gauge",
+          "count": 1,
+          "aliases": [
+            "calipers",
+            "iwanson gauge",
+            "crown gauge"
+          ]
+        },
+        {
+          "text": "Lentulo spiral",
+          "count": 1,
+          "aliases": [
+            "lentulo"
+          ]
+        },
+        {
+          "text": "Rubber dam frame",
+          "count": 1,
+          "aliases": [
+            "youngs frame"
+          ]
+        },
+        {
+          "text": "Mouth gag",
+          "count": 1
+        },
+        {
+          "text": "Osteotome",
+          "count": 1
+        },
+        {
+          "text": "Ligature cutter",
+          "count": 1,
+          "aliases": [
+            "distal end cutter"
+          ]
+        },
+        {
+          "text": "Band pusher",
+          "count": 1
+        },
+        {
+          "text": "Facebow",
+          "count": 1,
+          "aliases": [
+            "face bow"
+          ]
+        },
+        {
+          "text": "Electric pulp tester",
+          "count": 1,
+          "aliases": [
+            "pulp tester",
+            "ept",
+            "vitalometer"
+          ]
+        },
+        {
+          "text": "Amalgamator",
+          "count": 1,
+          "aliases": [
+            "triturator"
+          ]
+        },
+        {
+          "text": "Mixing slab",
+          "count": 1,
+          "aliases": [
+            "glass slab",
+            "mixing pad"
+          ]
+        },
+        {
+          "text": "Crown remover",
+          "count": 1,
+          "aliases": [
+            "crown puller"
+          ]
+        },
+        {
+          "text": "Cord packer",
+          "count": 1,
+          "aliases": [
+            "retraction cord packer",
+            "gingival cord packer"
+          ]
+        },
+        {
+          "text": "Air polisher",
+          "count": 1,
+          "aliases": [
+            "prophy jet",
+            "air polishing",
+            "airflow"
+          ]
+        },
+        {
+          "text": "Air abrasion unit",
+          "count": 1,
+          "aliases": [
+            "air abrasion",
+            "microabrasion unit"
+          ]
+        },
+        {
+          "text": "Periodontal file",
+          "count": 1,
+          "aliases": [
+            "perio file"
+          ]
+        },
+        {
+          "text": "Dental microscope",
+          "count": 1,
+          "aliases": [
+            "operating microscope",
+            "microscope",
+            "surgical microscope"
+          ]
+        },
+        {
+          "text": "Torque wrench",
+          "count": 1,
+          "aliases": [
+            "implant torque wrench"
+          ]
+        },
+        {
+          "text": "Rubber dam forceps",
+          "count": 1,
+          "aliases": [
+            "clamp forceps",
+            "brewer forceps"
+          ]
+        },
+        {
+          "text": "Composite gun",
+          "count": 1,
+          "aliases": [
+            "composite dispenser",
+            "compule gun"
+          ]
+        },
+        {
+          "text": "Tissue forceps",
+          "count": 1,
+          "aliases": [
+            "adson forceps",
+            "tissue pickups",
+            "pickups"
+          ]
+        },
+        {
+          "text": "Sonic scaler",
+          "count": 1,
+          "aliases": [
+            "sonic",
+            "air scaler",
+            "sonic scaler tip"
+          ]
+        },
+        {
+          "text": "Endodontic explorer",
+          "count": 1,
+          "aliases": [
+            "endo explorer",
+            "dg16",
+            "dg 16"
+          ]
+        },
+        {
+          "text": "Autoclave",
+          "count": 1,
+          "aliases": [
+            "sterilizer",
+            "statim"
+          ]
+        },
+        {
+          "text": "CBCT scanner",
+          "count": 1,
+          "aliases": [
+            "cbct",
+            "cone beam",
+            "cone beam ct"
+          ]
+        },
+        {
+          "text": "Lead apron",
+          "count": 1,
+          "aliases": [
+            "lead vest",
+            "x ray apron",
+            "thyroid collar"
+          ]
+        },
+        {
+          "text": "Implant motor",
+          "count": 1,
+          "aliases": [
+            "surgical motor",
+            "physiodispenser",
+            "implant drill"
+          ]
+        },
+        {
+          "text": "Langer curette",
+          "count": 1,
+          "aliases": [
+            "langer"
+          ]
+        },
+        {
+          "text": "Wax knife",
+          "count": 1,
+          "aliases": [
+            "lab knife",
+            "wax carver"
+          ]
+        },
+        {
+          "text": "Angle former",
+          "count": 1
+        },
+        {
+          "text": "Impression gun",
+          "count": 1,
+          "aliases": [
+            "cartridge gun",
+            "dispensing gun",
+            "bite registration gun",
+            "pentamix"
+          ]
+        },
+        {
+          "text": "Mixing bowl",
+          "count": 1,
+          "aliases": [
+            "rubber bowl",
+            "alginate bowl",
+            "flexible bowl"
+          ]
+        },
+        {
+          "text": "Polishing disc",
+          "count": 1,
+          "aliases": [
+            "soflex disc",
+            "sof lex",
+            "finishing disc",
+            "sanding disc"
+          ]
+        },
+        {
+          "text": "Finishing strip",
+          "count": 1,
+          "aliases": [
+            "polishing strip",
+            "abrasive strip",
+            "sandpaper strip"
+          ]
+        },
+        {
+          "text": "Mandrel",
+          "count": 1,
+          "aliases": [
+            "mandril"
+          ]
+        },
+        {
+          "text": "Sharpening stone",
+          "count": 1,
+          "aliases": [
+            "arkansas stone",
+            "whetstone",
+            "india stone"
+          ]
+        },
+        {
+          "text": "Willis gauge",
+          "count": 1,
+          "aliases": [
+            "vertical dimension gauge"
+          ]
+        },
+        {
+          "text": "Fox plane",
+          "count": 1,
+          "aliases": [
+            "occlusal plane guide"
+          ]
+        },
+        {
+          "text": "Heat plugger",
+          "count": 1,
+          "aliases": [
+            "system b",
+            "heat carrier",
+            "touch n heat"
+          ]
+        },
+        {
+          "text": "Obturation gun",
+          "count": 1,
+          "aliases": [
+            "obtura",
+            "gutta percha gun",
+            "backfill gun"
+          ]
+        },
+        {
+          "text": "Glick instrument",
+          "count": 1,
+          "aliases": [
+            "glick"
+          ]
+        },
+        {
+          "text": "Band seater",
+          "count": 1,
+          "aliases": [
+            "bite stick",
+            "band biter"
+          ]
+        },
+        {
+          "text": "Band remover",
+          "aliases": [
+            "band removing pliers",
+            "band remover pliers",
+            "band removal pliers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crown seater",
+          "count": 1,
+          "aliases": [
+            "crown seating instrument"
+          ]
+        },
+        {
+          "text": "Dycal applicator",
+          "count": 1,
+          "aliases": [
+            "calcium hydroxide applicator",
+            "dycal instrument"
+          ]
+        },
+        {
+          "text": "Caries detector",
+          "count": 1,
+          "aliases": [
+            "diagnodent",
+            "cavity detector",
+            "laser fluorescence"
+          ]
+        },
+        {
+          "text": "VELscope",
+          "count": 1,
+          "aliases": [
+            "oral cancer screening light",
+            "velscope light"
+          ]
+        },
+        {
+          "text": "Piezosurgery unit",
+          "count": 1,
+          "aliases": [
+            "piezotome",
+            "piezosurgery",
+            "piezoelectric surgery"
+          ]
+        },
+        {
+          "text": "Bracket tweezers",
+          "count": 1,
+          "aliases": [
+            "bracket holder",
+            "bracket placement tweezers"
+          ]
+        },
+        {
+          "text": "Ligature director",
+          "count": 1
+        },
+        {
+          "text": "Wire cutter",
+          "count": 1,
+          "aliases": [
+            "pin and ligature cutter",
+            "hard wire cutter",
+            "cutters"
+          ]
+        },
+        {
+          "text": "Sinus lift kit",
+          "count": 1,
+          "aliases": [
+            "sinus lift instrument",
+            "sinus curette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p3",
+      "prompt": "Name an excuse people give for skipping the dentist",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Too expensive",
+          "count": 205,
+          "aliases": [
+            "cost",
+            "money",
+            "expensive",
+            "cant afford it",
+            "cant afford",
+            "cannot afford it",
+            "costs too much",
+            "no money",
+            "broke",
+            "price",
+            "too pricey",
+            "its expensive",
+            "too costly",
+            "financial reasons",
+            "copay",
+            "deductible",
+            "too much money",
+            "payday",
+            "waiting for payday",
+            "rent is due",
+            "bills",
+            "too many bills",
+            "cant afford the dentist"
+          ]
+        },
+        {
+          "text": "Too busy",
+          "count": 160,
+          "aliases": [
+            "busy",
+            "no time",
+            "dont have time",
+            "work",
+            "schedule",
+            "too much work",
+            "meeting",
+            "cant get off work",
+            "time",
+            "busy schedule",
+            "job",
+            "busy at work",
+            "working",
+            "cant take time off",
+            "no pto",
+            "other plans",
+            "plans",
+            "double booked",
+            "busy day",
+            "too much going on",
+            "no time off"
+          ]
+        },
+        {
+          "text": "Scared",
+          "count": 145,
+          "aliases": [
+            "fear",
+            "afraid",
+            "fear of the dentist",
+            "scared of the dentist",
+            "anxiety",
+            "dental anxiety",
+            "nervous",
+            "phobia",
+            "dentophobia",
+            "odontophobia",
+            "terrified",
+            "fear of dentists",
+            "panic attack",
+            "panic",
+            "scary",
+            "fear of pain at the dentist",
+            "chicken"
+          ]
+        },
+        {
+          "text": "No insurance",
+          "count": 75,
+          "aliases": [
+            "insurance",
+            "dont have insurance",
+            "no dental insurance",
+            "not covered",
+            "uninsured",
+            "no coverage",
+            "insurance wont cover it",
+            "insurance changed",
+            "lost my insurance",
+            "waiting on insurance"
+          ]
+        },
+        {
+          "text": "Nothing hurts",
+          "count": 64,
+          "aliases": [
+            "teeth feel fine",
+            "my teeth are fine",
+            "teeth are fine",
+            "nothing wrong",
+            "nothing is wrong",
+            "no pain",
+            "doesnt hurt",
+            "feel fine",
+            "no problems",
+            "dont need to",
+            "dont need it",
+            "teeth are healthy",
+            "nothing wrong with my teeth",
+            "im fine",
+            "i feel fine",
+            "ill go when it hurts",
+            "only go when it hurts",
+            "wait until it hurts",
+            "teeth are perfect",
+            "perfect teeth",
+            "dont need a checkup"
+          ]
+        },
+        {
+          "text": "Forgot",
+          "count": 45,
+          "aliases": [
+            "i forgot",
+            "forgot appointment",
+            "forgot about it",
+            "forgetful",
+            "no reminder",
+            "wrong day",
+            "wrong date",
+            "didnt get a reminder",
+            "forgot to call",
+            "forgot to book",
+            "slipped my mind"
+          ]
+        },
+        {
+          "text": "Fear of needles",
+          "count": 33,
+          "aliases": [
+            "needles",
+            "hate needles",
+            "shots",
+            "scared of needles",
+            "needle phobia"
+          ]
+        },
+        {
+          "text": "It hurts",
+          "count": 32,
+          "aliases": [
+            "hurts",
+            "painful",
+            "pain",
+            "too painful",
+            "afraid of pain"
+          ]
+        },
+        {
+          "text": "Sick",
+          "count": 22,
+          "aliases": [
+            "im sick",
+            "illness",
+            "feeling sick",
+            "cold",
+            "flu",
+            "ill",
+            "under the weather",
+            "not feeling well",
+            "sore throat",
+            "covid symptoms",
+            "stomach bug",
+            "migraine",
+            "headache"
+          ]
+        },
+        {
+          "text": "Lazy",
+          "count": 18,
+          "aliases": [
+            "too lazy",
+            "laziness"
+          ]
+        },
+        {
+          "text": "No ride",
+          "count": 17,
+          "aliases": [
+            "no transportation",
+            "transportation",
+            "no car",
+            "car trouble",
+            "car broke down",
+            "car problems",
+            "dont have a car",
+            "flat tire",
+            "no gas",
+            "missed the bus"
+          ]
+        },
+        {
+          "text": "Procrastination",
+          "count": 10,
+          "aliases": [
+            "procrastinating",
+            "putting it off",
+            "ill go next month",
+            "next month",
+            "later",
+            "next time",
+            "tomorrow",
+            "ill go later",
+            "maybe next year"
+          ]
+        },
+        {
+          "text": "Bad experience",
+          "count": 10,
+          "aliases": [
+            "bad past experience",
+            "traumatic experience",
+            "bad dentist experience",
+            "past trauma"
+          ]
+        },
+        {
+          "text": "Embarrassed",
+          "count": 10,
+          "aliases": [
+            "embarrassed about my teeth",
+            "shame",
+            "ashamed",
+            "embarrassment",
+            "embarrassed of teeth",
+            "teeth look bad",
+            "bad teeth"
+          ]
+        },
+        {
+          "text": "Hate the dentist",
+          "count": 8,
+          "aliases": [
+            "dont like the dentist",
+            "hate dentists",
+            "dont like dentists",
+            "i hate the dentist",
+            "dont like my dentist",
+            "mean dentist"
+          ]
+        },
+        {
+          "text": "Hate the drill",
+          "count": 8,
+          "aliases": [
+            "drill",
+            "sound of the drill",
+            "drilling",
+            "the noise",
+            "drill noise",
+            "whining noise",
+            "drill sound"
+          ]
+        },
+        {
+          "text": "Cant get an appointment",
+          "count": 8,
+          "aliases": [
+            "no appointments",
+            "booked up",
+            "fully booked",
+            "no availability",
+            "no openings",
+            "cant get in"
+          ]
+        },
+        {
+          "text": "Overslept",
+          "count": 8,
+          "aliases": [
+            "slept in",
+            "slept through alarm",
+            "slept through it"
+          ]
+        },
+        {
+          "text": "Family emergency",
+          "count": 7,
+          "aliases": [
+            "emergency",
+            "family"
+          ]
+        },
+        {
+          "text": "Fear of being judged",
+          "count": 6,
+          "aliases": [
+            "judgment",
+            "judged",
+            "being judged",
+            "lectured",
+            "lecture",
+            "flossing lecture",
+            "getting lectured",
+            "scolded",
+            "getting scolded",
+            "yelled at"
+          ]
+        },
+        {
+          "text": "Childcare",
+          "count": 6,
+          "aliases": [
+            "no babysitter",
+            "babysitter",
+            "no childcare",
+            "cant find a sitter",
+            "the kids",
+            "sick kid",
+            "sick child",
+            "kids are sick"
+          ]
+        },
+        {
+          "text": "Weather",
+          "count": 6,
+          "aliases": [
+            "bad weather",
+            "snow",
+            "rain",
+            "storm",
+            "its raining",
+            "snowed in",
+            "hurricane"
+          ]
+        },
+        {
+          "text": "Traffic",
+          "count": 6,
+          "aliases": [
+            "stuck in traffic"
+          ]
+        },
+        {
+          "text": "Running late",
+          "count": 6,
+          "aliases": [
+            "late"
+          ]
+        },
+        {
+          "text": "I brush every day",
+          "count": 6,
+          "aliases": [
+            "i brush",
+            "i floss",
+            "brush and floss",
+            "good hygiene",
+            "i brush my teeth",
+            "i take care of my teeth",
+            "brushing is enough"
+          ]
+        },
+        {
+          "text": "Too far",
+          "count": 6,
+          "aliases": [
+            "far away",
+            "distance",
+            "long drive",
+            "too far away",
+            "office is too far",
+            "too far to drive",
+            "commute"
+          ]
+        },
+        {
+          "text": "Gag reflex",
+          "count": 6,
+          "aliases": [
+            "gagging",
+            "i gag",
+            "gag",
+            "strong gag reflex"
+          ]
+        },
+        {
+          "text": "Fear of bad news",
+          "count": 6,
+          "aliases": [
+            "bad news",
+            "afraid of cavities",
+            "fear of cavities",
+            "dont want to know",
+            "afraid of what theyll find"
+          ]
+        },
+        {
+          "text": "Covid",
+          "count": 6,
+          "aliases": [
+            "pandemic",
+            "quarantine",
+            "coronavirus"
+          ]
+        },
+        {
+          "text": "Vacation",
+          "count": 6,
+          "aliases": [
+            "traveling",
+            "out of town",
+            "holiday",
+            "trip",
+            "travelling"
+          ]
+        },
+        {
+          "text": "Too tired",
+          "count": 6,
+          "aliases": [
+            "tired",
+            "exhausted"
+          ]
+        },
+        {
+          "text": "No dentist",
+          "count": 5,
+          "aliases": [
+            "dont have a dentist",
+            "just moved",
+            "moved",
+            "new to the area",
+            "looking for a dentist",
+            "between dentists"
+          ]
+        },
+        {
+          "text": "Went recently",
+          "count": 4,
+          "aliases": [
+            "just went",
+            "went last year",
+            "been recently",
+            "i went last year"
+          ]
+        },
+        {
+          "text": "Didnt brush",
+          "count": 4,
+          "aliases": [
+            "didnt brush my teeth",
+            "forgot to brush",
+            "havent brushed"
+          ]
+        },
+        {
+          "text": "School",
+          "count": 4,
+          "aliases": [
+            "exams",
+            "finals",
+            "homework",
+            "studying",
+            "class"
+          ]
+        },
+        {
+          "text": "Long wait",
+          "count": 4,
+          "aliases": [
+            "waiting",
+            "wait times",
+            "they always run late"
+          ]
+        },
+        {
+          "text": "Pregnant",
+          "count": 3,
+          "aliases": [
+            "pregnancy"
+          ]
+        },
+        {
+          "text": "Hungover",
+          "count": 3,
+          "aliases": [
+            "hangover"
+          ]
+        },
+        {
+          "text": "Funeral",
+          "count": 3,
+          "aliases": [
+            "death in the family"
+          ]
+        },
+        {
+          "text": "Dont trust dentists",
+          "count": 3,
+          "aliases": [
+            "upselling",
+            "scam",
+            "they just want money",
+            "dentists are scammers"
+          ]
+        },
+        {
+          "text": "Sensitive teeth",
+          "count": 3,
+          "aliases": [
+            "teeth too sensitive",
+            "sensitivity"
+          ]
+        },
+        {
+          "text": "Hate the cleaning",
+          "count": 3,
+          "aliases": [
+            "scraping",
+            "cleanings hurt",
+            "hate cleanings",
+            "hate getting my teeth cleaned"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 2,
+          "aliases": [
+            "i have dentures",
+            "no teeth",
+            "false teeth"
+          ]
+        },
+        {
+          "text": "Pet emergency",
+          "count": 2,
+          "aliases": [
+            "sick pet",
+            "sick dog",
+            "dog",
+            "vet appointment"
+          ]
+        },
+        {
+          "text": "Parking",
+          "count": 2,
+          "aliases": [
+            "no parking",
+            "cant find parking"
+          ]
+        },
+        {
+          "text": "The smell",
+          "count": 2,
+          "aliases": [
+            "dentist smell"
+          ]
+        },
+        {
+          "text": "Numbness",
+          "count": 2,
+          "aliases": [
+            "numb",
+            "hate being numb",
+            "dont like being numb"
+          ]
+        },
+        {
+          "text": "Dentist cancelled",
+          "count": 2,
+          "aliases": [
+            "they cancelled",
+            "office closed",
+            "dentist canceled",
+            "appointment cancelled",
+            "appointment canceled"
+          ]
+        },
+        {
+          "text": "Depression",
+          "count": 2,
+          "aliases": [
+            "mental health",
+            "depressed"
+          ]
+        },
+        {
+          "text": "Latex allergy",
+          "count": 1,
+          "aliases": [
+            "allergic to latex"
+          ]
+        },
+        {
+          "text": "Hate fluoride",
+          "count": 1,
+          "aliases": [
+            "fluoride",
+            "fluoride taste",
+            "dont like fluoride"
+          ]
+        },
+        {
+          "text": "Just ate",
+          "count": 1,
+          "aliases": [
+            "ate garlic",
+            "food in my teeth",
+            "bad breath"
+          ]
+        },
+        {
+          "text": "Claustrophobia",
+          "count": 1,
+          "aliases": [
+            "claustrophobic"
+          ]
+        },
+        {
+          "text": "Jury duty",
+          "count": 1
+        },
+        {
+          "text": "Afraid of X-rays",
+          "count": 1,
+          "aliases": [
+            "radiation",
+            "x ray radiation",
+            "x rays",
+            "too many x rays"
+          ]
+        },
+        {
+          "text": "Natural remedies",
+          "count": 1,
+          "aliases": [
+            "oil pulling",
+            "holistic",
+            "home remedies",
+            "i use natural remedies"
+          ]
+        },
+        {
+          "text": "Numbing doesnt work",
+          "count": 1,
+          "aliases": [
+            "anesthesia doesnt work",
+            "novocaine doesnt work",
+            "numbing never works",
+            "shots dont work"
+          ]
+        },
+        {
+          "text": "Jaw pain",
+          "count": 1,
+          "aliases": [
+            "tmj",
+            "cant open wide",
+            "jaw hurts",
+            "lockjaw"
+          ]
+        },
+        {
+          "text": "Dentist retired",
+          "count": 1,
+          "aliases": [
+            "my dentist retired",
+            "dentist moved away"
+          ]
+        },
+        {
+          "text": "Too old",
+          "count": 1,
+          "aliases": [
+            "im too old",
+            "too old for it",
+            "not worth it at my age"
+          ]
+        },
+        {
+          "text": "Toothache",
+          "count": 1,
+          "aliases": [
+            "tooth hurts",
+            "my tooth hurts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p4",
+      "prompt": "Name a muscle of the head or neck",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Masseter",
+          "count": 210,
+          "aliases": [
+            "masseter muscle",
+            "maseter",
+            "messeter",
+            "massater",
+            "jaw muscle",
+            "chewing muscle",
+            "superficial masseter",
+            "deep masseter"
+          ]
+        },
+        {
+          "text": "Temporalis",
+          "count": 128,
+          "aliases": [
+            "temporal muscle",
+            "temporalis muscle",
+            "temporal"
+          ]
+        },
+        {
+          "text": "Sternocleidomastoid",
+          "count": 85,
+          "aliases": [
+            "scm",
+            "sternomastoid",
+            "sternocleidomastoid muscle",
+            "sterno",
+            "sternocleido",
+            "sternocleidomastoideus"
+          ]
+        },
+        {
+          "text": "Buccinator",
+          "count": 66,
+          "aliases": [
+            "buccinator muscle",
+            "cheek muscle",
+            "trumpeter muscle"
+          ]
+        },
+        {
+          "text": "Orbicularis oris",
+          "count": 45,
+          "aliases": [
+            "orbicularis oris muscle",
+            "lip muscle"
+          ]
+        },
+        {
+          "text": "Trapezius",
+          "count": 40,
+          "aliases": [
+            "traps",
+            "trapezius muscle",
+            "upper trapezius"
+          ]
+        },
+        {
+          "text": "Tongue",
+          "count": 32,
+          "aliases": [
+            "tongue muscle"
+          ]
+        },
+        {
+          "text": "Lateral pterygoid",
+          "count": 30,
+          "aliases": [
+            "lateral pterygoid muscle",
+            "external pterygoid",
+            "lpm"
+          ]
+        },
+        {
+          "text": "Platysma",
+          "count": 30,
+          "aliases": [
+            "Platysma muscle"
+          ]
+        },
+        {
+          "text": "Medial pterygoid",
+          "count": 22,
+          "aliases": [
+            "medial pterygoid muscle",
+            "internal pterygoid",
+            "mpm"
+          ]
+        },
+        {
+          "text": "Digastric",
+          "count": 18,
+          "aliases": [
+            "digastric muscle",
+            "anterior digastric",
+            "posterior digastric",
+            "anterior belly of digastric",
+            "posterior belly of digastric"
+          ]
+        },
+        {
+          "text": "Zygomaticus major",
+          "count": 18,
+          "aliases": [
+            "zygomaticus",
+            "zygomatic major",
+            "zygomaticus major muscle",
+            "smile muscle"
+          ]
+        },
+        {
+          "text": "Frontalis",
+          "count": 16,
+          "aliases": [
+            "frontal belly",
+            "occipitofrontalis",
+            "frontalis muscle",
+            "forehead muscle",
+            "epicranius"
+          ]
+        },
+        {
+          "text": "Mylohyoid",
+          "count": 16,
+          "aliases": [
+            "mylohyoid muscle"
+          ]
+        },
+        {
+          "text": "Orbicularis oculi",
+          "count": 14,
+          "aliases": [
+            "orbicularis oculi muscle"
+          ]
+        },
+        {
+          "text": "Mentalis",
+          "count": 14,
+          "aliases": [
+            "chin muscle",
+            "mentalis muscle"
+          ]
+        },
+        {
+          "text": "Genioglossus",
+          "count": 12,
+          "aliases": [
+            "Genioglossus muscle"
+          ]
+        },
+        {
+          "text": "Scalenes",
+          "count": 10,
+          "aliases": [
+            "anterior scalene",
+            "middle scalene",
+            "posterior scalene",
+            "scalenus anterior",
+            "scalenus medius",
+            "scalenus posterior",
+            "Scalenes muscle"
+          ]
+        },
+        {
+          "text": "Risorius",
+          "count": 8,
+          "aliases": [
+            "Risorius muscle"
+          ]
+        },
+        {
+          "text": "Geniohyoid",
+          "count": 8,
+          "aliases": [
+            "Geniohyoid muscle"
+          ]
+        },
+        {
+          "text": "Pterygoids",
+          "count": 8,
+          "aliases": [
+            "pterygoid muscles",
+            "Pterygoids muscle"
+          ]
+        },
+        {
+          "text": "Levator scapulae",
+          "count": 7,
+          "aliases": [
+            "Levator scapulae muscle"
+          ]
+        },
+        {
+          "text": "Omohyoid",
+          "count": 6,
+          "aliases": [
+            "Omohyoid muscle"
+          ]
+        },
+        {
+          "text": "Hyoglossus",
+          "count": 6,
+          "aliases": [
+            "Hyoglossus muscle"
+          ]
+        },
+        {
+          "text": "Sternohyoid",
+          "count": 6,
+          "aliases": [
+            "Sternohyoid muscle"
+          ]
+        },
+        {
+          "text": "Splenius capitis",
+          "count": 6,
+          "aliases": [
+            "splenius",
+            "Splenius capitis muscle"
+          ]
+        },
+        {
+          "text": "Depressor anguli oris",
+          "count": 6,
+          "aliases": [
+            "triangularis",
+            "dao",
+            "Depressor anguli oris muscle"
+          ]
+        },
+        {
+          "text": "Occipitalis",
+          "count": 5,
+          "aliases": [
+            "occipital belly",
+            "occipitalis muscle"
+          ]
+        },
+        {
+          "text": "Corrugator supercilii",
+          "count": 5,
+          "aliases": [
+            "corrugator",
+            "Corrugator supercilii muscle"
+          ]
+        },
+        {
+          "text": "Styloglossus",
+          "count": 5,
+          "aliases": [
+            "Styloglossus muscle"
+          ]
+        },
+        {
+          "text": "Palatoglossus",
+          "count": 5,
+          "aliases": [
+            "Palatoglossus muscle"
+          ]
+        },
+        {
+          "text": "Stylohyoid",
+          "count": 5,
+          "aliases": [
+            "Stylohyoid muscle"
+          ]
+        },
+        {
+          "text": "Zygomaticus minor",
+          "count": 5,
+          "aliases": [
+            "zygomatic minor",
+            "Zygomaticus minor muscle"
+          ]
+        },
+        {
+          "text": "Levator labii superioris",
+          "count": 5,
+          "aliases": [
+            "levator labii",
+            "Levator labii superioris muscle"
+          ]
+        },
+        {
+          "text": "Depressor labii inferioris",
+          "count": 4,
+          "aliases": [
+            "Depressor labii inferioris muscle"
+          ]
+        },
+        {
+          "text": "Sternothyroid",
+          "count": 4,
+          "aliases": [
+            "Sternothyroid muscle"
+          ]
+        },
+        {
+          "text": "Thyrohyoid",
+          "count": 4,
+          "aliases": [
+            "Thyrohyoid muscle"
+          ]
+        },
+        {
+          "text": "Procerus",
+          "count": 4,
+          "aliases": [
+            "Procerus muscle"
+          ]
+        },
+        {
+          "text": "Nasalis",
+          "count": 4,
+          "aliases": [
+            "compressor naris",
+            "dilator naris",
+            "Nasalis muscle"
+          ]
+        },
+        {
+          "text": "Stapedius",
+          "count": 4,
+          "aliases": [
+            "Stapedius muscle"
+          ]
+        },
+        {
+          "text": "Lateral rectus",
+          "count": 4,
+          "aliases": [
+            "Lateral rectus muscle"
+          ]
+        },
+        {
+          "text": "Suprahyoid muscles",
+          "count": 3,
+          "aliases": [
+            "suprahyoid"
+          ]
+        },
+        {
+          "text": "Infrahyoid muscles",
+          "count": 3,
+          "aliases": [
+            "infrahyoid",
+            "strap muscles"
+          ]
+        },
+        {
+          "text": "Medial rectus",
+          "count": 3,
+          "aliases": [
+            "Medial rectus muscle"
+          ]
+        },
+        {
+          "text": "Superior oblique",
+          "count": 3,
+          "aliases": [
+            "Superior oblique muscle"
+          ]
+        },
+        {
+          "text": "Tensor tympani",
+          "count": 3,
+          "aliases": [
+            "Tensor tympani muscle"
+          ]
+        },
+        {
+          "text": "Levator palpebrae superioris",
+          "count": 3,
+          "aliases": [
+            "levator palpebrae",
+            "Levator palpebrae superioris muscle"
+          ]
+        },
+        {
+          "text": "Levator labii superioris alaeque nasi",
+          "count": 3,
+          "aliases": [
+            "llsan",
+            "elvis muscle",
+            "Levator labii superioris alaeque nasi muscle"
+          ]
+        },
+        {
+          "text": "Levator anguli oris",
+          "count": 3,
+          "aliases": [
+            "caninus",
+            "Levator anguli oris muscle"
+          ]
+        },
+        {
+          "text": "Tensor veli palatini",
+          "count": 3,
+          "aliases": [
+            "tensor palatini",
+            "Tensor veli palatini muscle"
+          ]
+        },
+        {
+          "text": "Levator veli palatini",
+          "count": 3,
+          "aliases": [
+            "levator palatini",
+            "Levator veli palatini muscle"
+          ]
+        },
+        {
+          "text": "Palatopharyngeus",
+          "count": 3,
+          "aliases": [
+            "Palatopharyngeus muscle"
+          ]
+        },
+        {
+          "text": "Superior pharyngeal constrictor",
+          "count": 3,
+          "aliases": [
+            "superior constrictor",
+            "pharyngeal constrictor",
+            "Superior pharyngeal constrictor muscle"
+          ]
+        },
+        {
+          "text": "Stylopharyngeus",
+          "count": 3,
+          "aliases": [
+            "Stylopharyngeus muscle"
+          ]
+        },
+        {
+          "text": "Cricothyroid",
+          "count": 3,
+          "aliases": [
+            "Cricothyroid muscle"
+          ]
+        },
+        {
+          "text": "Semispinalis capitis",
+          "count": 3,
+          "aliases": [
+            "semispinalis",
+            "Semispinalis capitis muscle"
+          ]
+        },
+        {
+          "text": "Superior rectus",
+          "count": 2,
+          "aliases": [
+            "Superior rectus muscle"
+          ]
+        },
+        {
+          "text": "Inferior rectus",
+          "count": 2,
+          "aliases": [
+            "Inferior rectus muscle"
+          ]
+        },
+        {
+          "text": "Inferior oblique",
+          "count": 2,
+          "aliases": [
+            "Inferior oblique muscle"
+          ]
+        },
+        {
+          "text": "Musculus uvulae",
+          "count": 2,
+          "aliases": [
+            "uvular muscle",
+            "uvulae",
+            "muscle of the uvula",
+            "Musculus uvulae muscle"
+          ]
+        },
+        {
+          "text": "Posterior cricoarytenoid",
+          "count": 2,
+          "aliases": [
+            "cricoarytenoid",
+            "Posterior cricoarytenoid muscle"
+          ]
+        },
+        {
+          "text": "Vocalis",
+          "count": 2,
+          "aliases": [
+            "vocal muscle",
+            "Vocalis muscle"
+          ]
+        },
+        {
+          "text": "Longus colli",
+          "count": 2,
+          "aliases": [
+            "Longus colli muscle"
+          ]
+        },
+        {
+          "text": "Extraocular muscles",
+          "count": 2,
+          "aliases": [
+            "eye muscles",
+            "extraocular"
+          ]
+        },
+        {
+          "text": "Ciliary muscle",
+          "count": 2,
+          "aliases": [
+            "ciliary"
+          ]
+        },
+        {
+          "text": "Muscles of mastication",
+          "count": 2,
+          "aliases": [
+            "mastication muscles",
+            "masticatory muscles",
+            "Muscles of mastication muscle"
+          ]
+        },
+        {
+          "text": "Middle pharyngeal constrictor",
+          "count": 1,
+          "aliases": [
+            "middle constrictor",
+            "Middle pharyngeal constrictor muscle"
+          ]
+        },
+        {
+          "text": "Inferior pharyngeal constrictor",
+          "count": 1,
+          "aliases": [
+            "inferior constrictor",
+            "Inferior pharyngeal constrictor muscle"
+          ]
+        },
+        {
+          "text": "Cricopharyngeus",
+          "count": 1,
+          "aliases": [
+            "Cricopharyngeus muscle"
+          ]
+        },
+        {
+          "text": "Lateral cricoarytenoid",
+          "count": 1,
+          "aliases": [
+            "Lateral cricoarytenoid muscle"
+          ]
+        },
+        {
+          "text": "Thyroarytenoid",
+          "count": 1,
+          "aliases": [
+            "Thyroarytenoid muscle"
+          ]
+        },
+        {
+          "text": "Arytenoid",
+          "count": 1,
+          "aliases": [
+            "transverse arytenoid",
+            "oblique arytenoid",
+            "interarytenoid",
+            "Arytenoid muscle"
+          ]
+        },
+        {
+          "text": "Salpingopharyngeus",
+          "count": 1,
+          "aliases": [
+            "Salpingopharyngeus muscle"
+          ]
+        },
+        {
+          "text": "Longus capitis",
+          "count": 1,
+          "aliases": [
+            "Longus capitis muscle"
+          ]
+        },
+        {
+          "text": "Rectus capitis posterior major",
+          "count": 1,
+          "aliases": [
+            "rectus capitis",
+            "Rectus capitis posterior major muscle"
+          ]
+        },
+        {
+          "text": "Obliquus capitis inferior",
+          "count": 1,
+          "aliases": [
+            "obliquus capitis",
+            "Obliquus capitis inferior muscle"
+          ]
+        },
+        {
+          "text": "Auricularis",
+          "count": 1,
+          "aliases": [
+            "auricular muscles",
+            "auricularis anterior",
+            "auricularis superior",
+            "auricularis posterior",
+            "ear muscles",
+            "intrinsic ear muscles",
+            "helicis major",
+            "helicis minor",
+            "Auricularis muscle"
+          ]
+        },
+        {
+          "text": "Temporoparietalis",
+          "count": 1,
+          "aliases": [
+            "Temporoparietalis muscle"
+          ]
+        },
+        {
+          "text": "Splenius cervicis",
+          "count": 1,
+          "aliases": [
+            "Splenius cervicis muscle"
+          ]
+        },
+        {
+          "text": "Superior longitudinal muscle",
+          "count": 1,
+          "aliases": [
+            "superior longitudinal"
+          ]
+        },
+        {
+          "text": "Inferior longitudinal muscle",
+          "count": 1,
+          "aliases": [
+            "inferior longitudinal"
+          ]
+        },
+        {
+          "text": "Transverse muscle of the tongue",
+          "count": 1,
+          "aliases": [
+            "transversus linguae"
+          ]
+        },
+        {
+          "text": "Vertical muscle of the tongue",
+          "count": 1,
+          "aliases": [
+            "verticalis linguae"
+          ]
+        },
+        {
+          "text": "Depressor septi nasi",
+          "count": 1,
+          "aliases": [
+            "depressor septi",
+            "Depressor septi nasi muscle"
+          ]
+        },
+        {
+          "text": "Chondroglossus",
+          "count": 1,
+          "aliases": [
+            "Chondroglossus muscle"
+          ]
+        },
+        {
+          "text": "Rectus capitis posterior minor",
+          "count": 1,
+          "aliases": [
+            "Rectus capitis posterior minor muscle"
+          ]
+        },
+        {
+          "text": "Rectus capitis anterior",
+          "count": 1,
+          "aliases": [
+            "Rectus capitis anterior muscle"
+          ]
+        },
+        {
+          "text": "Rectus capitis lateralis",
+          "count": 1,
+          "aliases": [
+            "Rectus capitis lateralis muscle"
+          ]
+        },
+        {
+          "text": "Obliquus capitis superior",
+          "count": 1,
+          "aliases": [
+            "Obliquus capitis superior muscle"
+          ]
+        },
+        {
+          "text": "Suboccipital muscles",
+          "count": 1,
+          "aliases": [
+            "suboccipitals"
+          ]
+        },
+        {
+          "text": "Longissimus capitis",
+          "count": 1,
+          "aliases": [
+            "longissimus",
+            "Longissimus capitis muscle"
+          ]
+        },
+        {
+          "text": "Iliocostalis cervicis",
+          "count": 1,
+          "aliases": [
+            "Iliocostalis cervicis muscle"
+          ]
+        },
+        {
+          "text": "Spinalis capitis",
+          "count": 1,
+          "aliases": [
+            "Spinalis capitis muscle"
+          ]
+        },
+        {
+          "text": "Multifidus",
+          "count": 1,
+          "aliases": [
+            "cervical multifidus",
+            "Multifidus muscle"
+          ]
+        },
+        {
+          "text": "Depressor supercilii",
+          "count": 1,
+          "aliases": [
+            "Depressor supercilii muscle"
+          ]
+        },
+        {
+          "text": "Aryepiglottic",
+          "count": 1,
+          "aliases": [
+            "aryepiglottic muscle",
+            "aryepiglotticus"
+          ]
+        },
+        {
+          "text": "Thyroepiglottic",
+          "count": 1,
+          "aliases": [
+            "thyroepiglottic muscle"
+          ]
+        },
+        {
+          "text": "Superior tarsal muscle",
+          "count": 1,
+          "aliases": [
+            "mullers muscle",
+            "muller muscle"
+          ]
+        },
+        {
+          "text": "Sphincter pupillae",
+          "count": 1,
+          "aliases": [
+            "iris sphincter",
+            "pupillary sphincter",
+            "Sphincter pupillae muscle"
+          ]
+        },
+        {
+          "text": "Dilator pupillae",
+          "count": 1,
+          "aliases": [
+            "iris dilator",
+            "pupillary dilator",
+            "Dilator pupillae muscle"
+          ]
+        },
+        {
+          "text": "Muscles of facial expression",
+          "count": 1,
+          "aliases": [
+            "facial expression muscles",
+            "mimetic muscles",
+            "face muscles",
+            "facial muscles",
+            "Muscles of facial expression muscle"
+          ]
+        },
+        {
+          "text": "Semispinalis cervicis",
+          "count": 1,
+          "aliases": [
+            "Semispinalis cervicis muscle"
+          ]
+        },
+        {
+          "text": "Longissimus cervicis",
+          "count": 1,
+          "aliases": [
+            "Longissimus cervicis muscle"
+          ]
+        },
+        {
+          "text": "Spinalis cervicis",
+          "count": 1,
+          "aliases": [
+            "Spinalis cervicis muscle"
+          ]
+        },
+        {
+          "text": "Scalenus minimus",
+          "count": 1,
+          "aliases": [
+            "pleuralis",
+            "Scalenus minimus muscle"
+          ]
+        },
+        {
+          "text": "Incisivus labii",
+          "count": 1,
+          "aliases": [
+            "incisive muscles",
+            "incisivus",
+            "Incisivus labii muscle"
+          ]
+        },
+        {
+          "text": "Levator glandulae thyroideae",
+          "count": 1,
+          "aliases": [
+            "Levator glandulae thyroideae muscle"
+          ]
+        },
+        {
+          "text": "Inferior tarsal muscle",
+          "count": 1
+        },
+        {
+          "text": "Orbitalis",
+          "count": 1,
+          "aliases": [
+            "orbitalis muscle",
+            "mullers orbitalis"
+          ]
+        },
+        {
+          "text": "Interspinales",
+          "count": 1,
+          "aliases": [
+            "interspinalis",
+            "Interspinales muscle"
+          ]
+        },
+        {
+          "text": "Intertransversarii",
+          "count": 1,
+          "aliases": [
+            "intertransversarius",
+            "Intertransversarii muscle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p5",
+      "prompt": "Name something people chew on that isn't food",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Gum",
+          "count": 232,
+          "aliases": [
+            "chewing gum",
+            "bubble gum",
+            "bubblegum",
+            "trident",
+            "extra gum",
+            "orbit gum",
+            "hubba bubba",
+            "juicy fruit",
+            "double bubble",
+            "big red",
+            "stride gum",
+            "gum ball",
+            "gumball"
+          ]
+        },
+        {
+          "text": "Pen",
+          "count": 138,
+          "aliases": [
+            "pen cap",
+            "biro",
+            "ballpoint pen",
+            "ballpoint",
+            "pen lid",
+            "bic pen",
+            "pen tip",
+            "pen cap chewing"
+          ]
+        },
+        {
+          "text": "Pencil",
+          "count": 104,
+          "aliases": [
+            "wooden pencil"
+          ]
+        },
+        {
+          "text": "Fingernails",
+          "count": 99,
+          "aliases": [
+            "nails",
+            "nail biting",
+            "biting nails",
+            "my nails",
+            "finger nails",
+            "own nails"
+          ]
+        },
+        {
+          "text": "Ice",
+          "count": 65,
+          "aliases": [
+            "ice cubes",
+            "ice chips",
+            "crushed ice"
+          ]
+        },
+        {
+          "text": "Chewing tobacco",
+          "count": 34,
+          "aliases": [
+            "dip",
+            "chew",
+            "tobacco",
+            "snuff",
+            "dipping tobacco",
+            "chaw",
+            "skoal",
+            "copenhagen",
+            "grizzly",
+            "red man",
+            "redman",
+            "levi garrett",
+            "wad of tobacco",
+            "smokeless tobacco"
+          ]
+        },
+        {
+          "text": "Toothpicks",
+          "count": 33
+        },
+        {
+          "text": "Straws",
+          "count": 32,
+          "aliases": [
+            "drinking straw",
+            "plastic straw",
+            "paper straw",
+            "boba straw"
+          ]
+        },
+        {
+          "text": "Hair",
+          "count": 18,
+          "aliases": [
+            "hair ends",
+            "my hair",
+            "own hair"
+          ]
+        },
+        {
+          "text": "Glasses",
+          "count": 17,
+          "aliases": [
+            "eyeglasses",
+            "glasses arm",
+            "sunglasses",
+            "eyeglass arm",
+            "glasses temple",
+            "spectacles"
+          ]
+        },
+        {
+          "text": "Lips",
+          "count": 16,
+          "aliases": [
+            "lip biting",
+            "biting lips",
+            "bottom lip"
+          ]
+        },
+        {
+          "text": "Shirt collar",
+          "count": 12,
+          "aliases": [
+            "collar",
+            "shirt",
+            "sleeves",
+            "clothes",
+            "clothing",
+            "shirt sleeve",
+            "tshirt",
+            "t shirt",
+            "hoodie sleeve",
+            "sweater sleeve",
+            "jacket"
+          ]
+        },
+        {
+          "text": "Pacifier",
+          "count": 10,
+          "aliases": [
+            "binky",
+            "dummy",
+            "soother",
+            "paci"
+          ]
+        },
+        {
+          "text": "Thumb",
+          "count": 10,
+          "aliases": [
+            "my thumb"
+          ]
+        },
+        {
+          "text": "Erasers",
+          "count": 8,
+          "aliases": [
+            "pencil eraser"
+          ]
+        },
+        {
+          "text": "Paper",
+          "count": 8,
+          "aliases": [
+            "napkin",
+            "tissue",
+            "paper towel",
+            "receipt"
+          ]
+        },
+        {
+          "text": "Cheek",
+          "count": 8,
+          "aliases": [
+            "inside of cheek",
+            "inside of my cheek",
+            "cheek biting"
+          ]
+        },
+        {
+          "text": "Hoodie strings",
+          "count": 8,
+          "aliases": [
+            "drawstring",
+            "hoodie drawstring",
+            "strings",
+            "sweatshirt strings",
+            "aglet"
+          ]
+        },
+        {
+          "text": "Toothbrush",
+          "count": 7
+        },
+        {
+          "text": "Mouthguard",
+          "count": 7,
+          "aliases": [
+            "mouth guard",
+            "night guard",
+            "gum shield"
+          ]
+        },
+        {
+          "text": "Cigar",
+          "count": 6
+        },
+        {
+          "text": "Fingers",
+          "count": 6
+        },
+        {
+          "text": "Teething ring",
+          "count": 6,
+          "aliases": [
+            "teether",
+            "teething toy"
+          ]
+        },
+        {
+          "text": "Tongue",
+          "count": 6
+        },
+        {
+          "text": "Hangnails",
+          "count": 6,
+          "aliases": [
+            "cuticles"
+          ]
+        },
+        {
+          "text": "Toys",
+          "count": 5
+        },
+        {
+          "text": "Chew toy",
+          "count": 5,
+          "aliases": [
+            "dog toy",
+            "chewy toy"
+          ]
+        },
+        {
+          "text": "Coffee stirrer",
+          "count": 5,
+          "aliases": [
+            "stirrer",
+            "stir stick",
+            "coffee stir stick"
+          ]
+        },
+        {
+          "text": "Grass",
+          "count": 5,
+          "aliases": [
+            "blade of grass",
+            "hay",
+            "wheat stalk"
+          ]
+        },
+        {
+          "text": "Chew necklace",
+          "count": 5,
+          "aliases": [
+            "chewelry",
+            "necklace",
+            "sensory chew",
+            "chewy necklace"
+          ]
+        },
+        {
+          "text": "Nicotine gum",
+          "count": 5,
+          "aliases": [
+            "nicorette"
+          ]
+        },
+        {
+          "text": "Lollipop sticks",
+          "count": 4,
+          "aliases": [
+            "sucker stick"
+          ]
+        },
+        {
+          "text": "Bottle caps",
+          "count": 4,
+          "aliases": [
+            "water bottle cap"
+          ]
+        },
+        {
+          "text": "Rubber bands",
+          "count": 4
+        },
+        {
+          "text": "Crayons",
+          "count": 4
+        },
+        {
+          "text": "Betel nut",
+          "count": 4,
+          "aliases": [
+            "areca nut",
+            "betel",
+            "paan",
+            "betel quid"
+          ]
+        },
+        {
+          "text": "Sticks",
+          "count": 4,
+          "aliases": [
+            "twig",
+            "wood",
+            "wooden stick",
+            "bark"
+          ]
+        },
+        {
+          "text": "Water bottle",
+          "count": 3,
+          "aliases": [
+            "bottle"
+          ]
+        },
+        {
+          "text": "Plastic",
+          "count": 3,
+          "aliases": [
+            "plastic wrapper"
+          ]
+        },
+        {
+          "text": "Popsicle sticks",
+          "count": 3,
+          "aliases": [
+            "ice cream stick"
+          ]
+        },
+        {
+          "text": "Paper clips",
+          "count": 3,
+          "aliases": [
+            "paperclip"
+          ]
+        },
+        {
+          "text": "Chalk",
+          "count": 3
+        },
+        {
+          "text": "Miswak",
+          "count": 3,
+          "aliases": [
+            "siwak",
+            "chewing stick",
+            "neem twig",
+            "neem stick",
+            "chew stick",
+            "neem",
+            "toothstick",
+            "tooth stick"
+          ]
+        },
+        {
+          "text": "Blanket",
+          "count": 3,
+          "aliases": [
+            "blankie",
+            "blankies"
+          ]
+        },
+        {
+          "text": "Retainer",
+          "count": 3
+        },
+        {
+          "text": "Pipe",
+          "count": 3,
+          "aliases": [
+            "tobacco pipe",
+            "pipe stem"
+          ]
+        },
+        {
+          "text": "Hair ties",
+          "count": 3,
+          "aliases": [
+            "hair tie",
+            "scrunchie",
+            "hair elastic",
+            "scrunchies"
+          ]
+        },
+        {
+          "text": "Styrofoam cup",
+          "count": 3,
+          "aliases": [
+            "styrofoam",
+            "foam cup",
+            "cup",
+            "paper cup",
+            "plastic cup",
+            "cup rim"
+          ]
+        },
+        {
+          "text": "Nicotine pouches",
+          "count": 3,
+          "aliases": [
+            "zyn",
+            "snus",
+            "velo",
+            "on pouches",
+            "nicotine pouch",
+            "zynn"
+          ]
+        },
+        {
+          "text": "Licorice root",
+          "count": 2,
+          "aliases": [
+            "liquorice root",
+            "sweet wood"
+          ]
+        },
+        {
+          "text": "Dirt",
+          "count": 2,
+          "aliases": [
+            "soil"
+          ]
+        },
+        {
+          "text": "Clay",
+          "count": 2
+        },
+        {
+          "text": "Cardboard",
+          "count": 2
+        },
+        {
+          "text": "Keys",
+          "count": 2,
+          "aliases": [
+            "car keys"
+          ]
+        },
+        {
+          "text": "Lanyard",
+          "count": 2
+        },
+        {
+          "text": "Zipper",
+          "count": 2,
+          "aliases": [
+            "zipper pull"
+          ]
+        },
+        {
+          "text": "Knuckles",
+          "count": 2
+        },
+        {
+          "text": "Stuffed animals",
+          "count": 2,
+          "aliases": [
+            "teddy bear",
+            "plush"
+          ]
+        },
+        {
+          "text": "Coca leaves",
+          "count": 2,
+          "aliases": [
+            "coca",
+            "coca leaf"
+          ]
+        },
+        {
+          "text": "Khat",
+          "count": 2,
+          "aliases": [
+            "qat"
+          ]
+        },
+        {
+          "text": "Mastic",
+          "count": 2,
+          "aliases": [
+            "mastic gum"
+          ]
+        },
+        {
+          "text": "Wax",
+          "count": 2,
+          "aliases": [
+            "beeswax",
+            "candle wax"
+          ]
+        },
+        {
+          "text": "Jewelry",
+          "count": 2,
+          "aliases": [
+            "ring",
+            "earrings",
+            "bracelet",
+            "jewellery"
+          ]
+        },
+        {
+          "text": "Utensils",
+          "count": 2,
+          "aliases": [
+            "fork",
+            "spoon",
+            "plastic fork",
+            "plastic spoon",
+            "silverware",
+            "cutlery"
+          ]
+        },
+        {
+          "text": "Skin",
+          "count": 2,
+          "aliases": [
+            "dead skin",
+            "skin around nails",
+            "finger skin"
+          ]
+        },
+        {
+          "text": "Markers",
+          "count": 2,
+          "aliases": [
+            "marker",
+            "highlighter",
+            "sharpie",
+            "marker cap",
+            "sharpies"
+          ]
+        },
+        {
+          "text": "Gloves",
+          "count": 1
+        },
+        {
+          "text": "Leather",
+          "count": 1
+        },
+        {
+          "text": "Pine resin",
+          "count": 1,
+          "aliases": [
+            "tree sap",
+            "spruce gum",
+            "sap"
+          ]
+        },
+        {
+          "text": "Shoelaces",
+          "count": 1,
+          "aliases": [
+            "shoe laces"
+          ]
+        },
+        {
+          "text": "Cords",
+          "count": 1,
+          "aliases": [
+            "headphone cord",
+            "cable",
+            "charger cable"
+          ]
+        },
+        {
+          "text": "Toenails",
+          "count": 1,
+          "aliases": [
+            "toe nails"
+          ]
+        },
+        {
+          "text": "Sippy cup",
+          "count": 1,
+          "aliases": [
+            "bottle nipple",
+            "baby bottle"
+          ]
+        },
+        {
+          "text": "Laundry starch",
+          "count": 1,
+          "aliases": [
+            "starch"
+          ]
+        },
+        {
+          "text": "Paint chips",
+          "count": 1,
+          "aliases": [
+            "paint"
+          ]
+        },
+        {
+          "text": "Soap",
+          "count": 1,
+          "aliases": [
+            "bar of soap"
+          ]
+        },
+        {
+          "text": "Mustache",
+          "count": 1,
+          "aliases": [
+            "moustache",
+            "beard"
+          ]
+        },
+        {
+          "text": "Headphones",
+          "count": 1,
+          "aliases": [
+            "earbuds",
+            "earphones"
+          ]
+        },
+        {
+          "text": "Crib rail",
+          "count": 1,
+          "aliases": [
+            "crib"
+          ]
+        },
+        {
+          "text": "Shoes",
+          "count": 1
+        },
+        {
+          "text": "Aligner chewies",
+          "count": 1,
+          "aliases": [
+            "chewies",
+            "aligner chewie",
+            "invisalign chewies",
+            "munchies for aligners",
+            "chewie"
+          ]
+        },
+        {
+          "text": "Bullet",
+          "count": 1,
+          "aliases": [
+            "bite the bullet",
+            "bullets"
+          ]
+        },
+        {
+          "text": "Cork",
+          "count": 1,
+          "aliases": [
+            "wine cork"
+          ]
+        },
+        {
+          "text": "Remote control",
+          "count": 1,
+          "aliases": [
+            "tv remote",
+            "remote"
+          ]
+        },
+        {
+          "text": "Coins",
+          "count": 1,
+          "aliases": [
+            "coin",
+            "penny"
+          ]
+        },
+        {
+          "text": "Pillow",
+          "count": 1,
+          "aliases": [
+            "pillowcase",
+            "pillow case"
+          ]
+        },
+        {
+          "text": "Lip balm",
+          "count": 1,
+          "aliases": [
+            "chapstick",
+            "lip balm tube"
+          ]
+        },
+        {
+          "text": "Cigarette filter",
+          "count": 1,
+          "aliases": [
+            "cigarette",
+            "cigarette butt"
+          ]
+        },
+        {
+          "text": "Vape",
+          "count": 1,
+          "aliases": [
+            "vape pen",
+            "juul",
+            "vape mouthpiece"
+          ]
+        },
+        {
+          "text": "Mouthpiece",
+          "count": 1,
+          "aliases": [
+            "instrument mouthpiece",
+            "reed",
+            "clarinet reed",
+            "sax reed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p6",
+      "prompt": "Name a bacterium or other microbe that lives in the mouth",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Streptococcus mutans",
+          "count": 349,
+          "aliases": [
+            "strep mutans",
+            "s mutans",
+            "mutans",
+            "mutans streptococci",
+            "streptococus mutans",
+            "streptococcus mutants",
+            "strep mutants",
+            "mutans strep"
+          ]
+        },
+        {
+          "text": "Lactobacillus",
+          "count": 115,
+          "aliases": [
+            "lactobacilli",
+            "lacto",
+            "lactobacillus acidophilus",
+            "lactobacillus casei",
+            "l acidophilus",
+            "lactobacillus reuteri",
+            "l reuteri",
+            "lactobacillus rhamnosus",
+            "lactobacillus fermentum",
+            "lactobacillus salivarius",
+            "lactobacillus paracasei",
+            "lactobacillus gasseri",
+            "lactobacillus plantarum",
+            "lactobacteria"
+          ]
+        },
+        {
+          "text": "Porphyromonas gingivalis",
+          "count": 80,
+          "aliases": [
+            "p gingivalis",
+            "porphyromonas",
+            "pg",
+            "bacteroides gingivalis",
+            "porphyromonas gingivitis",
+            "p gingi",
+            "porphyromonas gingivalus"
+          ]
+        },
+        {
+          "text": "Candida albicans",
+          "count": 75,
+          "aliases": [
+            "candida",
+            "yeast",
+            "c albicans",
+            "candida yeast",
+            "thrush fungus",
+            "oral thrush fungus"
+          ]
+        },
+        {
+          "text": "Streptococcus",
+          "count": 55,
+          "aliases": [
+            "strep",
+            "streptococci",
+            "strep bacteria"
+          ]
+        },
+        {
+          "text": "Fusobacterium nucleatum",
+          "count": 33,
+          "aliases": [
+            "fusobacterium",
+            "f nucleatum",
+            "fuso"
+          ]
+        },
+        {
+          "text": "Actinomyces",
+          "count": 33,
+          "aliases": [
+            "actinomyces bacteria",
+            "actinomycetes",
+            "actinomyces gerencseriae"
+          ]
+        },
+        {
+          "text": "Aggregatibacter actinomycetemcomitans",
+          "count": 25,
+          "aliases": [
+            "a actinomycetemcomitans",
+            "aa",
+            "aggregatibacter",
+            "actinobacillus actinomycetemcomitans",
+            "actinobacillus"
+          ]
+        },
+        {
+          "text": "Tannerella forsythia",
+          "count": 20,
+          "aliases": [
+            "tannerella",
+            "t forsythia",
+            "bacteroides forsythus",
+            "tannerella forsythensis"
+          ]
+        },
+        {
+          "text": "Treponema denticola",
+          "count": 20,
+          "aliases": [
+            "treponema",
+            "t denticola",
+            "treponema socranskii",
+            "t socranskii",
+            "treponema vincentii"
+          ]
+        },
+        {
+          "text": "Prevotella intermedia",
+          "count": 15,
+          "aliases": [
+            "prevotella",
+            "p intermedia"
+          ]
+        },
+        {
+          "text": "Herpes simplex virus",
+          "count": 15,
+          "aliases": [
+            "herpes",
+            "hsv",
+            "hsv 1",
+            "hsv1",
+            "herpes simplex",
+            "cold sore virus",
+            "herpes virus",
+            "hhv 1"
+          ]
+        },
+        {
+          "text": "Streptococcus sanguinis",
+          "count": 12,
+          "aliases": [
+            "s sanguinis",
+            "strep sanguinis",
+            "streptococcus sanguis",
+            "s sanguis",
+            "strep sanguis"
+          ]
+        },
+        {
+          "text": "Streptococcus sobrinus",
+          "count": 10,
+          "aliases": [
+            "s sobrinus",
+            "strep sobrinus"
+          ]
+        },
+        {
+          "text": "Staphylococcus aureus",
+          "count": 8,
+          "aliases": [
+            "staph aureus",
+            "staph",
+            "s aureus",
+            "staphylococcus",
+            "mrsa",
+            "golden staph"
+          ]
+        },
+        {
+          "text": "Streptococcus mitis",
+          "count": 8,
+          "aliases": [
+            "s mitis",
+            "strep mitis"
+          ]
+        },
+        {
+          "text": "Streptococcus salivarius",
+          "count": 8,
+          "aliases": [
+            "s salivarius",
+            "strep salivarius",
+            "s salivarius k12",
+            "blis k12",
+            "k12"
+          ]
+        },
+        {
+          "text": "Veillonella",
+          "count": 6,
+          "aliases": [
+            "veillonella parvula"
+          ]
+        },
+        {
+          "text": "Eikenella corrodens",
+          "count": 6,
+          "aliases": [
+            "eikenella"
+          ]
+        },
+        {
+          "text": "Enterococcus faecalis",
+          "count": 6,
+          "aliases": [
+            "enterococcus",
+            "e faecalis"
+          ]
+        },
+        {
+          "text": "Entamoeba gingivalis",
+          "count": 6,
+          "aliases": [
+            "entamoeba",
+            "e gingivalis"
+          ]
+        },
+        {
+          "text": "HPV",
+          "count": 5,
+          "aliases": [
+            "human papillomavirus",
+            "papillomavirus",
+            "human papilloma virus"
+          ]
+        },
+        {
+          "text": "Actinomyces israelii",
+          "count": 4,
+          "aliases": [
+            "a israelii"
+          ]
+        },
+        {
+          "text": "Neisseria",
+          "count": 4,
+          "aliases": [
+            "neisseria subflava",
+            "commensal neisseria",
+            "neisseria sicca",
+            "neisseria mucosa",
+            "neisseria flavescens"
+          ]
+        },
+        {
+          "text": "Capnocytophaga",
+          "count": 4,
+          "aliases": [
+            "capnocytophaga gingivalis",
+            "capnocytophaga ochracea"
+          ]
+        },
+        {
+          "text": "Peptostreptococcus",
+          "count": 4
+        },
+        {
+          "text": "Epstein-Barr virus",
+          "count": 4,
+          "aliases": [
+            "ebv",
+            "epstein barr",
+            "mono virus"
+          ]
+        },
+        {
+          "text": "Trichomonas tenax",
+          "count": 4,
+          "aliases": [
+            "trichomonas",
+            "t tenax"
+          ]
+        },
+        {
+          "text": "Rothia",
+          "count": 4,
+          "aliases": [
+            "rothia dentocariosa",
+            "rothia mucilaginosa",
+            "stomatococcus",
+            "stomatococcus mucilaginosus"
+          ]
+        },
+        {
+          "text": "Spirochetes",
+          "count": 4,
+          "aliases": [
+            "spirochaetes"
+          ]
+        },
+        {
+          "text": "Streptococcus gordonii",
+          "count": 3,
+          "aliases": [
+            "s gordonii"
+          ]
+        },
+        {
+          "text": "Streptococcus oralis",
+          "count": 3,
+          "aliases": [
+            "s oralis"
+          ]
+        },
+        {
+          "text": "Streptococcus pyogenes",
+          "count": 3,
+          "aliases": [
+            "s pyogenes",
+            "group a strep",
+            "strep pyogenes"
+          ]
+        },
+        {
+          "text": "Parvimonas micra",
+          "count": 3,
+          "aliases": [
+            "parvimonas",
+            "peptostreptococcus micros",
+            "micromonas micros"
+          ]
+        },
+        {
+          "text": "Campylobacter rectus",
+          "count": 3,
+          "aliases": [
+            "campylobacter",
+            "c rectus"
+          ]
+        },
+        {
+          "text": "Haemophilus parainfluenzae",
+          "count": 3,
+          "aliases": [
+            "haemophilus",
+            "h parainfluenzae",
+            "hemophilus"
+          ]
+        },
+        {
+          "text": "Bifidobacterium",
+          "count": 3,
+          "aliases": [
+            "bifidobacteria",
+            "bifido"
+          ]
+        },
+        {
+          "text": "Corynebacterium matruchotii",
+          "count": 3,
+          "aliases": [
+            "corynebacterium"
+          ]
+        },
+        {
+          "text": "Helicobacter pylori",
+          "count": 3,
+          "aliases": [
+            "h pylori",
+            "helicobacter"
+          ]
+        },
+        {
+          "text": "Actinomyces naeslundii",
+          "count": 2,
+          "aliases": [
+            "a naeslundii"
+          ]
+        },
+        {
+          "text": "Actinomyces viscosus",
+          "count": 2,
+          "aliases": [
+            "a viscosus"
+          ]
+        },
+        {
+          "text": "Streptococcus anginosus",
+          "count": 2,
+          "aliases": [
+            "s anginosus",
+            "strep milleri",
+            "streptococcus milleri",
+            "anginosus group",
+            "streptococcus intermedius",
+            "s intermedius",
+            "streptococcus constellatus",
+            "s constellatus"
+          ]
+        },
+        {
+          "text": "Eubacterium",
+          "count": 2
+        },
+        {
+          "text": "Leptotrichia",
+          "count": 2,
+          "aliases": [
+            "leptotrichia buccalis"
+          ]
+        },
+        {
+          "text": "Selenomonas",
+          "count": 2
+        },
+        {
+          "text": "Filifactor alocis",
+          "count": 2,
+          "aliases": [
+            "filifactor"
+          ]
+        },
+        {
+          "text": "Scardovia wiggsiae",
+          "count": 2,
+          "aliases": [
+            "scardovia"
+          ]
+        },
+        {
+          "text": "Candida glabrata",
+          "count": 2,
+          "aliases": [
+            "c glabrata"
+          ]
+        },
+        {
+          "text": "Bacteroides",
+          "count": 2
+        },
+        {
+          "text": "Mycoplasma salivarium",
+          "count": 2,
+          "aliases": [
+            "mycoplasma"
+          ]
+        },
+        {
+          "text": "Methanobrevibacter oralis",
+          "count": 2,
+          "aliases": [
+            "methanobrevibacter",
+            "methanogens",
+            "archaea"
+          ]
+        },
+        {
+          "text": "Coxsackievirus",
+          "count": 2,
+          "aliases": [
+            "coxsackie",
+            "coxsackie virus",
+            "hand foot and mouth virus",
+            "enterovirus",
+            "coxsackievirus a16"
+          ]
+        },
+        {
+          "text": "Prevotella melaninogenica",
+          "count": 1,
+          "aliases": [
+            "p melaninogenica"
+          ]
+        },
+        {
+          "text": "Porphyromonas endodontalis",
+          "count": 1,
+          "aliases": [
+            "p endodontalis"
+          ]
+        },
+        {
+          "text": "Gemella",
+          "count": 1
+        },
+        {
+          "text": "Granulicatella",
+          "count": 1
+        },
+        {
+          "text": "Abiotrophia",
+          "count": 1
+        },
+        {
+          "text": "Kingella",
+          "count": 1
+        },
+        {
+          "text": "Propionibacterium",
+          "count": 1,
+          "aliases": [
+            "cutibacterium"
+          ]
+        },
+        {
+          "text": "Cytomegalovirus",
+          "count": 1,
+          "aliases": [
+            "cmv"
+          ]
+        },
+        {
+          "text": "Bacteriophages",
+          "count": 1,
+          "aliases": [
+            "phage"
+          ]
+        },
+        {
+          "text": "Saccharibacteria",
+          "count": 1,
+          "aliases": [
+            "tm7",
+            "nanosynbacter"
+          ]
+        },
+        {
+          "text": "Streptococcus parasanguinis",
+          "count": 1,
+          "aliases": [
+            "s parasanguinis",
+            "streptococcus parasanguis"
+          ]
+        },
+        {
+          "text": "Streptococcus pneumoniae",
+          "count": 1,
+          "aliases": [
+            "s pneumoniae",
+            "pneumococcus",
+            "strep pneumo",
+            "strep pneumoniae"
+          ]
+        },
+        {
+          "text": "Actinomyces odontolyticus",
+          "count": 1,
+          "aliases": [
+            "a odontolyticus"
+          ]
+        },
+        {
+          "text": "Prevotella nigrescens",
+          "count": 1,
+          "aliases": [
+            "p nigrescens"
+          ]
+        },
+        {
+          "text": "Candida tropicalis",
+          "count": 1,
+          "aliases": [
+            "c tropicalis"
+          ]
+        },
+        {
+          "text": "Candida dubliniensis",
+          "count": 1,
+          "aliases": [
+            "c dubliniensis"
+          ]
+        },
+        {
+          "text": "Malassezia",
+          "count": 1
+        },
+        {
+          "text": "Wolinella",
+          "count": 1,
+          "aliases": [
+            "wolinella succinogenes"
+          ]
+        },
+        {
+          "text": "Dialister",
+          "count": 1,
+          "aliases": [
+            "dialister pneumosintes",
+            "dialister invisus"
+          ]
+        },
+        {
+          "text": "Atopobium",
+          "count": 1,
+          "aliases": [
+            "atopobium parvulum"
+          ]
+        },
+        {
+          "text": "Olsenella",
+          "count": 1
+        },
+        {
+          "text": "Slackia exigua",
+          "count": 1,
+          "aliases": [
+            "slackia"
+          ]
+        },
+        {
+          "text": "Desulfobulbus",
+          "count": 1,
+          "aliases": [
+            "desulfobulbus oralis"
+          ]
+        },
+        {
+          "text": "Mumps virus",
+          "count": 1,
+          "aliases": [
+            "mumps",
+            "paramyxovirus"
+          ]
+        },
+        {
+          "text": "SARS-CoV-2",
+          "count": 1,
+          "aliases": [
+            "covid",
+            "coronavirus",
+            "covid 19",
+            "sars cov 2"
+          ]
+        },
+        {
+          "text": "Lautropia",
+          "count": 1,
+          "aliases": [
+            "lautropia mirabilis"
+          ]
+        },
+        {
+          "text": "Aggregatibacter aphrophilus",
+          "count": 1,
+          "aliases": [
+            "haemophilus aphrophilus",
+            "a aphrophilus"
+          ]
+        },
+        {
+          "text": "Cardiobacterium hominis",
+          "count": 1,
+          "aliases": [
+            "cardiobacterium"
+          ]
+        },
+        {
+          "text": "Streptococcus cristatus",
+          "count": 1,
+          "aliases": [
+            "s cristatus"
+          ]
+        },
+        {
+          "text": "Synergistetes",
+          "count": 1,
+          "aliases": [
+            "jonquetella",
+            "pyramidobacter",
+            "synergistes"
+          ]
+        },
+        {
+          "text": "Streptococcus downei",
+          "count": 1,
+          "aliases": [
+            "s downei"
+          ]
+        },
+        {
+          "text": "Centipeda",
+          "count": 1,
+          "aliases": [
+            "centipeda periodontii"
+          ]
+        },
+        {
+          "text": "Bacteroidetes",
+          "count": 1,
+          "aliases": [
+            "bacteroidota"
+          ]
+        },
+        {
+          "text": "Firmicutes",
+          "count": 1,
+          "aliases": [
+            "bacillota"
+          ]
+        },
+        {
+          "text": "Klebsiella",
+          "count": 1,
+          "aliases": [
+            "klebsiella pneumoniae",
+            "klebsiella oxytoca"
+          ]
+        },
+        {
+          "text": "Moraxella catarrhalis",
+          "count": 1,
+          "aliases": [
+            "moraxella",
+            "branhamella"
+          ]
+        },
+        {
+          "text": "Varicella zoster virus",
+          "count": 1,
+          "aliases": [
+            "vzv",
+            "shingles virus",
+            "chickenpox virus",
+            "hhv 3"
+          ]
+        },
+        {
+          "text": "Human herpesvirus 8",
+          "count": 1,
+          "aliases": [
+            "hhv 8",
+            "kshv",
+            "kaposi sarcoma herpesvirus"
+          ]
+        },
+        {
+          "text": "Saccharomyces",
+          "count": 1,
+          "aliases": [
+            "saccharomyces cerevisiae",
+            "brewers yeast"
+          ]
+        },
+        {
+          "text": "Aspergillus",
+          "count": 1,
+          "aliases": [
+            "aspergillus fumigatus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01p7",
+      "prompt": "Name a word that contains the letters \"dent\"",
+      "category": "general",
+      "mustContain": "dent",
+      "answers": [
+        {
+          "text": "Dentist",
+          "count": 217
+        },
+        {
+          "text": "Dental",
+          "count": 100,
+          "aliases": [
+            "dental floss",
+            "dental hygiene",
+            "dental hygienist",
+            "dental care",
+            "dentally"
+          ]
+        },
+        {
+          "text": "Student",
+          "count": 80,
+          "aliases": [
+            "student loans",
+            "studentship",
+            "student body"
+          ]
+        },
+        {
+          "text": "Accident",
+          "count": 75,
+          "aliases": [
+            "accident prone"
+          ]
+        },
+        {
+          "text": "President",
+          "count": 52,
+          "aliases": [
+            "vice president"
+          ]
+        },
+        {
+          "text": "Denture",
+          "count": 50
+        },
+        {
+          "text": "Identity",
+          "count": 40
+        },
+        {
+          "text": "Incident",
+          "count": 30
+        },
+        {
+          "text": "Dent",
+          "count": 28,
+          "aliases": [
+            "harvey dent",
+            "arthur dent"
+          ]
+        },
+        {
+          "text": "Confident",
+          "count": 25,
+          "aliases": [
+            "confidently",
+            "overconfident",
+            "self confident"
+          ]
+        },
+        {
+          "text": "Resident",
+          "count": 22,
+          "aliases": [
+            "resident evil",
+            "nonresident"
+          ]
+        },
+        {
+          "text": "Identify",
+          "count": 18,
+          "aliases": [
+            "identified",
+            "identifying",
+            "identifiable"
+          ]
+        },
+        {
+          "text": "Dentin",
+          "count": 18,
+          "aliases": [
+            "dentine",
+            "dentinal"
+          ]
+        },
+        {
+          "text": "Rodent",
+          "count": 18,
+          "aliases": [
+            "rodentia"
+          ]
+        },
+        {
+          "text": "Evident",
+          "count": 14,
+          "aliases": [
+            "evidently",
+            "self evident"
+          ]
+        },
+        {
+          "text": "Trident",
+          "count": 14,
+          "aliases": [
+            "trident gum"
+          ]
+        },
+        {
+          "text": "Independent",
+          "count": 14,
+          "aliases": [
+            "independently"
+          ]
+        },
+        {
+          "text": "Dentistry",
+          "count": 14
+        },
+        {
+          "text": "Indent",
+          "count": 12,
+          "aliases": [
+            "indented",
+            "indenting"
+          ]
+        },
+        {
+          "text": "Identical",
+          "count": 12,
+          "aliases": [
+            "identically",
+            "identical twins",
+            "nonidentical"
+          ]
+        },
+        {
+          "text": "Dependent",
+          "count": 10,
+          "aliases": [
+            "dependently"
+          ]
+        },
+        {
+          "text": "Accidental",
+          "count": 10,
+          "aliases": [
+            "accidentally",
+            "accidently"
+          ]
+        },
+        {
+          "text": "Dentition",
+          "count": 7
+        },
+        {
+          "text": "Confidential",
+          "count": 7,
+          "aliases": [
+            "confidentiality"
+          ]
+        },
+        {
+          "text": "Credential",
+          "count": 7
+        },
+        {
+          "text": "Indentation",
+          "count": 6
+        },
+        {
+          "text": "Presidential",
+          "count": 6
+        },
+        {
+          "text": "Residential",
+          "count": 5
+        },
+        {
+          "text": "Superintendent",
+          "count": 5
+        },
+        {
+          "text": "Unprecedented",
+          "count": 5
+        },
+        {
+          "text": "Precedent",
+          "count": 5,
+          "aliases": [
+            "precedented"
+          ]
+        },
+        {
+          "text": "Sedentary",
+          "count": 4
+        },
+        {
+          "text": "Incidental",
+          "count": 4,
+          "aliases": [
+            "incidentally"
+          ]
+        },
+        {
+          "text": "Prudent",
+          "count": 4,
+          "aliases": [
+            "prudently"
+          ]
+        },
+        {
+          "text": "Dented",
+          "count": 4,
+          "aliases": [
+            "denting"
+          ]
+        },
+        {
+          "text": "Identification",
+          "count": 4
+        },
+        {
+          "text": "Decadent",
+          "count": 4
+        },
+        {
+          "text": "Strident",
+          "count": 3,
+          "aliases": [
+            "stridently"
+          ]
+        },
+        {
+          "text": "Edentulous",
+          "count": 3,
+          "aliases": [
+            "edentulism"
+          ]
+        },
+        {
+          "text": "Dentifrice",
+          "count": 3
+        },
+        {
+          "text": "Codependent",
+          "count": 3,
+          "aliases": [
+            "co dependent"
+          ]
+        },
+        {
+          "text": "Coincidental",
+          "count": 3,
+          "aliases": [
+            "coincidentally",
+            "coincident"
+          ]
+        },
+        {
+          "text": "Unidentified",
+          "count": 3,
+          "aliases": [
+            "unidentified flying object",
+            "unidentifiable"
+          ]
+        },
+        {
+          "text": "Transcendent",
+          "count": 3,
+          "aliases": [
+            "transcendental"
+          ]
+        },
+        {
+          "text": "Ardent",
+          "count": 3,
+          "aliases": [
+            "ardently"
+          ]
+        },
+        {
+          "text": "Correspondent",
+          "count": 3,
+          "aliases": [
+            "foreign correspondent"
+          ]
+        },
+        {
+          "text": "Respondent",
+          "count": 3,
+          "aliases": [
+            "corespondent"
+          ]
+        },
+        {
+          "text": "Impudent",
+          "count": 2
+        },
+        {
+          "text": "Antecedent",
+          "count": 2
+        },
+        {
+          "text": "Dentate",
+          "count": 2,
+          "aliases": [
+            "dentate gyrus",
+            "dentated"
+          ]
+        },
+        {
+          "text": "Occidental",
+          "count": 2,
+          "aliases": [
+            "occident"
+          ]
+        },
+        {
+          "text": "Prudential",
+          "count": 2
+        },
+        {
+          "text": "Indenture",
+          "count": 2,
+          "aliases": [
+            "indentured"
+          ]
+        },
+        {
+          "text": "Despondent",
+          "count": 2,
+          "aliases": [
+            "despondently"
+          ]
+        },
+        {
+          "text": "Dissident",
+          "count": 2
+        },
+        {
+          "text": "Dentyne",
+          "count": 2,
+          "aliases": [
+            "dentyne ice"
+          ]
+        },
+        {
+          "text": "Interdental",
+          "count": 2,
+          "aliases": [
+            "interdental brush"
+          ]
+        },
+        {
+          "text": "Tendentious",
+          "count": 1
+        },
+        {
+          "text": "Denticle",
+          "count": 1
+        },
+        {
+          "text": "Diffident",
+          "count": 1
+        },
+        {
+          "text": "Imprudent",
+          "count": 1
+        },
+        {
+          "text": "Providential",
+          "count": 1
+        },
+        {
+          "text": "Evidentiary",
+          "count": 1
+        },
+        {
+          "text": "Dentil",
+          "count": 1
+        },
+        {
+          "text": "Mordent",
+          "count": 1
+        },
+        {
+          "text": "Pendent",
+          "count": 1
+        },
+        {
+          "text": "Bident",
+          "count": 1
+        },
+        {
+          "text": "Rodenticide",
+          "count": 1
+        },
+        {
+          "text": "Interdependent",
+          "count": 1
+        },
+        {
+          "text": "Identifier",
+          "count": 1
+        },
+        {
+          "text": "Edentate",
+          "count": 1
+        },
+        {
+          "text": "Resplendent",
+          "count": 1
+        },
+        {
+          "text": "Provident",
+          "count": 1
+        },
+        {
+          "text": "Improvident",
+          "count": 1
+        },
+        {
+          "text": "Labiodental",
+          "count": 1
+        },
+        {
+          "text": "Pendentive",
+          "count": 1
+        },
+        {
+          "text": "Descendent",
+          "count": 1
+        },
+        {
+          "text": "Ascendent",
+          "count": 1
+        },
+        {
+          "text": "Denticulate",
+          "count": 1
+        },
+        {
+          "text": "Identikit",
+          "count": 1
+        },
+        {
+          "text": "Bidentate",
+          "count": 1
+        },
+        {
+          "text": "Tridentate",
+          "count": 1
+        },
+        {
+          "text": "Dentigerous",
+          "count": 1,
+          "aliases": [
+            "dentigerous cyst"
+          ]
+        },
+        {
+          "text": "Dentinogenesis",
+          "count": 1,
+          "aliases": [
+            "dentinogenesis imperfecta"
+          ]
+        },
+        {
+          "text": "Dentoalveolar",
+          "count": 1
+        },
+        {
+          "text": "Dentofacial",
+          "count": 1
+        },
+        {
+          "text": "Dentary",
+          "count": 1
+        },
+        {
+          "text": "Evidential",
+          "count": 1
+        },
+        {
+          "text": "Precedential",
+          "count": 1
+        },
+        {
+          "text": "Tridentine",
+          "count": 1,
+          "aliases": [
+            "tridentine mass"
+          ]
+        },
+        {
+          "text": "Incidentaloma",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

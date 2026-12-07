@@ -1,0 +1,4040 @@
+{
+  "day": 27,
+  "prompts": [
+    {
+      "id": "d27p1",
+      "prompt": "Name something you do in the bathroom to get ready in the morning",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Brush teeth",
+          "aliases": [
+            "brush your teeth",
+            "brushing teeth",
+            "brush",
+            "brushing",
+            "toothbrush",
+            "brush my teeth",
+            "brushing your teeth",
+            "electric toothbrush",
+            "brushing my teeth"
+          ],
+          "count": 244
+        },
+        {
+          "text": "Shower",
+          "aliases": [
+            "showering",
+            "take a shower",
+            "shower up",
+            "have a shower",
+            "cold shower",
+            "body wash",
+            "wash body"
+          ],
+          "count": 175
+        },
+        {
+          "text": "Wash face",
+          "aliases": [
+            "washing face",
+            "wash your face",
+            "face wash",
+            "cleanse",
+            "cleanse face",
+            "wash my face",
+            "facewash",
+            "washing my face"
+          ],
+          "count": 73
+        },
+        {
+          "text": "Shave",
+          "aliases": [
+            "shaving",
+            "shave face",
+            "shave armpits",
+            "shave head",
+            "shaving face"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Use the toilet",
+          "aliases": [
+            "pee",
+            "poop",
+            "go to the bathroom",
+            "toilet",
+            "urinate",
+            "potty",
+            "use the bathroom",
+            "go potty",
+            "take a leak",
+            "number one",
+            "number two",
+            "peeing",
+            "pooping",
+            "poo",
+            "wee",
+            "flush",
+            "sit on the toilet"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Floss",
+          "aliases": [
+            "flossing",
+            "floss teeth",
+            "floss your teeth",
+            "floss my teeth",
+            "flossing my teeth",
+            "flossing teeth"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Brush hair",
+          "aliases": [
+            "comb hair",
+            "comb",
+            "comb your hair",
+            "brushing hair",
+            "hairbrush",
+            "brush your hair",
+            "combing hair",
+            "brush my hair",
+            "comb my hair",
+            "brushing my hair"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Makeup",
+          "aliases": [
+            "put on makeup",
+            "apply makeup",
+            "make-up",
+            "do makeup",
+            "do your makeup",
+            "foundation",
+            "concealer",
+            "eyeliner",
+            "blush",
+            "do my makeup"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Do your hair",
+          "aliases": [
+            "do hair",
+            "style hair",
+            "hair",
+            "fix hair",
+            "hairstyle",
+            "style your hair",
+            "fix your hair",
+            "hair styling",
+            "do my hair",
+            "style my hair",
+            "fix my hair"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Deodorant",
+          "aliases": [
+            "put on deodorant",
+            "antiperspirant",
+            "apply deodorant"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Mouthwash",
+          "aliases": [
+            "rinse",
+            "use mouthwash",
+            "gargle",
+            "listerine",
+            "mouth wash",
+            "gargling"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Moisturize",
+          "aliases": [
+            "moisturizer",
+            "lotion",
+            "face cream",
+            "apply lotion",
+            "moisturise",
+            "moisturiser"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Blow-dry hair",
+          "aliases": [
+            "blow dry",
+            "hair dryer",
+            "blowdry",
+            "dry hair",
+            "blow dryer",
+            "hairdryer"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Skincare",
+          "aliases": [
+            "skin care",
+            "skincare routine",
+            "skin care routine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Wash hair",
+          "aliases": [
+            "shampoo",
+            "washing hair",
+            "shampoo hair"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Bath",
+          "aliases": [
+            "take a bath",
+            "bathe",
+            "bathing"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Look in the mirror",
+          "aliases": [
+            "mirror",
+            "check mirror",
+            "look at yourself",
+            "check yourself out",
+            "check teeth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Get dressed",
+          "aliases": [
+            "dress",
+            "change clothes",
+            "put on clothes",
+            "getting dressed"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Wash hands",
+          "aliases": [
+            "hand washing",
+            "washing hands",
+            "wash your hands",
+            "wash my hands"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Sunscreen",
+          "aliases": [
+            "spf",
+            "sunblock",
+            "apply sunscreen"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tongue scraping",
+          "aliases": [
+            "scrape tongue",
+            "tongue scraper",
+            "clean tongue",
+            "scrape your tongue",
+            "scrape my tongue"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Perfume",
+          "aliases": [
+            "cologne",
+            "fragrance",
+            "spray perfume",
+            "body spray"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Straighten hair",
+          "aliases": [
+            "flat iron",
+            "straightener",
+            "hair straightener",
+            "straightening"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Contacts",
+          "aliases": [
+            "put in contacts",
+            "contact lenses",
+            "insert contacts",
+            "contact lens",
+            "clean contacts"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Take medication",
+          "aliases": [
+            "meds",
+            "take pills",
+            "vitamins",
+            "medicine",
+            "take vitamins",
+            "pills"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Trim beard",
+          "aliases": [
+            "beard trim",
+            "groom beard",
+            "beard",
+            "beard grooming",
+            "comb beard",
+            "beard oil",
+            "trim mustache"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pluck eyebrows",
+          "aliases": [
+            "tweeze",
+            "tweezing",
+            "eyebrows",
+            "do eyebrows",
+            "brows",
+            "tweeze eyebrows",
+            "thread eyebrows"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Weigh yourself",
+          "aliases": [
+            "scale",
+            "weigh in",
+            "step on the scale"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Splash water on face",
+          "aliases": [
+            "splash face",
+            "splash water"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Curl hair",
+          "aliases": [
+            "curling iron",
+            "curler",
+            "curling hair"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Condition hair",
+          "aliases": [
+            "conditioner"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Clip nails",
+          "aliases": [
+            "cut nails",
+            "trim nails",
+            "nails",
+            "nail clipping"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Gel hair",
+          "aliases": [
+            "hair gel",
+            "gel"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pop pimples",
+          "aliases": [
+            "pop zits",
+            "pimple",
+            "popping pimples",
+            "zits"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Exfoliate",
+          "aliases": [
+            "scrub",
+            "face scrub"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Retainer",
+          "aliases": [
+            "take out retainer",
+            "remove retainer",
+            "clean retainer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip balm",
+          "aliases": [
+            "chapstick",
+            "apply lip balm",
+            "chap stick"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Shave legs",
+          "count": 3
+        },
+        {
+          "text": "Brush tongue",
+          "aliases": [
+            "brush your tongue",
+            "brush my tongue"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Clean ears",
+          "aliases": [
+            "ear cleaning",
+            "q-tip",
+            "qtip",
+            "cotton swab"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ponytail",
+          "aliases": [
+            "tie hair",
+            "put hair up",
+            "bun",
+            "hair tie",
+            "tie up hair",
+            "hair ties"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scroll on phone",
+          "aliases": [
+            "phone",
+            "check phone",
+            "scroll",
+            "browse phone",
+            "social media",
+            "read on the toilet",
+            "read"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hairspray",
+          "aliases": [
+            "hair spray"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Toner",
+          "aliases": [
+            "apply toner"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dentures",
+          "aliases": [
+            "put in dentures",
+            "clean dentures"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Water flossing",
+          "aliases": [
+            "waterpik",
+            "water flosser",
+            "water pick"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lipstick",
+          "count": 2
+        },
+        {
+          "text": "Braid hair",
+          "aliases": [
+            "braid"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dry shampoo",
+          "count": 2
+        },
+        {
+          "text": "Sing",
+          "aliases": [
+            "singing",
+            "singing in the shower"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Drink water",
+          "aliases": [
+            "glass of water"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blow nose",
+          "aliases": [
+            "blow your nose",
+            "clear sinuses",
+            "blow my nose"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dry off",
+          "aliases": [
+            "towel off",
+            "towel dry",
+            "dry yourself",
+            "use a towel",
+            "towel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Serum",
+          "aliases": [
+            "face serum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wax",
+          "aliases": [
+            "waxing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Trim nose hair",
+          "aliases": [
+            "nose hair"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mascara",
+          "count": 1
+        },
+        {
+          "text": "Eye drops",
+          "count": 1
+        },
+        {
+          "text": "Put on glasses",
+          "aliases": [
+            "glasses",
+            "clean glasses",
+            "wipe glasses"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Put on jewelry",
+          "aliases": [
+            "jewelry",
+            "jewellery",
+            "put in earrings",
+            "earrings"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Talk to yourself",
+          "aliases": [
+            "pep talk",
+            "affirmations",
+            "positive affirmations",
+            "self talk"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nasal rinse",
+          "aliases": [
+            "neti pot",
+            "saline rinse",
+            "sinus rinse",
+            "nasal spray"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Change tampon",
+          "aliases": [
+            "tampon",
+            "pad",
+            "change pad",
+            "menstrual cup",
+            "period products"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Face mask",
+          "aliases": [
+            "sheet mask",
+            "facial",
+            "clay mask"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whitening strips",
+          "aliases": [
+            "whiten teeth",
+            "teeth whitening",
+            "crest strips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oil pulling",
+          "aliases": [
+            "coconut oil pulling"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p2",
+      "prompt": "Name something in a dental office medical emergency kit",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Oxygen",
+          "aliases": [
+            "oxygen tank",
+            "o2",
+            "o2 tank",
+            "oxygen cylinder",
+            "supplemental oxygen"
+          ],
+          "count": 168
+        },
+        {
+          "text": "Epinephrine",
+          "aliases": [
+            "epi",
+            "adrenaline",
+            "epinephrine 1:1000",
+            "epinephrine ampule",
+            "epinephrine 1:10000",
+            "epinephrine 1:10,000"
+          ],
+          "count": 142
+        },
+        {
+          "text": "EpiPen",
+          "aliases": [
+            "epi pen",
+            "auto-injector",
+            "epinephrine auto-injector",
+            "epinephrine autoinjector",
+            "auvi-q",
+            "autoinjector"
+          ],
+          "count": 98
+        },
+        {
+          "text": "AED",
+          "aliases": [
+            "defibrillator",
+            "defib",
+            "automated external defibrillator",
+            "aed pads",
+            "defibrillator pads"
+          ],
+          "count": 88
+        },
+        {
+          "text": "Nitroglycerin",
+          "aliases": [
+            "nitro",
+            "ntg",
+            "nitrostat",
+            "nitro spray",
+            "nitroglycerine",
+            "nitroglycerin tablets"
+          ],
+          "count": 59
+        },
+        {
+          "text": "Albuterol",
+          "aliases": [
+            "inhaler",
+            "ventolin",
+            "salbutamol",
+            "albuterol inhaler",
+            "bronchodilator",
+            "rescue inhaler",
+            "spacer",
+            "inhaler spacer"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Aspirin",
+          "aliases": [
+            "asa",
+            "chewable aspirin"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Glucose",
+          "aliases": [
+            "oral glucose",
+            "glucose gel",
+            "glucose tablets",
+            "sugar",
+            "sugar packets",
+            "glucose tabs",
+            "insta-glucose",
+            "candy",
+            "hard candy"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Diphenhydramine",
+          "aliases": [
+            "benadryl",
+            "antihistamine"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Naloxone",
+          "aliases": [
+            "narcan"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Ammonia inhalants",
+          "aliases": [
+            "smelling salts",
+            "ammonia",
+            "ammonia capsules",
+            "aromatic ammonia",
+            "ammonia ampules"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Bag valve mask",
+          "aliases": [
+            "ambu bag",
+            "bvm",
+            "bag mask",
+            "ambu",
+            "resuscitation bag",
+            "positive pressure oxygen",
+            "demand valve",
+            "positive pressure ventilation device"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Flumazenil",
+          "aliases": [
+            "romazicon"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Midazolam",
+          "aliases": [
+            "versed"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Atropine",
+          "count": 10
+        },
+        {
+          "text": "Glucagon",
+          "count": 10
+        },
+        {
+          "text": "Orange juice",
+          "aliases": [
+            "juice",
+            "oj",
+            "apple juice",
+            "regular soda",
+            "soda",
+            "juice box",
+            "cola"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Oxygen mask",
+          "aliases": [
+            "non-rebreather",
+            "nonrebreather mask",
+            "non rebreather mask",
+            "face mask",
+            "nrb"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Blood pressure cuff",
+          "aliases": [
+            "bp cuff",
+            "sphygmomanometer",
+            "blood pressure monitor"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Syringes",
+          "aliases": [
+            "needles"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Oropharyngeal airway",
+          "aliases": [
+            "opa",
+            "oral airway",
+            "guedel airway"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Suction",
+          "aliases": [
+            "suction device",
+            "portable suction",
+            "yankauer",
+            "high volume suction",
+            "hve"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Pulse oximeter",
+          "aliases": [
+            "pulse ox",
+            "oximeter"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Stethoscope",
+          "count": 6
+        },
+        {
+          "text": "Ephedrine",
+          "count": 5
+        },
+        {
+          "text": "Hydrocortisone",
+          "aliases": [
+            "solu-cortef",
+            "solucortef"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Glucometer",
+          "aliases": [
+            "glucose meter",
+            "blood sugar meter",
+            "blood glucose meter"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Gloves",
+          "count": 5
+        },
+        {
+          "text": "Pocket mask",
+          "aliases": [
+            "cpr mask",
+            "pocket face mask",
+            "face shield"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nasopharyngeal airway",
+          "aliases": [
+            "npa",
+            "nasal airway",
+            "nasal trumpet"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Magill forceps",
+          "aliases": [
+            "magill",
+            "magills forceps"
+          ],
+          "count": 4
+        },
+        {
+          "text": "IV supplies",
+          "aliases": [
+            "iv",
+            "iv catheter",
+            "iv kit",
+            "iv bag",
+            "iv line",
+            "iv start kit",
+            "butterfly needle"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Diazepam",
+          "aliases": [
+            "valium"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Corticosteroids",
+          "aliases": [
+            "steroids"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Nasal cannula",
+          "aliases": [
+            "cannula"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Laryngoscope",
+          "count": 3
+        },
+        {
+          "text": "Methylprednisolone",
+          "aliases": [
+            "solu-medrol",
+            "solumedrol"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dextrose",
+          "aliases": [
+            "d50",
+            "dextrose 50"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Endotracheal tube",
+          "aliases": [
+            "ett",
+            "et tube",
+            "intubation kit",
+            "breathing tube"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Succinylcholine",
+          "aliases": [
+            "sux",
+            "anectine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Amiodarone",
+          "count": 2
+        },
+        {
+          "text": "Lidocaine",
+          "count": 2
+        },
+        {
+          "text": "Morphine",
+          "count": 2
+        },
+        {
+          "text": "Saline",
+          "aliases": [
+            "normal saline",
+            "iv fluids",
+            "lactated ringers",
+            "ringers lactate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gauze",
+          "count": 2,
+          "aliases": [
+            "gauzes"
+          ]
+        },
+        {
+          "text": "Tourniquet",
+          "count": 2
+        },
+        {
+          "text": "Alcohol wipes",
+          "aliases": [
+            "alcohol swabs",
+            "alcohol pads"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cake icing",
+          "aliases": [
+            "frosting",
+            "icing",
+            "cake frosting"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ice pack",
+          "aliases": [
+            "cold pack"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Laryngeal mask airway",
+          "aliases": [
+            "lma",
+            "i-gel",
+            "igel",
+            "supraglottic airway",
+            "king airway"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dantrolene",
+          "aliases": [
+            "dantrium"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Adenosine",
+          "count": 1
+        },
+        {
+          "text": "Esmolol",
+          "count": 1
+        },
+        {
+          "text": "Labetalol",
+          "count": 1
+        },
+        {
+          "text": "Chlorpheniramine",
+          "aliases": [
+            "chlorphenamine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cricothyrotomy kit",
+          "aliases": [
+            "cric kit",
+            "needle cric",
+            "cricothyroidotomy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Methylene blue",
+          "count": 1
+        },
+        {
+          "text": "CPR board",
+          "aliases": [
+            "backboard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capnograph",
+          "aliases": [
+            "capnography",
+            "etco2",
+            "end tidal co2",
+            "capnometer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cardiac monitor",
+          "aliases": [
+            "ecg monitor",
+            "ekg monitor",
+            "ecg",
+            "ekg",
+            "heart monitor"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Intraosseous needle",
+          "aliases": [
+            "io needle",
+            "ez-io",
+            "intraosseous"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vasopressin",
+          "count": 1
+        },
+        {
+          "text": "Sodium bicarbonate",
+          "aliases": [
+            "bicarb"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Magnesium sulfate",
+          "aliases": [
+            "magnesium"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Phenylephrine",
+          "count": 1
+        },
+        {
+          "text": "Emergency blanket",
+          "aliases": [
+            "blanket",
+            "space blanket",
+            "mylar blanket"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Trauma shears",
+          "aliases": [
+            "scissors",
+            "shears"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ondansetron",
+          "aliases": [
+            "zofran"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p3",
+      "prompt": "Name a food commonly served on a toothpick",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Olives",
+          "aliases": [
+            "martini olive",
+            "green olive",
+            "stuffed olives"
+          ],
+          "count": 189
+        },
+        {
+          "text": "Cheese cubes",
+          "aliases": [
+            "cheese",
+            "cubed cheese",
+            "cheddar",
+            "cheddar cubes",
+            "pepper jack",
+            "colby jack",
+            "cheese chunks",
+            "gouda",
+            "swiss cheese",
+            "feta",
+            "cheese curds",
+            "halloumi",
+            "paneer"
+          ],
+          "count": 147
+        },
+        {
+          "text": "Meatballs",
+          "aliases": [
+            "cocktail meatballs",
+            "swedish meatballs",
+            "teriyaki meatballs",
+            "grape jelly meatballs"
+          ],
+          "count": 88
+        },
+        {
+          "text": "Club sandwich",
+          "aliases": [
+            "sandwich",
+            "sub",
+            "hoagie",
+            "deli sandwich",
+            "triple decker sandwich",
+            "blt",
+            "reuben",
+            "monte cristo",
+            "hoagies"
+          ],
+          "count": 79
+        },
+        {
+          "text": "Cherries",
+          "aliases": [
+            "maraschino cherry",
+            "cocktail cherry"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Shrimp",
+          "aliases": [
+            "shrimp cocktail",
+            "prawns",
+            "coconut shrimp",
+            "cocktail shrimp",
+            "bacon wrapped shrimp"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Pigs in a blanket",
+          "aliases": [
+            "pigs in blankets",
+            "mini hot dogs",
+            "pig in a blanket"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Fruit",
+          "aliases": [
+            "fruit chunks",
+            "fruit kabob",
+            "fruit skewer",
+            "fruit kebab",
+            "fruit pieces",
+            "mango",
+            "kiwi",
+            "apple slices",
+            "banana",
+            "lychee"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Caprese skewers",
+          "aliases": [
+            "caprese",
+            "caprese bites",
+            "mozzarella and tomato",
+            "mozzarella balls",
+            "bocconcini",
+            "tomato and mozzarella",
+            "mozzarella"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Pickles",
+          "aliases": [
+            "gherkin",
+            "cornichon",
+            "pickle spears",
+            "pickled vegetables",
+            "pickled okra"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Little smokies",
+          "aliases": [
+            "cocktail franks",
+            "cocktail sausages",
+            "cocktail weenies",
+            "lil smokies",
+            "vienna sausages",
+            "little smokies sausages",
+            "bacon wrapped smokies",
+            "hot dog bites"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Sliders",
+          "aliases": [
+            "mini burgers"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Cherry tomatoes",
+          "aliases": [
+            "cherry tomato",
+            "tomatoes",
+            "grape tomato",
+            "grape tomatoes",
+            "tomato"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Hors d'oeuvres",
+          "aliases": [
+            "horderves",
+            "appetizers",
+            "canapes",
+            "finger food",
+            "party food"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Pineapple",
+          "aliases": [
+            "pineapple chunks",
+            "ham and pineapple"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Grapes",
+          "count": 12
+        },
+        {
+          "text": "Bacon-wrapped dates",
+          "aliases": [
+            "dates",
+            "devils on horseback",
+            "bacon wrapped figs",
+            "figs"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Sausage",
+          "aliases": [
+            "kielbasa",
+            "sausage bites",
+            "bratwurst"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Salami",
+          "aliases": [
+            "pepperoni",
+            "cured meat",
+            "charcuterie"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Strawberries",
+          "aliases": [
+            "chocolate covered strawberries"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Melon",
+          "aliases": [
+            "cantaloupe",
+            "honeydew",
+            "melon balls",
+            "watermelon"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Bacon-wrapped scallops",
+          "aliases": [
+            "scallops",
+            "bacon scallops"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Bacon",
+          "aliases": [
+            "bacon wrapped"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Pintxos",
+          "aliases": [
+            "pinchos",
+            "tapas"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cocktail onions",
+          "aliases": [
+            "pearl onions",
+            "pickled onions"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Antipasto skewers",
+          "aliases": [
+            "antipasto"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Prosciutto and melon",
+          "aliases": [
+            "prosciutto",
+            "prosciutto melon",
+            "melon and prosciutto",
+            "prosciutto wrapped melon"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ham",
+          "aliases": [
+            "ham cubes",
+            "ham roll",
+            "ham and cheese"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Chicken bites",
+          "aliases": [
+            "chicken nuggets",
+            "chicken",
+            "popcorn chicken",
+            "chicken pieces",
+            "chicken tikka",
+            "teriyaki chicken"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tea sandwiches",
+          "aliases": [
+            "finger sandwiches",
+            "mini sandwiches",
+            "cucumber sandwiches"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Jalapeño poppers",
+          "aliases": [
+            "poppers",
+            "bacon wrapped jalapenos"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Burger",
+          "aliases": [
+            "hamburger"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Marshmallows",
+          "count": 4
+        },
+        {
+          "text": "Pinwheels",
+          "aliases": [
+            "tortilla pinwheels",
+            "pinwheel sandwiches"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cucumber",
+          "aliases": [
+            "cucumber bites",
+            "cucumber slices"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bacon-wrapped water chestnuts",
+          "aliases": [
+            "rumaki",
+            "water chestnuts"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Smoked salmon",
+          "aliases": [
+            "salmon",
+            "lox"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cocktail garnish",
+          "aliases": [
+            "garnish",
+            "lime wedge",
+            "lemon twist",
+            "orange slice",
+            "lemon wedge",
+            "citrus garnish",
+            "bloody mary garnish"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tortellini skewers",
+          "aliases": [
+            "tortellini"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pepperoncini",
+          "aliases": [
+            "banana peppers"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Artichoke hearts",
+          "aliases": [
+            "artichoke"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Food samples",
+          "aliases": [
+            "samples",
+            "free samples",
+            "costco samples",
+            "grocery store samples",
+            "cake samples"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pickle roll-ups",
+          "aliases": [
+            "pickle wraps",
+            "ham pickle roll"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Takoyaki",
+          "count": 2
+        },
+        {
+          "text": "Blueberries",
+          "count": 2
+        },
+        {
+          "text": "Cheese and pineapple",
+          "aliases": [
+            "cheese and pineapple hedgehog",
+            "hedgehog",
+            "pineapple and cheese"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mini skewers",
+          "aliases": [
+            "skewers",
+            "mini kebabs",
+            "kebabs",
+            "cocktail skewers"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gilda",
+          "aliases": [
+            "anchovies"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stuffed peppers",
+          "aliases": [
+            "peppadew",
+            "stuffed peppadews"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pickled herring",
+          "aliases": [
+            "herring",
+            "rollmops"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mushrooms",
+          "aliases": [
+            "marinated mushrooms",
+            "stuffed mushrooms"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chicken satay",
+          "aliases": [
+            "satay"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fish balls",
+          "aliases": [
+            "fishballs"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p4",
+      "prompt": "Name an infectious disease a dental team could be exposed to",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Hepatitis B",
+          "aliases": [
+            "hep b",
+            "hbv",
+            "hepatitis b virus",
+            "hepb"
+          ],
+          "count": 185
+        },
+        {
+          "text": "HIV",
+          "aliases": [
+            "aids",
+            "hiv aids",
+            "human immunodeficiency virus"
+          ],
+          "count": 163
+        },
+        {
+          "text": "Hepatitis C",
+          "aliases": [
+            "hep c",
+            "hcv",
+            "hepatitis c virus",
+            "hepc"
+          ],
+          "count": 109
+        },
+        {
+          "text": "Tuberculosis",
+          "aliases": [
+            "tb",
+            "consumption"
+          ],
+          "count": 89
+        },
+        {
+          "text": "COVID-19",
+          "aliases": [
+            "covid",
+            "coronavirus",
+            "sars-cov-2",
+            "corona",
+            "covid19"
+          ],
+          "count": 78
+        },
+        {
+          "text": "Influenza",
+          "aliases": [
+            "flu"
+          ],
+          "count": 59
+        },
+        {
+          "text": "Herpes",
+          "aliases": [
+            "herpes simplex",
+            "hsv",
+            "cold sores",
+            "hsv-1",
+            "oral herpes",
+            "hsv1",
+            "ocular herpes",
+            "herpes labialis"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Hepatitis",
+          "aliases": [
+            "hep"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Measles",
+          "aliases": [
+            "rubeola"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Common cold",
+          "aliases": [
+            "cold",
+            "rhinovirus"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Chickenpox",
+          "aliases": [
+            "varicella",
+            "chicken pox"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Strep throat",
+          "aliases": [
+            "strep",
+            "streptococcus",
+            "group a strep",
+            "strep a"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Herpetic whitlow",
+          "aliases": [
+            "whitlow"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Mumps",
+          "count": 10
+        },
+        {
+          "text": "MRSA",
+          "aliases": [
+            "methicillin resistant staphylococcus aureus"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Syphilis",
+          "count": 10
+        },
+        {
+          "text": "HPV",
+          "aliases": [
+            "human papillomavirus",
+            "papilloma virus",
+            "warts",
+            "oral warts",
+            "papilloma"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Legionnaires' disease",
+          "aliases": [
+            "legionella",
+            "legionellosis",
+            "legionnaires"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Mononucleosis",
+          "aliases": [
+            "mono",
+            "epstein barr",
+            "ebv",
+            "glandular fever",
+            "kissing disease",
+            "epstein barr virus"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hepatitis A",
+          "aliases": [
+            "hep a",
+            "hav",
+            "hepa"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Shingles",
+          "aliases": [
+            "herpes zoster",
+            "zoster"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pertussis",
+          "aliases": [
+            "whooping cough"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pneumonia",
+          "count": 6,
+          "aliases": [
+            "walking pneumonia",
+            "mycoplasma",
+            "pneumococcus"
+          ]
+        },
+        {
+          "text": "Hand, foot and mouth disease",
+          "aliases": [
+            "hfmd",
+            "hand foot mouth",
+            "coxsackie",
+            "hand foot and mouth",
+            "coxsackievirus"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Rubella",
+          "aliases": [
+            "german measles"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Staph infection",
+          "aliases": [
+            "staph",
+            "staphylococcus",
+            "staphylococcus aureus"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hepatitis D",
+          "aliases": [
+            "hep d",
+            "hdv",
+            "delta hepatitis"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Meningitis",
+          "aliases": [
+            "meningococcal",
+            "meningococcal disease"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Conjunctivitis",
+          "aliases": [
+            "pink eye",
+            "pinkeye"
+          ],
+          "count": 4
+        },
+        {
+          "text": "SARS",
+          "count": 3
+        },
+        {
+          "text": "Cytomegalovirus",
+          "aliases": [
+            "cmv"
+          ],
+          "count": 3
+        },
+        {
+          "text": "CJD",
+          "aliases": [
+            "creutzfeldt jakob disease",
+            "creutzfeldt-jakob",
+            "prion disease",
+            "prions",
+            "mad cow disease",
+            "mad cow"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tetanus",
+          "aliases": [
+            "lockjaw"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Norovirus",
+          "aliases": [
+            "stomach flu",
+            "stomach bug"
+          ],
+          "count": 3
+        },
+        {
+          "text": "RSV",
+          "aliases": [
+            "respiratory syncytial virus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mpox",
+          "aliases": [
+            "monkeypox"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Diphtheria",
+          "count": 2
+        },
+        {
+          "text": "Ebola",
+          "count": 2
+        },
+        {
+          "text": "Pseudomonas",
+          "aliases": [
+            "pseudomonas aeruginosa"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Candidiasis",
+          "aliases": [
+            "thrush",
+            "oral thrush",
+            "candida",
+            "yeast infection"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hepatitis E",
+          "aliases": [
+            "hep e",
+            "hev"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MERS",
+          "count": 1
+        },
+        {
+          "text": "Herpangina",
+          "count": 1
+        },
+        {
+          "text": "Nontuberculous mycobacteria",
+          "aliases": [
+            "ntm",
+            "mycobacterium abscessus",
+            "atypical mycobacteria"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bird flu",
+          "aliases": [
+            "avian flu",
+            "avian influenza",
+            "h5n1"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Swine flu",
+          "aliases": [
+            "h1n1"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Scarlet fever",
+          "count": 1
+        },
+        {
+          "text": "Gonorrhea",
+          "aliases": [
+            "gonococcal",
+            "the clap",
+            "gonorrhoea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Malaria",
+          "count": 1
+        },
+        {
+          "text": "Impetigo",
+          "count": 1
+        },
+        {
+          "text": "C. diff",
+          "aliases": [
+            "c difficile",
+            "clostridioides difficile",
+            "clostridium difficile",
+            "cdiff"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Adenovirus",
+          "count": 1
+        },
+        {
+          "text": "Bronchitis",
+          "count": 1
+        },
+        {
+          "text": "Parvovirus B19",
+          "aliases": [
+            "fifth disease",
+            "parvovirus",
+            "slapped cheek"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p5",
+      "prompt": "Name a candy mostly sold around a holiday",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Candy corn",
+          "aliases": [
+            "candycorn",
+            "indian corn",
+            "harvest corn",
+            "brachs candy corn"
+          ],
+          "count": 203
+        },
+        {
+          "text": "Candy canes",
+          "aliases": [
+            "candycane",
+            "peppermint sticks"
+          ],
+          "count": 156
+        },
+        {
+          "text": "Peeps",
+          "aliases": [
+            "marshmallow peeps",
+            "marshmallow chicks",
+            "marshmallow bunnies"
+          ],
+          "count": 146
+        },
+        {
+          "text": "Cadbury Creme Egg",
+          "aliases": [
+            "creme egg",
+            "cadbury egg",
+            "cream egg",
+            "cadbury cream egg"
+          ],
+          "count": 83
+        },
+        {
+          "text": "Conversation hearts",
+          "aliases": [
+            "sweethearts",
+            "candy hearts",
+            "sweetheart candy",
+            "necco hearts",
+            "message hearts",
+            "valentine hearts",
+            "sweet hearts"
+          ],
+          "count": 74
+        },
+        {
+          "text": "Chocolate bunny",
+          "aliases": [
+            "chocolate rabbit",
+            "easter bunny",
+            "chocolate easter bunny",
+            "hollow chocolate bunny"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Chocolate eggs",
+          "aliases": [
+            "easter eggs",
+            "chocolate easter eggs"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Jelly beans",
+          "aliases": [
+            "jellybeans",
+            "easter jelly beans",
+            "starburst jellybeans"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Mini Eggs",
+          "aliases": [
+            "cadbury mini eggs"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Heart-shaped chocolates",
+          "aliases": [
+            "chocolate hearts",
+            "heart shaped box",
+            "box of chocolates",
+            "valentine chocolates",
+            "heart box",
+            "valentines chocolate",
+            "russell stover",
+            "whitmans sampler"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Reese's eggs",
+          "aliases": [
+            "reeses peanut butter egg",
+            "peanut butter eggs",
+            "reese egg"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Chocolate coins",
+          "aliases": [
+            "gelt",
+            "chocolate gelt",
+            "chanukah gelt",
+            "hanukkah gelt",
+            "gold coins",
+            "chocolate money",
+            "chocolate pennies"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Candy pumpkins",
+          "aliases": [
+            "mellowcreme pumpkins",
+            "pumpkin candy",
+            "mellow creme pumpkins",
+            "harvest mix",
+            "brachs harvest mix"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Peppermint bark",
+          "count": 10
+        },
+        {
+          "text": "Terry's Chocolate Orange",
+          "aliases": [
+            "chocolate orange"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Reese's Trees",
+          "aliases": [
+            "reeses christmas tree"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Ribbon candy",
+          "count": 8
+        },
+        {
+          "text": "Chocolate Santa",
+          "aliases": [
+            "santa chocolate",
+            "chocolate father christmas"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Advent calendar chocolate",
+          "aliases": [
+            "advent calendar",
+            "advent chocolate"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Robin Eggs",
+          "aliases": [
+            "whoppers robin eggs",
+            "malted milk eggs",
+            "robins eggs"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sugar skulls",
+          "aliases": [
+            "calaveras",
+            "calaveras de azucar",
+            "alfenique"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Reese's Pumpkins",
+          "aliases": [
+            "reese pumpkin"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Lindt Gold Bunny",
+          "aliases": [
+            "lindt bunny",
+            "gold bunny"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Fun-size candy bars",
+          "aliases": [
+            "fun size",
+            "mini candy bars",
+            "fun size bars",
+            "halloween candy",
+            "trick or treat candy"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Easter candy",
+          "count": 5
+        },
+        {
+          "text": "Marzipan",
+          "aliases": [
+            "marzipan pigs",
+            "marzipan fruits"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Diwali sweets",
+          "aliases": [
+            "mithai",
+            "ladoo",
+            "laddu",
+            "barfi",
+            "kaju katli",
+            "burfi"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Quality Street",
+          "count": 4
+        },
+        {
+          "text": "Cadbury Caramel Egg",
+          "aliases": [
+            "caramel eggs",
+            "caramel creme egg"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cherry cordials",
+          "aliases": [
+            "chocolate covered cherries",
+            "cordial cherries",
+            "chocolate cherries"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Turrón",
+          "aliases": [
+            "torrone",
+            "christmas nougat",
+            "nougat"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sugar plums",
+          "aliases": [
+            "sugarplums"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Selection box",
+          "count": 3
+        },
+        {
+          "text": "Caramel apples",
+          "aliases": [
+            "candy apples",
+            "toffee apples"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Candy Cane Kisses",
+          "aliases": [
+            "candy cane hershey kisses",
+            "peppermint kisses"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Marshmallow eggs",
+          "count": 3
+        },
+        {
+          "text": "Christmas M&M's",
+          "aliases": [
+            "holiday m&ms",
+            "red and green m&ms"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Reese's Hearts",
+          "aliases": [
+            "reese heart"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Divinity",
+          "count": 2
+        },
+        {
+          "text": "Popcorn balls",
+          "count": 2
+        },
+        {
+          "text": "Celebrations",
+          "count": 2
+        },
+        {
+          "text": "Cadbury Roses",
+          "aliases": [
+            "roses"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Coconut cream eggs",
+          "aliases": [
+            "coconut eggs"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Christmas hard candy",
+          "aliases": [
+            "christmas candy mix",
+            "christmas candy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chocolate turkey",
+          "count": 1
+        },
+        {
+          "text": "Sugar eggs",
+          "aliases": [
+            "panoramic eggs",
+            "panoramic sugar egg",
+            "sugar easter egg"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Candy eyeballs",
+          "aliases": [
+            "gummy eyeballs",
+            "chocolate eyeballs",
+            "eyeball candy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chocolate-covered strawberries",
+          "aliases": [
+            "chocolate dipped strawberries"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cinnamon hearts",
+          "aliases": [
+            "cinnamon imperials",
+            "red hot hearts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sugar mice",
+          "aliases": [
+            "sugar mouse"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rum balls",
+          "aliases": [
+            "bourbon balls"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buckeyes",
+          "aliases": [
+            "peanut butter balls"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coconut nests",
+          "aliases": [
+            "bird nest candy",
+            "chocolate nests",
+            "easter nests"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Passover jelly rings",
+          "aliases": [
+            "jelly rings",
+            "fruit slices",
+            "passover candy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coconut macaroons",
+          "aliases": [
+            "macaroons",
+            "passover macaroons"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p6",
+      "prompt": "Name a term used to describe how a mouth or skin lesion looks",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Ulcer",
+          "aliases": [
+            "ulceration",
+            "ulcerated",
+            "ulcerative",
+            "sore",
+            "aphthous",
+            "canker sore"
+          ],
+          "count": 125
+        },
+        {
+          "text": "Erythematous",
+          "aliases": [
+            "erythema",
+            "red",
+            "redness",
+            "reddish",
+            "hyperemic",
+            "injected"
+          ],
+          "count": 66
+        },
+        {
+          "text": "Macule",
+          "aliases": [
+            "macular",
+            "macula",
+            "spot"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Papule",
+          "aliases": [
+            "papular",
+            "bump"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Vesicle",
+          "aliases": [
+            "vesicular",
+            "blister",
+            "fluid filled"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Nodule",
+          "aliases": [
+            "nodular",
+            "lump"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Bulla",
+          "aliases": [
+            "bullae",
+            "bullous"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Plaque",
+          "count": 30,
+          "aliases": [
+            "plaque like"
+          ]
+        },
+        {
+          "text": "Pustule",
+          "aliases": [
+            "pustular",
+            "pus bump",
+            "pus filled",
+            "pimple"
+          ],
+          "count": 22
+        },
+        {
+          "text": "White",
+          "aliases": [
+            "whitish",
+            "white patch"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Leukoplakia",
+          "aliases": [
+            "leukoplakic"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Pedunculated",
+          "aliases": [
+            "stalk",
+            "on a stalk",
+            "stalked",
+            "pedunculate"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Sessile",
+          "aliases": [
+            "broad based",
+            "broad base"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Patch",
+          "count": 18
+        },
+        {
+          "text": "Erosion",
+          "aliases": [
+            "erosive",
+            "eroded"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Petechiae",
+          "aliases": [
+            "petechial",
+            "petechia"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Verrucous",
+          "aliases": [
+            "warty",
+            "verrucoid",
+            "wart like"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Exophytic",
+          "count": 15
+        },
+        {
+          "text": "Wheal",
+          "aliases": [
+            "weal",
+            "hive",
+            "welt",
+            "urticarial"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Pigmented",
+          "aliases": [
+            "pigmentation",
+            "brown",
+            "dark",
+            "melanotic",
+            "brownish"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Erythroplakia",
+          "aliases": [
+            "erythroplakic"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Papillary",
+          "aliases": [
+            "papillomatous",
+            "finger like",
+            "papilliferous"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Well-circumscribed",
+          "aliases": [
+            "circumscribed",
+            "well defined",
+            "well demarcated",
+            "demarcated",
+            "sharply demarcated",
+            "sharp borders",
+            "well marginated"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cyst",
+          "aliases": [
+            "cystic"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Crusted",
+          "aliases": [
+            "crust",
+            "crusting",
+            "scab",
+            "crusty",
+            "scabbed"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Keratotic",
+          "aliases": [
+            "hyperkeratotic",
+            "keratinized",
+            "hyperkeratosis"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Reticular",
+          "aliases": [
+            "lacy",
+            "lace like",
+            "lacelike",
+            "net like",
+            "reticulated"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Raised",
+          "aliases": [
+            "elevated"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Scaly",
+          "aliases": [
+            "scale",
+            "scaling",
+            "flaky"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Target lesion",
+          "aliases": [
+            "target",
+            "targetoid",
+            "bulls eye",
+            "bullseye",
+            "iris lesion"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Flat",
+          "count": 8
+        },
+        {
+          "text": "Tumor",
+          "aliases": [
+            "mass",
+            "growth",
+            "neoplasm"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ecchymosis",
+          "aliases": [
+            "bruise",
+            "bruising",
+            "ecchymotic"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Fissured",
+          "aliases": [
+            "fissure",
+            "cracked"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hyperpigmented",
+          "count": 6
+        },
+        {
+          "text": "Annular",
+          "aliases": [
+            "ring shaped",
+            "ring"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Irregular",
+          "aliases": [
+            "irregular border",
+            "irregular margins",
+            "ragged"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cauliflower-like",
+          "aliases": [
+            "cauliflower"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Edematous",
+          "aliases": [
+            "swollen",
+            "swelling",
+            "edema",
+            "oedematous"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Atrophic",
+          "aliases": [
+            "atrophy"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Purpura",
+          "aliases": [
+            "purpuric"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Violaceous",
+          "aliases": [
+            "purple",
+            "purplish"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Lichenoid",
+          "count": 5
+        },
+        {
+          "text": "Diffuse",
+          "aliases": [
+            "generalized"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Smooth",
+          "count": 5
+        },
+        {
+          "text": "Endophytic",
+          "count": 4
+        },
+        {
+          "text": "Umbilicated",
+          "aliases": [
+            "umbilication",
+            "navel like"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Wickham striae",
+          "aliases": [
+            "striae",
+            "wickhams striae",
+            "striated"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Localized",
+          "aliases": [
+            "focal"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ill-defined",
+          "aliases": [
+            "poorly defined",
+            "poorly demarcated",
+            "ill demarcated",
+            "indistinct",
+            "diffuse borders"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Crater-like",
+          "aliases": [
+            "cratered",
+            "crater",
+            "punched out"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Rolled borders",
+          "aliases": [
+            "rolled edges",
+            "heaped up borders",
+            "rolled margins",
+            "raised borders",
+            "raised edges"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Necrotic",
+          "aliases": [
+            "necrosis",
+            "slough"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Radiolucent",
+          "aliases": [
+            "radiolucency"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hypopigmented",
+          "count": 3
+        },
+        {
+          "text": "Blue",
+          "aliases": [
+            "bluish"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Yellow",
+          "aliases": [
+            "yellowish"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Translucent",
+          "count": 3,
+          "aliases": [
+            "clear"
+          ]
+        },
+        {
+          "text": "Pearly",
+          "aliases": [
+            "pearly border"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Speckled",
+          "aliases": [
+            "speckled leukoplakia",
+            "erythroleukoplakia"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Serpiginous",
+          "aliases": [
+            "snake like"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Linear",
+          "count": 3
+        },
+        {
+          "text": "Punctate",
+          "aliases": [
+            "pinpoint"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rough",
+          "count": 3
+        },
+        {
+          "text": "Lobulated",
+          "aliases": [
+            "lobular",
+            "multilobular",
+            "multilobulated"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pseudomembranous",
+          "aliases": [
+            "pseudomembrane"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Desquamative",
+          "aliases": [
+            "desquamation",
+            "peeling",
+            "sloughing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Telangiectatic",
+          "aliases": [
+            "telangiectasia"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Vesiculobullous",
+          "count": 3
+        },
+        {
+          "text": "Dome-shaped",
+          "aliases": [
+            "domed",
+            "dome"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Halo",
+          "aliases": [
+            "erythematous halo",
+            "red halo",
+            "halo of erythema"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Abscess",
+          "aliases": [
+            "abscessed",
+            "abscessing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Radiopaque",
+          "aliases": [
+            "radiopacity",
+            "radio opaque"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Black",
+          "aliases": [
+            "blackish"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Circinate",
+          "count": 2
+        },
+        {
+          "text": "Corrugated",
+          "count": 2
+        },
+        {
+          "text": "Cobblestone",
+          "aliases": [
+            "cobblestoning",
+            "pebbly"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mottled",
+          "count": 2
+        },
+        {
+          "text": "Blanching",
+          "aliases": [
+            "blanches",
+            "diascopy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Confluent",
+          "aliases": [
+            "coalescing",
+            "coalescent"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Grouped",
+          "aliases": [
+            "clustered",
+            "herpetiform",
+            "cluster"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Solitary",
+          "aliases": [
+            "single"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Multiple",
+          "count": 2
+        },
+        {
+          "text": "Asymmetrical",
+          "aliases": [
+            "asymmetric",
+            "asymmetry"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hemorrhagic",
+          "aliases": [
+            "bleeding",
+            "blood filled",
+            "blood blister"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Granular",
+          "count": 2
+        },
+        {
+          "text": "Polypoid",
+          "count": 2
+        },
+        {
+          "text": "Fungating",
+          "count": 2
+        },
+        {
+          "text": "Excoriated",
+          "aliases": [
+            "excoriation"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lichenified",
+          "aliases": [
+            "lichenification"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Scar",
+          "aliases": [
+            "scarring"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hyperplastic",
+          "aliases": [
+            "hyperplasia",
+            "hypertrophic"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shiny",
+          "aliases": [
+            "glossy",
+            "glistening"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Velvety",
+          "aliases": [
+            "velvet"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sinus tract",
+          "aliases": [
+            "fistula",
+            "draining sinus",
+            "draining tract",
+            "parulis",
+            "gum boil",
+            "gumboil"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Inflamed",
+          "aliases": [
+            "inflammation",
+            "inflammatory"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Depressed",
+          "aliases": [
+            "depression",
+            "sunken",
+            "indented"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Rash",
+          "aliases": [
+            "eruption",
+            "exanthem"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Geographic",
+          "aliases": [
+            "map like",
+            "maplike",
+            "geographic pattern"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Depigmented",
+          "count": 1
+        },
+        {
+          "text": "Vegetative",
+          "aliases": [
+            "vegetating"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bosselated",
+          "count": 1
+        },
+        {
+          "text": "Symmetrical",
+          "aliases": [
+            "symmetric"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Filiform",
+          "count": 1
+        },
+        {
+          "text": "Satellite lesions",
+          "aliases": [
+            "satellite"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hematoma",
+          "aliases": [
+            "haematoma"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pale",
+          "aliases": [
+            "pallor",
+            "pallid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gray",
+          "aliases": [
+            "grey",
+            "grayish",
+            "greyish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pink",
+          "aliases": [
+            "pinkish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Multilocular",
+          "aliases": [
+            "soap bubble",
+            "honeycomb",
+            "multiloculated"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Unilocular",
+          "count": 1
+        },
+        {
+          "text": "Ground glass",
+          "aliases": [
+            "ground glass appearance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Scalloped",
+          "aliases": [
+            "scalloping"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Friable",
+          "count": 1
+        },
+        {
+          "text": "Exudative",
+          "aliases": [
+            "exudate",
+            "weeping",
+            "oozing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Purulent",
+          "aliases": [
+            "suppurative",
+            "pus",
+            "suppuration"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hairy",
+          "aliases": [
+            "hair like"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Strawberry",
+          "aliases": [
+            "strawberry like"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Depapillated",
+          "aliases": [
+            "bald",
+            "atrophic papillae"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coated",
+          "aliases": [
+            "coating",
+            "furred",
+            "furry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stippled",
+          "aliases": [
+            "stippling",
+            "orange peel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zosteriform",
+          "aliases": [
+            "dermatomal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arcuate",
+          "aliases": [
+            "arc shaped"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Polycyclic",
+          "count": 1
+        },
+        {
+          "text": "Nummular",
+          "aliases": [
+            "coin shaped",
+            "discoid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Guttate",
+          "aliases": [
+            "drop like",
+            "droplike"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Morbilliform",
+          "aliases": [
+            "measles like"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Waxy",
+          "count": 1
+        },
+        {
+          "text": "Flesh-colored",
+          "aliases": [
+            "skin colored",
+            "mucosa colored",
+            "normal colored",
+            "normal color"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Homogeneous",
+          "aliases": [
+            "homogenous",
+            "uniform"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Non-homogeneous",
+          "aliases": [
+            "nonhomogeneous",
+            "heterogeneous",
+            "heterogenous"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d27p7",
+      "prompt": "Name something people spit out",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Gum",
+          "aliases": [
+            "chewing gum",
+            "bubble gum",
+            "bubblegum"
+          ],
+          "count": 233
+        },
+        {
+          "text": "Toothpaste",
+          "aliases": [
+            "tooth paste"
+          ],
+          "count": 136
+        },
+        {
+          "text": "Watermelon seeds",
+          "aliases": [
+            "seeds",
+            "melon seeds"
+          ],
+          "count": 107
+        },
+        {
+          "text": "Mouthwash",
+          "aliases": [
+            "mouth wash",
+            "listerine",
+            "rinse"
+          ],
+          "count": 77
+        },
+        {
+          "text": "Saliva",
+          "aliases": [
+            "spit",
+            "drool",
+            "spittle",
+            "llama spit",
+            "camel spit"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Phlegm",
+          "aliases": [
+            "mucus",
+            "snot",
+            "loogie",
+            "lugie",
+            "hocker",
+            "sputum",
+            "flem",
+            "loogies",
+            "lugies"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Sunflower seeds",
+          "aliases": [
+            "sunflower seed shells",
+            "seed shells",
+            "sunflower shells"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Cherry pits",
+          "aliases": [
+            "pits",
+            "cherry stones",
+            "fruit pits",
+            "prune pits"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Chewing tobacco",
+          "aliases": [
+            "dip",
+            "tobacco",
+            "snuff",
+            "chew",
+            "tobacco juice",
+            "snus"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Bones",
+          "aliases": [
+            "fish bones",
+            "chicken bones"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Olive pits",
+          "count": 15
+        },
+        {
+          "text": "Food",
+          "aliases": [
+            "bad food",
+            "gross food",
+            "nasty food",
+            "baby food"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Blood",
+          "count": 15
+        },
+        {
+          "text": "Water",
+          "aliases": [
+            "pool water"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Wine",
+          "aliases": [
+            "wine tasting",
+            "spit bucket"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Teeth",
+          "aliases": [
+            "loose tooth"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Shells",
+          "aliases": [
+            "peanut shells",
+            "pistachio shells",
+            "nut shells"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Gristle",
+          "aliases": [
+            "fatty bits",
+            "fat",
+            "cartilage"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Medicine",
+          "aliases": [
+            "medication",
+            "bad medicine",
+            "pills",
+            "cough syrup",
+            "bitter pill"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Spit-up",
+          "aliases": [
+            "baby spit up"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Rap bars",
+          "aliases": [
+            "bars",
+            "rhymes",
+            "rap",
+            "lyrics",
+            "verses",
+            "spitting bars",
+            "spit bars",
+            "spit fire"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Salt water",
+          "aliases": [
+            "saltwater rinse",
+            "salt water rinse",
+            "salt rinse",
+            "saltwater"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Citrus seeds",
+          "aliases": [
+            "orange seeds",
+            "lemon seeds",
+            "pips"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Spoiled milk",
+          "aliases": [
+            "sour milk",
+            "bad milk",
+            "milk"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Fluoride",
+          "aliases": [
+            "fluoride rinse",
+            "fluoride treatment"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Popcorn kernels",
+          "aliases": [
+            "kernels",
+            "popcorn",
+            "popcorn hulls"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hair",
+          "count": 4
+        },
+        {
+          "text": "Bugs",
+          "aliases": [
+            "fly",
+            "gnat",
+            "insect"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Candy",
+          "aliases": [
+            "hard candy",
+            "lozenge",
+            "cough drop"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Spit take",
+          "aliases": [
+            "drink"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pacifier",
+          "aliases": [
+            "binky",
+            "dummy",
+            "paci"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Grape seeds",
+          "count": 3
+        },
+        {
+          "text": "Peach pits",
+          "aliases": [
+            "plum pit",
+            "peach stone"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sand",
+          "count": 3
+        },
+        {
+          "text": "Hot food",
+          "aliases": [
+            "too hot"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Oil",
+          "aliases": [
+            "coconut oil",
+            "oil pulling"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Vegetables",
+          "aliases": [
+            "veggies",
+            "broccoli",
+            "brussels sprouts",
+            "mushrooms",
+            "veggie"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Betel juice",
+          "aliases": [
+            "paan",
+            "betel",
+            "betel nut",
+            "paan spit",
+            "gutka"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Coffee",
+          "aliases": [
+            "coffee cupping",
+            "coffee grounds"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fire",
+          "aliases": [
+            "fire breathing"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pomegranate seeds",
+          "count": 2
+        },
+        {
+          "text": "Prophy paste",
+          "aliases": [
+            "polish",
+            "polishing paste"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pumpkin seeds",
+          "aliases": [
+            "pumpkin seed shells",
+            "pepitas"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Eggshell",
+          "aliases": [
+            "egg shell"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chlorhexidine",
+          "aliases": [
+            "peridex",
+            "chx",
+            "chlorhexidine rinse"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "aliases": [
+            "peroxide",
+            "peroxide rinse"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Words",
+          "aliases": [
+            "the truth",
+            "an answer",
+            "insults",
+            "curses",
+            "spit it out"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Venom",
+          "aliases": [
+            "snake venom",
+            "cobra venom",
+            "spitting cobra"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spitballs",
+          "aliases": [
+            "spit ball",
+            "spit wad",
+            "spitwad"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spicy food",
+          "aliases": [
+            "hot sauce",
+            "spicy pepper",
+            "hot pepper",
+            "jalapeno"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sugarcane",
+          "aliases": [
+            "sugar cane",
+            "sugarcane fiber",
+            "sugarcane pulp"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Date pits",
+          "count": 1
+        },
+        {
+          "text": "Lychee seeds",
+          "aliases": [
+            "lychee pits"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Apple seeds",
+          "count": 1
+        },
+        {
+          "text": "Dirt",
+          "aliases": [
+            "mud"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ice",
+          "aliases": [
+            "ice cubes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Toothpick",
+          "count": 1
+        },
+        {
+          "text": "Mouthguard",
+          "aliases": [
+            "mouth guard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Filling",
+          "aliases": [
+            "lost filling",
+            "loose filling",
+            "crown",
+            "broken filling"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tea leaves",
+          "count": 1
+        },
+        {
+          "text": "Grape skins",
+          "count": 1
+        },
+        {
+          "text": "Coca leaves",
+          "aliases": [
+            "coca"
+          ],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

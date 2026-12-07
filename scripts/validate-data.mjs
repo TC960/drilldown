@@ -4,8 +4,9 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { normalize } from '../js/normalize.js';
+import { normalize, baseForm } from '../js/normalize.js';
 import { tierForShare, PROMPTS_PER_DAY } from '../js/tiers.js';
+import { WORDS_FILE, wordListJSON } from './build-words.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'data', 'days');
@@ -41,6 +42,17 @@ for (const file of files) {
     if (seenPrompts.has(np)) errors.push(at(`same prompt as ${seenPrompts.get(np)}`));
     seenPrompts.set(np, file);
 
+    // Optional letter-run rule ("Name a word that contains dent"): every answer
+    // and alias must contain one of the runs, spaces and punctuation ignored.
+    let must = [];
+    if (p.mustContain !== undefined) {
+      const list = Array.isArray(p.mustContain) ? p.mustContain : [p.mustContain];
+      must = list.map((m) => (typeof m === 'string' ? baseForm(m).replace(/ /g, '') : ''));
+      if (!list.length || must.some((m) => !m)) errors.push(at('mustContain must be a non-empty string or array of strings'));
+      must = must.filter(Boolean);
+    }
+    const fits = (s) => !must.length || must.some((m) => baseForm(s).replace(/ /g, '').includes(m));
+
     const answers = Array.isArray(p.answers) ? p.answers : [];
     if (answers.length < 25) errors.push(at(`only ${answers.length} answers (min 25)`));
     const total = answers.reduce((s, a) => s + (a.count || 0), 0);
@@ -53,6 +65,7 @@ for (const file of files) {
       if (!Number.isInteger(a.count) || a.count < 1) errors.push(at(`"${a.text}" count must be an integer >= 1`));
       if (a.aliases !== undefined && !Array.isArray(a.aliases)) errors.push(at(`"${a.text}" aliases must be an array`));
       for (const s of [a.text, ...(a.aliases || [])]) {
+        if (!fits(s)) errors.push(at(`"${s}" (${a.text}) does not contain ${JSON.stringify(p.mustContain)}`));
         const k = normalize(s);
         if (!k) { errors.push(at(`"${a.text}" has an alias that normalizes to empty`)); continue; }
         const owner = keys.get(k);
@@ -66,6 +79,13 @@ for (const file of files) {
       if (tierCounts[t] < n) errors.push(at(`tier ${t} has ${tierCounts[t]} answers (min ${n}); tiers=${tierCounts.slice(1).join('/')}`));
     }
   });
+}
+
+// data/words.json (the engine's real-answer word list) must match the data.
+if (!only.length) {
+  let current = null;
+  try { current = readFileSync(WORDS_FILE, 'utf8'); } catch { current = null; }
+  if (current !== wordListJSON()) errors.push('data/words.json is missing or stale: run node scripts/build-words.mjs');
 }
 
 for (const w of warnings) console.warn('WARN ' + w);

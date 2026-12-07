@@ -1,0 +1,8674 @@
+{
+  "day": 2,
+  "prompts": [
+    {
+      "id": "d02p1",
+      "prompt": "Name a chocolate bar",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Snickers",
+          "count": 158,
+          "aliases": [
+            "snickers bar",
+            "snickers almond",
+            "snickers peanut butter"
+          ]
+        },
+        {
+          "text": "Hershey's",
+          "count": 128,
+          "aliases": [
+            "hersheys bar",
+            "hershey bar",
+            "hersheys milk chocolate",
+            "hersheys milk chocolate bar",
+            "hersheys with almonds",
+            "hersheys almond",
+            "hersheys chocolate bar",
+            "hersheys milk chocolate with almonds"
+          ]
+        },
+        {
+          "text": "Kit Kat",
+          "count": 128,
+          "aliases": [
+            "kitkat",
+            "kit kat bar",
+            "kit kat chunky",
+            "kitkat chunky",
+            "kit kat duos"
+          ]
+        },
+        {
+          "text": "Twix",
+          "count": 74,
+          "aliases": [
+            "twix bar"
+          ]
+        },
+        {
+          "text": "Milky Way",
+          "count": 65,
+          "aliases": [
+            "milkyway",
+            "milky way bar",
+            "milky way midnight"
+          ]
+        },
+        {
+          "text": "Reese's",
+          "count": 36,
+          "aliases": [
+            "reeses peanut butter cups",
+            "reeses cups",
+            "peanut butter cups",
+            "reeses sticks",
+            "reeses bar",
+            "reeses big cup"
+          ]
+        },
+        {
+          "text": "Butterfinger",
+          "count": 34,
+          "aliases": [
+            "butter finger"
+          ]
+        },
+        {
+          "text": "Crunch",
+          "count": 33,
+          "aliases": [
+            "nestle crunch",
+            "crunch bar",
+            "nestle crunch bar"
+          ]
+        },
+        {
+          "text": "3 Musketeers",
+          "count": 32,
+          "aliases": [
+            "three musketeers"
+          ]
+        },
+        {
+          "text": "Cadbury Dairy Milk",
+          "count": 22,
+          "aliases": [
+            "dairy milk",
+            "cadbury",
+            "cadbury milk chocolate",
+            "dairy milk silk",
+            "dairy milk caramel",
+            "cadbury dairy milk caramel",
+            "cadbury bar"
+          ]
+        },
+        {
+          "text": "Toblerone",
+          "count": 22
+        },
+        {
+          "text": "Almond Joy",
+          "count": 16
+        },
+        {
+          "text": "100 Grand",
+          "count": 12,
+          "aliases": [
+            "hundred grand",
+            "100 grand bar",
+            "one hundred grand"
+          ]
+        },
+        {
+          "text": "Baby Ruth",
+          "count": 12,
+          "aliases": [
+            "babe ruth"
+          ]
+        },
+        {
+          "text": "Lindt",
+          "count": 12,
+          "aliases": [
+            "lindt excellence",
+            "lindt bar",
+            "lindor",
+            "lindt chocolate",
+            "lindt excellence bar"
+          ]
+        },
+        {
+          "text": "Mars",
+          "count": 12,
+          "aliases": [
+            "mars bar",
+            "mars chocolate bar"
+          ]
+        },
+        {
+          "text": "Heath",
+          "count": 10,
+          "aliases": [
+            "heath bar"
+          ]
+        },
+        {
+          "text": "Mr. Goodbar",
+          "count": 8,
+          "aliases": [
+            "mister goodbar"
+          ]
+        },
+        {
+          "text": "Ghirardelli",
+          "count": 8,
+          "aliases": [
+            "ghiradelli",
+            "ghirardelli bar",
+            "ghirardelli chocolate"
+          ]
+        },
+        {
+          "text": "Dove",
+          "count": 6,
+          "aliases": [
+            "dove bar",
+            "dove chocolate"
+          ]
+        },
+        {
+          "text": "Milka",
+          "count": 6,
+          "aliases": [
+            "milka bar"
+          ]
+        },
+        {
+          "text": "Aero",
+          "count": 6,
+          "aliases": [
+            "aero bar"
+          ]
+        },
+        {
+          "text": "Kinder Bueno",
+          "count": 6,
+          "aliases": [
+            "bueno"
+          ]
+        },
+        {
+          "text": "Mounds",
+          "count": 6
+        },
+        {
+          "text": "Bounty",
+          "count": 6,
+          "aliases": [
+            "bounty bar"
+          ]
+        },
+        {
+          "text": "Hershey's Cookies 'n' Creme",
+          "count": 6,
+          "aliases": [
+            "cookies n creme",
+            "cookies and cream",
+            "cookies and creme",
+            "cookies n cream",
+            "hersheys cookies and cream"
+          ]
+        },
+        {
+          "text": "Dubai chocolate",
+          "count": 6,
+          "aliases": [
+            "dubai chocolate bar",
+            "fix chocolate",
+            "fix bar",
+            "pistachio chocolate bar"
+          ]
+        },
+        {
+          "text": "Wonka Bar",
+          "count": 5,
+          "aliases": [
+            "wonka",
+            "willy wonka bar",
+            "wonka chocolate"
+          ]
+        },
+        {
+          "text": "Whatchamacallit",
+          "count": 5,
+          "aliases": [
+            "watchamacallit"
+          ]
+        },
+        {
+          "text": "Krackel",
+          "count": 5
+        },
+        {
+          "text": "Ritter Sport",
+          "count": 5,
+          "aliases": [
+            "ritter"
+          ]
+        },
+        {
+          "text": "Coffee Crisp",
+          "count": 5
+        },
+        {
+          "text": "Godiva",
+          "count": 5
+        },
+        {
+          "text": "Tony's Chocolonely",
+          "count": 5,
+          "aliases": [
+            "tonys"
+          ]
+        },
+        {
+          "text": "Symphony",
+          "count": 4,
+          "aliases": [
+            "hersheys symphony"
+          ]
+        },
+        {
+          "text": "Special Dark",
+          "count": 4,
+          "aliases": [
+            "hersheys special dark",
+            "hersheys dark"
+          ]
+        },
+        {
+          "text": "Galaxy",
+          "count": 4,
+          "aliases": [
+            "galaxy bar",
+            "galaxy caramel",
+            "galaxy smooth milk"
+          ]
+        },
+        {
+          "text": "Crunchie",
+          "count": 4
+        },
+        {
+          "text": "Flake",
+          "count": 4,
+          "aliases": [
+            "cadbury flake"
+          ]
+        },
+        {
+          "text": "Caramilk",
+          "count": 4
+        },
+        {
+          "text": "Kinder Chocolate",
+          "count": 4,
+          "aliases": [
+            "kinder",
+            "kinder bar",
+            "kinder chocolate bar",
+            "kinder country",
+            "kinder maxi"
+          ]
+        },
+        {
+          "text": "Oh Henry!",
+          "count": 4
+        },
+        {
+          "text": "Feastables",
+          "count": 4,
+          "aliases": [
+            "mrbeast bar",
+            "mr beast bar",
+            "mr beast chocolate",
+            "mrbeast chocolate"
+          ]
+        },
+        {
+          "text": "Take 5",
+          "count": 3,
+          "aliases": [
+            "take five",
+            "reeses take 5"
+          ]
+        },
+        {
+          "text": "Caramello",
+          "count": 3,
+          "aliases": [
+            "cadbury caramello",
+            "cadbury caramel"
+          ]
+        },
+        {
+          "text": "Wispa",
+          "count": 3
+        },
+        {
+          "text": "Fast Break",
+          "count": 3,
+          "aliases": [
+            "reeses fast break"
+          ]
+        },
+        {
+          "text": "Lion",
+          "count": 3,
+          "aliases": [
+            "lion bar"
+          ]
+        },
+        {
+          "text": "Skor",
+          "count": 3,
+          "aliases": [
+            "skor bar"
+          ]
+        },
+        {
+          "text": "Charleston Chew",
+          "count": 2
+        },
+        {
+          "text": "Nutrageous",
+          "count": 2,
+          "aliases": [
+            "reeses nutrageous"
+          ]
+        },
+        {
+          "text": "Clark Bar",
+          "count": 2,
+          "aliases": [
+            "clark"
+          ]
+        },
+        {
+          "text": "5th Avenue",
+          "count": 2,
+          "aliases": [
+            "fifth avenue"
+          ]
+        },
+        {
+          "text": "Chunky",
+          "count": 2
+        },
+        {
+          "text": "Toffee Crisp",
+          "count": 2
+        },
+        {
+          "text": "Yorkie",
+          "count": 2,
+          "aliases": [
+            "yorkies"
+          ]
+        },
+        {
+          "text": "Twirl",
+          "count": 2
+        },
+        {
+          "text": "Double Decker",
+          "count": 2
+        },
+        {
+          "text": "Fruit & Nut",
+          "count": 2,
+          "aliases": [
+            "cadbury fruit and nut"
+          ]
+        },
+        {
+          "text": "Fry's Turkish Delight",
+          "count": 2,
+          "aliases": [
+            "turkish delight"
+          ]
+        },
+        {
+          "text": "Mr. Big",
+          "count": 2
+        },
+        {
+          "text": "Milkybar",
+          "count": 2,
+          "aliases": [
+            "milky bar",
+            "galak"
+          ]
+        },
+        {
+          "text": "Maltesers",
+          "count": 2,
+          "aliases": [
+            "maltesers teasers",
+            "teasers"
+          ]
+        },
+        {
+          "text": "Zero",
+          "count": 2,
+          "aliases": [
+            "zero bar",
+            "hersheys zero"
+          ]
+        },
+        {
+          "text": "Big Turk",
+          "count": 1
+        },
+        {
+          "text": "Boost",
+          "count": 1
+        },
+        {
+          "text": "Picnic",
+          "count": 1
+        },
+        {
+          "text": "Marathon",
+          "count": 1
+        },
+        {
+          "text": "5 Star",
+          "count": 1,
+          "aliases": [
+            "five star"
+          ]
+        },
+        {
+          "text": "Munch",
+          "count": 1
+        },
+        {
+          "text": "Perk",
+          "count": 1
+        },
+        {
+          "text": "Marabou",
+          "count": 1
+        },
+        {
+          "text": "Hu",
+          "count": 1,
+          "aliases": [
+            "hu chocolate"
+          ]
+        },
+        {
+          "text": "Alter Eco",
+          "count": 1
+        },
+        {
+          "text": "Green & Black's",
+          "count": 1
+        },
+        {
+          "text": "Theo",
+          "count": 1
+        },
+        {
+          "text": "Endangered Species",
+          "count": 1
+        },
+        {
+          "text": "Hershey's Gold",
+          "count": 1
+        },
+        {
+          "text": "Bar None",
+          "count": 1
+        },
+        {
+          "text": "Topic",
+          "count": 1
+        },
+        {
+          "text": "Fudge",
+          "count": 1,
+          "aliases": [
+            "cadbury fudge"
+          ]
+        },
+        {
+          "text": "Time Out",
+          "count": 1
+        },
+        {
+          "text": "Freddo",
+          "count": 1,
+          "aliases": [
+            "cadbury freddo"
+          ]
+        },
+        {
+          "text": "Moro",
+          "count": 1
+        },
+        {
+          "text": "Bournville",
+          "count": 1,
+          "aliases": [
+            "cadbury bournville"
+          ]
+        },
+        {
+          "text": "Whittaker's",
+          "count": 1
+        },
+        {
+          "text": "Starbar",
+          "count": 1,
+          "aliases": [
+            "star bar"
+          ]
+        },
+        {
+          "text": "Curly Wurly",
+          "count": 1
+        },
+        {
+          "text": "Fry's Chocolate Cream",
+          "count": 1,
+          "aliases": [
+            "chocolate cream"
+          ]
+        },
+        {
+          "text": "Ripple",
+          "count": 1,
+          "aliases": [
+            "galaxy ripple"
+          ]
+        },
+        {
+          "text": "Wunderbar",
+          "count": 1
+        },
+        {
+          "text": "Jersey Milk",
+          "count": 1
+        },
+        {
+          "text": "Crispy Crunch",
+          "count": 1
+        },
+        {
+          "text": "Cherry Ripe",
+          "count": 1
+        },
+        {
+          "text": "Violet Crumble",
+          "count": 1
+        },
+        {
+          "text": "Côte d'Or",
+          "count": 1,
+          "aliases": [
+            "cote d or"
+          ]
+        },
+        {
+          "text": "Duplo",
+          "count": 1
+        },
+        {
+          "text": "PB Max",
+          "count": 1
+        },
+        {
+          "text": "Chocolove",
+          "count": 1
+        },
+        {
+          "text": "Lily's",
+          "count": 1,
+          "aliases": [
+            "lilys chocolate"
+          ]
+        },
+        {
+          "text": "Valrhona",
+          "count": 1
+        },
+        {
+          "text": "Cherry Mash",
+          "count": 1
+        },
+        {
+          "text": "Idaho Spud",
+          "count": 1
+        },
+        {
+          "text": "Drifter",
+          "count": 1
+        },
+        {
+          "text": "Breakaway",
+          "count": 1
+        },
+        {
+          "text": "Ghana",
+          "count": 1,
+          "aliases": [
+            "lotte ghana"
+          ]
+        },
+        {
+          "text": "Meiji",
+          "count": 1,
+          "aliases": [
+            "meiji milk chocolate"
+          ]
+        },
+        {
+          "text": "Amul",
+          "count": 1,
+          "aliases": [
+            "amul dark chocolate"
+          ]
+        },
+        {
+          "text": "Scharffen Berger",
+          "count": 1
+        },
+        {
+          "text": "Divine",
+          "count": 1,
+          "aliases": [
+            "divine chocolate"
+          ]
+        },
+        {
+          "text": "Vosges",
+          "count": 1
+        },
+        {
+          "text": "Taza",
+          "count": 1,
+          "aliases": [
+            "taza chocolate"
+          ]
+        },
+        {
+          "text": "Eat-More",
+          "count": 1,
+          "aliases": [
+            "eat more"
+          ]
+        },
+        {
+          "text": "Sweet Marie",
+          "count": 1
+        },
+        {
+          "text": "Hershey's Air Delight",
+          "count": 1,
+          "aliases": [
+            "air delight"
+          ]
+        },
+        {
+          "text": "Cadbury Wholenut",
+          "count": 1,
+          "aliases": [
+            "wholenut"
+          ]
+        },
+        {
+          "text": "Old Gold",
+          "count": 1,
+          "aliases": [
+            "cadbury old gold"
+          ]
+        },
+        {
+          "text": "Cadbury Top Deck",
+          "count": 1,
+          "aliases": [
+            "top deck"
+          ]
+        },
+        {
+          "text": "Polar",
+          "count": 1,
+          "aliases": [
+            "polar bar"
+          ]
+        },
+        {
+          "text": "Peppermint Crisp",
+          "count": 1
+        },
+        {
+          "text": "Lunch Bar",
+          "count": 1
+        },
+        {
+          "text": "Tex",
+          "count": 1,
+          "aliases": [
+            "tex bar"
+          ]
+        },
+        {
+          "text": "Cadbury Dairy Milk Oreo",
+          "count": 1,
+          "aliases": [
+            "dairy milk oreo",
+            "cadbury oreo"
+          ]
+        },
+        {
+          "text": "Snickers Crisper",
+          "count": 1,
+          "aliases": [
+            "crisper"
+          ]
+        },
+        {
+          "text": "Milky Way Simply Caramel",
+          "count": 1,
+          "aliases": [
+            "simply caramel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p2",
+      "prompt": "Name a structure you can see when you look inside someone's mouth",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Teeth",
+          "count": 246,
+          "aliases": [
+            "pearly whites",
+            "chompers",
+            "teefs"
+          ]
+        },
+        {
+          "text": "Tongue",
+          "count": 200,
+          "aliases": [
+            "tounge",
+            "tung"
+          ]
+        },
+        {
+          "text": "Uvula",
+          "count": 100,
+          "aliases": [
+            "hangy ball",
+            "dangly thing",
+            "punching bag",
+            "uvala",
+            "dangly ball",
+            "hangy thing"
+          ]
+        },
+        {
+          "text": "Gums",
+          "count": 85,
+          "aliases": [
+            "gingiva",
+            "gingivae",
+            "gumline",
+            "gum line",
+            "gum tissue"
+          ]
+        },
+        {
+          "text": "Tonsils",
+          "count": 64,
+          "aliases": [
+            "palatine tonsils"
+          ]
+        },
+        {
+          "text": "Palate",
+          "count": 33,
+          "aliases": [
+            "roof of the mouth",
+            "roof of mouth",
+            "roof"
+          ]
+        },
+        {
+          "text": "Lips",
+          "count": 32,
+          "aliases": [
+            "vermilion",
+            "vermilion border"
+          ]
+        },
+        {
+          "text": "Throat",
+          "count": 32,
+          "aliases": [
+            "back of the throat",
+            "back of throat"
+          ]
+        },
+        {
+          "text": "Papillae",
+          "count": 18,
+          "aliases": [
+            "papilla",
+            "taste buds",
+            "tongue papillae",
+            "fungiform papillae",
+            "filiform papillae",
+            "tongue bumps"
+          ]
+        },
+        {
+          "text": "Soft palate",
+          "count": 17,
+          "aliases": [
+            "velum"
+          ]
+        },
+        {
+          "text": "Cheeks",
+          "count": 17,
+          "aliases": [
+            "inside of cheeks",
+            "inner cheek",
+            "inside of the cheek"
+          ]
+        },
+        {
+          "text": "Frenulum",
+          "count": 12,
+          "aliases": [
+            "frenum",
+            "frenula"
+          ]
+        },
+        {
+          "text": "Molars",
+          "count": 12,
+          "aliases": [
+            "back teeth"
+          ]
+        },
+        {
+          "text": "Hard palate",
+          "count": 10
+        },
+        {
+          "text": "Incisors",
+          "count": 6,
+          "aliases": [
+            "front teeth"
+          ]
+        },
+        {
+          "text": "Canines",
+          "count": 5,
+          "aliases": [
+            "cuspid",
+            "eye teeth",
+            "fangs"
+          ]
+        },
+        {
+          "text": "Wisdom teeth",
+          "count": 5,
+          "aliases": [
+            "third molars"
+          ]
+        },
+        {
+          "text": "Fillings",
+          "count": 5
+        },
+        {
+          "text": "Braces",
+          "count": 5
+        },
+        {
+          "text": "Rugae",
+          "count": 5,
+          "aliases": [
+            "palatal rugae",
+            "ridges on the roof of the mouth"
+          ]
+        },
+        {
+          "text": "Floor of the mouth",
+          "count": 5,
+          "aliases": [
+            "floor of mouth",
+            "mouth floor",
+            "under the tongue"
+          ]
+        },
+        {
+          "text": "Premolars",
+          "count": 4,
+          "aliases": [
+            "bicuspid"
+          ]
+        },
+        {
+          "text": "Oropharynx",
+          "count": 4,
+          "aliases": [
+            "pharynx"
+          ]
+        },
+        {
+          "text": "Lingual frenulum",
+          "count": 4,
+          "aliases": [
+            "lingual frenum",
+            "tongue tie"
+          ]
+        },
+        {
+          "text": "Tonsillar pillars",
+          "count": 4,
+          "aliases": [
+            "pillars",
+            "faucial pillars"
+          ]
+        },
+        {
+          "text": "Alveolar ridge",
+          "count": 4,
+          "aliases": [
+            "ridge",
+            "gum ridge",
+            "alveolar process"
+          ]
+        },
+        {
+          "text": "Epiglottis",
+          "count": 4
+        },
+        {
+          "text": "Oral mucosa",
+          "count": 4,
+          "aliases": [
+            "mucosa",
+            "mucous membrane"
+          ]
+        },
+        {
+          "text": "Labial frenulum",
+          "count": 3,
+          "aliases": [
+            "labial frenum",
+            "maxillary frenum",
+            "upper lip frenulum"
+          ]
+        },
+        {
+          "text": "Crowns",
+          "count": 3
+        },
+        {
+          "text": "Enamel",
+          "count": 3
+        },
+        {
+          "text": "Buccal mucosa",
+          "count": 3
+        },
+        {
+          "text": "Baby teeth",
+          "count": 3,
+          "aliases": [
+            "primary teeth",
+            "milk teeth",
+            "deciduous teeth"
+          ]
+        },
+        {
+          "text": "Mandibular torus",
+          "count": 3,
+          "aliases": [
+            "torus",
+            "tori",
+            "torus mandibularis",
+            "mandibular tori"
+          ]
+        },
+        {
+          "text": "Parotid papilla",
+          "count": 3,
+          "aliases": [
+            "stensens duct",
+            "parotid duct",
+            "stenson duct",
+            "parotid duct opening"
+          ]
+        },
+        {
+          "text": "Vestibule",
+          "count": 3,
+          "aliases": [
+            "oral vestibule",
+            "buccal vestibule"
+          ]
+        },
+        {
+          "text": "Sublingual veins",
+          "count": 3,
+          "aliases": [
+            "veins under the tongue",
+            "lingual veins"
+          ]
+        },
+        {
+          "text": "Torus palatinus",
+          "count": 2,
+          "aliases": [
+            "palatal torus"
+          ]
+        },
+        {
+          "text": "Sublingual caruncle",
+          "count": 2,
+          "aliases": [
+            "caruncle",
+            "sublingual papilla",
+            "submandibular duct opening"
+          ]
+        },
+        {
+          "text": "Submandibular duct",
+          "count": 2,
+          "aliases": [
+            "whartons duct"
+          ]
+        },
+        {
+          "text": "Incisive papilla",
+          "count": 2,
+          "aliases": [
+            "palatine papilla"
+          ]
+        },
+        {
+          "text": "Circumvallate papillae",
+          "count": 2,
+          "aliases": [
+            "vallate papillae",
+            "circumvallate papilla"
+          ]
+        },
+        {
+          "text": "Retromolar pad",
+          "count": 2,
+          "aliases": [
+            "retromolar trigone",
+            "retromolar area"
+          ]
+        },
+        {
+          "text": "Maxillary tuberosity",
+          "count": 2,
+          "aliases": [
+            "tuberosity"
+          ]
+        },
+        {
+          "text": "Linea alba",
+          "count": 2
+        },
+        {
+          "text": "Palatoglossal arch",
+          "count": 2,
+          "aliases": [
+            "anterior pillar",
+            "anterior tonsillar pillar"
+          ]
+        },
+        {
+          "text": "Palatopharyngeal arch",
+          "count": 2,
+          "aliases": [
+            "posterior pillar",
+            "posterior tonsillar pillar"
+          ]
+        },
+        {
+          "text": "Fauces",
+          "count": 2,
+          "aliases": [
+            "isthmus of fauces",
+            "oropharyngeal isthmus"
+          ]
+        },
+        {
+          "text": "Interdental papilla",
+          "count": 2,
+          "aliases": [
+            "interdental papillae"
+          ]
+        },
+        {
+          "text": "Pterygomandibular raphe",
+          "count": 2,
+          "aliases": [
+            "pterygomandibular fold"
+          ]
+        },
+        {
+          "text": "Posterior pharyngeal wall",
+          "count": 2,
+          "aliases": [
+            "back wall of the throat"
+          ]
+        },
+        {
+          "text": "Lingual tonsil",
+          "count": 2
+        },
+        {
+          "text": "Cusps",
+          "count": 2
+        },
+        {
+          "text": "Fordyce granules",
+          "count": 2,
+          "aliases": [
+            "fordyce spots"
+          ]
+        },
+        {
+          "text": "Saliva",
+          "count": 2,
+          "aliases": [
+            "spit",
+            "drool",
+            "salivary pool"
+          ]
+        },
+        {
+          "text": "Sublingual fold",
+          "count": 1,
+          "aliases": [
+            "plica sublingualis",
+            "sublingual gland"
+          ]
+        },
+        {
+          "text": "Plica fimbriata",
+          "count": 1,
+          "aliases": [
+            "fimbriated fold"
+          ]
+        },
+        {
+          "text": "Foliate papillae",
+          "count": 1
+        },
+        {
+          "text": "Median sulcus",
+          "count": 1,
+          "aliases": [
+            "midline groove",
+            "median lingual sulcus"
+          ]
+        },
+        {
+          "text": "Fovea palatini",
+          "count": 1,
+          "aliases": [
+            "foveae palatini"
+          ]
+        },
+        {
+          "text": "Mucogingival junction",
+          "count": 1,
+          "aliases": [
+            "mgj"
+          ]
+        },
+        {
+          "text": "Attached gingiva",
+          "count": 1
+        },
+        {
+          "text": "Dorsum of the tongue",
+          "count": 1,
+          "aliases": [
+            "dorsum",
+            "tongue dorsum"
+          ]
+        },
+        {
+          "text": "Labial mucosa",
+          "count": 1,
+          "aliases": [
+            "inner lip",
+            "inside of lip",
+            "inside of the lip"
+          ]
+        },
+        {
+          "text": "Free gingiva",
+          "count": 1,
+          "aliases": [
+            "marginal gingiva",
+            "gingival margin"
+          ]
+        },
+        {
+          "text": "Palatine raphe",
+          "count": 1,
+          "aliases": [
+            "median palatine raphe",
+            "midline raphe",
+            "palatal raphe"
+          ]
+        },
+        {
+          "text": "Buccal frenulum",
+          "count": 1,
+          "aliases": [
+            "buccal frenum"
+          ]
+        },
+        {
+          "text": "Mucobuccal fold",
+          "count": 1,
+          "aliases": [
+            "vestibular fold",
+            "mucolabial fold"
+          ]
+        },
+        {
+          "text": "Labial commissure",
+          "count": 1,
+          "aliases": [
+            "commissure",
+            "corner of the mouth",
+            "corners of the mouth"
+          ]
+        },
+        {
+          "text": "Underside of the tongue",
+          "count": 1,
+          "aliases": [
+            "ventral tongue",
+            "ventral surface of the tongue",
+            "underside of tongue"
+          ]
+        },
+        {
+          "text": "Lateral border of the tongue",
+          "count": 1,
+          "aliases": [
+            "lateral tongue",
+            "side of the tongue",
+            "sides of the tongue"
+          ]
+        },
+        {
+          "text": "Sulcus terminalis",
+          "count": 1,
+          "aliases": [
+            "terminal sulcus"
+          ]
+        },
+        {
+          "text": "Foramen cecum",
+          "count": 1,
+          "aliases": [
+            "foramen caecum"
+          ]
+        },
+        {
+          "text": "Buccal exostoses",
+          "count": 1,
+          "aliases": [
+            "exostosis",
+            "exostoses",
+            "buccal exostosis"
+          ]
+        },
+        {
+          "text": "Dentures",
+          "count": 1,
+          "aliases": [
+            "partial denture"
+          ]
+        },
+        {
+          "text": "Dental bridge",
+          "count": 1,
+          "aliases": [
+            "bridge",
+            "bridgework"
+          ]
+        },
+        {
+          "text": "Plaque",
+          "count": 1,
+          "aliases": [
+            "tartar",
+            "calculus",
+            "dental plaque"
+          ]
+        },
+        {
+          "text": "Cavities",
+          "count": 1,
+          "aliases": [
+            "cavity",
+            "caries",
+            "decay",
+            "tooth decay"
+          ]
+        },
+        {
+          "text": "Salivary duct openings",
+          "count": 1,
+          "aliases": [
+            "salivary glands",
+            "salivary gland",
+            "salivary ducts",
+            "saliva ducts"
+          ]
+        },
+        {
+          "text": "Tonsillar crypts",
+          "count": 1,
+          "aliases": [
+            "tonsil crypts",
+            "tonsil stones",
+            "tonsilloliths"
+          ]
+        },
+        {
+          "text": "Cingulum",
+          "count": 1
+        },
+        {
+          "text": "Grooves and fissures",
+          "count": 1,
+          "aliases": [
+            "fissures",
+            "grooves",
+            "pits and fissures",
+            "pits"
+          ]
+        },
+        {
+          "text": "Marginal ridges",
+          "count": 1,
+          "aliases": [
+            "marginal ridge"
+          ]
+        },
+        {
+          "text": "Diastema",
+          "count": 1,
+          "aliases": [
+            "gap between teeth",
+            "gap teeth",
+            "tooth gap"
+          ]
+        },
+        {
+          "text": "Mamelons",
+          "count": 1,
+          "aliases": [
+            "mamelon"
+          ]
+        },
+        {
+          "text": "Tip of the tongue",
+          "count": 1,
+          "aliases": [
+            "apex of the tongue",
+            "tongue tip"
+          ]
+        },
+        {
+          "text": "Tongue piercing",
+          "count": 1,
+          "aliases": [
+            "piercing",
+            "tongue ring"
+          ]
+        },
+        {
+          "text": "Retainer",
+          "count": 1,
+          "aliases": [
+            "retainers",
+            "permanent retainer",
+            "bonded retainer"
+          ]
+        },
+        {
+          "text": "Implants",
+          "count": 1,
+          "aliases": [
+            "implant",
+            "dental implant"
+          ]
+        },
+        {
+          "text": "Sealants",
+          "count": 1,
+          "aliases": [
+            "sealant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p3",
+      "prompt": "Name a famous bridge (not the dental kind)",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Golden Gate Bridge",
+          "count": 170,
+          "aliases": [
+            "golden gate",
+            "ggb",
+            "golden gate bridge san francisco",
+            "golden bridge sf",
+            "sf bridge",
+            "san francisco bridge",
+            "san francisco"
+          ]
+        },
+        {
+          "text": "Brooklyn Bridge",
+          "count": 125,
+          "aliases": [
+            "brooklyn"
+          ]
+        },
+        {
+          "text": "London Bridge",
+          "count": 70,
+          "aliases": [
+            "london bridge arizona",
+            "lake havasu bridge",
+            "london",
+            "lake havasu"
+          ]
+        },
+        {
+          "text": "Tower Bridge",
+          "count": 63,
+          "aliases": [
+            "tower"
+          ]
+        },
+        {
+          "text": "Sydney Harbour Bridge",
+          "count": 39,
+          "aliases": [
+            "sydney harbor bridge",
+            "harbour bridge",
+            "harbor bridge",
+            "sydney bridge",
+            "coathanger",
+            "sydney harbour",
+            "sydney harbor",
+            "harbour",
+            "harbor",
+            "sydney"
+          ]
+        },
+        {
+          "text": "Bay Bridge",
+          "count": 33,
+          "aliases": [
+            "san francisco oakland bay bridge",
+            "oakland bay bridge",
+            "sf bay bridge",
+            "san francisco oakland bay",
+            "oakland bay",
+            "sf bay"
+          ]
+        },
+        {
+          "text": "George Washington Bridge",
+          "count": 32,
+          "aliases": [
+            "gwb",
+            "george washington"
+          ]
+        },
+        {
+          "text": "Ponte Vecchio",
+          "count": 20,
+          "aliases": [
+            "Ponte Vecchio bridge"
+          ]
+        },
+        {
+          "text": "Rialto Bridge",
+          "count": 18,
+          "aliases": [
+            "rialto",
+            "ponte di rialto"
+          ]
+        },
+        {
+          "text": "Mackinac Bridge",
+          "count": 18,
+          "aliases": [
+            "mighty mac",
+            "mackinac",
+            "mackinaw bridge",
+            "mackinaw",
+            "big mac bridge",
+            "big mac"
+          ]
+        },
+        {
+          "text": "Bridge of Sighs",
+          "count": 6,
+          "aliases": [
+            "ponte dei sospiri"
+          ]
+        },
+        {
+          "text": "Tacoma Narrows Bridge",
+          "count": 6,
+          "aliases": [
+            "galloping gertie",
+            "tacoma narrows"
+          ]
+        },
+        {
+          "text": "Charles Bridge",
+          "count": 6,
+          "aliases": [
+            "karluv most",
+            "prague bridge",
+            "charles",
+            "prague"
+          ]
+        },
+        {
+          "text": "Verrazzano-Narrows Bridge",
+          "count": 6,
+          "aliases": [
+            "verrazzano",
+            "verrazano",
+            "verrazano bridge",
+            "verrazzano bridge",
+            "verrazano narrows bridge",
+            "verrazzano narrows",
+            "verrazano narrows"
+          ]
+        },
+        {
+          "text": "Millau Viaduct",
+          "count": 5,
+          "aliases": [
+            "millau bridge",
+            "millau",
+            "viaduc de millau",
+            "Millau Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Edmund Pettus Bridge",
+          "count": 5,
+          "aliases": [
+            "pettus bridge",
+            "edmund pettus",
+            "selma bridge",
+            "pettus",
+            "selma"
+          ]
+        },
+        {
+          "text": "Seven Mile Bridge",
+          "count": 4,
+          "aliases": [
+            "7 mile bridge",
+            "overseas highway",
+            "overseas highway bridge",
+            "keys bridge",
+            "seven mile",
+            "7 mile",
+            "keys"
+          ]
+        },
+        {
+          "text": "Sunshine Skyway Bridge",
+          "count": 4,
+          "aliases": [
+            "sunshine skyway",
+            "skyway bridge",
+            "bob graham sunshine skyway",
+            "tampa bridge",
+            "skyway",
+            "tampa"
+          ]
+        },
+        {
+          "text": "Manhattan Bridge",
+          "count": 4,
+          "aliases": [
+            "manhattan"
+          ]
+        },
+        {
+          "text": "Rainbow Bridge",
+          "count": 4,
+          "aliases": [
+            "rainbow bridge niagara",
+            "rainbow bridge tokyo",
+            "rainbow"
+          ]
+        },
+        {
+          "text": "Francis Scott Key Bridge",
+          "count": 4,
+          "aliases": [
+            "key bridge",
+            "francis scott key",
+            "baltimore bridge",
+            "baltimore key bridge",
+            "baltimore",
+            "baltimore key"
+          ]
+        },
+        {
+          "text": "Forth Bridge",
+          "count": 3,
+          "aliases": [
+            "forth rail bridge",
+            "forth",
+            "forth rail"
+          ]
+        },
+        {
+          "text": "Millennium Bridge",
+          "count": 3,
+          "aliases": [
+            "london millennium bridge",
+            "wobbly bridge",
+            "millennium footbridge",
+            "millennium",
+            "london millennium",
+            "wobbly"
+          ]
+        },
+        {
+          "text": "Pont Neuf",
+          "count": 3,
+          "aliases": [
+            "Pont Neuf bridge"
+          ]
+        },
+        {
+          "text": "Chesapeake Bay Bridge",
+          "count": 3,
+          "aliases": [
+            "chesapeake",
+            "chesapeake bay"
+          ]
+        },
+        {
+          "text": "Lake Pontchartrain Causeway",
+          "count": 3,
+          "aliases": [
+            "pontchartrain causeway",
+            "causeway",
+            "Lake Pontchartrain Causeway bridge"
+          ]
+        },
+        {
+          "text": "Akashi Kaikyo Bridge",
+          "count": 3,
+          "aliases": [
+            "akashi kaikyo",
+            "pearl bridge",
+            "akashi bridge",
+            "pearl",
+            "akashi"
+          ]
+        },
+        {
+          "text": "Øresund Bridge",
+          "count": 3,
+          "aliases": [
+            "oresund bridge",
+            "oresund",
+            "oresundsbron",
+            "resund"
+          ]
+        },
+        {
+          "text": "Westminster Bridge",
+          "count": 3,
+          "aliases": [
+            "westminster"
+          ]
+        },
+        {
+          "text": "Clifton Suspension Bridge",
+          "count": 3,
+          "aliases": [
+            "clifton bridge",
+            "clifton suspension",
+            "clifton"
+          ]
+        },
+        {
+          "text": "Chain Bridge",
+          "count": 3,
+          "aliases": [
+            "szechenyi chain bridge",
+            "szechenyi bridge",
+            "budapest chain bridge",
+            "chain",
+            "szechenyi chain",
+            "szechenyi",
+            "budapest chain"
+          ]
+        },
+        {
+          "text": "Stari Most",
+          "count": 3,
+          "aliases": [
+            "mostar bridge",
+            "old bridge mostar",
+            "Stari Most bridge",
+            "mostar"
+          ]
+        },
+        {
+          "text": "Pont du Gard",
+          "count": 3,
+          "aliases": [
+            "Pont du Gard bridge"
+          ]
+        },
+        {
+          "text": "Howrah Bridge",
+          "count": 3,
+          "aliases": [
+            "rabindra setu",
+            "howrah"
+          ]
+        },
+        {
+          "text": "New River Gorge Bridge",
+          "count": 3,
+          "aliases": [
+            "new river gorge"
+          ]
+        },
+        {
+          "text": "Bixby Creek Bridge",
+          "count": 3,
+          "aliases": [
+            "bixby bridge",
+            "bixby creek",
+            "bixby"
+          ]
+        },
+        {
+          "text": "Coronado Bridge",
+          "count": 3,
+          "aliases": [
+            "san diego coronado bridge",
+            "coronado bay bridge",
+            "coronado",
+            "san diego coronado",
+            "coronado bay"
+          ]
+        },
+        {
+          "text": "Lions Gate Bridge",
+          "count": 3,
+          "aliases": [
+            "lions gate"
+          ]
+        },
+        {
+          "text": "Confederation Bridge",
+          "count": 3,
+          "aliases": [
+            "confederation"
+          ]
+        },
+        {
+          "text": "Capilano Suspension Bridge",
+          "count": 3,
+          "aliases": [
+            "capilano",
+            "capilano suspension"
+          ]
+        },
+        {
+          "text": "Williamsburg Bridge",
+          "count": 3,
+          "aliases": [
+            "williamsburg"
+          ]
+        },
+        {
+          "text": "Queensboro Bridge",
+          "count": 3,
+          "aliases": [
+            "59th street bridge",
+            "ed koch queensboro bridge",
+            "queensborough bridge",
+            "queensboro",
+            "59th street",
+            "ed koch queensboro",
+            "queensborough"
+          ]
+        },
+        {
+          "text": "Tappan Zee Bridge",
+          "count": 3,
+          "aliases": [
+            "tappan zee",
+            "mario cuomo bridge",
+            "mario cuomo"
+          ]
+        },
+        {
+          "text": "Bridge on the River Kwai",
+          "count": 3,
+          "aliases": [
+            "river kwai bridge",
+            "kwai bridge",
+            "death railway bridge",
+            "river kwai",
+            "kwai",
+            "death railway"
+          ]
+        },
+        {
+          "text": "Glenfinnan Viaduct",
+          "count": 3,
+          "aliases": [
+            "harry potter bridge",
+            "glenfinnan",
+            "Glenfinnan Viaduct bridge",
+            "harry potter"
+          ]
+        },
+        {
+          "text": "Ambassador Bridge",
+          "count": 3,
+          "aliases": [
+            "ambassador"
+          ]
+        },
+        {
+          "text": "Golden Bridge",
+          "count": 3,
+          "aliases": [
+            "cau vang",
+            "hands bridge",
+            "golden bridge vietnam",
+            "hands"
+          ]
+        },
+        {
+          "text": "Hong Kong-Zhuhai-Macau Bridge",
+          "count": 3,
+          "aliases": [
+            "hzmb",
+            "hong kong zhuhai macao bridge",
+            "hong kong bridge",
+            "hong kong zhuhai macau",
+            "hong kong zhuhai macao",
+            "hong kong"
+          ]
+        },
+        {
+          "text": "Zhangjiajie Glass Bridge",
+          "count": 3,
+          "aliases": [
+            "glass bridge",
+            "zhangjiajie",
+            "china glass bridge",
+            "zhangjiajie glass",
+            "glass",
+            "china glass"
+          ]
+        },
+        {
+          "text": "Kapellbrücke",
+          "count": 3,
+          "aliases": [
+            "chapel bridge",
+            "lucerne bridge",
+            "Kapellbrücke bridge",
+            "chapel",
+            "lucerne"
+          ]
+        },
+        {
+          "text": "25 de Abril Bridge",
+          "count": 3,
+          "aliases": [
+            "ponte 25 de abril",
+            "april 25th bridge",
+            "25 de abril",
+            "april 25th"
+          ]
+        },
+        {
+          "text": "Bosphorus Bridge",
+          "count": 3,
+          "aliases": [
+            "15 july martyrs bridge",
+            "bosporus bridge",
+            "bosphorus",
+            "15 july martyrs",
+            "bosporus"
+          ]
+        },
+        {
+          "text": "Pont Alexandre III",
+          "count": 3,
+          "aliases": [
+            "pont alexandre",
+            "Pont Alexandre III bridge"
+          ]
+        },
+        {
+          "text": "Pont des Arts",
+          "count": 3,
+          "aliases": [
+            "love lock bridge",
+            "love locks bridge",
+            "Pont des Arts bridge",
+            "love lock"
+          ]
+        },
+        {
+          "text": "Royal Gorge Bridge",
+          "count": 3,
+          "aliases": [
+            "royal gorge"
+          ]
+        },
+        {
+          "text": "Benjamin Franklin Bridge",
+          "count": 3,
+          "aliases": [
+            "ben franklin bridge",
+            "benjamin franklin",
+            "ben franklin"
+          ]
+        },
+        {
+          "text": "Triborough Bridge",
+          "count": 3,
+          "aliases": [
+            "rfk bridge",
+            "robert f kennedy bridge",
+            "triborough",
+            "robert f kennedy"
+          ]
+        },
+        {
+          "text": "Puente Nuevo",
+          "count": 3,
+          "aliases": [
+            "ronda bridge",
+            "Puente Nuevo bridge",
+            "ronda"
+          ]
+        },
+        {
+          "text": "Bandra-Worli Sea Link",
+          "count": 3,
+          "aliases": [
+            "bandra worli",
+            "sea link",
+            "Bandra-Worli Sea Link bridge"
+          ]
+        },
+        {
+          "text": "Severn Bridge",
+          "count": 2,
+          "aliases": [
+            "severn"
+          ]
+        },
+        {
+          "text": "Humber Bridge",
+          "count": 2,
+          "aliases": [
+            "humber"
+          ]
+        },
+        {
+          "text": "Tyne Bridge",
+          "count": 2,
+          "aliases": [
+            "tyne"
+          ]
+        },
+        {
+          "text": "Iron Bridge",
+          "count": 2,
+          "aliases": [
+            "ironbridge",
+            "iron"
+          ]
+        },
+        {
+          "text": "Danyang-Kunshan Grand Bridge",
+          "count": 2,
+          "aliases": [
+            "danyang kunshan",
+            "longest bridge in the world",
+            "danyang kunshan bridge",
+            "danyang kunshan grand"
+          ]
+        },
+        {
+          "text": "Helix Bridge",
+          "count": 2,
+          "aliases": [
+            "helix"
+          ]
+        },
+        {
+          "text": "Erasmus Bridge",
+          "count": 2,
+          "aliases": [
+            "erasmusbrug",
+            "erasmus"
+          ]
+        },
+        {
+          "text": "Galata Bridge",
+          "count": 2,
+          "aliases": [
+            "galata"
+          ]
+        },
+        {
+          "text": "Vasco da Gama Bridge",
+          "count": 2,
+          "aliases": [
+            "vasco da gama"
+          ]
+        },
+        {
+          "text": "Dom Luís I Bridge",
+          "count": 2,
+          "aliases": [
+            "dom luis bridge",
+            "dom luis i",
+            "dom luis"
+          ]
+        },
+        {
+          "text": "Ponte Sant'Angelo",
+          "count": 2,
+          "aliases": [
+            "sant angelo bridge",
+            "Ponte Sant'Angelo bridge",
+            "sant angelo"
+          ]
+        },
+        {
+          "text": "Auckland Harbour Bridge",
+          "count": 2,
+          "aliases": [
+            "auckland harbor bridge",
+            "auckland harbour",
+            "auckland harbor"
+          ]
+        },
+        {
+          "text": "Zakim Bridge",
+          "count": 2,
+          "aliases": [
+            "leonard p zakim bridge",
+            "zakim",
+            "leonard p zakim"
+          ]
+        },
+        {
+          "text": "Ravenel Bridge",
+          "count": 2,
+          "aliases": [
+            "arthur ravenel bridge",
+            "cooper river bridge",
+            "charleston bridge",
+            "ravenel",
+            "arthur ravenel",
+            "cooper river",
+            "charleston"
+          ]
+        },
+        {
+          "text": "Crimean Bridge",
+          "count": 2,
+          "aliases": [
+            "kerch bridge",
+            "crimean",
+            "kerch"
+          ]
+        },
+        {
+          "text": "Magdeburg Water Bridge",
+          "count": 2,
+          "aliases": [
+            "magdeburg water"
+          ]
+        },
+        {
+          "text": "Pamban Bridge",
+          "count": 2,
+          "aliases": [
+            "pamban"
+          ]
+        },
+        {
+          "text": "Roebling Bridge",
+          "count": 2,
+          "aliases": [
+            "john a roebling bridge",
+            "roebling",
+            "john a roebling"
+          ]
+        },
+        {
+          "text": "Peace Bridge",
+          "count": 2,
+          "aliases": [
+            "peace bridge calgary",
+            "peace bridge derry",
+            "peace"
+          ]
+        },
+        {
+          "text": "Chesapeake Bay Bridge-Tunnel",
+          "count": 2,
+          "aliases": [
+            "bay bridge tunnel",
+            "cbbt"
+          ]
+        },
+        {
+          "text": "Glienicke Bridge",
+          "count": 2,
+          "aliases": [
+            "bridge of spies",
+            "glienicker brucke",
+            "glienicke"
+          ]
+        },
+        {
+          "text": "Waterloo Bridge",
+          "count": 2,
+          "aliases": [
+            "waterloo"
+          ]
+        },
+        {
+          "text": "Victoria Falls Bridge",
+          "count": 2,
+          "aliases": [
+            "victoria falls"
+          ]
+        },
+        {
+          "text": "Story Bridge",
+          "count": 1,
+          "aliases": [
+            "story"
+          ]
+        },
+        {
+          "text": "Great Belt Bridge",
+          "count": 1,
+          "aliases": [
+            "storebaelt bridge",
+            "great belt",
+            "storebaelt"
+          ]
+        },
+        {
+          "text": "Pont de Normandie",
+          "count": 1,
+          "aliases": [
+            "Pont de Normandie bridge"
+          ]
+        },
+        {
+          "text": "Hoover Dam Bypass Bridge",
+          "count": 1,
+          "aliases": [
+            "hoover dam bridge",
+            "mike ocallaghan pat tillman bridge",
+            "hoover dam bypass",
+            "hoover dam",
+            "mike ocallaghan pat tillman"
+          ]
+        },
+        {
+          "text": "Quebec Bridge",
+          "count": 1,
+          "aliases": [
+            "quebec"
+          ]
+        },
+        {
+          "text": "Jacques Cartier Bridge",
+          "count": 1,
+          "aliases": [
+            "jacques cartier"
+          ]
+        },
+        {
+          "text": "Hell Gate Bridge",
+          "count": 1,
+          "aliases": [
+            "hell gate"
+          ]
+        },
+        {
+          "text": "Richmond-San Rafael Bridge",
+          "count": 1,
+          "aliases": [
+            "richmond san rafael"
+          ]
+        },
+        {
+          "text": "St. Johns Bridge",
+          "count": 1,
+          "aliases": [
+            "st johns"
+          ]
+        },
+        {
+          "text": "Hangzhou Bay Bridge",
+          "count": 1,
+          "aliases": [
+            "hangzhou bay"
+          ]
+        },
+        {
+          "text": "Rio-Niterói Bridge",
+          "count": 1,
+          "aliases": [
+            "ponte rio niteroi",
+            "rio niteroi"
+          ]
+        },
+        {
+          "text": "Puente de la Mujer",
+          "count": 1,
+          "aliases": [
+            "Puente de la Mujer bridge"
+          ]
+        },
+        {
+          "text": "Alte Brücke Heidelberg",
+          "count": 1,
+          "aliases": [
+            "alte brucke",
+            "old bridge heidelberg",
+            "Alte Brücke Heidelberg bridge"
+          ]
+        },
+        {
+          "text": "Kintai Bridge",
+          "count": 1,
+          "aliases": [
+            "kintaikyo",
+            "kintai"
+          ]
+        },
+        {
+          "text": "Si-o-se-pol",
+          "count": 1,
+          "aliases": [
+            "siosepol",
+            "allahverdi khan bridge",
+            "Si-o-se-pol bridge",
+            "allahverdi khan"
+          ]
+        },
+        {
+          "text": "Khaju Bridge",
+          "count": 1,
+          "aliases": [
+            "khaju"
+          ]
+        },
+        {
+          "text": "Pont d'Avignon",
+          "count": 1,
+          "aliases": [
+            "pont saint benezet",
+            "Pont d'Avignon bridge"
+          ]
+        },
+        {
+          "text": "Ludendorff Bridge",
+          "count": 1,
+          "aliases": [
+            "bridge at remagen",
+            "remagen bridge",
+            "ludendorff",
+            "remagen"
+          ]
+        },
+        {
+          "text": "Penang Bridge",
+          "count": 1,
+          "aliases": [
+            "penang"
+          ]
+        },
+        {
+          "text": "Russky Bridge",
+          "count": 1,
+          "aliases": [
+            "russky"
+          ]
+        },
+        {
+          "text": "Ha'penny Bridge",
+          "count": 1,
+          "aliases": [
+            "halfpenny bridge",
+            "hapenny",
+            "halfpenny"
+          ]
+        },
+        {
+          "text": "Gateshead Millennium Bridge",
+          "count": 1,
+          "aliases": [
+            "blinking eye bridge",
+            "gateshead millennium",
+            "blinking eye"
+          ]
+        },
+        {
+          "text": "Henderson Waves",
+          "count": 1,
+          "aliases": [
+            "Henderson Waves bridge"
+          ]
+        },
+        {
+          "text": "Chengyang Bridge",
+          "count": 1,
+          "aliases": [
+            "wind and rain bridge",
+            "chengyang",
+            "wind and rain"
+          ]
+        },
+        {
+          "text": "Queensferry Crossing",
+          "count": 1,
+          "aliases": [
+            "Queensferry Crossing bridge"
+          ]
+        },
+        {
+          "text": "Forth Road Bridge",
+          "count": 1,
+          "aliases": [
+            "forth road"
+          ]
+        },
+        {
+          "text": "Menai Suspension Bridge",
+          "count": 1,
+          "aliases": [
+            "menai bridge",
+            "menai suspension",
+            "menai"
+          ]
+        },
+        {
+          "text": "Pulteney Bridge",
+          "count": 1,
+          "aliases": [
+            "pulteney"
+          ]
+        },
+        {
+          "text": "Albert Bridge",
+          "count": 1,
+          "aliases": [
+            "albert"
+          ]
+        },
+        {
+          "text": "Blackfriars Bridge",
+          "count": 1,
+          "aliases": [
+            "blackfriars"
+          ]
+        },
+        {
+          "text": "Hammersmith Bridge",
+          "count": 1,
+          "aliases": [
+            "hammersmith"
+          ]
+        },
+        {
+          "text": "Samuel Beckett Bridge",
+          "count": 1,
+          "aliases": [
+            "samuel beckett"
+          ]
+        },
+        {
+          "text": "Carrick-a-Rede Rope Bridge",
+          "count": 1,
+          "aliases": [
+            "carrick a rede",
+            "carrick a rede rope"
+          ]
+        },
+        {
+          "text": "Hohenzollern Bridge",
+          "count": 1,
+          "aliases": [
+            "hohenzollern"
+          ]
+        },
+        {
+          "text": "Oberbaum Bridge",
+          "count": 1,
+          "aliases": [
+            "oberbaumbrucke",
+            "oberbaum"
+          ]
+        },
+        {
+          "text": "Rakotzbrücke",
+          "count": 1,
+          "aliases": [
+            "rakotz bridge",
+            "devils bridge",
+            "Rakotzbrücke bridge",
+            "rakotz",
+            "devils"
+          ]
+        },
+        {
+          "text": "Ponte Morandi",
+          "count": 1,
+          "aliases": [
+            "morandi bridge",
+            "genoa bridge",
+            "Ponte Morandi bridge",
+            "morandi",
+            "genoa"
+          ]
+        },
+        {
+          "text": "Ponte Milvio",
+          "count": 1,
+          "aliases": [
+            "milvian bridge",
+            "Ponte Milvio bridge",
+            "milvian"
+          ]
+        },
+        {
+          "text": "Pont d'Iéna",
+          "count": 1,
+          "aliases": [
+            "pont d iena",
+            "Pont d'Iéna bridge"
+          ]
+        },
+        {
+          "text": "Pont de Bir-Hakeim",
+          "count": 1,
+          "aliases": [
+            "bir hakeim",
+            "Pont de Bir-Hakeim bridge"
+          ]
+        },
+        {
+          "text": "Pont Mirabeau",
+          "count": 1,
+          "aliases": [
+            "Pont Mirabeau bridge"
+          ]
+        },
+        {
+          "text": "Rio-Antirrio Bridge",
+          "count": 1,
+          "aliases": [
+            "rion antirion bridge",
+            "rio antirrio",
+            "rion antirion"
+          ]
+        },
+        {
+          "text": "Landwasser Viaduct",
+          "count": 1,
+          "aliases": [
+            "Landwasser Viaduct bridge"
+          ]
+        },
+        {
+          "text": "1915 Çanakkale Bridge",
+          "count": 1,
+          "aliases": [
+            "canakkale bridge",
+            "1915 canakkale",
+            "canakkale"
+          ]
+        },
+        {
+          "text": "Mehmed Paša Sokolović Bridge",
+          "count": 1,
+          "aliases": [
+            "bridge on the drina",
+            "visegrad bridge",
+            "mehmed pasa sokolovic",
+            "visegrad"
+          ]
+        },
+        {
+          "text": "Latin Bridge",
+          "count": 1,
+          "aliases": [
+            "latin"
+          ]
+        },
+        {
+          "text": "Storseisundet Bridge",
+          "count": 1,
+          "aliases": [
+            "atlantic road bridge",
+            "storseisundet",
+            "atlantic road"
+          ]
+        },
+        {
+          "text": "Tsing Ma Bridge",
+          "count": 1,
+          "aliases": [
+            "tsing ma"
+          ]
+        },
+        {
+          "text": "Marco Polo Bridge",
+          "count": 1,
+          "aliases": [
+            "lugou bridge",
+            "marco polo",
+            "lugou"
+          ]
+        },
+        {
+          "text": "Zhaozhou Bridge",
+          "count": 1,
+          "aliases": [
+            "anji bridge",
+            "zhaozhou",
+            "anji"
+          ]
+        },
+        {
+          "text": "Jiaozhou Bay Bridge",
+          "count": 1,
+          "aliases": [
+            "jiaozhou bay"
+          ]
+        },
+        {
+          "text": "Huajiang Grand Canyon Bridge",
+          "count": 1,
+          "aliases": [
+            "huajiang grand canyon"
+          ]
+        },
+        {
+          "text": "Seto Ohashi Bridge",
+          "count": 1,
+          "aliases": [
+            "seto ohashi",
+            "great seto bridge",
+            "great seto"
+          ]
+        },
+        {
+          "text": "Eshima Ohashi Bridge",
+          "count": 1,
+          "aliases": [
+            "eshima ohashi"
+          ]
+        },
+        {
+          "text": "Shinkyo Bridge",
+          "count": 1,
+          "aliases": [
+            "shinkyo"
+          ]
+        },
+        {
+          "text": "Banpo Bridge",
+          "count": 1,
+          "aliases": [
+            "moonlight rainbow fountain",
+            "banpo"
+          ]
+        },
+        {
+          "text": "Living root bridges",
+          "count": 1,
+          "aliases": [
+            "root bridge",
+            "double decker root bridge",
+            "living root",
+            "root",
+            "double decker root"
+          ]
+        },
+        {
+          "text": "Chenab Rail Bridge",
+          "count": 1,
+          "aliases": [
+            "chenab bridge",
+            "chenab rail",
+            "chenab"
+          ]
+        },
+        {
+          "text": "Atal Setu",
+          "count": 1,
+          "aliases": [
+            "mumbai trans harbour link",
+            "mthl",
+            "Atal Setu bridge"
+          ]
+        },
+        {
+          "text": "Vidyasagar Setu",
+          "count": 1,
+          "aliases": [
+            "Vidyasagar Setu bridge"
+          ]
+        },
+        {
+          "text": "Lakshman Jhula",
+          "count": 1,
+          "aliases": [
+            "ram jhula",
+            "Lakshman Jhula bridge"
+          ]
+        },
+        {
+          "text": "Langkawi Sky Bridge",
+          "count": 1,
+          "aliases": [
+            "langkawi sky"
+          ]
+        },
+        {
+          "text": "King Fahd Causeway",
+          "count": 1,
+          "aliases": [
+            "King Fahd Causeway bridge"
+          ]
+        },
+        {
+          "text": "West Gate Bridge",
+          "count": 1,
+          "aliases": [
+            "west gate"
+          ]
+        },
+        {
+          "text": "Anzac Bridge",
+          "count": 1,
+          "aliases": [
+            "anzac"
+          ]
+        },
+        {
+          "text": "Hartland Bridge",
+          "count": 1,
+          "aliases": [
+            "hartland covered bridge",
+            "hartland",
+            "hartland covered"
+          ]
+        },
+        {
+          "text": "Gordie Howe International Bridge",
+          "count": 1,
+          "aliases": [
+            "gordie howe bridge",
+            "gordie howe international",
+            "gordie howe"
+          ]
+        },
+        {
+          "text": "Q'eswachaka",
+          "count": 1,
+          "aliases": [
+            "inca rope bridge",
+            "inca bridge",
+            "Q'eswachaka bridge",
+            "inca rope",
+            "inca"
+          ]
+        },
+        {
+          "text": "Vizcaya Bridge",
+          "count": 1,
+          "aliases": [
+            "puente colgante",
+            "puente de vizcaya",
+            "vizcaya"
+          ]
+        },
+        {
+          "text": "Baluarte Bridge",
+          "count": 1,
+          "aliases": [
+            "baluarte"
+          ]
+        },
+        {
+          "text": "Nelson Mandela Bridge",
+          "count": 1,
+          "aliases": [
+            "nelson mandela"
+          ]
+        },
+        {
+          "text": "High Bridge",
+          "count": 1
+        },
+        {
+          "text": "Bow Bridge",
+          "count": 1
+        },
+        {
+          "text": "Eads Bridge",
+          "count": 1,
+          "aliases": [
+            "eads"
+          ]
+        },
+        {
+          "text": "Hernando de Soto Bridge",
+          "count": 1,
+          "aliases": [
+            "m bridge",
+            "memphis bridge",
+            "hernando de soto",
+            "memphis"
+          ]
+        },
+        {
+          "text": "Longfellow Bridge",
+          "count": 1,
+          "aliases": [
+            "longfellow"
+          ]
+        },
+        {
+          "text": "Arlington Memorial Bridge",
+          "count": 1,
+          "aliases": [
+            "memorial bridge",
+            "arlington memorial",
+            "memorial"
+          ]
+        },
+        {
+          "text": "Woodrow Wilson Bridge",
+          "count": 1,
+          "aliases": [
+            "woodrow wilson"
+          ]
+        },
+        {
+          "text": "Throgs Neck Bridge",
+          "count": 1,
+          "aliases": [
+            "throggs neck bridge",
+            "throgs neck",
+            "throggs neck"
+          ]
+        },
+        {
+          "text": "Bronx-Whitestone Bridge",
+          "count": 1,
+          "aliases": [
+            "whitestone bridge",
+            "bronx whitestone",
+            "whitestone"
+          ]
+        },
+        {
+          "text": "Bayonne Bridge",
+          "count": 1,
+          "aliases": [
+            "bayonne"
+          ]
+        },
+        {
+          "text": "Walt Whitman Bridge",
+          "count": 1,
+          "aliases": [
+            "walt whitman"
+          ]
+        },
+        {
+          "text": "Delaware Memorial Bridge",
+          "count": 1,
+          "aliases": [
+            "delaware memorial"
+          ]
+        },
+        {
+          "text": "Vincent Thomas Bridge",
+          "count": 1,
+          "aliases": [
+            "vincent thomas"
+          ]
+        },
+        {
+          "text": "Sixth Street Viaduct",
+          "count": 1,
+          "aliases": [
+            "6th street bridge",
+            "sixth street bridge",
+            "Sixth Street Viaduct bridge",
+            "6th street",
+            "sixth street"
+          ]
+        },
+        {
+          "text": "Colorado Street Bridge",
+          "count": 1,
+          "aliases": [
+            "colorado street"
+          ]
+        },
+        {
+          "text": "Sundial Bridge",
+          "count": 1,
+          "aliases": [
+            "sundial"
+          ]
+        },
+        {
+          "text": "Stone Arch Bridge",
+          "count": 1,
+          "aliases": [
+            "stone arch"
+          ]
+        },
+        {
+          "text": "Congress Avenue Bridge",
+          "count": 1,
+          "aliases": [
+            "bat bridge",
+            "ann w richards congress avenue bridge",
+            "congress avenue",
+            "ann w richards congress avenue"
+          ]
+        },
+        {
+          "text": "Roberto Clemente Bridge",
+          "count": 1,
+          "aliases": [
+            "roberto clemente"
+          ]
+        },
+        {
+          "text": "Silver Bridge",
+          "count": 1,
+          "aliases": [
+            "silver"
+          ]
+        },
+        {
+          "text": "Deception Pass Bridge",
+          "count": 1,
+          "aliases": [
+            "deception pass"
+          ]
+        },
+        {
+          "text": "Evergreen Point Floating Bridge",
+          "count": 1,
+          "aliases": [
+            "520 bridge",
+            "floating bridge",
+            "evergreen point floating",
+            "floating"
+          ]
+        },
+        {
+          "text": "Blue Water Bridge",
+          "count": 1,
+          "aliases": [
+            "blue water"
+          ]
+        },
+        {
+          "text": "Bridge of the Gods",
+          "count": 1
+        },
+        {
+          "text": "Roseman Covered Bridge",
+          "count": 1,
+          "aliases": [
+            "bridges of madison county",
+            "roseman bridge",
+            "roseman covered",
+            "roseman"
+          ]
+        },
+        {
+          "text": "Bifröst",
+          "count": 1,
+          "aliases": [
+            "bifrost",
+            "bifrost bridge",
+            "asgard bridge",
+            "asgard"
+          ]
+        },
+        {
+          "text": "Bridge to Terabithia",
+          "count": 1,
+          "aliases": [
+            "terabithia"
+          ]
+        },
+        {
+          "text": "Bridge of Khazad-dûm",
+          "count": 1,
+          "aliases": [
+            "bridge of khazad dum",
+            "khazad dum bridge",
+            "moria bridge",
+            "khazad dum",
+            "moria"
+          ]
+        },
+        {
+          "text": "Adam's Bridge",
+          "count": 1,
+          "aliases": [
+            "ram setu",
+            "rama setu",
+            "adams bridge",
+            "rama bridge",
+            "adams",
+            "rama"
+          ]
+        },
+        {
+          "text": "Stonecutters Bridge",
+          "count": 1,
+          "aliases": [
+            "stonecutters"
+          ]
+        },
+        {
+          "text": "Sutong Bridge",
+          "count": 1,
+          "aliases": [
+            "sutong"
+          ]
+        },
+        {
+          "text": "Lupu Bridge",
+          "count": 1,
+          "aliases": [
+            "lupu"
+          ]
+        },
+        {
+          "text": "Nanjing Yangtze River Bridge",
+          "count": 1,
+          "aliases": [
+            "nanjing bridge",
+            "nanjing yangtze river",
+            "nanjing"
+          ]
+        },
+        {
+          "text": "Wuhan Yangtze River Bridge",
+          "count": 1,
+          "aliases": [
+            "wuhan bridge",
+            "wuhan yangtze river",
+            "wuhan"
+          ]
+        },
+        {
+          "text": "Duge Bridge",
+          "count": 1,
+          "aliases": [
+            "beipanjiang bridge duge",
+            "duge"
+          ]
+        },
+        {
+          "text": "Infinity Bridge",
+          "count": 1,
+          "aliases": [
+            "infinity"
+          ]
+        },
+        {
+          "text": "Kurilpa Bridge",
+          "count": 1,
+          "aliases": [
+            "kurilpa"
+          ]
+        },
+        {
+          "text": "Alcántara Bridge",
+          "count": 1,
+          "aliases": [
+            "alcantara bridge",
+            "puente de alcantara",
+            "alcantara"
+          ]
+        },
+        {
+          "text": "Puente de Triana",
+          "count": 1,
+          "aliases": [
+            "triana bridge",
+            "isabel ii bridge",
+            "Puente de Triana bridge",
+            "triana",
+            "isabel ii"
+          ]
+        },
+        {
+          "text": "Alamillo Bridge",
+          "count": 1,
+          "aliases": [
+            "puente del alamillo",
+            "alamillo"
+          ]
+        },
+        {
+          "text": "Ponte della Costituzione",
+          "count": 1,
+          "aliases": [
+            "calatrava bridge venice",
+            "constitution bridge",
+            "Ponte della Costituzione bridge",
+            "constitution"
+          ]
+        },
+        {
+          "text": "Ponte dell'Accademia",
+          "count": 1,
+          "aliases": [
+            "accademia bridge",
+            "Ponte dell'Accademia bridge",
+            "accademia"
+          ]
+        },
+        {
+          "text": "Ponte Scaligero",
+          "count": 1,
+          "aliases": [
+            "castelvecchio bridge",
+            "Ponte Scaligero bridge",
+            "castelvecchio"
+          ]
+        },
+        {
+          "text": "Fatih Sultan Mehmet Bridge",
+          "count": 1,
+          "aliases": [
+            "fatih sultan mehmet"
+          ]
+        },
+        {
+          "text": "Yavuz Sultan Selim Bridge",
+          "count": 1,
+          "aliases": [
+            "yavuz sultan selim"
+          ]
+        },
+        {
+          "text": "Elisabeth Bridge",
+          "count": 1,
+          "aliases": [
+            "erzsebet hid",
+            "elisabeth"
+          ]
+        },
+        {
+          "text": "Liberty Bridge",
+          "count": 1,
+          "aliases": [
+            "szabadsag hid",
+            "liberty"
+          ]
+        },
+        {
+          "text": "Margaret Bridge",
+          "count": 1,
+          "aliases": [
+            "margit hid",
+            "margaret"
+          ]
+        },
+        {
+          "text": "Most SNP",
+          "count": 1,
+          "aliases": [
+            "ufo bridge",
+            "snp bridge",
+            "Most SNP bridge"
+          ]
+        },
+        {
+          "text": "Chelsea Bridge",
+          "count": 1,
+          "aliases": [
+            "chelsea"
+          ]
+        },
+        {
+          "text": "Vauxhall Bridge",
+          "count": 1,
+          "aliases": [
+            "vauxhall"
+          ]
+        },
+        {
+          "text": "Lambeth Bridge",
+          "count": 1,
+          "aliases": [
+            "lambeth"
+          ]
+        },
+        {
+          "text": "Southwark Bridge",
+          "count": 1,
+          "aliases": [
+            "southwark"
+          ]
+        },
+        {
+          "text": "Battersea Bridge",
+          "count": 1,
+          "aliases": [
+            "battersea"
+          ]
+        },
+        {
+          "text": "Golden Jubilee Bridges",
+          "count": 1,
+          "aliases": [
+            "hungerford bridge",
+            "golden jubilee",
+            "hungerford"
+          ]
+        },
+        {
+          "text": "Putney Bridge",
+          "count": 1,
+          "aliases": [
+            "putney"
+          ]
+        },
+        {
+          "text": "Richmond Bridge",
+          "count": 1,
+          "aliases": [
+            "richmond"
+          ]
+        },
+        {
+          "text": "Tay Bridge",
+          "count": 1,
+          "aliases": [
+            "tay rail bridge",
+            "tay rail"
+          ]
+        },
+        {
+          "text": "Pontcysyllte Aqueduct",
+          "count": 1,
+          "aliases": [
+            "Pontcysyllte Aqueduct bridge"
+          ]
+        },
+        {
+          "text": "Tees Transporter Bridge",
+          "count": 1,
+          "aliases": [
+            "transporter bridge",
+            "tees transporter",
+            "transporter"
+          ]
+        },
+        {
+          "text": "Royal Albert Bridge",
+          "count": 1,
+          "aliases": [
+            "royal albert"
+          ]
+        },
+        {
+          "text": "Britannia Bridge",
+          "count": 1,
+          "aliases": [
+            "britannia"
+          ]
+        },
+        {
+          "text": "Mathematical Bridge",
+          "count": 1,
+          "aliases": [
+            "mathematical"
+          ]
+        },
+        {
+          "text": "Pont Valentré",
+          "count": 1,
+          "aliases": [
+            "pont valentre",
+            "Pont Valentré bridge"
+          ]
+        },
+        {
+          "text": "Garabit Viaduct",
+          "count": 1,
+          "aliases": [
+            "Garabit Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Köhlbrand Bridge",
+          "count": 1,
+          "aliases": [
+            "kohlbrand bridge",
+            "kohlbrand"
+          ]
+        },
+        {
+          "text": "Göltzsch Viaduct",
+          "count": 1,
+          "aliases": [
+            "goltzsch viaduct",
+            "Göltzsch Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Krämerbrücke",
+          "count": 1,
+          "aliases": [
+            "kramerbrucke",
+            "merchants bridge",
+            "Krämerbrücke bridge",
+            "merchants"
+          ]
+        },
+        {
+          "text": "Stone Bridge of Regensburg",
+          "count": 1,
+          "aliases": [
+            "steinerne brucke",
+            "regensburg bridge",
+            "regensburg"
+          ]
+        },
+        {
+          "text": "Salginatobel Bridge",
+          "count": 1,
+          "aliases": [
+            "salginatobel"
+          ]
+        },
+        {
+          "text": "Magere Brug",
+          "count": 1,
+          "aliases": [
+            "skinny bridge",
+            "Magere Brug bridge",
+            "skinny"
+          ]
+        },
+        {
+          "text": "Svinesund Bridge",
+          "count": 1,
+          "aliases": [
+            "svinesund"
+          ]
+        },
+        {
+          "text": "Hardanger Bridge",
+          "count": 1,
+          "aliases": [
+            "hardanger"
+          ]
+        },
+        {
+          "text": "Hercílio Luz Bridge",
+          "count": 1,
+          "aliases": [
+            "hercilio luz bridge",
+            "ponte hercilio luz",
+            "hercilio luz"
+          ]
+        },
+        {
+          "text": "Octávio Frias de Oliveira Bridge",
+          "count": 1,
+          "aliases": [
+            "ponte estaiada",
+            "octavio frias bridge",
+            "octavio frias de oliveira",
+            "octavio frias"
+          ]
+        },
+        {
+          "text": "Centennial Bridge",
+          "count": 1,
+          "aliases": [
+            "centenario bridge",
+            "centennial",
+            "centenario"
+          ]
+        },
+        {
+          "text": "Bridge of the Americas",
+          "count": 1,
+          "aliases": [
+            "puente de las americas"
+          ]
+        },
+        {
+          "text": "Atlantic Bridge",
+          "count": 1,
+          "aliases": [
+            "puente atlantico",
+            "atlantic"
+          ]
+        },
+        {
+          "text": "Hussaini Hanging Bridge",
+          "count": 1,
+          "aliases": [
+            "passu bridge",
+            "hussaini hanging",
+            "passu"
+          ]
+        },
+        {
+          "text": "Mahatma Gandhi Setu",
+          "count": 1,
+          "aliases": [
+            "Mahatma Gandhi Setu bridge"
+          ]
+        },
+        {
+          "text": "Bogibeel Bridge",
+          "count": 1,
+          "aliases": [
+            "bogibeel"
+          ]
+        },
+        {
+          "text": "Bhupen Hazarika Setu",
+          "count": 1,
+          "aliases": [
+            "dhola sadiya bridge",
+            "Bhupen Hazarika Setu bridge",
+            "dhola sadiya"
+          ]
+        },
+        {
+          "text": "Tsunoshima Bridge",
+          "count": 1,
+          "aliases": [
+            "tsunoshima"
+          ]
+        },
+        {
+          "text": "Kachidoki Bridge",
+          "count": 1,
+          "aliases": [
+            "kachidoki"
+          ]
+        },
+        {
+          "text": "Nihonbashi",
+          "count": 1,
+          "aliases": [
+            "Nihonbashi bridge"
+          ]
+        },
+        {
+          "text": "Gwangan Bridge",
+          "count": 1,
+          "aliases": [
+            "diamond bridge",
+            "gwangandaegyo",
+            "gwangan",
+            "diamond"
+          ]
+        },
+        {
+          "text": "Incheon Bridge",
+          "count": 1,
+          "aliases": [
+            "incheon"
+          ]
+        },
+        {
+          "text": "Second Penang Bridge",
+          "count": 1,
+          "aliases": [
+            "sultan abdul halim muadzam shah bridge",
+            "second penang",
+            "sultan abdul halim muadzam shah"
+          ]
+        },
+        {
+          "text": "Anderson Bridge",
+          "count": 1,
+          "aliases": [
+            "anderson"
+          ]
+        },
+        {
+          "text": "Cavenagh Bridge",
+          "count": 1,
+          "aliases": [
+            "cavenagh"
+          ]
+        },
+        {
+          "text": "Dragon Bridge",
+          "count": 1,
+          "aliases": [
+            "cau rong",
+            "dragon bridge da nang",
+            "ljubljana dragon bridge",
+            "dragon",
+            "ljubljana dragon"
+          ]
+        },
+        {
+          "text": "Long Bien Bridge",
+          "count": 1,
+          "aliases": [
+            "long bien"
+          ]
+        },
+        {
+          "text": "Rama VIII Bridge",
+          "count": 1,
+          "aliases": [
+            "rama viii"
+          ]
+        },
+        {
+          "text": "Suramadu Bridge",
+          "count": 1,
+          "aliases": [
+            "suramadu"
+          ]
+        },
+        {
+          "text": "Sheikh Zayed Bridge",
+          "count": 1,
+          "aliases": [
+            "sheikh zayed"
+          ]
+        },
+        {
+          "text": "Mubarak Peace Bridge",
+          "count": 1,
+          "aliases": [
+            "suez canal bridge",
+            "mubarak peace",
+            "suez canal"
+          ]
+        },
+        {
+          "text": "Qasr al-Nil Bridge",
+          "count": 1,
+          "aliases": [
+            "kasr al nil bridge",
+            "qasr el nil bridge",
+            "qasr al nil",
+            "kasr al nil",
+            "qasr el nil"
+          ]
+        },
+        {
+          "text": "6th October Bridge",
+          "count": 1,
+          "aliases": [
+            "sixth of october bridge",
+            "6 october bridge",
+            "6th october",
+            "sixth of october",
+            "6 october"
+          ]
+        },
+        {
+          "text": "Third Mainland Bridge",
+          "count": 1,
+          "aliases": [
+            "third mainland"
+          ]
+        },
+        {
+          "text": "Bloukrans Bridge",
+          "count": 1,
+          "aliases": [
+            "bloukrans"
+          ]
+        },
+        {
+          "text": "Storms River Bridge",
+          "count": 1,
+          "aliases": [
+            "storms river"
+          ]
+        },
+        {
+          "text": "Bolte Bridge",
+          "count": 1,
+          "aliases": [
+            "bolte"
+          ]
+        },
+        {
+          "text": "Tasman Bridge",
+          "count": 1,
+          "aliases": [
+            "tasman"
+          ]
+        },
+        {
+          "text": "Gateway Bridge",
+          "count": 1,
+          "aliases": [
+            "sir leo hielscher bridges",
+            "gateway",
+            "sir leo hielscher"
+          ]
+        },
+        {
+          "text": "Sea Cliff Bridge",
+          "count": 1,
+          "aliases": [
+            "sea cliff"
+          ]
+        },
+        {
+          "text": "Alex Fraser Bridge",
+          "count": 1,
+          "aliases": [
+            "alex fraser"
+          ]
+        },
+        {
+          "text": "Port Mann Bridge",
+          "count": 1,
+          "aliases": [
+            "port mann"
+          ]
+        },
+        {
+          "text": "Champlain Bridge",
+          "count": 1,
+          "aliases": [
+            "samuel de champlain bridge",
+            "champlain",
+            "samuel de champlain"
+          ]
+        },
+        {
+          "text": "Angus L. Macdonald Bridge",
+          "count": 1,
+          "aliases": [
+            "macdonald bridge",
+            "angus l macdonald",
+            "macdonald"
+          ]
+        },
+        {
+          "text": "Burrard Bridge",
+          "count": 1,
+          "aliases": [
+            "burrard"
+          ]
+        },
+        {
+          "text": "High Level Bridge",
+          "count": 1,
+          "aliases": [
+            "high level"
+          ]
+        },
+        {
+          "text": "Lethbridge Viaduct",
+          "count": 1,
+          "aliases": [
+            "Lethbridge Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Pierre Laporte Bridge",
+          "count": 1,
+          "aliases": [
+            "pont pierre laporte",
+            "pierre laporte"
+          ]
+        },
+        {
+          "text": "Prince Edward Viaduct",
+          "count": 1,
+          "aliases": [
+            "bloor viaduct",
+            "Prince Edward Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Fort Pitt Bridge",
+          "count": 1,
+          "aliases": [
+            "fort pitt"
+          ]
+        },
+        {
+          "text": "Three Sisters Bridges",
+          "count": 1,
+          "aliases": [
+            "three sisters",
+            "andy warhol bridge",
+            "rachel carson bridge",
+            "andy warhol",
+            "rachel carson"
+          ]
+        },
+        {
+          "text": "San Mateo Bridge",
+          "count": 1,
+          "aliases": [
+            "san mateo"
+          ]
+        },
+        {
+          "text": "Dumbarton Bridge",
+          "count": 1,
+          "aliases": [
+            "dumbarton"
+          ]
+        },
+        {
+          "text": "Carquinez Bridge",
+          "count": 1,
+          "aliases": [
+            "carquinez"
+          ]
+        },
+        {
+          "text": "Gerald Desmond Bridge",
+          "count": 1,
+          "aliases": [
+            "long beach bridge",
+            "gerald desmond",
+            "long beach"
+          ]
+        },
+        {
+          "text": "Foresthill Bridge",
+          "count": 1,
+          "aliases": [
+            "foresthill"
+          ]
+        },
+        {
+          "text": "Natural Bridge",
+          "count": 1,
+          "aliases": [
+            "natural bridge virginia",
+            "natural"
+          ]
+        },
+        {
+          "text": "Navajo Bridge",
+          "count": 1,
+          "aliases": [
+            "navajo"
+          ]
+        },
+        {
+          "text": "Glen Canyon Bridge",
+          "count": 1,
+          "aliases": [
+            "glen canyon"
+          ]
+        },
+        {
+          "text": "Perrine Bridge",
+          "count": 1,
+          "aliases": [
+            "perrine"
+          ]
+        },
+        {
+          "text": "Mid-Hudson Bridge",
+          "count": 1,
+          "aliases": [
+            "mid hudson"
+          ]
+        },
+        {
+          "text": "Walkway Over the Hudson",
+          "count": 1,
+          "aliases": [
+            "poughkeepsie bridge",
+            "Walkway Over the Hudson bridge",
+            "poughkeepsie"
+          ]
+        },
+        {
+          "text": "Kosciuszko Bridge",
+          "count": 1,
+          "aliases": [
+            "kosciuszko"
+          ]
+        },
+        {
+          "text": "Pulaski Skyway",
+          "count": 1,
+          "aliases": [
+            "Pulaski Skyway bridge"
+          ]
+        },
+        {
+          "text": "Goethals Bridge",
+          "count": 1,
+          "aliases": [
+            "goethals"
+          ]
+        },
+        {
+          "text": "Outerbridge Crossing",
+          "count": 1,
+          "aliases": [
+            "outerbridge",
+            "Outerbridge Crossing bridge"
+          ]
+        },
+        {
+          "text": "Talmadge Memorial Bridge",
+          "count": 1,
+          "aliases": [
+            "talmadge memorial"
+          ]
+        },
+        {
+          "text": "Dames Point Bridge",
+          "count": 1,
+          "aliases": [
+            "dames point"
+          ]
+        },
+        {
+          "text": "Huey P. Long Bridge",
+          "count": 1,
+          "aliases": [
+            "huey long bridge",
+            "huey p long",
+            "huey long"
+          ]
+        },
+        {
+          "text": "Crescent City Connection",
+          "count": 1,
+          "aliases": [
+            "Crescent City Connection bridge"
+          ]
+        },
+        {
+          "text": "Atchafalaya Basin Bridge",
+          "count": 1,
+          "aliases": [
+            "atchafalaya basin"
+          ]
+        },
+        {
+          "text": "Sidney Lanier Bridge",
+          "count": 1,
+          "aliases": [
+            "sidney lanier"
+          ]
+        },
+        {
+          "text": "Purple People Bridge",
+          "count": 1,
+          "aliases": [
+            "purple people"
+          ]
+        },
+        {
+          "text": "Big Four Bridge",
+          "count": 1,
+          "aliases": [
+            "big four"
+          ]
+        },
+        {
+          "text": "Natchez Trace Parkway Bridge",
+          "count": 1,
+          "aliases": [
+            "natchez trace bridge",
+            "natchez trace parkway",
+            "natchez trace"
+          ]
+        },
+        {
+          "text": "Chain of Rocks Bridge",
+          "count": 1,
+          "aliases": [
+            "chain of rocks"
+          ]
+        },
+        {
+          "text": "I-35W Mississippi River Bridge",
+          "count": 1,
+          "aliases": [
+            "i 35w bridge",
+            "minneapolis bridge",
+            "i 35w mississippi river",
+            "i 35w",
+            "minneapolis"
+          ]
+        },
+        {
+          "text": "Hope Memorial Bridge",
+          "count": 1,
+          "aliases": [
+            "guardians of traffic",
+            "hope memorial"
+          ]
+        },
+        {
+          "text": "Astoria-Megler Bridge",
+          "count": 1,
+          "aliases": [
+            "astoria bridge",
+            "astoria megler",
+            "astoria"
+          ]
+        },
+        {
+          "text": "Fremont Bridge",
+          "count": 1,
+          "aliases": [
+            "fremont"
+          ]
+        },
+        {
+          "text": "Tilikum Crossing",
+          "count": 1,
+          "aliases": [
+            "Tilikum Crossing bridge"
+          ]
+        },
+        {
+          "text": "Steel Bridge",
+          "count": 1,
+          "aliases": [
+            "steel"
+          ]
+        },
+        {
+          "text": "Hawthorne Bridge",
+          "count": 1,
+          "aliases": [
+            "hawthorne"
+          ]
+        },
+        {
+          "text": "Aurora Bridge",
+          "count": 1,
+          "aliases": [
+            "george washington memorial bridge",
+            "aurora",
+            "george washington memorial"
+          ]
+        },
+        {
+          "text": "Lacey V. Murrow Bridge",
+          "count": 1,
+          "aliases": [
+            "i 90 floating bridge",
+            "lacey v murrow",
+            "i 90 floating"
+          ]
+        },
+        {
+          "text": "Hood Canal Bridge",
+          "count": 1,
+          "aliases": [
+            "hood canal"
+          ]
+        },
+        {
+          "text": "Tobin Bridge",
+          "count": 1,
+          "aliases": [
+            "tobin"
+          ]
+        },
+        {
+          "text": "Pell Bridge",
+          "count": 1,
+          "aliases": [
+            "newport bridge",
+            "pell",
+            "newport"
+          ]
+        },
+        {
+          "text": "Sagamore Bridge",
+          "count": 1,
+          "aliases": [
+            "sagamore"
+          ]
+        },
+        {
+          "text": "Bourne Bridge",
+          "count": 1,
+          "aliases": [
+            "bourne"
+          ]
+        },
+        {
+          "text": "Cornish-Windsor Covered Bridge",
+          "count": 1,
+          "aliases": [
+            "cornish windsor bridge",
+            "cornish windsor covered",
+            "cornish windsor"
+          ]
+        },
+        {
+          "text": "14th Street Bridge",
+          "count": 1,
+          "aliases": [
+            "14th street"
+          ]
+        },
+        {
+          "text": "Wheeling Suspension Bridge",
+          "count": 1,
+          "aliases": [
+            "wheeling suspension"
+          ]
+        },
+        {
+          "text": "Tunkhannock Viaduct",
+          "count": 1,
+          "aliases": [
+            "Tunkhannock Viaduct bridge"
+          ]
+        },
+        {
+          "text": "Kinzua Bridge",
+          "count": 1,
+          "aliases": [
+            "kinzua viaduct",
+            "kinzua"
+          ]
+        },
+        {
+          "text": "Rio Grande Gorge Bridge",
+          "count": 1,
+          "aliases": [
+            "rio grande gorge"
+          ]
+        },
+        {
+          "text": "Pennybacker Bridge",
+          "count": 1,
+          "aliases": [
+            "360 bridge",
+            "pennybacker"
+          ]
+        },
+        {
+          "text": "Margaret Hunt Hill Bridge",
+          "count": 1,
+          "aliases": [
+            "margaret hunt hill"
+          ]
+        },
+        {
+          "text": "Gatlinburg SkyBridge",
+          "count": 1,
+          "aliases": [
+            "skybridge",
+            "gatlinburg sky bridge",
+            "Gatlinburg SkyBridge bridge",
+            "gatlinburg sky"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p4",
+      "prompt": "Name a nerve or nerve branch of the head and neck",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Trigeminal nerve",
+          "count": 235,
+          "aliases": [
+            "trigeminal",
+            "cn v",
+            "cn 5",
+            "cn5",
+            "cranial nerve 5",
+            "cranial nerve v",
+            "fifth cranial nerve",
+            "5th cranial nerve",
+            "5th nerve",
+            "fifth nerve",
+            "trigeminus",
+            "fifth cranial",
+            "5th cranial",
+            "fifth"
+          ]
+        },
+        {
+          "text": "Facial nerve",
+          "count": 135,
+          "aliases": [
+            "facial",
+            "cn vii",
+            "cn 7",
+            "cn7",
+            "cranial nerve 7",
+            "cranial nerve vii",
+            "seventh cranial nerve",
+            "7th cranial nerve",
+            "facial nerve vii",
+            "7th nerve",
+            "seventh nerve",
+            "seventh cranial",
+            "7th cranial",
+            "seventh"
+          ]
+        },
+        {
+          "text": "Vagus nerve",
+          "count": 78,
+          "aliases": [
+            "vagus",
+            "cn x",
+            "cn 10",
+            "cn10",
+            "cranial nerve 10",
+            "cranial nerve x",
+            "tenth cranial nerve",
+            "10th cranial nerve",
+            "vagal nerve",
+            "wandering nerve",
+            "vagal",
+            "tenth cranial",
+            "10th cranial",
+            "wandering"
+          ]
+        },
+        {
+          "text": "Inferior alveolar nerve",
+          "count": 75,
+          "aliases": [
+            "ian",
+            "inferior alveolar",
+            "inferior dental nerve",
+            "idn",
+            "inferior alveolar nerve block",
+            "ian nerve",
+            "mandibular alveolar nerve",
+            "inferior dental",
+            "mandibular alveolar"
+          ]
+        },
+        {
+          "text": "Optic nerve",
+          "count": 40,
+          "aliases": [
+            "optic",
+            "cn ii",
+            "cn 2",
+            "cn2",
+            "cranial nerve 2",
+            "cranial nerve ii",
+            "second cranial nerve",
+            "second cranial"
+          ]
+        },
+        {
+          "text": "Lingual nerve",
+          "count": 40,
+          "aliases": [
+            "lingual"
+          ]
+        },
+        {
+          "text": "Mandibular nerve",
+          "count": 35,
+          "aliases": [
+            "mandibular",
+            "v3",
+            "mandibular division",
+            "mandibular branch"
+          ]
+        },
+        {
+          "text": "Maxillary nerve",
+          "count": 25,
+          "aliases": [
+            "maxillary",
+            "v2",
+            "maxillary division",
+            "maxillary branch"
+          ]
+        },
+        {
+          "text": "Hypoglossal nerve",
+          "count": 25,
+          "aliases": [
+            "hypoglossal",
+            "cn xii",
+            "cn 12",
+            "cn12",
+            "cranial nerve 12",
+            "cranial nerve xii",
+            "twelfth cranial nerve",
+            "twelfth cranial"
+          ]
+        },
+        {
+          "text": "Glossopharyngeal nerve",
+          "count": 22,
+          "aliases": [
+            "glossopharyngeal",
+            "cn ix",
+            "cn 9",
+            "cn9",
+            "cranial nerve 9",
+            "cranial nerve ix",
+            "ninth cranial nerve",
+            "ninth cranial"
+          ]
+        },
+        {
+          "text": "Mental nerve",
+          "count": 18,
+          "aliases": [
+            "mental"
+          ]
+        },
+        {
+          "text": "Olfactory nerve",
+          "count": 15,
+          "aliases": [
+            "olfactory",
+            "cn i",
+            "cn 1",
+            "cn1",
+            "cranial nerve 1",
+            "cranial nerve i",
+            "first cranial nerve",
+            "first cranial"
+          ]
+        },
+        {
+          "text": "Posterior superior alveolar nerve",
+          "count": 15,
+          "aliases": [
+            "psa",
+            "psa nerve",
+            "posterior superior alveolar"
+          ]
+        },
+        {
+          "text": "Ophthalmic nerve",
+          "count": 12,
+          "aliases": [
+            "ophthalmic",
+            "v1",
+            "ophthalmic division",
+            "ophthalmic branch"
+          ]
+        },
+        {
+          "text": "Buccal nerve",
+          "count": 12,
+          "aliases": [
+            "long buccal nerve",
+            "long buccal",
+            "buccinator nerve",
+            "buccinator"
+          ]
+        },
+        {
+          "text": "Oculomotor nerve",
+          "count": 10,
+          "aliases": [
+            "oculomotor",
+            "cn iii",
+            "cn 3",
+            "cn3",
+            "cranial nerve 3",
+            "cranial nerve iii",
+            "third cranial nerve",
+            "third cranial"
+          ]
+        },
+        {
+          "text": "Infraorbital nerve",
+          "count": 10,
+          "aliases": [
+            "infraorbital"
+          ]
+        },
+        {
+          "text": "Nasopalatine nerve",
+          "count": 10,
+          "aliases": [
+            "nasopalatine",
+            "long sphenopalatine nerve",
+            "long sphenopalatine"
+          ]
+        },
+        {
+          "text": "Greater palatine nerve",
+          "count": 10,
+          "aliases": [
+            "greater palatine",
+            "anterior palatine nerve",
+            "palatine nerve",
+            "anterior palatine",
+            "palatine"
+          ]
+        },
+        {
+          "text": "Chorda tympani",
+          "count": 10,
+          "aliases": [
+            "chorda tympani nerve"
+          ]
+        },
+        {
+          "text": "Vestibulocochlear nerve",
+          "count": 8,
+          "aliases": [
+            "vestibulocochlear",
+            "cn viii",
+            "cn 8",
+            "cn8",
+            "cranial nerve 8",
+            "cranial nerve viii",
+            "auditory nerve",
+            "acoustic nerve",
+            "statoacoustic nerve",
+            "eighth cranial nerve",
+            "auditory",
+            "acoustic",
+            "statoacoustic",
+            "eighth cranial"
+          ]
+        },
+        {
+          "text": "Accessory nerve",
+          "count": 8,
+          "aliases": [
+            "spinal accessory nerve",
+            "spinal accessory",
+            "accessory",
+            "cn xi",
+            "cn 11",
+            "cn11",
+            "cranial nerve 11",
+            "cranial nerve xi",
+            "eleventh cranial nerve",
+            "eleventh cranial"
+          ]
+        },
+        {
+          "text": "Anterior superior alveolar nerve",
+          "count": 8,
+          "aliases": [
+            "asa",
+            "asa nerve",
+            "anterior superior alveolar"
+          ]
+        },
+        {
+          "text": "Recurrent laryngeal nerve",
+          "count": 8,
+          "aliases": [
+            "recurrent laryngeal",
+            "rln",
+            "inferior laryngeal nerve",
+            "inferior laryngeal"
+          ]
+        },
+        {
+          "text": "Trochlear nerve",
+          "count": 6,
+          "aliases": [
+            "trochlear",
+            "cn iv",
+            "cn 4",
+            "cn4",
+            "cranial nerve 4",
+            "cranial nerve iv",
+            "fourth cranial nerve",
+            "fourth cranial"
+          ]
+        },
+        {
+          "text": "Abducens nerve",
+          "count": 6,
+          "aliases": [
+            "abducens",
+            "abducent nerve",
+            "cn vi",
+            "cn 6",
+            "cn6",
+            "cranial nerve 6",
+            "cranial nerve vi",
+            "sixth cranial nerve",
+            "abducent",
+            "sixth cranial"
+          ]
+        },
+        {
+          "text": "Middle superior alveolar nerve",
+          "count": 6,
+          "aliases": [
+            "msa",
+            "msa nerve",
+            "middle superior alveolar"
+          ]
+        },
+        {
+          "text": "Incisive nerve",
+          "count": 6,
+          "aliases": [
+            "incisive"
+          ]
+        },
+        {
+          "text": "Auriculotemporal nerve",
+          "count": 6,
+          "aliases": [
+            "auriculotemporal"
+          ]
+        },
+        {
+          "text": "Phrenic nerve",
+          "count": 5,
+          "aliases": [
+            "phrenic"
+          ]
+        },
+        {
+          "text": "Marginal mandibular branch",
+          "count": 4,
+          "aliases": [
+            "marginal mandibular nerve",
+            "marginal mandibular"
+          ]
+        },
+        {
+          "text": "Nerve to mylohyoid",
+          "count": 4,
+          "aliases": [
+            "mylohyoid nerve",
+            "nerve to the mylohyoid",
+            "mylohyoid"
+          ]
+        },
+        {
+          "text": "Superior laryngeal nerve",
+          "count": 4,
+          "aliases": [
+            "superior laryngeal"
+          ]
+        },
+        {
+          "text": "Supraorbital nerve",
+          "count": 4,
+          "aliases": [
+            "supraorbital"
+          ]
+        },
+        {
+          "text": "Cervical plexus",
+          "count": 4
+        },
+        {
+          "text": "Lesser palatine nerve",
+          "count": 3,
+          "aliases": [
+            "lesser palatine",
+            "posterior palatine nerve",
+            "posterior palatine"
+          ]
+        },
+        {
+          "text": "Masseteric nerve",
+          "count": 3,
+          "aliases": [
+            "masseteric",
+            "nerve to masseter",
+            "nerve to the masseter"
+          ]
+        },
+        {
+          "text": "Greater petrosal nerve",
+          "count": 3,
+          "aliases": [
+            "greater petrosal",
+            "greater superficial petrosal nerve",
+            "greater superficial petrosal"
+          ]
+        },
+        {
+          "text": "Zygomatic nerve",
+          "count": 3
+        },
+        {
+          "text": "Temporal branch",
+          "count": 3,
+          "aliases": [
+            "temporal branch of facial nerve",
+            "frontal branch of facial nerve",
+            "temporal",
+            "temporal branch of facial",
+            "frontal branch of facial"
+          ]
+        },
+        {
+          "text": "Greater auricular nerve",
+          "count": 3,
+          "aliases": [
+            "great auricular nerve",
+            "great auricular",
+            "greater auricular"
+          ]
+        },
+        {
+          "text": "Greater occipital nerve",
+          "count": 3,
+          "aliases": [
+            "greater occipital"
+          ]
+        },
+        {
+          "text": "Ansa cervicalis",
+          "count": 3,
+          "aliases": [
+            "ansa hypoglossi"
+          ]
+        },
+        {
+          "text": "Brachial plexus",
+          "count": 3
+        },
+        {
+          "text": "Trigeminal ganglion",
+          "count": 2,
+          "aliases": [
+            "gasserian ganglion",
+            "semilunar ganglion"
+          ]
+        },
+        {
+          "text": "Pterygopalatine ganglion",
+          "count": 2,
+          "aliases": [
+            "sphenopalatine ganglion"
+          ]
+        },
+        {
+          "text": "Zygomatic branch",
+          "count": 2,
+          "aliases": [
+            "zygomatic branch of facial nerve",
+            "zygomatic branch of facial"
+          ]
+        },
+        {
+          "text": "Buccal branch",
+          "count": 2,
+          "aliases": [
+            "buccal branch of facial nerve",
+            "buccal branch of facial"
+          ]
+        },
+        {
+          "text": "Cervical branch",
+          "count": 2,
+          "aliases": [
+            "cervical branch of facial nerve",
+            "cervical branch of facial"
+          ]
+        },
+        {
+          "text": "Lesser petrosal nerve",
+          "count": 2,
+          "aliases": [
+            "lesser petrosal"
+          ]
+        },
+        {
+          "text": "Lesser occipital nerve",
+          "count": 2,
+          "aliases": [
+            "lesser occipital"
+          ]
+        },
+        {
+          "text": "Supratrochlear nerve",
+          "count": 2,
+          "aliases": [
+            "supratrochlear"
+          ]
+        },
+        {
+          "text": "Lacrimal nerve",
+          "count": 2,
+          "aliases": [
+            "lacrimal"
+          ]
+        },
+        {
+          "text": "Frontal nerve",
+          "count": 2,
+          "aliases": [
+            "frontal"
+          ]
+        },
+        {
+          "text": "Nasociliary nerve",
+          "count": 2,
+          "aliases": [
+            "nasociliary"
+          ]
+        },
+        {
+          "text": "Deep temporal nerves",
+          "count": 2,
+          "aliases": [
+            "deep temporal"
+          ]
+        },
+        {
+          "text": "Sympathetic trunk",
+          "count": 2,
+          "aliases": [
+            "cervical sympathetic chain",
+            "sympathetic chain"
+          ]
+        },
+        {
+          "text": "Superior alveolar nerves",
+          "count": 2,
+          "aliases": [
+            "superior alveolar",
+            "superior dental plexus",
+            "superior alveolar plexus",
+            "dental plexus"
+          ]
+        },
+        {
+          "text": "Internal laryngeal nerve",
+          "count": 1,
+          "aliases": [
+            "internal laryngeal"
+          ]
+        },
+        {
+          "text": "External laryngeal nerve",
+          "count": 1,
+          "aliases": [
+            "external laryngeal"
+          ]
+        },
+        {
+          "text": "Posterior auricular nerve",
+          "count": 1,
+          "aliases": [
+            "posterior auricular"
+          ]
+        },
+        {
+          "text": "Transverse cervical nerve",
+          "count": 1,
+          "aliases": [
+            "transverse cervical",
+            "transverse nerve of the neck"
+          ]
+        },
+        {
+          "text": "Supraclavicular nerves",
+          "count": 1,
+          "aliases": [
+            "supraclavicular"
+          ]
+        },
+        {
+          "text": "Nerve of the pterygoid canal",
+          "count": 1,
+          "aliases": [
+            "vidian nerve",
+            "vidian"
+          ]
+        },
+        {
+          "text": "Deep petrosal nerve",
+          "count": 1,
+          "aliases": [
+            "deep petrosal"
+          ]
+        },
+        {
+          "text": "Infratrochlear nerve",
+          "count": 1,
+          "aliases": [
+            "infratrochlear"
+          ]
+        },
+        {
+          "text": "Zygomaticotemporal nerve",
+          "count": 1,
+          "aliases": [
+            "zygomaticotemporal"
+          ]
+        },
+        {
+          "text": "Zygomaticofacial nerve",
+          "count": 1,
+          "aliases": [
+            "zygomaticofacial"
+          ]
+        },
+        {
+          "text": "Anterior ethmoidal nerve",
+          "count": 1,
+          "aliases": [
+            "anterior ethmoidal"
+          ]
+        },
+        {
+          "text": "Posterior ethmoidal nerve",
+          "count": 1,
+          "aliases": [
+            "posterior ethmoidal"
+          ]
+        },
+        {
+          "text": "Long ciliary nerves",
+          "count": 1,
+          "aliases": [
+            "long ciliary"
+          ]
+        },
+        {
+          "text": "Short ciliary nerves",
+          "count": 1,
+          "aliases": [
+            "short ciliary"
+          ]
+        },
+        {
+          "text": "Lateral pterygoid nerve",
+          "count": 1,
+          "aliases": [
+            "nerve to lateral pterygoid",
+            "lateral pterygoid"
+          ]
+        },
+        {
+          "text": "Medial pterygoid nerve",
+          "count": 1,
+          "aliases": [
+            "nerve to medial pterygoid",
+            "medial pterygoid"
+          ]
+        },
+        {
+          "text": "Tympanic nerve",
+          "count": 1,
+          "aliases": [
+            "jacobsons nerve",
+            "tympanic",
+            "jacobsons"
+          ]
+        },
+        {
+          "text": "Nerve to stapedius",
+          "count": 1,
+          "aliases": [
+            "stapedial nerve",
+            "stapedial"
+          ]
+        },
+        {
+          "text": "Pharyngeal plexus",
+          "count": 1
+        },
+        {
+          "text": "Nervus intermedius",
+          "count": 1,
+          "aliases": [
+            "intermediate nerve",
+            "nerve of wrisberg",
+            "wrisberg nerve",
+            "intermediate",
+            "wrisberg"
+          ]
+        },
+        {
+          "text": "Submandibular ganglion",
+          "count": 1
+        },
+        {
+          "text": "Otic ganglion",
+          "count": 1
+        },
+        {
+          "text": "Ciliary ganglion",
+          "count": 1
+        },
+        {
+          "text": "Geniculate ganglion",
+          "count": 1
+        },
+        {
+          "text": "Superior cervical ganglion",
+          "count": 1
+        },
+        {
+          "text": "Terminal nerve",
+          "count": 1,
+          "aliases": [
+            "cranial nerve zero",
+            "cn 0",
+            "cn0",
+            "cranial nerve 0",
+            "terminal"
+          ]
+        },
+        {
+          "text": "Third occipital nerve",
+          "count": 1,
+          "aliases": [
+            "third occipital"
+          ]
+        },
+        {
+          "text": "Suboccipital nerve",
+          "count": 1,
+          "aliases": [
+            "suboccipital"
+          ]
+        },
+        {
+          "text": "Cochlear nerve",
+          "count": 1,
+          "aliases": [
+            "cochlear"
+          ]
+        },
+        {
+          "text": "Vestibular nerve",
+          "count": 1,
+          "aliases": [
+            "vestibular"
+          ]
+        },
+        {
+          "text": "Carotid sinus nerve",
+          "count": 1,
+          "aliases": [
+            "nerve of hering",
+            "herings nerve",
+            "carotid sinus",
+            "herings"
+          ]
+        },
+        {
+          "text": "Auricular branch of vagus",
+          "count": 1,
+          "aliases": [
+            "arnolds nerve",
+            "arnold nerve",
+            "auricular branch of the vagus nerve",
+            "arnolds",
+            "auricular branch of the vagus"
+          ]
+        },
+        {
+          "text": "Pharyngeal branch of vagus",
+          "count": 1,
+          "aliases": [
+            "pharyngeal nerve",
+            "pharyngeal branch",
+            "pharyngeal"
+          ]
+        },
+        {
+          "text": "Nervus spinosus",
+          "count": 1,
+          "aliases": [
+            "meningeal branch of mandibular nerve",
+            "meningeal branch of mandibular"
+          ]
+        },
+        {
+          "text": "External nasal nerve",
+          "count": 1,
+          "aliases": [
+            "external nasal"
+          ]
+        },
+        {
+          "text": "Nerve to geniohyoid",
+          "count": 1
+        },
+        {
+          "text": "Digastric branch of facial nerve",
+          "count": 1,
+          "aliases": [
+            "nerve to digastric",
+            "digastric branch",
+            "digastric branch of facial",
+            "digastric"
+          ]
+        },
+        {
+          "text": "Suprascapular nerve",
+          "count": 1,
+          "aliases": [
+            "suprascapular"
+          ]
+        },
+        {
+          "text": "Dorsal scapular nerve",
+          "count": 1,
+          "aliases": [
+            "dorsal scapular"
+          ]
+        },
+        {
+          "text": "Long thoracic nerve",
+          "count": 1,
+          "aliases": [
+            "nerve of bell",
+            "long thoracic"
+          ]
+        },
+        {
+          "text": "Cervical spinal nerves",
+          "count": 1,
+          "aliases": [
+            "cervical nerves",
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "cervical spinal"
+          ]
+        },
+        {
+          "text": "Stellate ganglion",
+          "count": 1,
+          "aliases": [
+            "cervicothoracic ganglion"
+          ]
+        },
+        {
+          "text": "Middle cervical ganglion",
+          "count": 1
+        },
+        {
+          "text": "Cranial nerves",
+          "count": 1,
+          "aliases": [
+            "cranial nerve",
+            "cn",
+            "cranial"
+          ]
+        },
+        {
+          "text": "Nerve to tensor tympani",
+          "count": 1
+        },
+        {
+          "text": "Nerve to tensor veli palatini",
+          "count": 1,
+          "aliases": [
+            "nerve to tensor palati"
+          ]
+        },
+        {
+          "text": "Posterior superior nasal nerves",
+          "count": 1,
+          "aliases": [
+            "nasal nerves",
+            "posterior superior lateral nasal nerves",
+            "posterior superior nasal",
+            "nasal",
+            "posterior superior lateral nasal"
+          ]
+        },
+        {
+          "text": "Superior labial nerve",
+          "count": 1,
+          "aliases": [
+            "superior labial branches",
+            "superior labial"
+          ]
+        },
+        {
+          "text": "Inferior palpebral nerve",
+          "count": 1,
+          "aliases": [
+            "inferior palpebral branches",
+            "inferior palpebral"
+          ]
+        },
+        {
+          "text": "Inferior labial nerve",
+          "count": 1,
+          "aliases": [
+            "inferior labial branches",
+            "inferior labial"
+          ]
+        },
+        {
+          "text": "Sublingual nerve",
+          "count": 1,
+          "aliases": [
+            "sublingual"
+          ]
+        },
+        {
+          "text": "Inferior dental plexus",
+          "count": 1,
+          "aliases": [
+            "inferior alveolar plexus"
+          ]
+        },
+        {
+          "text": "Stylohyoid branch",
+          "count": 1,
+          "aliases": [
+            "nerve to stylohyoid",
+            "stylohyoid"
+          ]
+        },
+        {
+          "text": "Cervical cardiac nerves",
+          "count": 1,
+          "aliases": [
+            "cardiac branches of vagus",
+            "cervical cardiac"
+          ]
+        },
+        {
+          "text": "Pterygopalatine nerves",
+          "count": 1,
+          "aliases": [
+            "sphenopalatine nerves",
+            "ganglionic branches",
+            "pterygopalatine",
+            "sphenopalatine",
+            "ganglionic"
+          ]
+        },
+        {
+          "text": "Lingual branch of glossopharyngeal nerve",
+          "count": 1,
+          "aliases": [
+            "lingual branch of glossopharyngeal"
+          ]
+        },
+        {
+          "text": "Tonsillar nerves",
+          "count": 1,
+          "aliases": [
+            "tonsillar branches",
+            "tonsillar"
+          ]
+        },
+        {
+          "text": "Meningeal branch of maxillary nerve",
+          "count": 1,
+          "aliases": [
+            "middle meningeal nerve",
+            "meningeal branch of maxillary",
+            "middle meningeal"
+          ]
+        },
+        {
+          "text": "Nerve to thyrohyoid",
+          "count": 1,
+          "aliases": [
+            "thyrohyoid branch",
+            "thyrohyoid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p5",
+      "prompt": "Name a word that describes a kind of pain",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Sharp",
+          "count": 181,
+          "aliases": [
+            "sharp pain"
+          ]
+        },
+        {
+          "text": "Dull",
+          "count": 123,
+          "aliases": [
+            "dull ache",
+            "dull pain"
+          ]
+        },
+        {
+          "text": "Throbbing",
+          "count": 108,
+          "aliases": [
+            "throb",
+            "throbbing pain"
+          ]
+        },
+        {
+          "text": "Aching",
+          "count": 64,
+          "aliases": [
+            "ache",
+            "achy",
+            "achey",
+            "aches"
+          ]
+        },
+        {
+          "text": "Stabbing",
+          "count": 59,
+          "aliases": [
+            "stab",
+            "stabby",
+            "stabbing pain"
+          ]
+        },
+        {
+          "text": "Burning",
+          "count": 49,
+          "aliases": [
+            "burn",
+            "hot",
+            "burning pain",
+            "burny"
+          ]
+        },
+        {
+          "text": "Shooting",
+          "count": 37,
+          "aliases": [
+            "shooting pain",
+            "shoots"
+          ]
+        },
+        {
+          "text": "Sore",
+          "count": 30,
+          "aliases": [
+            "soreness"
+          ]
+        },
+        {
+          "text": "Excruciating",
+          "count": 22,
+          "aliases": [
+            "excrutiating"
+          ]
+        },
+        {
+          "text": "Stinging",
+          "count": 22,
+          "aliases": [
+            "sting"
+          ]
+        },
+        {
+          "text": "Chronic",
+          "count": 20
+        },
+        {
+          "text": "Acute",
+          "count": 15
+        },
+        {
+          "text": "Pounding",
+          "count": 15
+        },
+        {
+          "text": "Piercing",
+          "count": 12
+        },
+        {
+          "text": "Radiating",
+          "count": 12,
+          "aliases": [
+            "radiates",
+            "spreading"
+          ]
+        },
+        {
+          "text": "Pulsating",
+          "count": 12,
+          "aliases": [
+            "pulsing",
+            "pulse",
+            "pulsate"
+          ]
+        },
+        {
+          "text": "Tingling",
+          "count": 10,
+          "aliases": [
+            "tingle",
+            "tingly"
+          ]
+        },
+        {
+          "text": "Cramping",
+          "count": 10,
+          "aliases": [
+            "cramp",
+            "crampy"
+          ]
+        },
+        {
+          "text": "Searing",
+          "count": 8
+        },
+        {
+          "text": "Nagging",
+          "count": 8
+        },
+        {
+          "text": "Agonizing",
+          "count": 8,
+          "aliases": [
+            "agony",
+            "agonising"
+          ]
+        },
+        {
+          "text": "Tender",
+          "count": 6,
+          "aliases": [
+            "tenderness"
+          ]
+        },
+        {
+          "text": "Electric",
+          "count": 6,
+          "aliases": [
+            "electric shock",
+            "shock like",
+            "shocking",
+            "zapping",
+            "zap",
+            "electrical",
+            "zinging"
+          ]
+        },
+        {
+          "text": "Constant",
+          "count": 6,
+          "aliases": [
+            "continuous"
+          ]
+        },
+        {
+          "text": "Intermittent",
+          "count": 5,
+          "aliases": [
+            "on and off",
+            "comes and goes",
+            "off and on"
+          ]
+        },
+        {
+          "text": "Twinging",
+          "count": 5,
+          "aliases": [
+            "twinge"
+          ]
+        },
+        {
+          "text": "Splitting",
+          "count": 5,
+          "aliases": [
+            "splitting headache"
+          ]
+        },
+        {
+          "text": "Crushing",
+          "count": 5
+        },
+        {
+          "text": "Gnawing",
+          "count": 5
+        },
+        {
+          "text": "Pins and needles",
+          "count": 5
+        },
+        {
+          "text": "Severe",
+          "count": 5
+        },
+        {
+          "text": "Pressure",
+          "count": 5,
+          "aliases": [
+            "pressing"
+          ]
+        },
+        {
+          "text": "Unbearable",
+          "count": 4,
+          "aliases": [
+            "intolerable",
+            "insufferable",
+            "unendurable"
+          ]
+        },
+        {
+          "text": "Mild",
+          "count": 4
+        },
+        {
+          "text": "Referred",
+          "count": 4,
+          "aliases": [
+            "referred pain"
+          ]
+        },
+        {
+          "text": "Neuropathic",
+          "count": 4,
+          "aliases": [
+            "nerve pain",
+            "neuralgia",
+            "neuralgic"
+          ]
+        },
+        {
+          "text": "Intense",
+          "count": 3
+        },
+        {
+          "text": "Sensitive",
+          "count": 3,
+          "aliases": [
+            "sensitivity"
+          ]
+        },
+        {
+          "text": "Hurting",
+          "count": 3,
+          "aliases": [
+            "hurt",
+            "painful"
+          ]
+        },
+        {
+          "text": "Phantom",
+          "count": 3,
+          "aliases": [
+            "phantom pain",
+            "phantom limb"
+          ]
+        },
+        {
+          "text": "Pinching",
+          "count": 3,
+          "aliases": [
+            "pinch",
+            "pinched"
+          ]
+        },
+        {
+          "text": "Squeezing",
+          "count": 3
+        },
+        {
+          "text": "Tight",
+          "count": 3,
+          "aliases": [
+            "tightness"
+          ]
+        },
+        {
+          "text": "Deep",
+          "count": 2
+        },
+        {
+          "text": "Prickling",
+          "count": 2,
+          "aliases": [
+            "prickly",
+            "prickle",
+            "pricking",
+            "pinprick",
+            "pin prick"
+          ]
+        },
+        {
+          "text": "Lancinating",
+          "count": 2
+        },
+        {
+          "text": "Boring",
+          "count": 2
+        },
+        {
+          "text": "Cutting",
+          "count": 2
+        },
+        {
+          "text": "Tearing",
+          "count": 2
+        },
+        {
+          "text": "Smarting",
+          "count": 2
+        },
+        {
+          "text": "Blinding",
+          "count": 2
+        },
+        {
+          "text": "Debilitating",
+          "count": 2,
+          "aliases": [
+            "disabling",
+            "incapacitating"
+          ]
+        },
+        {
+          "text": "Crippling",
+          "count": 2
+        },
+        {
+          "text": "Raw",
+          "count": 2
+        },
+        {
+          "text": "Stiff",
+          "count": 2,
+          "aliases": [
+            "stiffness"
+          ]
+        },
+        {
+          "text": "Colicky",
+          "count": 2,
+          "aliases": [
+            "colic"
+          ]
+        },
+        {
+          "text": "Lingering",
+          "count": 2
+        },
+        {
+          "text": "Drilling",
+          "count": 2
+        },
+        {
+          "text": "Pang",
+          "count": 2
+        },
+        {
+          "text": "Stitch",
+          "count": 2,
+          "aliases": [
+            "side stitch"
+          ]
+        },
+        {
+          "text": "Jabbing",
+          "count": 1,
+          "aliases": [
+            "jab"
+          ]
+        },
+        {
+          "text": "Ripping",
+          "count": 1
+        },
+        {
+          "text": "Biting",
+          "count": 1
+        },
+        {
+          "text": "Scalding",
+          "count": 1
+        },
+        {
+          "text": "Torturous",
+          "count": 1,
+          "aliases": [
+            "torture"
+          ]
+        },
+        {
+          "text": "Spasmodic",
+          "count": 1,
+          "aliases": [
+            "spasm",
+            "spasming"
+          ]
+        },
+        {
+          "text": "Sudden",
+          "count": 1
+        },
+        {
+          "text": "Persistent",
+          "count": 1
+        },
+        {
+          "text": "Killing",
+          "count": 1,
+          "aliases": [
+            "killing me"
+          ]
+        },
+        {
+          "text": "Wrenching",
+          "count": 1,
+          "aliases": [
+            "gut wrenching"
+          ]
+        },
+        {
+          "text": "Pulling",
+          "count": 1
+        },
+        {
+          "text": "Gripping",
+          "count": 1
+        },
+        {
+          "text": "Grinding",
+          "count": 1
+        },
+        {
+          "text": "Fiery",
+          "count": 1
+        },
+        {
+          "text": "Bruised",
+          "count": 1,
+          "aliases": [
+            "bruising",
+            "bruise"
+          ]
+        },
+        {
+          "text": "Jolting",
+          "count": 1,
+          "aliases": [
+            "jolt"
+          ]
+        },
+        {
+          "text": "Knifelike",
+          "count": 1,
+          "aliases": [
+            "knife like",
+            "like a knife"
+          ]
+        },
+        {
+          "text": "Heavy",
+          "count": 1,
+          "aliases": [
+            "heaviness"
+          ]
+        },
+        {
+          "text": "Diffuse",
+          "count": 1
+        },
+        {
+          "text": "Localized",
+          "count": 1,
+          "aliases": [
+            "localised"
+          ]
+        },
+        {
+          "text": "Minor",
+          "count": 1
+        },
+        {
+          "text": "Moderate",
+          "count": 1
+        },
+        {
+          "text": "Visceral",
+          "count": 1
+        },
+        {
+          "text": "Paroxysmal",
+          "count": 1
+        },
+        {
+          "text": "Allodynia",
+          "count": 1
+        },
+        {
+          "text": "Hyperalgesia",
+          "count": 1
+        },
+        {
+          "text": "Somatic",
+          "count": 1
+        },
+        {
+          "text": "Exquisite",
+          "count": 1
+        },
+        {
+          "text": "Racking",
+          "count": 1,
+          "aliases": [
+            "wracking"
+          ]
+        },
+        {
+          "text": "Tolerable",
+          "count": 1,
+          "aliases": [
+            "bearable"
+          ]
+        },
+        {
+          "text": "Superficial",
+          "count": 1
+        },
+        {
+          "text": "Episodic",
+          "count": 1
+        },
+        {
+          "text": "Nauseating",
+          "count": 1,
+          "aliases": [
+            "sickening"
+          ]
+        },
+        {
+          "text": "Discomfort",
+          "count": 1
+        },
+        {
+          "text": "Crick",
+          "count": 1,
+          "aliases": [
+            "crick in the neck"
+          ]
+        },
+        {
+          "text": "Extreme",
+          "count": 1
+        },
+        {
+          "text": "Awful",
+          "count": 1,
+          "aliases": [
+            "terrible",
+            "horrible",
+            "horrendous",
+            "miserable",
+            "hellish",
+            "wretched",
+            "godawful",
+            "bad",
+            "dreadful"
+          ]
+        },
+        {
+          "text": "Brutal",
+          "count": 1
+        },
+        {
+          "text": "Scorching",
+          "count": 1
+        },
+        {
+          "text": "Niggling",
+          "count": 1
+        },
+        {
+          "text": "Irritating",
+          "count": 1,
+          "aliases": [
+            "annoying"
+          ]
+        },
+        {
+          "text": "Thumping",
+          "count": 1
+        },
+        {
+          "text": "Hammering",
+          "count": 1
+        },
+        {
+          "text": "Constricting",
+          "count": 1
+        },
+        {
+          "text": "Vise-like",
+          "count": 1,
+          "aliases": [
+            "viselike",
+            "vicelike",
+            "vice like"
+          ]
+        },
+        {
+          "text": "Band-like",
+          "count": 1,
+          "aliases": [
+            "bandlike"
+          ]
+        },
+        {
+          "text": "Dragging",
+          "count": 1
+        },
+        {
+          "text": "Twisting",
+          "count": 1
+        },
+        {
+          "text": "Slicing",
+          "count": 1
+        },
+        {
+          "text": "Penetrating",
+          "count": 1
+        },
+        {
+          "text": "Poking",
+          "count": 1
+        },
+        {
+          "text": "Cold",
+          "count": 1,
+          "aliases": [
+            "freezing",
+            "icy"
+          ]
+        },
+        {
+          "text": "Generalized",
+          "count": 1,
+          "aliases": [
+            "generalised",
+            "widespread"
+          ]
+        },
+        {
+          "text": "Subacute",
+          "count": 1
+        },
+        {
+          "text": "Recurring",
+          "count": 1,
+          "aliases": [
+            "recurrent"
+          ]
+        },
+        {
+          "text": "Steady",
+          "count": 1
+        },
+        {
+          "text": "Spontaneous",
+          "count": 1
+        },
+        {
+          "text": "Provoked",
+          "count": 1
+        },
+        {
+          "text": "Transient",
+          "count": 1,
+          "aliases": [
+            "fleeting"
+          ]
+        },
+        {
+          "text": "Slight",
+          "count": 1
+        },
+        {
+          "text": "Psychogenic",
+          "count": 1
+        },
+        {
+          "text": "Nociceptive",
+          "count": 1
+        },
+        {
+          "text": "Breakthrough",
+          "count": 1
+        },
+        {
+          "text": "Inflammatory",
+          "count": 1
+        },
+        {
+          "text": "Emotional",
+          "count": 1,
+          "aliases": [
+            "heartache",
+            "heartbreak",
+            "psychological"
+          ]
+        },
+        {
+          "text": "Growing pains",
+          "count": 1,
+          "aliases": [
+            "growing"
+          ]
+        },
+        {
+          "text": "Buzzing",
+          "count": 1
+        },
+        {
+          "text": "Numbing",
+          "count": 1,
+          "aliases": [
+            "numb",
+            "numbness"
+          ]
+        },
+        {
+          "text": "Beating",
+          "count": 1
+        },
+        {
+          "text": "Sciatic",
+          "count": 1,
+          "aliases": [
+            "sciatica"
+          ]
+        },
+        {
+          "text": "Arthritic",
+          "count": 1,
+          "aliases": [
+            "arthritis"
+          ]
+        },
+        {
+          "text": "Muscular",
+          "count": 1,
+          "aliases": [
+            "muscle pain",
+            "muscle ache"
+          ]
+        },
+        {
+          "text": "Postoperative",
+          "count": 1,
+          "aliases": [
+            "post operative",
+            "post op",
+            "post surgical"
+          ]
+        },
+        {
+          "text": "Labor",
+          "count": 1,
+          "aliases": [
+            "labour",
+            "labor pains",
+            "contractions"
+          ]
+        },
+        {
+          "text": "Menstrual",
+          "count": 1,
+          "aliases": [
+            "period pain",
+            "period cramps"
+          ]
+        },
+        {
+          "text": "Pleuritic",
+          "count": 1
+        },
+        {
+          "text": "Vicious",
+          "count": 1
+        },
+        {
+          "text": "Savage",
+          "count": 1
+        },
+        {
+          "text": "Relentless",
+          "count": 1
+        },
+        {
+          "text": "Paralyzing",
+          "count": 1,
+          "aliases": [
+            "paralysing"
+          ]
+        },
+        {
+          "text": "Needle-like",
+          "count": 1,
+          "aliases": [
+            "needlelike"
+          ]
+        },
+        {
+          "text": "Lightning",
+          "count": 1,
+          "aliases": [
+            "lightning like"
+          ]
+        },
+        {
+          "text": "Cyclical",
+          "count": 1,
+          "aliases": [
+            "cyclic"
+          ]
+        },
+        {
+          "text": "Positional",
+          "count": 1
+        },
+        {
+          "text": "Nocturnal",
+          "count": 1,
+          "aliases": [
+            "nighttime",
+            "night pain"
+          ]
+        },
+        {
+          "text": "Migratory",
+          "count": 1,
+          "aliases": [
+            "migrating",
+            "shifting"
+          ]
+        },
+        {
+          "text": "Central",
+          "count": 1,
+          "aliases": [
+            "central pain"
+          ]
+        },
+        {
+          "text": "Rebound",
+          "count": 1
+        },
+        {
+          "text": "Mind-numbing",
+          "count": 1,
+          "aliases": [
+            "mind numbing"
+          ]
+        },
+        {
+          "text": "Flaring",
+          "count": 1,
+          "aliases": [
+            "flare up",
+            "flare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p6",
+      "prompt": "Name a word or phrase with \"tooth\" or \"teeth\" in it",
+      "category": "general",
+      "mustContain": [
+        "tooth",
+        "teeth"
+      ],
+      "answers": [
+        {
+          "text": "Toothbrush",
+          "count": 203,
+          "aliases": [
+            "tooth brush",
+            "electric toothbrush"
+          ]
+        },
+        {
+          "text": "Toothpaste",
+          "count": 150,
+          "aliases": [
+            "tooth paste",
+            "toothpaste tube",
+            "tube of toothpaste"
+          ]
+        },
+        {
+          "text": "Tooth fairy",
+          "count": 85,
+          "aliases": [
+            "toothfairy"
+          ]
+        },
+        {
+          "text": "Sweet tooth",
+          "count": 70,
+          "aliases": [
+            "sweettooth",
+            "sweet toothed",
+            "got a sweet tooth"
+          ]
+        },
+        {
+          "text": "Toothache",
+          "count": 60,
+          "aliases": [
+            "tooth ache",
+            "tooth pain",
+            "teeth ache",
+            "toothaches"
+          ]
+        },
+        {
+          "text": "Toothpick",
+          "count": 40,
+          "aliases": [
+            "tooth pick"
+          ]
+        },
+        {
+          "text": "Wisdom teeth",
+          "count": 35,
+          "aliases": [
+            "wisdom teeth removal",
+            "wisdom tooth removal"
+          ]
+        },
+        {
+          "text": "Bluetooth",
+          "count": 32,
+          "aliases": [
+            "blue tooth",
+            "bluetooth speaker",
+            "harald bluetooth",
+            "bluetooth headphones"
+          ]
+        },
+        {
+          "text": "Brush your teeth",
+          "count": 20,
+          "aliases": [
+            "brushing teeth",
+            "brush my teeth",
+            "brushing your teeth",
+            "brush teeth",
+            "brushing my teeth",
+            "toothbrushing",
+            "tooth brushing"
+          ]
+        },
+        {
+          "text": "By the skin of your teeth",
+          "count": 18,
+          "aliases": [
+            "skin of your teeth",
+            "skin of my teeth",
+            "by the skin of my teeth",
+            "skin of his teeth",
+            "by the skin of his teeth"
+          ]
+        },
+        {
+          "text": "Sabertooth",
+          "count": 17,
+          "aliases": [
+            "saber tooth",
+            "sabre tooth",
+            "sabertooth tiger",
+            "saber toothed tiger",
+            "sabre toothed tiger",
+            "saber tooth tiger",
+            "sabretooth",
+            "saber toothed cat"
+          ]
+        },
+        {
+          "text": "Baby teeth",
+          "count": 12
+        },
+        {
+          "text": "Long in the tooth",
+          "count": 12
+        },
+        {
+          "text": "Tooth and nail",
+          "count": 12,
+          "aliases": [
+            "fight tooth and nail",
+            "fought tooth and nail",
+            "fighting tooth and nail"
+          ]
+        },
+        {
+          "text": "Teething",
+          "count": 12,
+          "aliases": [
+            "teethe",
+            "teethed"
+          ]
+        },
+        {
+          "text": "Toothless",
+          "count": 12,
+          "aliases": [
+            "toothless dragon",
+            "toothless grin",
+            "toothless smile"
+          ]
+        },
+        {
+          "text": "Like pulling teeth",
+          "count": 10,
+          "aliases": [
+            "pulling teeth",
+            "pull teeth"
+          ]
+        },
+        {
+          "text": "Lie through your teeth",
+          "count": 8,
+          "aliases": [
+            "lying through your teeth",
+            "lie through my teeth",
+            "lying through his teeth",
+            "lie through ones teeth",
+            "lying through her teeth",
+            "lying through my teeth"
+          ]
+        },
+        {
+          "text": "Tooth decay",
+          "count": 8,
+          "aliases": [
+            "tooth cavity",
+            "cavity in tooth",
+            "decayed tooth"
+          ]
+        },
+        {
+          "text": "Armed to the teeth",
+          "count": 6
+        },
+        {
+          "text": "Fine-tooth comb",
+          "count": 6,
+          "aliases": [
+            "fine toothed comb"
+          ]
+        },
+        {
+          "text": "False teeth",
+          "count": 6,
+          "aliases": [
+            "fake teeth",
+            "set of false teeth"
+          ]
+        },
+        {
+          "text": "Grit your teeth",
+          "count": 6,
+          "aliases": [
+            "gritted teeth",
+            "gritting teeth",
+            "grit my teeth",
+            "gritting your teeth",
+            "through gritted teeth",
+            "gritting my teeth"
+          ]
+        },
+        {
+          "text": "Sink your teeth into",
+          "count": 6,
+          "aliases": [
+            "sink my teeth into",
+            "get your teeth into",
+            "sink your teeth in",
+            "get my teeth into"
+          ]
+        },
+        {
+          "text": "Cut your teeth",
+          "count": 6,
+          "aliases": [
+            "cut ones teeth",
+            "cut my teeth",
+            "cut his teeth",
+            "cutting teeth"
+          ]
+        },
+        {
+          "text": "Buck teeth",
+          "count": 6,
+          "aliases": [
+            "bucktooth",
+            "buck toothed",
+            "bucktoothed"
+          ]
+        },
+        {
+          "text": "Houndstooth",
+          "count": 6,
+          "aliases": [
+            "hounds tooth",
+            "houndstooth check"
+          ]
+        },
+        {
+          "text": "Loose tooth",
+          "count": 6
+        },
+        {
+          "text": "Teeth whitening",
+          "count": 6,
+          "aliases": [
+            "tooth whitening",
+            "whitening teeth",
+            "whiten your teeth",
+            "whiten my teeth"
+          ]
+        },
+        {
+          "text": "Toothy",
+          "count": 6,
+          "aliases": [
+            "toothy grin"
+          ]
+        },
+        {
+          "text": "Front teeth",
+          "count": 5
+        },
+        {
+          "text": "Two front teeth",
+          "count": 5,
+          "aliases": [
+            "all i want for christmas is my two front teeth",
+            "my two front teeth"
+          ]
+        },
+        {
+          "text": "Kick in the teeth",
+          "count": 5,
+          "aliases": [
+            "kicked in the teeth"
+          ]
+        },
+        {
+          "text": "Sawtooth",
+          "count": 5,
+          "aliases": [
+            "saw tooth",
+            "sawtooth wave",
+            "sawtoothed",
+            "saw toothed"
+          ]
+        },
+        {
+          "text": "Eye for an eye, tooth for a tooth",
+          "count": 5,
+          "aliases": [
+            "tooth for a tooth"
+          ]
+        },
+        {
+          "text": "Gold tooth",
+          "count": 4
+        },
+        {
+          "text": "Hen's teeth",
+          "count": 4,
+          "aliases": [
+            "rare as hens teeth",
+            "scarce as hens teeth"
+          ]
+        },
+        {
+          "text": "Gnashing of teeth",
+          "count": 4,
+          "aliases": [
+            "weeping and gnashing of teeth",
+            "gnash your teeth",
+            "gnashing teeth",
+            "gnash my teeth"
+          ]
+        },
+        {
+          "text": "Toothsome",
+          "count": 4
+        },
+        {
+          "text": "Snaggletooth",
+          "count": 4,
+          "aliases": [
+            "snaggle tooth",
+            "snaggletoothed"
+          ]
+        },
+        {
+          "text": "Gap tooth",
+          "count": 4,
+          "aliases": [
+            "gap toothed",
+            "tooth gap",
+            "gap in teeth",
+            "gappy teeth"
+          ]
+        },
+        {
+          "text": "Chattering teeth",
+          "count": 4,
+          "aliases": [
+            "teeth chattering",
+            "wind up teeth",
+            "chattering teeth toy"
+          ]
+        },
+        {
+          "text": "Teeth grinding",
+          "count": 4,
+          "aliases": [
+            "grinding teeth",
+            "grind your teeth",
+            "tooth grinding",
+            "grind my teeth"
+          ]
+        },
+        {
+          "text": "What big teeth you have",
+          "count": 4,
+          "aliases": [
+            "big teeth",
+            "my what big teeth you have"
+          ]
+        },
+        {
+          "text": "Set your teeth on edge",
+          "count": 3,
+          "aliases": [
+            "sets my teeth on edge",
+            "set ones teeth on edge"
+          ]
+        },
+        {
+          "text": "Bare your teeth",
+          "count": 3,
+          "aliases": [
+            "baring teeth",
+            "bared teeth",
+            "bare its teeth",
+            "bare my teeth"
+          ]
+        },
+        {
+          "text": "Clenched teeth",
+          "count": 3,
+          "aliases": [
+            "clench your teeth",
+            "clenching teeth",
+            "clench my teeth"
+          ]
+        },
+        {
+          "text": "Eye teeth",
+          "count": 3,
+          "aliases": [
+            "give my eye teeth"
+          ]
+        },
+        {
+          "text": "Milk teeth",
+          "count": 3
+        },
+        {
+          "text": "Chipped tooth",
+          "count": 3
+        },
+        {
+          "text": "Tooth",
+          "count": 3
+        },
+        {
+          "text": "Lost tooth",
+          "count": 3,
+          "aliases": [
+            "lose a tooth",
+            "losing teeth",
+            "lost a tooth"
+          ]
+        },
+        {
+          "text": "Tooth enamel",
+          "count": 3
+        },
+        {
+          "text": "Tooth powder",
+          "count": 2
+        },
+        {
+          "text": "Toothed whale",
+          "count": 2
+        },
+        {
+          "text": "Red in tooth and claw",
+          "count": 2,
+          "aliases": [
+            "tooth and claw"
+          ]
+        },
+        {
+          "text": "Dragon's teeth",
+          "count": 2,
+          "aliases": [
+            "sowing dragons teeth"
+          ]
+        },
+        {
+          "text": "Tooth marks",
+          "count": 2,
+          "aliases": [
+            "teeth marks"
+          ]
+        },
+        {
+          "text": "Teething ring",
+          "count": 2,
+          "aliases": [
+            "teether",
+            "teething toy"
+          ]
+        },
+        {
+          "text": "Tooth gem",
+          "count": 2
+        },
+        {
+          "text": "Tooth extraction",
+          "count": 2,
+          "aliases": [
+            "pull a tooth",
+            "pulling a tooth"
+          ]
+        },
+        {
+          "text": "Show your teeth",
+          "count": 2,
+          "aliases": [
+            "showing teeth",
+            "show my teeth"
+          ]
+        },
+        {
+          "text": "Fed up to the back teeth",
+          "count": 2,
+          "aliases": [
+            "up to the back teeth"
+          ]
+        },
+        {
+          "text": "Has teeth",
+          "count": 2,
+          "aliases": [
+            "has no teeth",
+            "law with teeth",
+            "no teeth"
+          ]
+        },
+        {
+          "text": "Canine tooth",
+          "count": 2
+        },
+        {
+          "text": "Sharp teeth",
+          "count": 2
+        },
+        {
+          "text": "White teeth",
+          "count": 2,
+          "aliases": [
+            "pearly white teeth"
+          ]
+        },
+        {
+          "text": "Shark teeth",
+          "count": 2,
+          "aliases": [
+            "sharks teeth",
+            "shark tooth necklace"
+          ]
+        },
+        {
+          "text": "Crooked teeth",
+          "count": 2
+        },
+        {
+          "text": "Teeth cleaning",
+          "count": 2,
+          "aliases": [
+            "tooth cleaning",
+            "clean your teeth",
+            "cleaning teeth",
+            "clean my teeth"
+          ]
+        },
+        {
+          "text": "In the teeth of",
+          "count": 1,
+          "aliases": [
+            "in the teeth of the wind",
+            "in the teeth of a gale"
+          ]
+        },
+        {
+          "text": "Dogtooth",
+          "count": 1,
+          "aliases": [
+            "dog tooth",
+            "dogtooth violet"
+          ]
+        },
+        {
+          "text": "Toothbrush mustache",
+          "count": 1,
+          "aliases": [
+            "toothbrush moustache"
+          ]
+        },
+        {
+          "text": "Toothwort",
+          "count": 1
+        },
+        {
+          "text": "Vampire teeth",
+          "count": 1
+        },
+        {
+          "text": "Gear teeth",
+          "count": 1,
+          "aliases": [
+            "cog teeth"
+          ]
+        },
+        {
+          "text": "Adult teeth",
+          "count": 1,
+          "aliases": [
+            "permanent teeth",
+            "grown up teeth"
+          ]
+        },
+        {
+          "text": "Back teeth",
+          "count": 1
+        },
+        {
+          "text": "Straight teeth",
+          "count": 1,
+          "aliases": [
+            "teeth straightening",
+            "straightening teeth"
+          ]
+        },
+        {
+          "text": "Yellow teeth",
+          "count": 1
+        },
+        {
+          "text": "Rotten teeth",
+          "count": 1,
+          "aliases": [
+            "rotting teeth"
+          ]
+        },
+        {
+          "text": "Broken tooth",
+          "count": 1,
+          "aliases": [
+            "cracked tooth"
+          ]
+        },
+        {
+          "text": "Missing tooth",
+          "count": 1
+        },
+        {
+          "text": "Knock your teeth out",
+          "count": 1,
+          "aliases": [
+            "knocked out tooth",
+            "knock your teeth in",
+            "knocked his teeth out",
+            "knock my teeth out",
+            "knock my teeth in"
+          ]
+        },
+        {
+          "text": "Can't put the toothpaste back in the tube",
+          "count": 1,
+          "aliases": [
+            "toothpaste back in the tube",
+            "toothpaste out of the tube",
+            "cant put toothpaste back"
+          ]
+        },
+        {
+          "text": "Lion's tooth",
+          "count": 1
+        },
+        {
+          "text": "Tooth root",
+          "count": 1
+        },
+        {
+          "text": "Tooth sensitivity",
+          "count": 1,
+          "aliases": [
+            "sensitive teeth"
+          ]
+        },
+        {
+          "text": "Top teeth",
+          "count": 1,
+          "aliases": [
+            "upper teeth"
+          ]
+        },
+        {
+          "text": "Bottom teeth",
+          "count": 1,
+          "aliases": [
+            "lower teeth"
+          ]
+        },
+        {
+          "text": "Toothed",
+          "count": 1
+        },
+        {
+          "text": "Tooth implant",
+          "count": 1
+        },
+        {
+          "text": "Tooth filling",
+          "count": 1
+        },
+        {
+          "text": "Toothbrush holder",
+          "count": 1
+        },
+        {
+          "text": "Tooth crown",
+          "count": 1,
+          "aliases": [
+            "crowned tooth"
+          ]
+        },
+        {
+          "text": "Tooth abscess",
+          "count": 1,
+          "aliases": [
+            "abscessed tooth"
+          ]
+        },
+        {
+          "text": "Toothfish",
+          "count": 1,
+          "aliases": [
+            "patagonian toothfish"
+          ]
+        },
+        {
+          "text": "Comb teeth",
+          "count": 1,
+          "aliases": [
+            "teeth of a comb"
+          ]
+        },
+        {
+          "text": "Zipper teeth",
+          "count": 1,
+          "aliases": [
+            "teeth of a zipper"
+          ]
+        },
+        {
+          "text": "Draw the teeth",
+          "count": 1,
+          "aliases": [
+            "take the teeth out of",
+            "drew its teeth"
+          ]
+        },
+        {
+          "text": "Pick your teeth",
+          "count": 1,
+          "aliases": [
+            "picking teeth",
+            "pick my teeth"
+          ]
+        },
+        {
+          "text": "Floss your teeth",
+          "count": 1,
+          "aliases": [
+            "flossing teeth",
+            "floss teeth",
+            "floss my teeth"
+          ]
+        },
+        {
+          "text": "Wolf teeth",
+          "count": 1,
+          "aliases": [
+            "wolf tooth"
+          ]
+        },
+        {
+          "text": "Tooth mug",
+          "count": 1,
+          "aliases": [
+            "tooth glass"
+          ]
+        },
+        {
+          "text": "Teeth braces",
+          "count": 1,
+          "aliases": [
+            "braces on teeth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02p7",
+      "prompt": "Name an abbreviation you'd see in a dental chart",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "MOD",
+          "count": 147,
+          "aliases": [
+            "mesio occlusal distal",
+            "mesio-occluso-distal",
+            "mesial occlusal distal"
+          ]
+        },
+        {
+          "text": "RCT",
+          "count": 75,
+          "aliases": [
+            "root canal therapy",
+            "root canal treatment",
+            "root canal",
+            "rctx",
+            "rc",
+            "endo tx"
+          ]
+        },
+        {
+          "text": "SRP",
+          "count": 66,
+          "aliases": [
+            "scaling and root planing",
+            "scaling and root planning"
+          ]
+        },
+        {
+          "text": "BWX",
+          "count": 40,
+          "aliases": [
+            "bitewings",
+            "bw",
+            "bwx4",
+            "4bwx",
+            "bitewing x rays"
+          ]
+        },
+        {
+          "text": "FMX",
+          "count": 36,
+          "aliases": [
+            "full mouth x rays",
+            "full mouth series",
+            "fms",
+            "full mouth xrays",
+            "full mouth radiographs"
+          ]
+        },
+        {
+          "text": "MO",
+          "count": 36,
+          "aliases": [
+            "mesio occlusal"
+          ]
+        },
+        {
+          "text": "DO",
+          "count": 31,
+          "aliases": [
+            "disto occlusal"
+          ]
+        },
+        {
+          "text": "O",
+          "count": 22,
+          "aliases": [
+            "occlusal",
+            "occ"
+          ]
+        },
+        {
+          "text": "PA",
+          "count": 22,
+          "aliases": [
+            "periapical",
+            "pa x ray",
+            "periapical x ray",
+            "periapical radiograph"
+          ]
+        },
+        {
+          "text": "M",
+          "count": 18,
+          "aliases": [
+            "mesial",
+            "mes"
+          ]
+        },
+        {
+          "text": "D",
+          "count": 18,
+          "aliases": [
+            "distal",
+            "dist"
+          ]
+        },
+        {
+          "text": "NKDA",
+          "count": 18,
+          "aliases": [
+            "no known drug allergies"
+          ]
+        },
+        {
+          "text": "Ext",
+          "count": 16,
+          "aliases": [
+            "extraction",
+            "xt",
+            "exo"
+          ]
+        },
+        {
+          "text": "PFM",
+          "count": 16,
+          "aliases": [
+            "porcelain fused to metal"
+          ]
+        },
+        {
+          "text": "BOP",
+          "count": 14,
+          "aliases": [
+            "bleeding on probing"
+          ]
+        },
+        {
+          "text": "BP",
+          "count": 13,
+          "aliases": [
+            "blood pressure"
+          ]
+        },
+        {
+          "text": "Pano",
+          "count": 13,
+          "aliases": [
+            "panoramic",
+            "pan",
+            "opg",
+            "panorex",
+            "panoramic x ray",
+            "pax"
+          ]
+        },
+        {
+          "text": "WNL",
+          "count": 13,
+          "aliases": [
+            "within normal limits"
+          ]
+        },
+        {
+          "text": "OHI",
+          "count": 13,
+          "aliases": [
+            "oral hygiene instruction",
+            "oral hygiene education",
+            "ohe"
+          ]
+        },
+        {
+          "text": "B",
+          "count": 11,
+          "aliases": [
+            "buccal",
+            "buc"
+          ]
+        },
+        {
+          "text": "L",
+          "count": 11,
+          "aliases": [
+            "lingual",
+            "ling"
+          ]
+        },
+        {
+          "text": "Rx",
+          "count": 11,
+          "aliases": [
+            "prescription"
+          ]
+        },
+        {
+          "text": "Tx",
+          "count": 11,
+          "aliases": [
+            "treatment"
+          ]
+        },
+        {
+          "text": "Dx",
+          "count": 11,
+          "aliases": [
+            "diagnosis"
+          ]
+        },
+        {
+          "text": "Prophy",
+          "count": 9,
+          "aliases": [
+            "prophylaxis"
+          ]
+        },
+        {
+          "text": "Perio",
+          "count": 9,
+          "aliases": [
+            "periodontal",
+            "periodontics"
+          ]
+        },
+        {
+          "text": "Endo",
+          "count": 7,
+          "aliases": [
+            "endodontic"
+          ]
+        },
+        {
+          "text": "DDS",
+          "count": 7,
+          "aliases": [
+            "doctor of dental surgery"
+          ]
+        },
+        {
+          "text": "TMJ",
+          "count": 7,
+          "aliases": [
+            "temporomandibular joint"
+          ]
+        },
+        {
+          "text": "HTN",
+          "count": 6,
+          "aliases": [
+            "hypertension",
+            "hbp",
+            "high blood pressure"
+          ]
+        },
+        {
+          "text": "CEJ",
+          "count": 6,
+          "aliases": [
+            "cementoenamel junction",
+            "cemento enamel junction"
+          ]
+        },
+        {
+          "text": "SSC",
+          "count": 5,
+          "aliases": [
+            "stainless steel crown"
+          ]
+        },
+        {
+          "text": "F",
+          "count": 5,
+          "aliases": [
+            "facial",
+            "fac"
+          ]
+        },
+        {
+          "text": "I",
+          "count": 5,
+          "aliases": [
+            "incisal"
+          ]
+        },
+        {
+          "text": "Pt",
+          "count": 5,
+          "aliases": [
+            "patient"
+          ]
+        },
+        {
+          "text": "Hx",
+          "count": 5,
+          "aliases": [
+            "history",
+            "med hx",
+            "medical history"
+          ]
+        },
+        {
+          "text": "PDL",
+          "count": 4,
+          "aliases": [
+            "periodontal ligament"
+          ]
+        },
+        {
+          "text": "FPD",
+          "count": 4,
+          "aliases": [
+            "fixed partial denture"
+          ]
+        },
+        {
+          "text": "RPD",
+          "count": 4,
+          "aliases": [
+            "removable partial denture"
+          ]
+        },
+        {
+          "text": "CR",
+          "count": 4,
+          "aliases": [
+            "composite resin",
+            "composite",
+            "comp",
+            "centric relation",
+            "resin",
+            "composite restoration"
+          ]
+        },
+        {
+          "text": "Amal",
+          "count": 4,
+          "aliases": [
+            "amalgam",
+            "am",
+            "alloy"
+          ]
+        },
+        {
+          "text": "Crn",
+          "count": 4,
+          "aliases": [
+            "crown"
+          ]
+        },
+        {
+          "text": "Ortho",
+          "count": 4,
+          "aliases": [
+            "orthodontics"
+          ]
+        },
+        {
+          "text": "LA",
+          "count": 4,
+          "aliases": [
+            "local anesthetic",
+            "local anesthesia",
+            "local anaesthetic"
+          ]
+        },
+        {
+          "text": "FV",
+          "count": 4,
+          "aliases": [
+            "fluoride varnish",
+            "fl",
+            "fluoride",
+            "naf",
+            "f varnish"
+          ]
+        },
+        {
+          "text": "IANB",
+          "count": 4,
+          "aliases": [
+            "inferior alveolar nerve block",
+            "ian block",
+            "iab",
+            "ian"
+          ]
+        },
+        {
+          "text": "Lido",
+          "count": 4,
+          "aliases": [
+            "lidocaine"
+          ]
+        },
+        {
+          "text": "Epi",
+          "count": 4,
+          "aliases": [
+            "epinephrine"
+          ]
+        },
+        {
+          "text": "N2O",
+          "count": 4,
+          "aliases": [
+            "nitrous oxide",
+            "nitrous",
+            "n20",
+            "laughing gas"
+          ]
+        },
+        {
+          "text": "DMD",
+          "count": 4,
+          "aliases": [
+            "doctor of dental medicine"
+          ]
+        },
+        {
+          "text": "CC",
+          "count": 4,
+          "aliases": [
+            "chief complaint"
+          ]
+        },
+        {
+          "text": "DM",
+          "count": 4,
+          "aliases": [
+            "diabetes mellitus",
+            "diabetes"
+          ]
+        },
+        {
+          "text": "TMD",
+          "count": 3,
+          "aliases": [
+            "temporomandibular disorder",
+            "temporomandibular dysfunction"
+          ]
+        },
+        {
+          "text": "RDH",
+          "count": 3,
+          "aliases": [
+            "registered dental hygienist"
+          ]
+        },
+        {
+          "text": "CBCT",
+          "count": 3,
+          "aliases": [
+            "cone beam",
+            "cone beam ct",
+            "cone beam computed tomography"
+          ]
+        },
+        {
+          "text": "CD",
+          "count": 3,
+          "aliases": [
+            "complete denture",
+            "full denture",
+            "fd"
+          ]
+        },
+        {
+          "text": "I&D",
+          "count": 3,
+          "aliases": [
+            "incision and drainage",
+            "id",
+            "i d"
+          ]
+        },
+        {
+          "text": "F/U",
+          "count": 3,
+          "aliases": [
+            "follow up",
+            "fu",
+            "followup"
+          ]
+        },
+        {
+          "text": "PO",
+          "count": 3,
+          "aliases": [
+            "post op",
+            "postop",
+            "post operative"
+          ]
+        },
+        {
+          "text": "CAL",
+          "count": 3,
+          "aliases": [
+            "clinical attachment level",
+            "clinical attachment loss"
+          ]
+        },
+        {
+          "text": "PD",
+          "count": 3,
+          "aliases": [
+            "probing depth",
+            "pocket depth",
+            "partial denture",
+            "p d",
+            "PPD",
+            "probing pocket depth"
+          ]
+        },
+        {
+          "text": "Seal",
+          "count": 3,
+          "aliases": [
+            "sealant"
+          ]
+        },
+        {
+          "text": "GP",
+          "count": 3,
+          "aliases": [
+            "gutta percha"
+          ]
+        },
+        {
+          "text": "Cl II",
+          "count": 3,
+          "aliases": [
+            "class ii",
+            "class 2",
+            "cl 2",
+            "class two"
+          ]
+        },
+        {
+          "text": "ASA",
+          "count": 3,
+          "aliases": [
+            "asa class",
+            "asa classification",
+            "asa 1",
+            "asa i",
+            "asa ii",
+            "asa 2",
+            "aspirin",
+            "asa block",
+            "anterior superior alveolar block"
+          ]
+        },
+        {
+          "text": "Max",
+          "count": 2,
+          "aliases": [
+            "maxillary",
+            "mx",
+            "maxilla"
+          ]
+        },
+        {
+          "text": "Mand",
+          "count": 2,
+          "aliases": [
+            "mandibular",
+            "mn",
+            "mandible"
+          ]
+        },
+        {
+          "text": "Temp",
+          "count": 2,
+          "aliases": [
+            "temporary",
+            "temperature",
+            "temporary crown"
+          ]
+        },
+        {
+          "text": "Prep",
+          "count": 2,
+          "aliases": [
+            "preparation"
+          ]
+        },
+        {
+          "text": "Premed",
+          "count": 2,
+          "aliases": [
+            "premedication",
+            "antibiotic premedication",
+            "antibiotic prophylaxis"
+          ]
+        },
+        {
+          "text": "NKA",
+          "count": 2,
+          "aliases": [
+            "no known allergies"
+          ]
+        },
+        {
+          "text": "XR",
+          "count": 2,
+          "aliases": [
+            "x ray",
+            "xray"
+          ]
+        },
+        {
+          "text": "Cl I",
+          "count": 2,
+          "aliases": [
+            "class i",
+            "class 1",
+            "cl 1",
+            "class one"
+          ]
+        },
+        {
+          "text": "Cl V",
+          "count": 2,
+          "aliases": [
+            "class v",
+            "class 5",
+            "cl 5",
+            "class five"
+          ]
+        },
+        {
+          "text": "Amox",
+          "count": 2,
+          "aliases": [
+            "amoxicillin"
+          ]
+        },
+        {
+          "text": "Abx",
+          "count": 2,
+          "aliases": [
+            "antibiotics"
+          ]
+        },
+        {
+          "text": "GI",
+          "count": 2,
+          "aliases": [
+            "glass ionomer",
+            "gic",
+            "glass ionomer cement",
+            "gingival index"
+          ]
+        },
+        {
+          "text": "SDF",
+          "count": 2,
+          "aliases": [
+            "silver diamine fluoride"
+          ]
+        },
+        {
+          "text": "ZOE",
+          "count": 1,
+          "aliases": [
+            "zinc oxide eugenol"
+          ]
+        },
+        {
+          "text": "MOB",
+          "count": 1,
+          "aliases": [
+            "mesio occlusal buccal",
+            "mesio-occluso-buccal",
+            "mobility"
+          ]
+        },
+        {
+          "text": "MB",
+          "count": 1,
+          "aliases": [
+            "mesiobuccal",
+            "mesio buccal"
+          ]
+        },
+        {
+          "text": "MI",
+          "count": 1,
+          "aliases": [
+            "mesioincisal",
+            "mesio incisal",
+            "myocardial infarction"
+          ]
+        },
+        {
+          "text": "UR",
+          "count": 1,
+          "aliases": [
+            "upper right",
+            "urq"
+          ]
+        },
+        {
+          "text": "Sx",
+          "count": 1,
+          "aliases": [
+            "symptoms",
+            "surgery"
+          ]
+        },
+        {
+          "text": "Fx",
+          "count": 1,
+          "aliases": [
+            "fracture"
+          ]
+        },
+        {
+          "text": "MOL",
+          "count": 1,
+          "aliases": [
+            "mesio occlusal lingual"
+          ]
+        },
+        {
+          "text": "DOB",
+          "count": 1,
+          "aliases": [
+            "disto occlusal buccal"
+          ]
+        },
+        {
+          "text": "DOL",
+          "count": 1,
+          "aliases": [
+            "disto occlusal lingual"
+          ]
+        },
+        {
+          "text": "MODBL",
+          "count": 1,
+          "aliases": [
+            "mesio occlusal distal buccal lingual",
+            "modfl"
+          ]
+        },
+        {
+          "text": "DB",
+          "count": 1,
+          "aliases": [
+            "distobuccal",
+            "disto buccal"
+          ]
+        },
+        {
+          "text": "ML",
+          "count": 1,
+          "aliases": [
+            "mesiolingual",
+            "mesio lingual"
+          ]
+        },
+        {
+          "text": "UL",
+          "count": 1,
+          "aliases": [
+            "upper left",
+            "ulq"
+          ]
+        },
+        {
+          "text": "LR",
+          "count": 1,
+          "aliases": [
+            "lower right",
+            "lrq"
+          ]
+        },
+        {
+          "text": "LL",
+          "count": 1,
+          "aliases": [
+            "lower left",
+            "llq"
+          ]
+        },
+        {
+          "text": "Ant",
+          "count": 1,
+          "aliases": [
+            "anterior"
+          ]
+        },
+        {
+          "text": "Post",
+          "count": 1,
+          "aliases": [
+            "posterior"
+          ]
+        },
+        {
+          "text": "Pedo",
+          "count": 1,
+          "aliases": [
+            "pedodontics",
+            "pediatric"
+          ]
+        },
+        {
+          "text": "Prosth",
+          "count": 1,
+          "aliases": [
+            "prosthodontics",
+            "prostho"
+          ]
+        },
+        {
+          "text": "OS",
+          "count": 1,
+          "aliases": [
+            "oral surgery"
+          ]
+        },
+        {
+          "text": "EOE",
+          "count": 1,
+          "aliases": [
+            "extraoral exam",
+            "extra oral exam"
+          ]
+        },
+        {
+          "text": "IOE",
+          "count": 1,
+          "aliases": [
+            "intraoral exam",
+            "intra oral exam"
+          ]
+        },
+        {
+          "text": "Calc",
+          "count": 1,
+          "aliases": [
+            "calculus"
+          ]
+        },
+        {
+          "text": "GR",
+          "count": 1,
+          "aliases": [
+            "gingival recession",
+            "recession"
+          ]
+        },
+        {
+          "text": "MGJ",
+          "count": 1,
+          "aliases": [
+            "mucogingival junction"
+          ]
+        },
+        {
+          "text": "PARL",
+          "count": 1,
+          "aliases": [
+            "periapical radiolucency",
+            "pa radiolucency"
+          ]
+        },
+        {
+          "text": "SIP",
+          "count": 1,
+          "aliases": [
+            "symptomatic irreversible pulpitis"
+          ]
+        },
+        {
+          "text": "SAP",
+          "count": 1,
+          "aliases": [
+            "symptomatic apical periodontitis"
+          ]
+        },
+        {
+          "text": "MTA",
+          "count": 1,
+          "aliases": [
+            "mineral trioxide aggregate"
+          ]
+        },
+        {
+          "text": "CaOH",
+          "count": 1,
+          "aliases": [
+            "calcium hydroxide",
+            "caoh2",
+            "ca oh 2"
+          ]
+        },
+        {
+          "text": "IRM",
+          "count": 1,
+          "aliases": [
+            "intermediate restorative material"
+          ]
+        },
+        {
+          "text": "RTC",
+          "count": 1,
+          "aliases": [
+            "return to clinic"
+          ]
+        },
+        {
+          "text": "Px",
+          "count": 1,
+          "aliases": [
+            "prognosis"
+          ]
+        },
+        {
+          "text": "PCN",
+          "count": 1,
+          "aliases": [
+            "penicillin",
+            "pen vk"
+          ]
+        },
+        {
+          "text": "PMH",
+          "count": 1,
+          "aliases": [
+            "past medical history"
+          ]
+        },
+        {
+          "text": "DMFT",
+          "count": 1,
+          "aliases": [
+            "decayed missing filled teeth",
+            "dmfs"
+          ]
+        },
+        {
+          "text": "PSR",
+          "count": 1,
+          "aliases": [
+            "periodontal screening and recording"
+          ]
+        },
+        {
+          "text": "PM",
+          "count": 1,
+          "aliases": [
+            "perio maintenance",
+            "periodontal maintenance",
+            "perio maint"
+          ]
+        },
+        {
+          "text": "FGC",
+          "count": 1,
+          "aliases": [
+            "full gold crown"
+          ]
+        },
+        {
+          "text": "Pulpo",
+          "count": 1,
+          "aliases": [
+            "pulpotomy"
+          ]
+        },
+        {
+          "text": "Imp",
+          "count": 1,
+          "aliases": [
+            "implant",
+            "impl",
+            "impression"
+          ]
+        },
+        {
+          "text": "Rad",
+          "count": 1,
+          "aliases": [
+            "radiograph"
+          ]
+        },
+        {
+          "text": "PSA",
+          "count": 1,
+          "aliases": [
+            "psa block",
+            "posterior superior alveolar block"
+          ]
+        },
+        {
+          "text": "Carp",
+          "count": 1,
+          "aliases": [
+            "carpule",
+            "cartridge"
+          ]
+        },
+        {
+          "text": "OB",
+          "count": 1,
+          "aliases": [
+            "occlusobuccal",
+            "occlusal buccal"
+          ]
+        },
+        {
+          "text": "OL",
+          "count": 1,
+          "aliases": [
+            "occlusolingual",
+            "occlusal lingual"
+          ]
+        },
+        {
+          "text": "DL",
+          "count": 1,
+          "aliases": [
+            "distolingual",
+            "disto lingual"
+          ]
+        },
+        {
+          "text": "MODB",
+          "count": 1
+        },
+        {
+          "text": "MODL",
+          "count": 1
+        },
+        {
+          "text": "DI",
+          "count": 1,
+          "aliases": [
+            "distoincisal",
+            "disto incisal"
+          ]
+        },
+        {
+          "text": "Cl III",
+          "count": 1,
+          "aliases": [
+            "class iii",
+            "class 3",
+            "cl 3",
+            "class three"
+          ]
+        },
+        {
+          "text": "Cl IV",
+          "count": 1,
+          "aliases": [
+            "class iv",
+            "class 4",
+            "cl 4",
+            "class four"
+          ]
+        },
+        {
+          "text": "Cl VI",
+          "count": 1,
+          "aliases": [
+            "class vi",
+            "class 6",
+            "cl 6",
+            "class six"
+          ]
+        },
+        {
+          "text": "Lab",
+          "count": 1,
+          "aliases": [
+            "labial"
+          ]
+        },
+        {
+          "text": "Pal",
+          "count": 1,
+          "aliases": [
+            "palatal"
+          ]
+        },
+        {
+          "text": "Br",
+          "count": 1,
+          "aliases": [
+            "bridge"
+          ]
+        },
+        {
+          "text": "Pon",
+          "count": 1,
+          "aliases": [
+            "pontic"
+          ]
+        },
+        {
+          "text": "Abut",
+          "count": 1,
+          "aliases": [
+            "abutment"
+          ]
+        },
+        {
+          "text": "Ven",
+          "count": 1,
+          "aliases": [
+            "veneer",
+            "vnr"
+          ]
+        },
+        {
+          "text": "BU",
+          "count": 1,
+          "aliases": [
+            "buildup",
+            "build up",
+            "core buildup",
+            "core build up"
+          ]
+        },
+        {
+          "text": "P&C",
+          "count": 1,
+          "aliases": [
+            "post and core"
+          ]
+        },
+        {
+          "text": "Zirc",
+          "count": 1,
+          "aliases": [
+            "zirconia",
+            "zr"
+          ]
+        },
+        {
+          "text": "FMD",
+          "count": 1,
+          "aliases": [
+            "full mouth debridement"
+          ]
+        },
+        {
+          "text": "Clinda",
+          "count": 1,
+          "aliases": [
+            "clindamycin"
+          ]
+        },
+        {
+          "text": "Ibu",
+          "count": 1,
+          "aliases": [
+            "ibuprofen",
+            "motrin",
+            "advil"
+          ]
+        },
+        {
+          "text": "APAP",
+          "count": 1,
+          "aliases": [
+            "acetaminophen",
+            "tylenol",
+            "paracetamol"
+          ]
+        },
+        {
+          "text": "PRN",
+          "count": 1,
+          "aliases": [
+            "as needed"
+          ]
+        },
+        {
+          "text": "BID",
+          "count": 1,
+          "aliases": [
+            "twice a day",
+            "twice daily"
+          ]
+        },
+        {
+          "text": "TID",
+          "count": 1,
+          "aliases": [
+            "three times a day"
+          ]
+        },
+        {
+          "text": "QID",
+          "count": 1,
+          "aliases": [
+            "four times a day"
+          ]
+        },
+        {
+          "text": "NP",
+          "count": 1,
+          "aliases": [
+            "pulp necrosis",
+            "necrotic pulp",
+            "pn",
+            "necrotic"
+          ]
+        },
+        {
+          "text": "RP",
+          "count": 1,
+          "aliases": [
+            "reversible pulpitis"
+          ]
+        },
+        {
+          "text": "AAP",
+          "count": 1,
+          "aliases": [
+            "asymptomatic apical periodontitis"
+          ]
+        },
+        {
+          "text": "AAA",
+          "count": 1,
+          "aliases": [
+            "acute apical abscess"
+          ]
+        },
+        {
+          "text": "CAA",
+          "count": 1,
+          "aliases": [
+            "chronic apical abscess"
+          ]
+        },
+        {
+          "text": "EPT",
+          "count": 1,
+          "aliases": [
+            "electric pulp test"
+          ]
+        },
+        {
+          "text": "Perc",
+          "count": 1,
+          "aliases": [
+            "percussion"
+          ]
+        },
+        {
+          "text": "Palp",
+          "count": 1,
+          "aliases": [
+            "palpation"
+          ]
+        },
+        {
+          "text": "TTP",
+          "count": 1,
+          "aliases": [
+            "tender to percussion",
+            "tender to palpation"
+          ]
+        },
+        {
+          "text": "Furc",
+          "count": 1,
+          "aliases": [
+            "furcation"
+          ]
+        },
+        {
+          "text": "GM",
+          "count": 1,
+          "aliases": [
+            "gingival margin"
+          ]
+        },
+        {
+          "text": "KG",
+          "count": 1,
+          "aliases": [
+            "keratinized gingiva"
+          ]
+        },
+        {
+          "text": "OH",
+          "count": 1,
+          "aliases": [
+            "oral hygiene"
+          ]
+        },
+        {
+          "text": "VS",
+          "count": 1,
+          "aliases": [
+            "vital signs",
+            "vitals"
+          ]
+        },
+        {
+          "text": "HR",
+          "count": 1,
+          "aliases": [
+            "heart rate",
+            "pulse"
+          ]
+        },
+        {
+          "text": "Appt",
+          "count": 1,
+          "aliases": [
+            "appointment",
+            "apt"
+          ]
+        },
+        {
+          "text": "NV",
+          "count": 1,
+          "aliases": [
+            "next visit"
+          ]
+        },
+        {
+          "text": "R/O",
+          "count": 1,
+          "aliases": [
+            "rule out",
+            "ro"
+          ]
+        },
+        {
+          "text": "C/O",
+          "count": 1,
+          "aliases": [
+            "complains of",
+            "complaining of"
+          ]
+        },
+        {
+          "text": "CO",
+          "count": 1,
+          "aliases": [
+            "centric occlusion"
+          ]
+        },
+        {
+          "text": "MIP",
+          "count": 1,
+          "aliases": [
+            "maximum intercuspal position",
+            "maximum intercuspation"
+          ]
+        },
+        {
+          "text": "VDO",
+          "count": 1,
+          "aliases": [
+            "vertical dimension of occlusion"
+          ]
+        },
+        {
+          "text": "FGG",
+          "count": 1,
+          "aliases": [
+            "free gingival graft"
+          ]
+        },
+        {
+          "text": "CTG",
+          "count": 1,
+          "aliases": [
+            "connective tissue graft"
+          ]
+        },
+        {
+          "text": "SOAP",
+          "count": 1,
+          "aliases": [
+            "soap note",
+            "subjective objective assessment plan"
+          ]
+        },
+        {
+          "text": "MVP",
+          "count": 1,
+          "aliases": [
+            "mitral valve prolapse"
+          ]
+        },
+        {
+          "text": "SBE",
+          "count": 1,
+          "aliases": [
+            "subacute bacterial endocarditis",
+            "ie",
+            "infective endocarditis"
+          ]
+        },
+        {
+          "text": "Ceph",
+          "count": 1,
+          "aliases": [
+            "cephalometric",
+            "lateral ceph",
+            "cephalogram"
+          ]
+        },
+        {
+          "text": "OMFS",
+          "count": 1,
+          "aliases": [
+            "oral and maxillofacial surgery",
+            "oms"
+          ]
+        },
+        {
+          "text": "MRONJ",
+          "count": 1,
+          "aliases": [
+            "bronj",
+            "medication related osteonecrosis of the jaw"
+          ]
+        },
+        {
+          "text": "GERD",
+          "count": 1,
+          "aliases": [
+            "acid reflux"
+          ]
+        },
+        {
+          "text": "NAD",
+          "count": 1,
+          "aliases": [
+            "no abnormality detected"
+          ]
+        },
+        {
+          "text": "Q1–Q4",
+          "count": 1,
+          "aliases": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "quadrant",
+            "quad"
+          ]
+        },
+        {
+          "text": "UA",
+          "count": 1,
+          "aliases": [
+            "upper arch"
+          ]
+        },
+        {
+          "text": "Emax",
+          "count": 1,
+          "aliases": [
+            "e max",
+            "lithium disilicate"
+          ]
+        },
+        {
+          "text": "Pulpec",
+          "count": 1,
+          "aliases": [
+            "pulpectomy"
+          ]
+        },
+        {
+          "text": "DPC",
+          "count": 1,
+          "aliases": [
+            "direct pulp cap"
+          ]
+        },
+        {
+          "text": "IPC",
+          "count": 1,
+          "aliases": [
+            "indirect pulp cap"
+          ]
+        },
+        {
+          "text": "Bx",
+          "count": 1,
+          "aliases": [
+            "biopsy"
+          ]
+        },
+        {
+          "text": "AIP",
+          "count": 1,
+          "aliases": [
+            "asymptomatic irreversible pulpitis"
+          ]
+        },
+        {
+          "text": "WL",
+          "count": 1,
+          "aliases": [
+            "working length"
+          ]
+        },
+        {
+          "text": "MAF",
+          "count": 1,
+          "aliases": [
+            "master apical file"
+          ]
+        },
+        {
+          "text": "PI",
+          "count": 1,
+          "aliases": [
+            "plaque index"
+          ]
+        },
+        {
+          "text": "CHF",
+          "count": 1,
+          "aliases": [
+            "congestive heart failure"
+          ]
+        },
+        {
+          "text": "CAD",
+          "count": 1,
+          "aliases": [
+            "coronary artery disease"
+          ]
+        },
+        {
+          "text": "COPD",
+          "count": 1
+        },
+        {
+          "text": "HIV",
+          "count": 1
+        },
+        {
+          "text": "AFib",
+          "count": 1,
+          "aliases": [
+            "atrial fibrillation",
+            "af"
+          ]
+        },
+        {
+          "text": "CVA",
+          "count": 1,
+          "aliases": [
+            "stroke",
+            "cerebrovascular accident"
+          ]
+        },
+        {
+          "text": "RR",
+          "count": 1,
+          "aliases": [
+            "respiratory rate"
+          ]
+        },
+        {
+          "text": "HPI",
+          "count": 1,
+          "aliases": [
+            "history of present illness"
+          ]
+        },
+        {
+          "text": "NSAID",
+          "count": 1,
+          "aliases": [
+            "nsaids"
+          ]
+        },
+        {
+          "text": "Azithro",
+          "count": 1,
+          "aliases": [
+            "azithromycin",
+            "z pak"
+          ]
+        },
+        {
+          "text": "CHX",
+          "count": 1,
+          "aliases": [
+            "chlorhexidine",
+            "peridex"
+          ]
+        },
+        {
+          "text": "Arti",
+          "count": 1,
+          "aliases": [
+            "articaine",
+            "septocaine"
+          ]
+        },
+        {
+          "text": "Mepi",
+          "count": 1,
+          "aliases": [
+            "mepivacaine",
+            "carbocaine",
+            "carbo"
+          ]
+        },
+        {
+          "text": "POI",
+          "count": 1,
+          "aliases": [
+            "post op instructions",
+            "post operative instructions"
+          ]
+        },
+        {
+          "text": "QD",
+          "count": 1,
+          "aliases": [
+            "once daily",
+            "once a day"
+          ]
+        },
+        {
+          "text": "HS",
+          "count": 1,
+          "aliases": [
+            "at bedtime"
+          ]
+        },
+        {
+          "text": "MSA",
+          "count": 1,
+          "aliases": [
+            "middle superior alveolar block"
+          ]
+        },
+        {
+          "text": "IV",
+          "count": 1,
+          "aliases": [
+            "iv sedation",
+            "intravenous"
+          ]
+        },
+        {
+          "text": "GA",
+          "count": 1,
+          "aliases": [
+            "general anesthesia",
+            "general anaesthesia"
+          ]
+        },
+        {
+          "text": "O2",
+          "count": 1,
+          "aliases": [
+            "oxygen"
+          ]
+        },
+        {
+          "text": "NPO",
+          "count": 1,
+          "aliases": [
+            "nothing by mouth"
+          ]
+        },
+        {
+          "text": "OVD",
+          "count": 1,
+          "aliases": [
+            "occlusal vertical dimension"
+          ]
+        },
+        {
+          "text": "VDR",
+          "count": 1,
+          "aliases": [
+            "vertical dimension of rest"
+          ]
+        },
+        {
+          "text": "FUD",
+          "count": 1,
+          "aliases": [
+            "full upper denture"
+          ]
+        },
+        {
+          "text": "RMGI",
+          "count": 1,
+          "aliases": [
+            "resin modified glass ionomer"
+          ]
+        },
+        {
+          "text": "APF",
+          "count": 1,
+          "aliases": [
+            "acidulated phosphate fluoride"
+          ]
+        },
+        {
+          "text": "DA",
+          "count": 1,
+          "aliases": [
+            "dental assistant"
+          ]
+        },
+        {
+          "text": "RDA",
+          "count": 1,
+          "aliases": [
+            "registered dental assistant"
+          ]
+        },
+        {
+          "text": "EFDA",
+          "count": 1,
+          "aliases": [
+            "expanded function dental assistant"
+          ]
+        },
+        {
+          "text": "NS",
+          "count": 1,
+          "aliases": [
+            "no show"
+          ]
+        },
+        {
+          "text": "FTA",
+          "count": 1,
+          "aliases": [
+            "failed to appear",
+            "failed appointment",
+            "broken appointment",
+            "ba"
+          ]
+        },
+        {
+          "text": "LM",
+          "count": 1,
+          "aliases": [
+            "left message",
+            "lmom"
+          ]
+        },
+        {
+          "text": "Cxl",
+          "count": 1,
+          "aliases": [
+            "cancel",
+            "cancellation",
+            "canc",
+            "cx"
+          ]
+        },
+        {
+          "text": "NSF",
+          "count": 1,
+          "aliases": [
+            "no significant findings"
+          ]
+        },
+        {
+          "text": "OCS",
+          "count": 1,
+          "aliases": [
+            "oral cancer screening"
+          ]
+        },
+        {
+          "text": "COE",
+          "count": 1,
+          "aliases": [
+            "comprehensive oral exam",
+            "comprehensive oral evaluation"
+          ]
+        },
+        {
+          "text": "POE",
+          "count": 1,
+          "aliases": [
+            "periodic oral exam",
+            "periodic oral evaluation"
+          ]
+        },
+        {
+          "text": "LOE",
+          "count": 1,
+          "aliases": [
+            "limited oral exam",
+            "limited oral evaluation"
+          ]
+        },
+        {
+          "text": "VBW",
+          "count": 1,
+          "aliases": [
+            "vertical bitewings",
+            "vertical bitewing"
+          ]
+        },
+        {
+          "text": "PRR",
+          "count": 1,
+          "aliases": [
+            "preventive resin restoration"
+          ]
+        },
+        {
+          "text": "GTR",
+          "count": 1,
+          "aliases": [
+            "guided tissue regeneration"
+          ]
+        },
+        {
+          "text": "BG",
+          "count": 1,
+          "aliases": [
+            "bone graft"
+          ]
+        },
+        {
+          "text": "NG",
+          "count": 1,
+          "aliases": [
+            "night guard",
+            "occlusal guard",
+            "og"
+          ]
+        },
+        {
+          "text": "S/P",
+          "count": 1,
+          "aliases": [
+            "status post"
+          ]
+        },
+        {
+          "text": "Pre-op",
+          "count": 1,
+          "aliases": [
+            "preop",
+            "pre operative"
+          ]
+        },
+        {
+          "text": "HBV",
+          "count": 1,
+          "aliases": [
+            "hepatitis b"
+          ]
+        },
+        {
+          "text": "HCV",
+          "count": 1,
+          "aliases": [
+            "hepatitis c"
+          ]
+        },
+        {
+          "text": "Bupi",
+          "count": 1,
+          "aliases": [
+            "bupivacaine",
+            "marcaine"
+          ]
+        },
+        {
+          "text": "Prilo",
+          "count": 1,
+          "aliases": [
+            "prilocaine",
+            "citanest"
+          ]
+        }
+      ]
+    }
+  ]
+}

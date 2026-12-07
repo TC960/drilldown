@@ -1,0 +1,4355 @@
+{
+  "day": 26,
+  "prompts": [
+    {
+      "id": "d26p1",
+      "prompt": "Name a dinosaur",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Tyrannosaurus rex",
+          "aliases": [
+            "t rex",
+            "trex",
+            "tyrannosaurus",
+            "tyrannosaur",
+            "tyranosaurus",
+            "tyranosaurus rex",
+            "rex",
+            "rexy",
+            "sharptooth"
+          ],
+          "count": 226
+        },
+        {
+          "text": "Triceratops",
+          "aliases": [
+            "tricerotops"
+          ],
+          "count": 115
+        },
+        {
+          "text": "Velociraptor",
+          "aliases": [
+            "raptor",
+            "velocoraptor"
+          ],
+          "count": 88
+        },
+        {
+          "text": "Stegosaurus",
+          "aliases": [
+            "stegasaurus",
+            "stegosaur",
+            "stegosaurous"
+          ],
+          "count": 84
+        },
+        {
+          "text": "Brachiosaurus",
+          "aliases": [
+            "brachiosaur",
+            "brachiasaurus",
+            "brachiosaurous"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Brontosaurus",
+          "aliases": [
+            "brontosaur",
+            "brontasaurus"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Spinosaurus",
+          "aliases": [
+            "spinosaur"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Ankylosaurus",
+          "aliases": [
+            "ankylosaur",
+            "ankylosaurous",
+            "ankylosarus"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Diplodocus",
+          "aliases": [
+            "diplodicus"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Allosaurus",
+          "aliases": [
+            "allosaur"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Parasaurolophus",
+          "count": 15
+        },
+        {
+          "text": "Apatosaurus",
+          "count": 15
+        },
+        {
+          "text": "Iguanodon",
+          "count": 10
+        },
+        {
+          "text": "Pachycephalosaurus",
+          "aliases": [
+            "pachycephalosaur"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dilophosaurus",
+          "aliases": [
+            "dilophosaur",
+            "spitter"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Barney",
+          "aliases": [
+            "barney the dinosaur"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Carnotaurus",
+          "count": 6
+        },
+        {
+          "text": "Gallimimus",
+          "count": 6
+        },
+        {
+          "text": "Giganotosaurus",
+          "aliases": [
+            "giganotosaur"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Compsognathus",
+          "aliases": [
+            "compy"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Argentinosaurus",
+          "count": 5
+        },
+        {
+          "text": "Oviraptor",
+          "count": 5
+        },
+        {
+          "text": "Deinonychus",
+          "count": 5
+        },
+        {
+          "text": "Utahraptor",
+          "count": 4
+        },
+        {
+          "text": "Therizinosaurus",
+          "aliases": [
+            "therizinosaur"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Baryonyx",
+          "count": 4
+        },
+        {
+          "text": "Archaeopteryx",
+          "aliases": [
+            "archeopteryx"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Littlefoot",
+          "count": 3
+        },
+        {
+          "text": "Maiasaura",
+          "aliases": [
+            "maiasaurus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Microraptor",
+          "count": 3
+        },
+        {
+          "text": "Albertosaurus",
+          "count": 3
+        },
+        {
+          "text": "Ceratosaurus",
+          "count": 3
+        },
+        {
+          "text": "Styracosaurus",
+          "count": 3
+        },
+        {
+          "text": "Suchomimus",
+          "count": 2
+        },
+        {
+          "text": "Carcharodontosaurus",
+          "count": 2
+        },
+        {
+          "text": "Tarbosaurus",
+          "count": 2
+        },
+        {
+          "text": "Coelophysis",
+          "count": 2
+        },
+        {
+          "text": "Herrerasaurus",
+          "count": 2
+        },
+        {
+          "text": "Eoraptor",
+          "count": 2
+        },
+        {
+          "text": "Plateosaurus",
+          "count": 2
+        },
+        {
+          "text": "Camarasaurus",
+          "count": 2
+        },
+        {
+          "text": "Mamenchisaurus",
+          "count": 2
+        },
+        {
+          "text": "Dreadnoughtus",
+          "count": 2
+        },
+        {
+          "text": "Titanosaurus",
+          "aliases": [
+            "titanosaur"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Edmontosaurus",
+          "count": 2
+        },
+        {
+          "text": "Corythosaurus",
+          "count": 2
+        },
+        {
+          "text": "Hadrosaurus",
+          "aliases": [
+            "hadrosaur",
+            "duck-billed dinosaur",
+            "duckbill"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Protoceratops",
+          "count": 2
+        },
+        {
+          "text": "Troodon",
+          "count": 2
+        },
+        {
+          "text": "Megalosaurus",
+          "count": 2
+        },
+        {
+          "text": "Stygimoloch",
+          "count": 2
+        },
+        {
+          "text": "Indominus rex",
+          "aliases": [
+            "indominus"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dino (The Flintstones)",
+          "aliases": [
+            "dino"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Yoshi",
+          "count": 2
+        },
+        {
+          "text": "Bird",
+          "aliases": [
+            "chicken"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sauropod",
+          "aliases": [
+            "long neck",
+            "longneck",
+            "long necked dinosaur"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gorgosaurus",
+          "count": 1
+        },
+        {
+          "text": "Daspletosaurus",
+          "count": 1
+        },
+        {
+          "text": "Amargasaurus",
+          "count": 1
+        },
+        {
+          "text": "Patagotitan",
+          "count": 1
+        },
+        {
+          "text": "Lambeosaurus",
+          "count": 1
+        },
+        {
+          "text": "Centrosaurus",
+          "count": 1
+        },
+        {
+          "text": "Pentaceratops",
+          "count": 1
+        },
+        {
+          "text": "Kentrosaurus",
+          "count": 1
+        },
+        {
+          "text": "Euoplocephalus",
+          "count": 1
+        },
+        {
+          "text": "Nodosaurus",
+          "count": 1
+        },
+        {
+          "text": "Minmi",
+          "count": 1
+        },
+        {
+          "text": "Psittacosaurus",
+          "count": 1
+        },
+        {
+          "text": "Struthiomimus",
+          "count": 1
+        },
+        {
+          "text": "Ornithomimus",
+          "count": 1
+        },
+        {
+          "text": "Torosaurus",
+          "count": 1
+        },
+        {
+          "text": "Nigersaurus",
+          "count": 1
+        },
+        {
+          "text": "Ouranosaurus",
+          "count": 1
+        },
+        {
+          "text": "Sinosauropteryx",
+          "count": 1
+        },
+        {
+          "text": "Yutyrannus",
+          "count": 1
+        },
+        {
+          "text": "Majungasaurus",
+          "count": 1
+        },
+        {
+          "text": "Cryolophosaurus",
+          "count": 1
+        },
+        {
+          "text": "Supersaurus",
+          "count": 1
+        },
+        {
+          "text": "Seismosaurus",
+          "count": 1
+        },
+        {
+          "text": "Leaellynasaura",
+          "count": 1
+        },
+        {
+          "text": "Muttaburrasaurus",
+          "count": 1
+        },
+        {
+          "text": "Saltasaurus",
+          "count": 1
+        },
+        {
+          "text": "Dracorex",
+          "count": 1
+        },
+        {
+          "text": "Reptar",
+          "count": 1
+        },
+        {
+          "text": "Mapusaurus",
+          "count": 1
+        },
+        {
+          "text": "Acrocanthosaurus",
+          "aliases": [
+            "acro"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Theropod",
+          "count": 1
+        },
+        {
+          "text": "Megaraptor",
+          "count": 1
+        },
+        {
+          "text": "Concavenator",
+          "count": 1
+        },
+        {
+          "text": "Irritator",
+          "count": 1
+        },
+        {
+          "text": "Citipati",
+          "count": 1
+        },
+        {
+          "text": "Gigantoraptor",
+          "count": 1
+        },
+        {
+          "text": "Deinocheirus",
+          "count": 1
+        },
+        {
+          "text": "Sinoceratops",
+          "count": 1
+        },
+        {
+          "text": "Kosmoceratops",
+          "count": 1
+        },
+        {
+          "text": "Chasmosaurus",
+          "count": 1
+        },
+        {
+          "text": "Pachyrhinosaurus",
+          "count": 1
+        },
+        {
+          "text": "Shantungosaurus",
+          "count": 1
+        },
+        {
+          "text": "Saurolophus",
+          "count": 1
+        },
+        {
+          "text": "Heterodontosaurus",
+          "count": 1
+        },
+        {
+          "text": "Hypsilophodon",
+          "count": 1
+        },
+        {
+          "text": "Scelidosaurus",
+          "count": 1
+        },
+        {
+          "text": "Borealopelta",
+          "count": 1
+        },
+        {
+          "text": "Giraffatitan",
+          "count": 1
+        },
+        {
+          "text": "Sauroposeidon",
+          "count": 1
+        },
+        {
+          "text": "Zuul",
+          "count": 1
+        },
+        {
+          "text": "Dakotaraptor",
+          "count": 1
+        },
+        {
+          "text": "Pyroraptor",
+          "count": 1
+        },
+        {
+          "text": "Nasutoceratops",
+          "count": 1
+        },
+        {
+          "text": "Monolophosaurus",
+          "count": 1
+        },
+        {
+          "text": "Guanlong",
+          "count": 1
+        },
+        {
+          "text": "Sinraptor",
+          "count": 1
+        },
+        {
+          "text": "Abelisaurus",
+          "count": 1
+        },
+        {
+          "text": "Rugops",
+          "count": 1
+        },
+        {
+          "text": "Anchiornis",
+          "count": 1
+        },
+        {
+          "text": "Dryosaurus",
+          "count": 1
+        },
+        {
+          "text": "Tenontosaurus",
+          "count": 1
+        },
+        {
+          "text": "Camptosaurus",
+          "count": 1
+        },
+        {
+          "text": "Hylaeosaurus",
+          "count": 1
+        },
+        {
+          "text": "Edmontonia",
+          "count": 1
+        },
+        {
+          "text": "Stegoceras",
+          "count": 1
+        },
+        {
+          "text": "Tuojiangosaurus",
+          "count": 1
+        },
+        {
+          "text": "Miragaia",
+          "count": 1
+        },
+        {
+          "text": "Brachylophosaurus",
+          "count": 1
+        },
+        {
+          "text": "Mussaurus",
+          "count": 1
+        },
+        {
+          "text": "Massospondylus",
+          "count": 1
+        },
+        {
+          "text": "Ornitholestes",
+          "count": 1
+        },
+        {
+          "text": "Dilong",
+          "count": 1
+        },
+        {
+          "text": "Nanotyrannus",
+          "count": 1
+        },
+        {
+          "text": "Bambiraptor",
+          "count": 1
+        },
+        {
+          "text": "Sinornithosaurus",
+          "count": 1
+        },
+        {
+          "text": "Mononykus",
+          "count": 1
+        },
+        {
+          "text": "Neovenator",
+          "count": 1
+        },
+        {
+          "text": "Torvosaurus",
+          "count": 1
+        },
+        {
+          "text": "Cetiosaurus",
+          "count": 1
+        },
+        {
+          "text": "Barosaurus",
+          "count": 1
+        },
+        {
+          "text": "Alamosaurus",
+          "count": 1
+        },
+        {
+          "text": "Paralititan",
+          "count": 1
+        },
+        {
+          "text": "Amphicoelias",
+          "count": 1
+        },
+        {
+          "text": "Microceratus",
+          "count": 1
+        },
+        {
+          "text": "Diabloceratops",
+          "count": 1
+        },
+        {
+          "text": "Qianzhousaurus",
+          "aliases": [
+            "pinocchio rex"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arlo (The Good Dinosaur)",
+          "aliases": [
+            "arlo",
+            "the good dinosaur"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cera (The Land Before Time)",
+          "aliases": [
+            "cera"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ducky (The Land Before Time)",
+          "aliases": [
+            "ducky"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blue (Jurassic World)",
+          "aliases": [
+            "blue",
+            "blue the raptor"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Aladar (Dinosaur)",
+          "aliases": [
+            "aladar"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chrome dino",
+          "aliases": [
+            "google dinosaur",
+            "chrome dinosaur",
+            "dino game",
+            "google dino",
+            "chrome dino game"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dorothy the Dinosaur",
+          "aliases": [
+            "dorothy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Earl Sinclair (Dinosaurs)",
+          "aliases": [
+            "earl sinclair",
+            "baby sinclair",
+            "sinclair"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gertie the Dinosaur",
+          "aliases": [
+            "gertie"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Denver the Last Dinosaur",
+          "aliases": [
+            "denver"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p2",
+      "prompt": "Name a type of dental or medical imaging",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "X-ray",
+          "aliases": [
+            "xray",
+            "radiograph",
+            "radiography",
+            "dental x-ray",
+            "x ray film",
+            "film",
+            "plain film",
+            "plain radiograph"
+          ],
+          "count": 249
+        },
+        {
+          "text": "MRI",
+          "aliases": [
+            "magnetic resonance imaging",
+            "mri scan",
+            "magnetic resonance"
+          ],
+          "count": 113
+        },
+        {
+          "text": "CT scan",
+          "aliases": [
+            "ct",
+            "cat scan",
+            "computed tomography",
+            "cat",
+            "computerized tomography",
+            "spiral ct",
+            "helical ct",
+            "contrast ct"
+          ],
+          "count": 108
+        },
+        {
+          "text": "CBCT",
+          "aliases": [
+            "cone beam ct",
+            "cone beam",
+            "cone beam computed tomography",
+            "cone beam scan",
+            "3d cone beam"
+          ],
+          "count": 69
+        },
+        {
+          "text": "Panoramic",
+          "aliases": [
+            "panorex",
+            "pano",
+            "panoramic x-ray",
+            "opg",
+            "orthopantomogram",
+            "panoramic radiograph",
+            "pan",
+            "panoramic xray",
+            "dpt",
+            "pantomogram",
+            "panoramic tomography",
+            "panograph"
+          ],
+          "count": 68
+        },
+        {
+          "text": "Bitewing",
+          "aliases": [
+            "bwx",
+            "bw",
+            "bite wing",
+            "bite-wing x-ray",
+            "bitewing x-ray",
+            "bitewing xray",
+            "vertical bitewing"
+          ],
+          "count": 57
+        },
+        {
+          "text": "Ultrasound",
+          "aliases": [
+            "sonogram",
+            "ultrasonography",
+            "sonography",
+            "ultra sound",
+            "4d ultrasound",
+            "3d ultrasound"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Periapical",
+          "aliases": [
+            "pa",
+            "periapical x-ray",
+            "periapical radiograph",
+            "pa x-ray",
+            "pa film",
+            "pas"
+          ],
+          "count": 45
+        },
+        {
+          "text": "PET scan",
+          "aliases": [
+            "pet",
+            "positron emission tomography",
+            "pet ct",
+            "pet mri"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Cephalometric",
+          "aliases": [
+            "ceph",
+            "lateral ceph",
+            "cephalogram",
+            "cephalometric x-ray",
+            "cephalometric radiograph",
+            "lateral cephalogram",
+            "cephalometric radiography"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Full mouth series",
+          "aliases": [
+            "fmx",
+            "full mouth x-rays",
+            "fms",
+            "full mouth survey",
+            "complete series",
+            "full mouth xrays",
+            "full mouth radiographs"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Mammogram",
+          "aliases": [
+            "mammography",
+            "breast imaging"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Intraoral scan",
+          "aliases": [
+            "intraoral scanner",
+            "itero",
+            "digital impression",
+            "3d scan",
+            "trios",
+            "intra oral scan",
+            "intraoral scanning"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Occlusal",
+          "aliases": [
+            "occlusal x-ray",
+            "occlusal radiograph",
+            "occlusal film"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Intraoral camera",
+          "aliases": [
+            "intra oral camera",
+            "intraoral photos"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Fluoroscopy",
+          "aliases": [
+            "fluoro",
+            "fluoroscope"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Echocardiogram",
+          "aliases": [
+            "echo",
+            "cardiac echo",
+            "tee",
+            "transesophageal echo",
+            "transthoracic echo",
+            "tte"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bone density scan",
+          "aliases": [
+            "dexa",
+            "dexa scan",
+            "dxa",
+            "bone densitometry"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Angiography",
+          "aliases": [
+            "angiogram",
+            "arteriogram",
+            "venogram",
+            "venography",
+            "cardiac catheterization",
+            "cardiac cath",
+            "ct angiography",
+            "cta",
+            "dsa",
+            "digital subtraction angiography"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Digital radiography",
+          "aliases": [
+            "digital x-ray",
+            "digital xray",
+            "sensors",
+            "phosphor plate",
+            "psp",
+            "rvg",
+            "radiovisiography",
+            "digital radiograph",
+            "ccd sensor",
+            "cmos sensor"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Chest X-ray",
+          "aliases": [
+            "cxr",
+            "chest xray",
+            "chest radiograph"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bone scan",
+          "count": 5
+        },
+        {
+          "text": "Nuclear medicine",
+          "aliases": [
+            "nuclear scan",
+            "scintigraphy",
+            "gamma camera",
+            "nuclear imaging",
+            "thyroid scan",
+            "hida scan"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Clinical photography",
+          "aliases": [
+            "intraoral photography",
+            "dental photography",
+            "photos",
+            "photographs",
+            "photography",
+            "clinical photos"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Doppler",
+          "aliases": [
+            "doppler ultrasound",
+            "color doppler"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sialography",
+          "aliases": [
+            "sialogram"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Transillumination",
+          "aliases": [
+            "transilluminator"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tomography",
+          "aliases": [
+            "tomogram",
+            "linear tomography",
+            "tmj tomogram"
+          ],
+          "count": 3
+        },
+        {
+          "text": "fMRI",
+          "aliases": [
+            "functional mri",
+            "functional magnetic resonance"
+          ],
+          "count": 3
+        },
+        {
+          "text": "3D imaging",
+          "aliases": [
+            "3d x-ray",
+            "3d xray"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Endoscopy",
+          "aliases": [
+            "endoscope",
+            "colonoscopy",
+            "capsule endoscopy",
+            "nasendoscopy",
+            "laryngoscopy"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Intraoral radiograph",
+          "aliases": [
+            "intraoral x-ray",
+            "intraoral xray",
+            "intraoral film",
+            "intraoral",
+            "intraoral imaging"
+          ],
+          "count": 3
+        },
+        {
+          "text": "SPECT",
+          "aliases": [
+            "single photon emission ct",
+            "spect scan"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Arthrography",
+          "aliases": [
+            "arthrogram",
+            "tmj arthrogram"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Near-infrared imaging",
+          "aliases": [
+            "nir",
+            "niri",
+            "near infrared",
+            "near infrared transillumination"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Optical coherence tomography",
+          "aliases": [
+            "oct"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Thermography",
+          "aliases": [
+            "thermal imaging",
+            "infrared thermography"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Barium swallow",
+          "aliases": [
+            "barium",
+            "barium study",
+            "modified barium swallow",
+            "videofluoroscopy",
+            "upper gi series",
+            "upper gi"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Extraoral radiograph",
+          "aliases": [
+            "extraoral x-ray",
+            "extraoral xray",
+            "extraoral",
+            "extraoral imaging"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fluorescence imaging",
+          "aliases": [
+            "qlf",
+            "quantitative light induced fluorescence",
+            "diagnodent",
+            "laser fluorescence"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Xeroradiography",
+          "count": 1
+        },
+        {
+          "text": "Submentovertex view",
+          "aliases": [
+            "smv",
+            "submentovertex",
+            "basal view"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Waters view",
+          "aliases": [
+            "occipitomental view"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PA cephalogram",
+          "aliases": [
+            "pa ceph",
+            "pa skull",
+            "posteroanterior cephalogram"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lateral oblique",
+          "aliases": [
+            "lateral oblique view",
+            "lateral jaw radiograph"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Reverse Towne view",
+          "aliases": [
+            "towne view",
+            "townes view",
+            "reverse towne"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elastography",
+          "count": 1
+        },
+        {
+          "text": "Tomosynthesis",
+          "count": 1
+        },
+        {
+          "text": "Myelogram",
+          "aliases": [
+            "myelography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MR angiography",
+          "aliases": [
+            "mra"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hand-wrist radiograph",
+          "aliases": [
+            "hand wrist x-ray",
+            "carpal radiograph",
+            "bone age x-ray"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Micro-CT",
+          "aliases": [
+            "microct",
+            "microtomography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diffusion tensor imaging",
+          "aliases": [
+            "dti",
+            "tractography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Skull X-ray",
+          "aliases": [
+            "skull radiograph",
+            "skull series",
+            "skull film"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Caldwell view",
+          "aliases": [
+            "caldwell"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fundus photography",
+          "aliases": [
+            "retinal imaging",
+            "retinal photo",
+            "fundus photo",
+            "retinal scan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Intravenous pyelogram",
+          "aliases": [
+            "ivp",
+            "urogram",
+            "excretory urography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dermoscopy",
+          "aliases": [
+            "dermatoscopy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hysterosalpingogram",
+          "aliases": [
+            "hsg"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Subtraction radiography",
+          "aliases": [
+            "digital subtraction radiography"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cholangiography",
+          "aliases": [
+            "cholangiogram",
+            "ercp",
+            "mrcp"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p3",
+      "prompt": "Name a sweet treat sold at fairs or carnivals",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Cotton candy",
+          "aliases": [
+            "candy floss",
+            "fairy floss",
+            "candyfloss",
+            "cotton candi",
+            "cottoncandy"
+          ],
+          "count": 189
+        },
+        {
+          "text": "Funnel cake",
+          "aliases": [
+            "funnelcake",
+            "funnle cake"
+          ],
+          "count": 141
+        },
+        {
+          "text": "Candy apple",
+          "aliases": [
+            "toffee apple",
+            "candied apple"
+          ],
+          "count": 64
+        },
+        {
+          "text": "Caramel apple",
+          "count": 62
+        },
+        {
+          "text": "Elephant ears",
+          "aliases": [
+            "beavertails",
+            "beaver tails"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Churros",
+          "count": 40
+        },
+        {
+          "text": "Snow cone",
+          "aliases": [
+            "sno cone",
+            "snocone",
+            "snowball"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Kettle corn",
+          "aliases": [
+            "kettlecorn",
+            "sweet popcorn"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Deep-fried Oreos",
+          "aliases": [
+            "fried oreos"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Ice cream",
+          "aliases": [
+            "soft serve",
+            "ice cream cone"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Mini donuts",
+          "aliases": [
+            "mini doughnuts",
+            "little donuts",
+            "tiny donuts",
+            "donuts",
+            "doughnuts",
+            "donut holes"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Dippin' Dots",
+          "aliases": [
+            "dipping dots",
+            "dippen dots"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Lemonade",
+          "aliases": [
+            "fresh lemonade",
+            "lemon shake-up",
+            "lemon shakeup",
+            "fresh squeezed lemonade"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Fried dough",
+          "aliases": [
+            "frybread",
+            "fry bread",
+            "doughboy",
+            "fry dough",
+            "pizza fritta"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Deep-fried Twinkies",
+          "aliases": [
+            "fried twinkies",
+            "fried twinkie",
+            "deep fried twinkie"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Fudge",
+          "count": 15
+        },
+        {
+          "text": "Fried candy bars",
+          "aliases": [
+            "deep fried snickers",
+            "fried snickers",
+            "deep fried mars bar",
+            "fried mars bar",
+            "deep fried candy bar",
+            "fried milky way",
+            "deep fried milky way"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Saltwater taffy",
+          "aliases": [
+            "taffy",
+            "salt water taffy"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Caramel corn",
+          "aliases": [
+            "caramel popcorn",
+            "cracker jack",
+            "crackerjack"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Slushie",
+          "aliases": [
+            "slushy",
+            "slush",
+            "icee",
+            "slurpee",
+            "slushee"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Frozen banana",
+          "aliases": [
+            "chocolate banana",
+            "chocolate covered banana"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Shaved ice",
+          "aliases": [
+            "shave ice",
+            "hawaiian shaved ice"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Candied nuts",
+          "aliases": [
+            "candied almonds",
+            "cinnamon almonds",
+            "roasted nuts",
+            "glazed nuts",
+            "candied pecans",
+            "cinnamon roasted almonds",
+            "honey roasted nuts",
+            "sugared almonds",
+            "gebrannte mandeln"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Lollipops",
+          "aliases": [
+            "giant lollipop",
+            "suckers",
+            "swirl lollipop"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Cookies",
+          "aliases": [
+            "cookie",
+            "giant cookie",
+            "cookie bucket",
+            "bucket of cookies"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Fried ice cream",
+          "count": 6
+        },
+        {
+          "text": "Deep-fried butter",
+          "aliases": [
+            "fried butter"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cinnamon rolls",
+          "aliases": [
+            "cinnabon",
+            "cinnamon buns"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Beignets",
+          "count": 6
+        },
+        {
+          "text": "Pie",
+          "aliases": [
+            "pies",
+            "pie slice"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cream puffs",
+          "count": 4
+        },
+        {
+          "text": "Rock candy",
+          "count": 4
+        },
+        {
+          "text": "Milkshake",
+          "aliases": [
+            "shake"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Zeppole",
+          "aliases": [
+            "zeppoli",
+            "zeppelle"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fried cheesecake",
+          "aliases": [
+            "deep fried cheesecake"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fried cookie dough",
+          "aliases": [
+            "deep fried cookie dough"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chocolate-covered strawberries",
+          "count": 3
+        },
+        {
+          "text": "Waffles",
+          "aliases": [
+            "belgian waffle"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Crepes",
+          "count": 3
+        },
+        {
+          "text": "Brownies",
+          "aliases": [
+            "brownie"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ice cream sandwich",
+          "count": 3
+        },
+        {
+          "text": "Frozen lemonade",
+          "count": 3
+        },
+        {
+          "text": "Honey sticks",
+          "aliases": [
+            "honey stix",
+            "honey straws"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Peanut brittle",
+          "aliases": [
+            "brittle"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Strawberry shortcake",
+          "count": 3
+        },
+        {
+          "text": "Apple fritters",
+          "aliases": [
+            "fritters"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Frozen custard",
+          "aliases": [
+            "custard"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dole Whip",
+          "count": 3
+        },
+        {
+          "text": "Popsicle",
+          "aliases": [
+            "ice pops"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Funnel cake fries",
+          "count": 2
+        },
+        {
+          "text": "Cupcakes",
+          "count": 2
+        },
+        {
+          "text": "Fried Kool-Aid",
+          "aliases": [
+            "fried koolaid",
+            "kool aid balls"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chocolate-covered bacon",
+          "count": 2
+        },
+        {
+          "text": "Baklava",
+          "count": 2
+        },
+        {
+          "text": "Root beer float",
+          "count": 2
+        },
+        {
+          "text": "Sopapillas",
+          "count": 2
+        },
+        {
+          "text": "Maple taffy",
+          "aliases": [
+            "sugar on snow",
+            "tire derable",
+            "maple syrup taffy",
+            "maple candy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pralines",
+          "count": 2
+        },
+        {
+          "text": "Sundae",
+          "count": 2
+        },
+        {
+          "text": "Banana split",
+          "count": 2
+        },
+        {
+          "text": "Cinnamon sugar pretzel",
+          "aliases": [
+            "sweet pretzel",
+            "cinnamon pretzel",
+            "cinnamon sugar pretzel bites"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Apple cider donuts",
+          "aliases": [
+            "cider donuts",
+            "cider doughnuts",
+            "apple cider doughnuts"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Candy",
+          "aliases": [
+            "sweets",
+            "gummies",
+            "gummy bears",
+            "candy bag",
+            "bag of candy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Italian ice",
+          "aliases": [
+            "water ice"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cheesecake on a stick",
+          "count": 1
+        },
+        {
+          "text": "Gelato",
+          "count": 1
+        },
+        {
+          "text": "Frozen yogurt",
+          "aliases": [
+            "froyo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fried Pop-Tarts",
+          "count": 1
+        },
+        {
+          "text": "Fried Coke",
+          "aliases": [
+            "deep fried coke",
+            "deep-fried coca-cola",
+            "fried coca cola"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Toffee",
+          "count": 1
+        },
+        {
+          "text": "Chocolate-covered pretzels",
+          "aliases": [
+            "chocolate pretzels"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cake pops",
+          "count": 1
+        },
+        {
+          "text": "Malasadas",
+          "count": 1
+        },
+        {
+          "text": "Loukoumades",
+          "aliases": [
+            "greek donuts",
+            "greek honey puffs"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buñuelos",
+          "count": 1
+        },
+        {
+          "text": "Smoothie",
+          "aliases": [
+            "fruit smoothie",
+            "smoothies"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hot chocolate",
+          "aliases": [
+            "hot cocoa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "S'mores",
+          "aliases": [
+            "fried smores"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dragon's breath",
+          "aliases": [
+            "nitro puffs",
+            "liquid nitrogen cereal",
+            "liquid nitrogen ice cream"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rolled ice cream",
+          "aliases": [
+            "thai rolled ice cream",
+            "ice cream rolls",
+            "stir fried ice cream"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Licorice",
+          "aliases": [
+            "liquorice",
+            "rope licorice",
+            "red vines",
+            "twizzlers",
+            "giant licorice"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Poffertjes",
+          "aliases": [
+            "mini pancakes",
+            "dutch mini pancakes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oliebollen",
+          "aliases": [
+            "dutch doughnuts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stroopwafel",
+          "count": 1
+        },
+        {
+          "text": "Gingerbread hearts",
+          "aliases": [
+            "lebkuchen",
+            "lebkuchenherz",
+            "gingerbread"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cobbler",
+          "aliases": [
+            "peach cobbler",
+            "fruit cobbler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fried PB&J",
+          "aliases": [
+            "deep fried pbj",
+            "fried pbj",
+            "fried peanut butter and jelly"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p4",
+      "prompt": "Name a plant or herb used in oral care products or remedies",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Clove",
+          "aliases": [
+            "clove oil",
+            "oil of cloves",
+            "clove bud",
+            "eugenol"
+          ],
+          "count": 196
+        },
+        {
+          "text": "Peppermint",
+          "aliases": [
+            "peppermint oil",
+            "pepermint",
+            "menthol"
+          ],
+          "count": 116
+        },
+        {
+          "text": "Mint",
+          "aliases": [
+            "mint leaves",
+            "mint leaf",
+            "mint oil"
+          ],
+          "count": 96
+        },
+        {
+          "text": "Tea tree",
+          "aliases": [
+            "tea tree oil",
+            "melaleuca",
+            "teatree"
+          ],
+          "count": 58
+        },
+        {
+          "text": "Spearmint",
+          "aliases": [
+            "spearmint oil"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Aloe vera",
+          "aliases": [
+            "aloe",
+            "aloe gel",
+            "aloe vera gel"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Eucalyptus",
+          "aliases": [
+            "eucalyptus oil"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Neem",
+          "aliases": [
+            "neem twig",
+            "neem stick",
+            "neem tree",
+            "neem oil"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Chamomile",
+          "aliases": [
+            "camomile",
+            "chamomile tea"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Cinnamon",
+          "aliases": [
+            "cinnamon oil",
+            "cassia",
+            "cinnamon bark"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Coconut",
+          "aliases": [
+            "coconut oil",
+            "oil pulling",
+            "coconut oil pulling"
+          ],
+          "count": 28
+        },
+        {
+          "text": "Thyme",
+          "aliases": [
+            "thyme oil",
+            "thymol"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Sage",
+          "aliases": [
+            "sage leaf"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Turmeric",
+          "aliases": [
+            "haldi"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Green tea",
+          "aliases": [
+            "matcha",
+            "tea",
+            "green tea extract",
+            "camellia sinensis"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Miswak",
+          "aliases": [
+            "siwak",
+            "salvadora persica",
+            "arak tree",
+            "peelu",
+            "meswak",
+            "miswaak"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Wintergreen",
+          "aliases": [
+            "wintergreen oil",
+            "oil of wintergreen"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Licorice root",
+          "aliases": [
+            "licorice",
+            "liquorice",
+            "glycyrrhiza",
+            "liquorice root"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Myrrh",
+          "count": 10
+        },
+        {
+          "text": "Garlic",
+          "count": 10
+        },
+        {
+          "text": "Ginger",
+          "aliases": [
+            "ginger root"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sesame",
+          "aliases": [
+            "sesame oil"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Stevia",
+          "count": 6
+        },
+        {
+          "text": "Black tea",
+          "aliases": [
+            "tea bag",
+            "black tea bag",
+            "wet tea bag"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Fennel",
+          "aliases": [
+            "fennel seeds",
+            "saunf"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Parsley",
+          "count": 5
+        },
+        {
+          "text": "Calendula",
+          "aliases": [
+            "marigold"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Echinacea",
+          "count": 4
+        },
+        {
+          "text": "Rosemary",
+          "count": 4
+        },
+        {
+          "text": "Spilanthes",
+          "aliases": [
+            "toothache plant",
+            "acmella",
+            "buzz button",
+            "jambu",
+            "paracress"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bamboo",
+          "aliases": [
+            "bamboo toothbrush",
+            "bamboo salt"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Goldenseal",
+          "count": 3
+        },
+        {
+          "text": "Anise",
+          "aliases": [
+            "aniseed"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cardamom",
+          "count": 3
+        },
+        {
+          "text": "Lemon",
+          "aliases": [
+            "lemon juice"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Strawberry",
+          "count": 3
+        },
+        {
+          "text": "Guava",
+          "aliases": [
+            "guava leaves",
+            "guava leaf"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bloodroot",
+          "aliases": [
+            "sanguinaria",
+            "sanguinarine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lavender",
+          "count": 3
+        },
+        {
+          "text": "Oregano",
+          "aliases": [
+            "oregano oil",
+            "oil of oregano"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Basil",
+          "aliases": [
+            "tulsi",
+            "holy basil"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cranberry",
+          "count": 3
+        },
+        {
+          "text": "Vanilla",
+          "aliases": [
+            "vanilla extract"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Birch",
+          "aliases": [
+            "birch bark",
+            "birch tree",
+            "birch sugar"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Prickly ash",
+          "aliases": [
+            "toothache tree",
+            "zanthoxylum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pomegranate",
+          "count": 2
+        },
+        {
+          "text": "Acacia",
+          "aliases": [
+            "babool",
+            "babul"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Olive oil",
+          "aliases": [
+            "olive"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Witch hazel",
+          "count": 2
+        },
+        {
+          "text": "Triphala",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Onion",
+          "count": 2
+        },
+        {
+          "text": "Mastic",
+          "aliases": [
+            "mastic gum",
+            "mastiha"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Papaya",
+          "count": 2
+        },
+        {
+          "text": "Pineapple",
+          "count": 2
+        },
+        {
+          "text": "Arnica",
+          "count": 2
+        },
+        {
+          "text": "Banana peel",
+          "aliases": [
+            "banana"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Rhatany",
+          "aliases": [
+            "krameria",
+            "ratanhia"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oak bark",
+          "aliases": [
+            "oak"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plantain",
+          "aliases": [
+            "plantain leaf"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yarrow",
+          "count": 1
+        },
+        {
+          "text": "Grapeseed",
+          "aliases": [
+            "grape seed extract",
+            "grapeseed extract"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cacao",
+          "aliases": [
+            "cocoa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hemp",
+          "aliases": [
+            "hemp seed oil",
+            "cannabis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sunflower oil",
+          "count": 1
+        },
+        {
+          "text": "Frankincense",
+          "count": 1
+        },
+        {
+          "text": "Lemongrass",
+          "count": 1
+        },
+        {
+          "text": "Mustard oil",
+          "count": 1
+        },
+        {
+          "text": "Asafoetida",
+          "aliases": [
+            "hing"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mango leaves",
+          "aliases": [
+            "mango leaf"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amla",
+          "aliases": [
+            "indian gooseberry",
+            "amalaki"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Star anise",
+          "count": 1
+        },
+        {
+          "text": "Manuka",
+          "aliases": [
+            "manuka oil",
+            "manuka honey"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Magnolia bark",
+          "aliases": [
+            "magnolia"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Black walnut",
+          "aliases": [
+            "walnut",
+            "black walnut hull",
+            "walnut bark"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Orange peel",
+          "aliases": [
+            "orange"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lemon balm",
+          "aliases": [
+            "melissa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cayenne",
+          "aliases": [
+            "cayenne pepper",
+            "capsaicin",
+            "chili pepper",
+            "chilli"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Betel leaf",
+          "aliases": [
+            "paan leaf",
+            "piper betle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Haritaki",
+          "aliases": [
+            "terminalia chebula"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p5",
+      "prompt": "Name something people wear on their face",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Glasses",
+          "aliases": [
+            "eyeglasses",
+            "spectacles",
+            "specs",
+            "eye glasses",
+            "eyewear",
+            "bifocals",
+            "blue light glasses",
+            "prescription glasses"
+          ],
+          "count": 181
+        },
+        {
+          "text": "Sunglasses",
+          "aliases": [
+            "shades",
+            "sunnies",
+            "sun glasses",
+            "sunnie"
+          ],
+          "count": 94
+        },
+        {
+          "text": "Makeup",
+          "aliases": [
+            "make-up",
+            "cosmetics"
+          ],
+          "count": 85
+        },
+        {
+          "text": "Mask",
+          "aliases": [
+            "face mask",
+            "surgical mask",
+            "halloween mask",
+            "facemask",
+            "hockey mask",
+            "catchers mask",
+            "goalie mask",
+            "fencing mask",
+            "costume mask"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Lipstick",
+          "aliases": [
+            "lip stick",
+            "lip tint",
+            "lip stain"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Foundation",
+          "count": 30
+        },
+        {
+          "text": "Sunscreen",
+          "aliases": [
+            "sunblock",
+            "spf",
+            "sun cream",
+            "sunscreen lotion"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Contact lenses",
+          "aliases": [
+            "contacts",
+            "contact lens",
+            "colored contacts"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Smile",
+          "count": 22,
+          "aliases": [
+            "grin"
+          ]
+        },
+        {
+          "text": "Beard",
+          "count": 20,
+          "aliases": [
+            "stubble",
+            "facial hair"
+          ]
+        },
+        {
+          "text": "Goggles",
+          "aliases": [
+            "swim goggles",
+            "ski goggles",
+            "safety goggles"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Mascara",
+          "count": 20
+        },
+        {
+          "text": "Moisturizer",
+          "aliases": [
+            "lotion",
+            "face cream",
+            "moisturiser",
+            "face lotion",
+            "moisturizing cream",
+            "night cream",
+            "eye cream",
+            "day cream"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Mustache",
+          "aliases": [
+            "moustache",
+            "mustach",
+            "handlebar mustache"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Nose ring",
+          "aliases": [
+            "nose stud",
+            "nose piercing",
+            "nose pin"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Eyeliner",
+          "aliases": [
+            "eye liner",
+            "kohl",
+            "kajal"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Blush",
+          "aliases": [
+            "blusher",
+            "rouge"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Eyeshadow",
+          "aliases": [
+            "eye shadow"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Monocle",
+          "count": 12
+        },
+        {
+          "text": "Face paint",
+          "aliases": [
+            "face painting",
+            "facepaint",
+            "war paint",
+            "clown makeup"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Fake eyelashes",
+          "aliases": [
+            "false eyelashes",
+            "eyelash extensions",
+            "lash extensions",
+            "falsies",
+            "fake lashes",
+            "false lashes",
+            "lashes",
+            "eyelashes",
+            "falsie"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Veil",
+          "aliases": [
+            "wedding veil"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Lip balm",
+          "aliases": [
+            "chapstick",
+            "chap stick",
+            "vaseline",
+            "petroleum jelly"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Piercings",
+          "aliases": [
+            "facial piercing",
+            "bridge piercing",
+            "dimple piercing",
+            "monroe piercing"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Balaclava",
+          "aliases": [
+            "ski mask"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Eye patch",
+          "aliases": [
+            "eyepatch"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Sleep mask",
+          "aliases": [
+            "eye mask",
+            "sleeping mask"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Concealer",
+          "count": 8
+        },
+        {
+          "text": "Lip gloss",
+          "aliases": [
+            "lipgloss"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Bandana",
+          "aliases": [
+            "bandanna"
+          ],
+          "count": 6
+        },
+        {
+          "text": "N95",
+          "aliases": [
+            "n95 mask",
+            "respirator"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Face shield",
+          "count": 6
+        },
+        {
+          "text": "Sheet mask",
+          "aliases": [
+            "clay mask",
+            "mud mask",
+            "face pack",
+            "facial mask",
+            "peel off mask",
+            "charcoal mask"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bronzer",
+          "count": 5
+        },
+        {
+          "text": "Reading glasses",
+          "aliases": [
+            "readers"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tattoo",
+          "aliases": [
+            "face tattoo",
+            "facial tattoo"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Gas mask",
+          "count": 4
+        },
+        {
+          "text": "Highlighter",
+          "count": 4
+        },
+        {
+          "text": "Powder",
+          "aliases": [
+            "face powder",
+            "setting powder"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Glitter",
+          "count": 4
+        },
+        {
+          "text": "Pimple patch",
+          "aliases": [
+            "acne patch",
+            "zit sticker",
+            "zit patch"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Clown nose",
+          "aliases": [
+            "red nose"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bindi",
+          "count": 4,
+          "aliases": [
+            "kumkum"
+          ]
+        },
+        {
+          "text": "VR headset",
+          "aliases": [
+            "vr goggles",
+            "virtual reality headset",
+            "vr"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Braces",
+          "aliases": [
+            "orthodontic braces"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Septum ring",
+          "aliases": [
+            "septum piercing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip ring",
+          "aliases": [
+            "lip piercing",
+            "labret"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Goatee",
+          "count": 3
+        },
+        {
+          "text": "Nose strip",
+          "aliases": [
+            "breathe right",
+            "nasal strip",
+            "pore strip"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fake mustache",
+          "aliases": [
+            "fake moustache",
+            "stick on mustache"
+          ],
+          "count": 3
+        },
+        {
+          "text": "3D glasses",
+          "count": 3
+        },
+        {
+          "text": "Niqab",
+          "count": 3
+        },
+        {
+          "text": "Eye black",
+          "count": 3
+        },
+        {
+          "text": "Eyebrow pencil",
+          "aliases": [
+            "brow pencil",
+            "brow gel"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Loupes",
+          "aliases": [
+            "dental loupes",
+            "magnifying loupes",
+            "surgical loupes"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Safety glasses",
+          "aliases": [
+            "protective eyewear",
+            "safety specs",
+            "protective glasses"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Frown",
+          "count": 2,
+          "aliases": [
+            "scowl"
+          ]
+        },
+        {
+          "text": "Eyebrow ring",
+          "aliases": [
+            "eyebrow piercing"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sideburns",
+          "count": 2,
+          "aliases": [
+            "mutton chops",
+            "muttonchops"
+          ]
+        },
+        {
+          "text": "Contour",
+          "aliases": [
+            "contouring"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Primer",
+          "count": 2
+        },
+        {
+          "text": "Serum",
+          "aliases": [
+            "face serum",
+            "retinol",
+            "vitamin c serum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "BB cream",
+          "aliases": [
+            "cc cream",
+            "tinted moisturizer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Zinc oxide",
+          "aliases": [
+            "zinc"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Burqa",
+          "aliases": [
+            "burka"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blindfold",
+          "count": 2
+        },
+        {
+          "text": "Oxygen mask",
+          "aliases": [
+            "nasal cannula",
+            "cannula"
+          ],
+          "count": 2
+        },
+        {
+          "text": "CPAP mask",
+          "aliases": [
+            "cpap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Masquerade mask",
+          "count": 2,
+          "aliases": [
+            "domino mask"
+          ]
+        },
+        {
+          "text": "Welding mask",
+          "aliases": [
+            "welding helmet"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orthodontic headgear",
+          "aliases": [
+            "headgear",
+            "face bow",
+            "facebow",
+            "reverse pull headgear"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Grillz",
+          "aliases": [
+            "grill",
+            "gold grill"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Scarf",
+          "aliases": [
+            "neck gaiter",
+            "gaiter",
+            "buff"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shaving cream",
+          "aliases": [
+            "shaving foam",
+            "shave cream",
+            "shaving gel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Setting spray",
+          "count": 1
+        },
+        {
+          "text": "Lip liner",
+          "count": 1
+        },
+        {
+          "text": "Pince-nez",
+          "count": 1
+        },
+        {
+          "text": "Smart glasses",
+          "aliases": [
+            "google glass"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Night vision goggles",
+          "count": 1
+        },
+        {
+          "text": "Beauty mark",
+          "count": 1
+        },
+        {
+          "text": "Toner",
+          "count": 1
+        },
+        {
+          "text": "Acne cream",
+          "aliases": [
+            "benzoyl peroxide",
+            "zit cream",
+            "acne medication",
+            "spot treatment"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cucumber slices",
+          "aliases": [
+            "cucumber"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Under-eye patches",
+          "aliases": [
+            "undereye patches",
+            "under eye masks",
+            "hydrogel eye patches"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Snorkel mask",
+          "aliases": [
+            "diving mask",
+            "scuba mask",
+            "dive mask",
+            "snorkel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Face gems",
+          "aliases": [
+            "rhinestones",
+            "face jewels",
+            "gems"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Soul patch",
+          "count": 1
+        },
+        {
+          "text": "Tilak",
+          "aliases": [
+            "tika",
+            "tilaka"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Aftershave",
+          "aliases": [
+            "after shave"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Groucho glasses",
+          "aliases": [
+            "nose glasses",
+            "disguise glasses",
+            "groucho marx glasses"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p6",
+      "prompt": "Name something that fizzes",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Soda",
+          "aliases": [
+            "pop",
+            "soda pop",
+            "soft drink",
+            "fizzy drink",
+            "carbonated drink",
+            "fizzy pop",
+            "cola",
+            "diet soda"
+          ],
+          "count": 204
+        },
+        {
+          "text": "Champagne",
+          "aliases": [
+            "bubbly"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Sparkling water",
+          "aliases": [
+            "seltzer",
+            "club soda",
+            "soda water",
+            "carbonated water",
+            "fizzy water",
+            "seltzer water",
+            "sparkling mineral water",
+            "polar seltzer",
+            "sodastream",
+            "soda stream",
+            "mineral water"
+          ],
+          "count": 81
+        },
+        {
+          "text": "Alka-Seltzer",
+          "aliases": [
+            "alka-seltzer tablets",
+            "alkaseltzer",
+            "fizzy antacid",
+            "antacid tablets"
+          ],
+          "count": 67
+        },
+        {
+          "text": "Pop Rocks",
+          "aliases": [
+            "poprocks",
+            "popping candy"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Bath bomb",
+          "aliases": [
+            "bath fizzer",
+            "bath fizz"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Baking soda and vinegar",
+          "aliases": [
+            "baking soda",
+            "vinegar and baking soda",
+            "volcano",
+            "science volcano",
+            "baking soda volcano",
+            "vinegar",
+            "citric acid"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Beer",
+          "aliases": [
+            "lager",
+            "ale"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Coke",
+          "aliases": [
+            "coca-cola",
+            "diet coke",
+            "cherry coke",
+            "coke zero",
+            "mexican coke"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Mentos and Diet Coke",
+          "aliases": [
+            "mentos",
+            "mentos and coke",
+            "diet coke and mentos",
+            "coke and mentos"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "aliases": [
+            "peroxide"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Prosecco",
+          "count": 15
+        },
+        {
+          "text": "Effervescent tablets",
+          "aliases": [
+            "vitamin c tablets",
+            "airborne",
+            "emergen-c",
+            "vitamin tablets",
+            "effervescent",
+            "fizzy tablets",
+            "berocca",
+            "disprin",
+            "nuun",
+            "electrolyte tablets"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Sprite",
+          "count": 10
+        },
+        {
+          "text": "Kombucha",
+          "count": 10
+        },
+        {
+          "text": "Ginger ale",
+          "count": 10,
+          "aliases": [
+            "canada dry"
+          ]
+        },
+        {
+          "text": "Sparkling wine",
+          "count": 10,
+          "aliases": [
+            "moscato d asti",
+            "asti",
+            "sekt",
+            "cremant",
+            "pet nat",
+            "petnat"
+          ]
+        },
+        {
+          "text": "LaCroix",
+          "aliases": [
+            "la croix"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Denture cleaning tablets",
+          "aliases": [
+            "polident",
+            "efferdent",
+            "denture tablets",
+            "denture cleaner",
+            "denture cleanser",
+            "retainer cleaner",
+            "retainer tablets",
+            "retainer cleaning tablets"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hard seltzer",
+          "aliases": [
+            "white claw",
+            "truly",
+            "spiked seltzer"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Sparkler",
+          "count": 8,
+          "aliases": [
+            "fireworks"
+          ]
+        },
+        {
+          "text": "Pepsi",
+          "count": 6
+        },
+        {
+          "text": "Root beer",
+          "count": 6
+        },
+        {
+          "text": "Cider",
+          "aliases": [
+            "hard cider"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Energy drinks",
+          "aliases": [
+            "red bull",
+            "monster",
+            "celsius",
+            "rockstar"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tonic water",
+          "aliases": [
+            "tonic",
+            "schweppes"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Perrier",
+          "count": 5
+        },
+        {
+          "text": "Sparkling juice",
+          "aliases": [
+            "martinellis",
+            "sparkling cider",
+            "sparkling grape juice",
+            "kids champagne"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Sodium in water",
+          "aliases": [
+            "sodium",
+            "potassium",
+            "alkali metals"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Dry ice",
+          "count": 5
+        },
+        {
+          "text": "Sherbet powder",
+          "aliases": [
+            "sherbet",
+            "sherbert",
+            "sherbet dip",
+            "dip dab",
+            "sherbet fountain"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ginger beer",
+          "count": 4
+        },
+        {
+          "text": "San Pellegrino",
+          "aliases": [
+            "pellegrino"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Topo Chico",
+          "count": 4
+        },
+        {
+          "text": "Acid on metal",
+          "aliases": [
+            "acid",
+            "acid and metal",
+            "chemical reaction",
+            "acid reaction",
+            "magnesium in acid",
+            "zinc and acid"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Lemonade",
+          "aliases": [
+            "sparkling lemonade"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Root beer float",
+          "aliases": [
+            "ice cream float",
+            "float",
+            "coke float"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dr Pepper",
+          "aliases": [
+            "doctor pepper"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mountain Dew",
+          "count": 3
+        },
+        {
+          "text": "Fanta",
+          "count": 3
+        },
+        {
+          "text": "7 Up",
+          "aliases": [
+            "7up",
+            "seven up"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bubly",
+          "count": 3
+        },
+        {
+          "text": "Mimosa",
+          "count": 3
+        },
+        {
+          "text": "Shower steamer",
+          "aliases": [
+            "shower bomb"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cream soda",
+          "count": 3
+        },
+        {
+          "text": "Fuse",
+          "aliases": [
+            "lit fuse",
+            "dynamite fuse"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Yeast",
+          "aliases": [
+            "fermentation",
+            "proofing yeast",
+            "sourdough starter",
+            "fermenting"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fizzy candy",
+          "aliases": [
+            "fizz candy",
+            "fizzy sweets",
+            "zotz"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Toilet cleaning tablets",
+          "aliases": [
+            "toilet bombs",
+            "cleaning tablets",
+            "toilet tablets"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cava",
+          "count": 2
+        },
+        {
+          "text": "Kefir",
+          "aliases": [
+            "water kefir"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Italian soda",
+          "count": 2
+        },
+        {
+          "text": "Shirley Temple",
+          "count": 2
+        },
+        {
+          "text": "Eno",
+          "aliases": [
+            "eno fruit salt"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Elephant toothpaste",
+          "aliases": [
+            "elephants toothpaste"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spindrift",
+          "count": 1
+        },
+        {
+          "text": "Gin and tonic",
+          "aliases": [
+            "g&t"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kvass",
+          "count": 1
+        },
+        {
+          "text": "Bromo-Seltzer",
+          "count": 1
+        },
+        {
+          "text": "Irn-Bru",
+          "count": 1
+        },
+        {
+          "text": "Ramune",
+          "count": 1
+        },
+        {
+          "text": "Orangina",
+          "count": 1
+        },
+        {
+          "text": "Orange soda",
+          "aliases": [
+            "crush",
+            "orange crush",
+            "sunkist"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Grape soda",
+          "aliases": [
+            "grape crush",
+            "nehi"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Starry",
+          "aliases": [
+            "sierra mist",
+            "lemon lime soda"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Olipop",
+          "count": 1
+        },
+        {
+          "text": "Poppi",
+          "count": 1
+        },
+        {
+          "text": "Lambrusco",
+          "count": 1
+        },
+        {
+          "text": "Shandy",
+          "aliases": [
+            "radler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bellini",
+          "count": 1
+        },
+        {
+          "text": "Aperol spritz",
+          "aliases": [
+            "spritz",
+            "aperol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Egg cream",
+          "count": 1
+        },
+        {
+          "text": "Baking powder",
+          "aliases": [
+            "baking powder in water"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chalk in vinegar",
+          "aliases": [
+            "eggshell in vinegar",
+            "limestone in acid",
+            "calcium carbonate",
+            "antacid in vinegar"
+          ],
+          "count": 1
+        },
+        {
+          "text": "OxiClean",
+          "aliases": [
+            "oxygen bleach",
+            "oxi clean"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sarsaparilla",
+          "count": 1
+        },
+        {
+          "text": "Birch beer",
+          "count": 1
+        },
+        {
+          "text": "Jarritos",
+          "count": 1
+        },
+        {
+          "text": "Guaraná",
+          "aliases": [
+            "guarana antarctica"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inca Kola",
+          "count": 1
+        },
+        {
+          "text": "Moscow mule",
+          "count": 1
+        },
+        {
+          "text": "Mojito",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d26p7",
+      "prompt": "Name a famous dentist, real or fictional",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Doc Holliday",
+          "aliases": [
+            "john henry holliday",
+            "doc holiday",
+            "holliday",
+            "john holliday",
+            "doc"
+          ],
+          "count": 181
+        },
+        {
+          "text": "Philip Sherman (Finding Nemo)",
+          "aliases": [
+            "p sherman",
+            "philip sherman",
+            "phillip sherman",
+            "dr sherman",
+            "sherman",
+            "finding nemo dentist",
+            "nemo dentist",
+            "p sherman 42 wallaby way",
+            "dr phillip sherman",
+            "dr philip sherman"
+          ],
+          "count": 138
+        },
+        {
+          "text": "Orin Scrivello (Little Shop of Horrors)",
+          "aliases": [
+            "orin",
+            "dr scrivello",
+            "scrivello",
+            "orin scrivello",
+            "orin scrivello dds",
+            "little shop of horrors dentist"
+          ],
+          "count": 86
+        },
+        {
+          "text": "Paul Revere",
+          "aliases": [
+            "revere"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Pierre Fauchard",
+          "aliases": [
+            "fauchard"
+          ],
+          "count": 50
+        },
+        {
+          "text": "G.V. Black",
+          "aliases": [
+            "gv black",
+            "greene vardiman black",
+            "greene v black",
+            "dr black"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Stu Price (The Hangover)",
+          "aliases": [
+            "stu",
+            "stuart price",
+            "stu price",
+            "hangover dentist"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Tim Whatley (Seinfeld)",
+          "aliases": [
+            "dr whatley",
+            "whatley",
+            "tim whatley",
+            "seinfeld dentist"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Hermey the Elf",
+          "aliases": [
+            "hermey",
+            "hermie",
+            "herbie",
+            "hermey the misfit elf",
+            "misfit elf",
+            "rudolph dentist"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Christian Szell (Marathon Man)",
+          "aliases": [
+            "dr szell",
+            "szell",
+            "christian szell",
+            "marathon man dentist"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Horace Wells",
+          "aliases": [
+            "wells"
+          ],
+          "count": 30
+        },
+        {
+          "text": "William Morton",
+          "aliases": [
+            "william t g morton",
+            "wtg morton",
+            "morton",
+            "william thomas green morton",
+            "w t g morton"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Edward Angle",
+          "aliases": [
+            "angle",
+            "edward h angle",
+            "edward hartley angle"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Zane Grey",
+          "count": 15
+        },
+        {
+          "text": "Wilbur Wonka",
+          "aliases": [
+            "dr wonka",
+            "willy wonkas dad",
+            "willy wonka's father"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Painless Parker",
+          "aliases": [
+            "edgar parker",
+            "edgar painless parker",
+            "edgar r r parker"
+          ],
+          "count": 12
+        },
+        {
+          "text": "The Grangers (Harry Potter)",
+          "aliases": [
+            "hermione's parents",
+            "mr and mrs granger",
+            "granger",
+            "hermione granger's parents"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Barry Farber (Friends)",
+          "aliases": [
+            "barry",
+            "dr farber",
+            "barry farber",
+            "rachels ex"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Julia Harris (Horrible Bosses)",
+          "aliases": [
+            "dr julia harris",
+            "julia harris",
+            "horrible bosses dentist"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dr. Wolfe (The Simpsons)",
+          "aliases": [
+            "dr wolfe",
+            "wolfe",
+            "simpsons dentist"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Dr. Elephant (Peppa Pig)",
+          "aliases": [
+            "dr elephant",
+            "doctor elephant"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Thomas Welch",
+          "aliases": [
+            "thomas bramwell welch",
+            "welch",
+            "dr welch"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lucy Hobbs Taylor",
+          "aliases": [
+            "lucy hobbs",
+            "lucy taylor",
+            "lucy beaman hobbs"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Alfred Southwick",
+          "aliases": [
+            "southwick",
+            "alfred p southwick"
+          ],
+          "count": 4
+        },
+        {
+          "text": "John Greenwood",
+          "aliases": [
+            "greenwood"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Frederick McKay",
+          "aliases": [
+            "fred mckay",
+            "mckay",
+            "frederick s mckay"
+          ],
+          "count": 4
+        },
+        {
+          "text": "H. Trendley Dean",
+          "aliases": [
+            "trendley dean",
+            "dean"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bill Dorfman",
+          "aliases": [
+            "dr bill dorfman",
+            "dorfman"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Walter Palmer",
+          "count": 4
+        },
+        {
+          "text": "Edgar Buchanan",
+          "count": 3
+        },
+        {
+          "text": "Washington Sheffield",
+          "aliases": [
+            "washington wentworth sheffield",
+            "sheffield"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Robert Tanner Freeman",
+          "aliases": [
+            "robert freeman"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chapin Harris",
+          "aliases": [
+            "chapin a harris"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Willoughby Miller",
+          "aliases": [
+            "w d miller",
+            "willoughby d miller"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Charles Stent",
+          "aliases": [
+            "charles thomas stent",
+            "stent"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bertram Pincus (Ghost Town)",
+          "aliases": [
+            "pincus",
+            "bertram pincus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Oz Oseransky (The Whole Nine Yards)",
+          "aliases": [
+            "oz",
+            "nicholas oseransky",
+            "oseransky",
+            "nicholas oz oseransky"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Alan Feinstone (The Dentist)",
+          "aliases": [
+            "dr feinstone",
+            "feinstone",
+            "alan feinstone"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Dr. Yap (Bob's Burgers)",
+          "aliases": [
+            "dr yap",
+            "yap",
+            "doctor yap"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ida Gray",
+          "aliases": [
+            "ida gray nelson"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Horace Hayden",
+          "count": 2
+        },
+        {
+          "text": "Josiah Flagg",
+          "count": 2
+        },
+        {
+          "text": "John Tomes",
+          "aliases": [
+            "sir john tomes",
+            "tomes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Frank Sangster (Novocaine)",
+          "aliases": [
+            "sangster",
+            "frank sangster"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Julian Winston (Cactus Flower)",
+          "aliases": [
+            "julian winston"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Painless Potter (The Paleface)",
+          "aliases": [
+            "peter potter",
+            "painless peter potter",
+            "painless potter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Michael Apa",
+          "aliases": [
+            "dr apa",
+            "apa"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gurbanguly Berdimuhamedov",
+          "aliases": [
+            "berdimuhamedov",
+            "gurbanguly"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Paul Gosar",
+          "aliases": [
+            "gosar"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orson Hodge (Desperate Housewives)",
+          "aliases": [
+            "orson hodge",
+            "orson"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hesy-Ra",
+          "aliases": [
+            "hesyra",
+            "hesire",
+            "hesy re"
+          ],
+          "count": 2
+        },
+        {
+          "text": "C. Edmund Kells",
+          "aliases": [
+            "edmund kells",
+            "kells"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Otto Walkhoff",
+          "aliases": [
+            "walkhoff"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kevin Sands",
+          "aliases": [
+            "dr kevin sands"
+          ],
+          "count": 1
+        },
+        {
+          "text": "David Hurst (The Secret Lives of Dentists)",
+          "aliases": [
+            "david hurst",
+            "dana hurst",
+            "dave hurst"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mike Simpson",
+          "count": 1
+        },
+        {
+          "text": "Jeff Van Drew",
+          "count": 1
+        },
+        {
+          "text": "Brian Babin",
+          "count": 1
+        },
+        {
+          "text": "Norman Kingsley",
+          "aliases": [
+            "kingsley"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Charles Tweed",
+          "aliases": [
+            "tweed"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Charles Hawley",
+          "aliases": [
+            "hawley",
+            "charles a hawley"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Michael Buonocore",
+          "aliases": [
+            "buonocore"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rafael Bowen",
+          "aliases": [
+            "bowen",
+            "ray bowen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Harald Löe",
+          "aliases": [
+            "loe"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gordon Christensen",
+          "aliases": [
+            "christensen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Weston Price",
+          "aliases": [
+            "weston a price"
+          ],
+          "count": 1
+        },
+        {
+          "text": "John Riggs",
+          "aliases": [
+            "john m riggs",
+            "riggs",
+            "john mankey riggs"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thomas W. Evans",
+          "aliases": [
+            "thomas evans",
+            "evans"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bessie Delany",
+          "aliases": [
+            "delany",
+            "bessie delaney"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Emeline Roberts Jones",
+          "aliases": [
+            "emeline jones"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lilian Lindsay",
+          "aliases": [
+            "lindsay"
+          ],
+          "count": 1
+        },
+        {
+          "text": "George Franklin Grant",
+          "aliases": [
+            "george grant",
+            "george f grant"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jon Marashi",
+          "aliases": [
+            "marashi"
+          ],
+          "count": 1
+        },
+        {
+          "text": "W.C. Fields (The Dentist)",
+          "aliases": [
+            "wc fields",
+            "w c fields"
+          ],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4489 @@
+{
+  "day": 14,
+  "prompts": [
+    {
+      "id": "d14p1",
+      "prompt": "Name a type of tea",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Green tea",
+          "aliases": [
+            "green",
+            "greentea"
+          ],
+          "count": 217
+        },
+        {
+          "text": "Black tea",
+          "aliases": [
+            "black"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Chamomile",
+          "aliases": [
+            "chamomile tea",
+            "camomile",
+            "camomile tea",
+            "chamomille"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Earl Grey",
+          "aliases": [
+            "earl gray",
+            "earl grey tea",
+            "earl"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Peppermint tea",
+          "aliases": [
+            "peppermint",
+            "mint tea",
+            "mint",
+            "spearmint",
+            "spearmint tea"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Chai",
+          "aliases": [
+            "masala chai",
+            "chai tea",
+            "chai latte",
+            "spiced tea",
+            "masala tea",
+            "dirty chai",
+            "vanilla chai"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Oolong",
+          "aliases": [
+            "oolong tea",
+            "wulong",
+            "oolang",
+            "milk oolong",
+            "formosa oolong"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Matcha",
+          "aliases": [
+            "matcha tea",
+            "matcha latte",
+            "macha"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Iced tea",
+          "aliases": [
+            "ice tea",
+            "iced"
+          ],
+          "count": 30
+        },
+        {
+          "text": "White tea",
+          "aliases": [
+            "white"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Jasmine tea",
+          "aliases": [
+            "jasmine",
+            "jasmine green tea",
+            "jasmine pearls"
+          ],
+          "count": 25
+        },
+        {
+          "text": "English Breakfast",
+          "aliases": [
+            "english breakfast tea",
+            "breakfast tea"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Herbal tea",
+          "aliases": [
+            "herbal",
+            "tisane",
+            "herb tea",
+            "detox tea"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Hibiscus",
+          "aliases": [
+            "hibiscus tea",
+            "jamaica",
+            "agua de jamaica",
+            "sorrel"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Rooibos",
+          "aliases": [
+            "rooibos tea",
+            "red bush",
+            "redbush",
+            "bush tea",
+            "rooibus",
+            "roibos"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ginger tea",
+          "aliases": [
+            "ginger",
+            "lemon ginger tea",
+            "ginger lemon tea"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Bubble tea",
+          "aliases": [
+            "boba",
+            "boba tea",
+            "pearl milk tea",
+            "tapioca tea",
+            "bubble milk tea"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Sweet tea",
+          "aliases": [
+            "southern sweet tea"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Darjeeling",
+          "count": 10,
+          "aliases": [
+            "Darjeeling tea"
+          ]
+        },
+        {
+          "text": "Assam",
+          "count": 8,
+          "aliases": [
+            "Assam tea"
+          ]
+        },
+        {
+          "text": "Yerba mate",
+          "aliases": [
+            "mate",
+            "yerba",
+            "chimarrao",
+            "Yerba mate tea"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pu-erh",
+          "aliases": [
+            "puerh",
+            "pu er",
+            "puer",
+            "pu erh tea",
+            "dark tea",
+            "hei cha"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Thai tea",
+          "aliases": [
+            "thai iced tea",
+            "cha yen"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lemon tea",
+          "aliases": [
+            "lemon",
+            "tea with lemon",
+            "honey lemon tea",
+            "honey lemon"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Milk tea",
+          "aliases": [
+            "hong kong milk tea",
+            "royal milk tea"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ceylon",
+          "aliases": [
+            "ceylon tea"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Lavender",
+          "aliases": [
+            "lavender tea"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sencha",
+          "count": 4,
+          "aliases": [
+            "Sencha tea"
+          ]
+        },
+        {
+          "text": "Genmaicha",
+          "aliases": [
+            "brown rice tea",
+            "Genmaicha tea"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hojicha",
+          "aliases": [
+            "houjicha",
+            "Hojicha tea"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lapsang souchong",
+          "aliases": [
+            "lapsang",
+            "smoked tea",
+            "Lapsang souchong tea"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Irish Breakfast",
+          "aliases": [
+            "irish breakfast tea"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fruit tea",
+          "aliases": [
+            "fruit infusion",
+            "berry tea",
+            "passion fruit tea",
+            "raspberry tea",
+            "mango tea",
+            "berry"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Kombucha",
+          "count": 2,
+          "aliases": [
+            "Kombucha tea"
+          ]
+        },
+        {
+          "text": "Lady Grey",
+          "count": 2,
+          "aliases": [
+            "Lady Grey tea"
+          ]
+        },
+        {
+          "text": "Lemongrass",
+          "aliases": [
+            "lemon grass",
+            "lemongrass tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Echinacea",
+          "count": 2,
+          "aliases": [
+            "Echinacea tea"
+          ]
+        },
+        {
+          "text": "Rose tea",
+          "aliases": [
+            "rose",
+            "rosebud tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Barley tea",
+          "aliases": [
+            "mugicha",
+            "boricha",
+            "roasted barley tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gunpowder tea",
+          "aliases": [
+            "gunpowder",
+            "gunpowder green"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dragon Well",
+          "aliases": [
+            "longjing",
+            "lung ching",
+            "long jing",
+            "Dragon Well tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Moroccan mint",
+          "aliases": [
+            "moroccan mint tea",
+            "touareg tea",
+            "maghrebi mint tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cinnamon tea",
+          "aliases": [
+            "cinnamon"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Turmeric tea",
+          "aliases": [
+            "turmeric",
+            "golden milk"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blooming tea",
+          "aliases": [
+            "flowering tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chrysanthemum tea",
+          "aliases": [
+            "chrysanthemum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ginseng tea",
+          "aliases": [
+            "ginseng"
+          ],
+          "count": 2
+        },
+        {
+          "text": "London Fog",
+          "aliases": [
+            "earl grey latte",
+            "London Fog tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orange pekoe",
+          "aliases": [
+            "pekoe",
+            "Orange pekoe tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Peach tea",
+          "aliases": [
+            "iced peach tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Butterfly pea flower",
+          "aliases": [
+            "butterfly pea",
+            "blue tea",
+            "Butterfly pea flower tea"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lemon balm",
+          "aliases": [
+            "melissa",
+            "Lemon balm tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Butter tea",
+          "aliases": [
+            "po cha",
+            "tibetan butter tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tieguanyin",
+          "aliases": [
+            "tie guan yin",
+            "iron goddess",
+            "iron goddess of mercy",
+            "Tieguanyin tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Keemun",
+          "count": 1,
+          "aliases": [
+            "Keemun tea"
+          ]
+        },
+        {
+          "text": "Yellow tea",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Sun tea",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Arnold Palmer",
+          "aliases": [
+            "half and half",
+            "Arnold Palmer tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Silver Needle",
+          "aliases": [
+            "bai hao yinzhen",
+            "Silver Needle tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gyokuro",
+          "count": 1,
+          "aliases": [
+            "Gyokuro tea"
+          ]
+        },
+        {
+          "text": "Bancha",
+          "count": 1,
+          "aliases": [
+            "Bancha tea"
+          ]
+        },
+        {
+          "text": "Kukicha",
+          "aliases": [
+            "twig tea",
+            "Kukicha tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Honeybush",
+          "count": 1,
+          "aliases": [
+            "Honeybush tea"
+          ]
+        },
+        {
+          "text": "Rosehip",
+          "aliases": [
+            "rose hip",
+            "rosehip tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dandelion tea",
+          "aliases": [
+            "dandelion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nettle tea",
+          "aliases": [
+            "nettle",
+            "stinging nettle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fennel tea",
+          "aliases": [
+            "fennel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Licorice tea",
+          "aliases": [
+            "licorice root",
+            "liquorice",
+            "licorice"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Raspberry leaf tea",
+          "aliases": [
+            "raspberry leaf"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Teh tarik",
+          "count": 1,
+          "aliases": [
+            "Teh tarik tea"
+          ]
+        },
+        {
+          "text": "Russian Caravan",
+          "count": 1,
+          "aliases": [
+            "Russian Caravan tea"
+          ]
+        },
+        {
+          "text": "Builder's tea",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Senna tea",
+          "aliases": [
+            "senna"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sage tea",
+          "aliases": [
+            "sage"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elderflower",
+          "count": 1,
+          "aliases": [
+            "Elderflower tea"
+          ]
+        },
+        {
+          "text": "Tulsi",
+          "aliases": [
+            "holy basil",
+            "Tulsi tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lemon verbena",
+          "count": 1,
+          "aliases": [
+            "Lemon verbena tea"
+          ]
+        },
+        {
+          "text": "Prince of Wales",
+          "aliases": [
+            "Prince of Wales tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nilgiri",
+          "aliases": [
+            "Nilgiri tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kenyan tea",
+          "aliases": [
+            "kenya tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yunnan",
+          "aliases": [
+            "dian hong",
+            "yunnan black",
+            "Yunnan tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Da Hong Pao",
+          "aliases": [
+            "big red robe",
+            "Da Hong Pao tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "White peony",
+          "aliases": [
+            "bai mu dan",
+            "White peony tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kashmiri chai",
+          "aliases": [
+            "noon chai",
+            "pink tea",
+            "Kashmiri chai tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cold brew tea",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Apple tea",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Turkish tea",
+          "aliases": [
+            "cay",
+            "rize tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Guayusa",
+          "aliases": [
+            "Guayusa tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Valerian",
+          "aliases": [
+            "valerian root",
+            "valerian tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Linden",
+          "aliases": [
+            "lime blossom",
+            "linden flower",
+            "tilleul",
+            "Linden tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elderberry",
+          "aliases": [
+            "elderberry tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Moringa",
+          "aliases": [
+            "Moringa tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Osmanthus",
+          "aliases": [
+            "Osmanthus tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Corn tea",
+          "aliases": [
+            "corn silk tea",
+            "oksusu cha"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buckwheat tea",
+          "aliases": [
+            "soba cha",
+            "sobacha"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yuzu tea",
+          "aliases": [
+            "yuja cha",
+            "citron tea"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Decaf tea",
+          "aliases": [
+            "decaf",
+            "decaffeinated tea"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p2",
+      "prompt": "Name a part of a dental chair or the equipment attached to it",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Light",
+          "aliases": [
+            "overhead light",
+            "dental light",
+            "operatory light",
+            "lamp",
+            "chair light",
+            "exam light",
+            "operating light",
+            "spotlight"
+          ],
+          "count": 186
+        },
+        {
+          "text": "Headrest",
+          "aliases": [
+            "head rest",
+            "head support",
+            "neck rest",
+            "pillow"
+          ],
+          "count": 120
+        },
+        {
+          "text": "Suction",
+          "aliases": [
+            "suction tube",
+            "vacuum",
+            "suction hose",
+            "sucker",
+            "suction tip"
+          ],
+          "count": 90
+        },
+        {
+          "text": "Spittoon",
+          "aliases": [
+            "cuspidor",
+            "rinse bowl",
+            "spit bowl",
+            "sink",
+            "spit sink",
+            "bowl",
+            "spitoon",
+            "bowl flush",
+            "bowl rinse"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Foot pedal",
+          "aliases": [
+            "foot control",
+            "rheostat",
+            "pedal",
+            "foot switch",
+            "foot controller"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Armrest",
+          "aliases": [
+            "arm rest",
+            "arms"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Instrument tray",
+          "aliases": [
+            "tray",
+            "bracket table",
+            "tray table",
+            "instrument table",
+            "tray holder"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Handpiece",
+          "aliases": [
+            "drill",
+            "high speed handpiece",
+            "high-speed",
+            "dental drill"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Saliva ejector",
+          "aliases": [
+            "spit sucker",
+            "saliva sucker",
+            "SE",
+            "ejector"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Air-water syringe",
+          "aliases": [
+            "three way syringe",
+            "3 way syringe",
+            "triplex syringe",
+            "triplex",
+            "air syringe",
+            "water syringe",
+            "3 in 1 syringe",
+            "tri-flow",
+            "water sprayer",
+            "water squirter",
+            "syringe",
+            "syringe tip",
+            "air water syringe tip"
+          ],
+          "count": 30
+        },
+        {
+          "text": "High-volume evacuator",
+          "aliases": [
+            "HVE",
+            "high volume suction",
+            "high volume evacuation"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Backrest",
+          "aliases": [
+            "back rest",
+            "back",
+            "seat back"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Seat",
+          "aliases": [
+            "seat cushion",
+            "cushion",
+            "chair seat"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Curing light",
+          "aliases": [
+            "blue light",
+            "UV light",
+            "light cure",
+            "curing lamp"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cup filler",
+          "aliases": [
+            "glass filler",
+            "cup holder",
+            "water cup filler",
+            "cup fill"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Delivery unit",
+          "aliases": [
+            "delivery system",
+            "dental unit",
+            "doctor's cart",
+            "cart",
+            "rear delivery",
+            "over the patient delivery",
+            "doctors element",
+            "dentist element"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Footrest",
+          "aliases": [
+            "foot rest",
+            "leg rest",
+            "toe board",
+            "legrest"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Control panel",
+          "aliases": [
+            "touchpad",
+            "chair controls",
+            "buttons",
+            "control buttons",
+            "touch panel",
+            "keypad",
+            "controls",
+            "memory presets",
+            "joystick"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Operator stool",
+          "aliases": [
+            "stool",
+            "dentist stool",
+            "doctor stool",
+            "saddle stool",
+            "assistant stool",
+            "dentists stool"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Monitor",
+          "aliases": [
+            "screen",
+            "TV",
+            "television",
+            "display"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Ultrasonic scaler",
+          "aliases": [
+            "cavitron",
+            "piezo scaler",
+            "scaler",
+            "ultrasonic"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Base",
+          "aliases": [
+            "chair base",
+            "pedestal"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hydraulics",
+          "aliases": [
+            "hydraulic lift",
+            "hydraulic pump",
+            "motor",
+            "chair motor",
+            "lift"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Intraoral camera",
+          "aliases": [
+            "camera",
+            "intra oral camera"
+          ],
+          "count": 6
+        },
+        {
+          "text": "X-ray arm",
+          "aliases": [
+            "x-ray head",
+            "x-ray tube head",
+            "x-ray",
+            "tube head",
+            "x ray machine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Low-speed handpiece",
+          "aliases": [
+            "slow speed handpiece",
+            "slow speed",
+            "low speed",
+            "slow speed drill",
+            "prophy handpiece"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Assistant's instrumentation",
+          "aliases": [
+            "assistant arm",
+            "assistants arm",
+            "assistant tray",
+            "assistant instrument holder"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Upholstery",
+          "aliases": [
+            "vinyl",
+            "padding",
+            "covering",
+            "leather"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Water bottle",
+          "aliases": [
+            "water reservoir",
+            "self-contained water system",
+            "water tank"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Handpiece holder",
+          "aliases": [
+            "holder",
+            "whip",
+            "autoreturn arm",
+            "handpiece hanger",
+            "holster",
+            "handpiece holster"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Tubing",
+          "aliases": [
+            "hoses",
+            "lines",
+            "handpiece tubing"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Waterline",
+          "aliases": [
+            "dental unit waterline",
+            "DUWL",
+            "water line"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Barrier covers",
+          "aliases": [
+            "chair cover",
+            "barrier film",
+            "plastic cover",
+            "headrest cover",
+            "barriers"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Electric motor",
+          "aliases": [
+            "micromotor"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bur",
+          "aliases": [
+            "drill bit"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Amalgam separator",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Suction trap",
+          "aliases": [
+            "solids collector",
+            "trap",
+            "suction screen"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Junction box",
+          "aliases": [
+            "utility box",
+            "floor box"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Air compressor",
+          "aliases": [
+            "compressor"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Light handles",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Light pole",
+          "aliases": [
+            "light post",
+            "light arm"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lumbar support",
+          "aliases": [
+            "lumbar cushion"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fiber optics",
+          "aliases": [
+            "fiber optic light",
+            "fibre optic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Swivel",
+          "aliases": [
+            "swivel base",
+            "chair swivel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Power switch",
+          "aliases": [
+            "on off switch",
+            "master switch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Prophy angle",
+          "aliases": [
+            "prophy cup",
+            "disposable prophy angle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Handpiece coupler",
+          "aliases": [
+            "coupler",
+            "quick connect"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Air pressure gauge",
+          "aliases": [
+            "pressure gauge"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Light shield",
+          "aliases": [
+            "light cover",
+            "light guard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Endo motor",
+          "aliases": [
+            "integrated endo motor",
+            "rotary endo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Apex locator",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Water heater",
+          "aliases": [
+            "water warmer",
+            "warm water"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p3",
+      "prompt": "Name a brand of breath mints or mint candy",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Altoids",
+          "aliases": [
+            "altoids arctic",
+            "altoids smalls",
+            "altoid mints"
+          ],
+          "count": 291
+        },
+        {
+          "text": "Tic Tac",
+          "aliases": [
+            "tictac",
+            "tik tak"
+          ],
+          "count": 220
+        },
+        {
+          "text": "Mentos",
+          "aliases": [
+            "mentos mints"
+          ],
+          "count": 110
+        },
+        {
+          "text": "Ice Breakers",
+          "aliases": [
+            "icebreakers",
+            "ice breakers duo"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Breath Savers",
+          "aliases": [
+            "breathsavers"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Certs",
+          "aliases": [
+            "certs with retsyn"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Life Savers",
+          "aliases": [
+            "lifesavers",
+            "pep o mint",
+            "wint o green",
+            "mint lifesavers"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Junior Mints",
+          "aliases": [
+            "jr mints"
+          ],
+          "count": 30
+        },
+        {
+          "text": "York Peppermint Pattie",
+          "aliases": [
+            "york",
+            "peppermint pattie",
+            "peppermint patty",
+            "york peppermint patty",
+            "york patties"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Andes",
+          "aliases": [
+            "andes mints",
+            "andes candies"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Polo",
+          "aliases": [
+            "polo mints"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Starlight mints",
+          "aliases": [
+            "starlight",
+            "peppermint starlights",
+            "starlight peppermints",
+            "pinwheel mints"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Eclipse",
+          "aliases": [
+            "eclipse mints",
+            "wrigleys eclipse"
+          ],
+          "count": 8
+        },
+        {
+          "text": "After Eight",
+          "aliases": [
+            "after 8"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Smint",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Brach's",
+          "aliases": [
+            "brachs star brites",
+            "star brites"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Fisherman's Friend",
+          "aliases": [
+            "fisherman friend"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Pez",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Velamints",
+          "aliases": [
+            "vela mints"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dentyne",
+          "aliases": [
+            "dynamints",
+            "dentyne ice"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Halls",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Frango Mints",
+          "aliases": [
+            "frango"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Aero Peppermint",
+          "aliases": [
+            "aero mint",
+            "mint aero",
+            "aero"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Frisk",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Clorets",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Penguin Mints",
+          "aliases": [
+            "penguin caffeinated mints",
+            "penguin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mint Imperials",
+          "aliases": [
+            "trebor mint imperials"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fox's Glacier Mints",
+          "aliases": [
+            "glacier mints",
+            "foxs"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Trebor",
+          "aliases": [
+            "trebor extra strong mints",
+            "extra strong mints",
+            "softmints",
+            "trebor softmints"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spry",
+          "aliases": [
+            "spry mints"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Doublemint",
+          "aliases": [
+            "doublemint mints"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wrigley's",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Murray Mints",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Sen-Sen",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Kendal Mint Cake",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Pearson's Mint Patties",
+          "aliases": [
+            "pearsons",
+            "pearson mint patty"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ice Chips",
+          "aliases": [
+            "ice chips candy"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PUR",
+          "aliases": [
+            "pur mints"
+          ],
+          "count": 1
+        },
+        {
+          "text": "St. Claire's",
+          "aliases": [
+            "saint claires"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hint",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Bob's Sweet Stripes",
+          "aliases": [
+            "bobs",
+            "bobs candies",
+            "sweet stripes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spangler",
+          "aliases": [
+            "spangler candy canes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Golia",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Läkerol",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Peppermint Crisp",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Bendicks",
+          "aliases": [
+            "bendicks bittermints"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Everton Mints",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Uncle Joe's Mint Balls",
+          "aliases": [
+            "mint balls",
+            "uncle joes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hammond's",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Ghirardelli",
+          "aliases": [
+            "ghirardelli mint"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Russell Stover",
+          "aliases": [
+            "russell stover mint patties"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mint M&M's",
+          "aliases": [
+            "mint mms"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ricola",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Vicks",
+          "aliases": [
+            "vicks vapodrops",
+            "vicks drops"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hershey's",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Vigroids",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Callard & Bowser",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mintia",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "TheraBreath",
+          "aliases": [
+            "therabreath mints"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Epic Dental",
+          "aliases": [
+            "epic xylitol mints",
+            "epic mints"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zellie's",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Vermints",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Newman's Own",
+          "aliases": [
+            "newmans own mints"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p4",
+      "prompt": "Name a piece of technology in a modern dental office",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "X-ray machine",
+          "aliases": [
+            "x-ray",
+            "xray",
+            "radiograph",
+            "radiography",
+            "dental x-ray",
+            "x-ray unit",
+            "xray machine",
+            "bitewing",
+            "bitewings x-ray"
+          ],
+          "count": 215
+        },
+        {
+          "text": "Intraoral camera",
+          "aliases": [
+            "intra oral camera",
+            "dental camera",
+            "camera",
+            "mouth camera"
+          ],
+          "count": 70
+        },
+        {
+          "text": "Intraoral scanner",
+          "aliases": [
+            "scanner",
+            "digital scanner",
+            "itero",
+            "trios",
+            "3shape trios",
+            "digital impressions",
+            "digital impression scanner",
+            "3d scanner",
+            "primescan",
+            "intra oral scanner",
+            "medit"
+          ],
+          "count": 66
+        },
+        {
+          "text": "Digital X-ray",
+          "aliases": [
+            "digital radiography",
+            "digital radiograph",
+            "digital xray"
+          ],
+          "count": 64
+        },
+        {
+          "text": "Laser",
+          "aliases": [
+            "dental laser",
+            "soft tissue laser",
+            "hard tissue laser",
+            "waterlase",
+            "diode laser"
+          ],
+          "count": 55
+        },
+        {
+          "text": "CBCT",
+          "aliases": [
+            "cone beam ct",
+            "cone beam",
+            "cone beam computed tomography",
+            "3d x-ray",
+            "3d xray",
+            "ct scan",
+            "ct scanner",
+            "3d imaging",
+            "cbct scanner"
+          ],
+          "count": 50
+        },
+        {
+          "text": "3D printer",
+          "aliases": [
+            "3d printing",
+            "dental 3d printer"
+          ],
+          "count": 45
+        },
+        {
+          "text": "CAD/CAM",
+          "aliases": [
+            "cadcam",
+            "CEREC",
+            "same-day crown machine",
+            "chairside cad/cam",
+            "crown machine"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Panoramic X-ray",
+          "aliases": [
+            "panorex",
+            "pano",
+            "panoramic",
+            "opg",
+            "panoramic radiograph",
+            "orthopantomogram",
+            "panoramic machine"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Computer",
+          "aliases": [
+            "pc",
+            "laptop"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Drill",
+          "aliases": [
+            "dental drill",
+            "handpiece",
+            "high-speed handpiece",
+            "electric handpiece",
+            "air turbine"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Practice management software",
+          "aliases": [
+            "dentrix",
+            "eaglesoft",
+            "open dental",
+            "electronic health records",
+            "ehr",
+            "electronic records",
+            "dental software",
+            "charting software",
+            "electronic charting",
+            "digital records",
+            "electronic medical records",
+            "emr",
+            "software",
+            "scheduling software"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Autoclave",
+          "aliases": [
+            "sterilizer",
+            "steam sterilizer",
+            "statim",
+            "steriliser"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Curing light",
+          "aliases": [
+            "uv light",
+            "light cure",
+            "blue light",
+            "led curing light",
+            "curing lamp"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Ultrasonic scaler",
+          "aliases": [
+            "cavitron",
+            "piezo scaler",
+            "piezo"
+          ],
+          "count": 20
+        },
+        {
+          "text": "TV",
+          "aliases": [
+            "television",
+            "ceiling tv",
+            "ceiling television"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Milling machine",
+          "aliases": [
+            "mill",
+            "milling unit",
+            "dental mill"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Digital sensor",
+          "aliases": [
+            "sensor",
+            "x-ray sensor",
+            "intraoral sensor"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Apex locator",
+          "aliases": [
+            "apex finder"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Nitrous oxide",
+          "aliases": [
+            "laughing gas",
+            "nitrous",
+            "nitrous machine",
+            "nitrous oxide machine",
+            "gas machine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Monitor",
+          "aliases": [
+            "screen",
+            "display"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Tablet",
+          "aliases": [
+            "ipad"
+          ],
+          "count": 8
+        },
+        {
+          "text": "The Wand",
+          "aliases": [
+            "STA",
+            "computer-controlled anesthesia",
+            "computer controlled local anesthesia",
+            "compudent",
+            "single tooth anesthesia"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Dental microscope",
+          "aliases": [
+            "microscope",
+            "operating microscope",
+            "surgical microscope"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Dental chair",
+          "aliases": [
+            "chair",
+            "electric dental chair",
+            "automated chair"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Air abrasion",
+          "aliases": [
+            "air abrasion unit",
+            "microabrasion"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Loupes",
+          "aliases": [
+            "magnifying loupes",
+            "magnification",
+            "dental loupes",
+            "magnifying glasses",
+            "loops"
+          ],
+          "count": 6
+        },
+        {
+          "text": "VELscope",
+          "aliases": [
+            "oral cancer screening light",
+            "oral cancer screening device",
+            "fluorescence light",
+            "identafi"
+          ],
+          "count": 6
+        },
+        {
+          "text": "AED",
+          "aliases": [
+            "defibrillator",
+            "automated external defibrillator"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ultrasonic cleaner",
+          "aliases": [
+            "ultrasonic bath"
+          ],
+          "count": 6
+        },
+        {
+          "text": "AI software",
+          "aliases": [
+            "artificial intelligence",
+            "ai",
+            "ai x-ray analysis",
+            "pearl",
+            "overjet",
+            "videahealth",
+            "ai diagnostics"
+          ],
+          "count": 6
+        },
+        {
+          "text": "DIAGNOdent",
+          "aliases": [
+            "laser cavity detector",
+            "caries detector",
+            "cavity detector"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Rotary endo motor",
+          "aliases": [
+            "endo motor",
+            "rotary endodontics",
+            "rotary files",
+            "endo handpiece"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Whitening light",
+          "aliases": [
+            "zoom whitening",
+            "teeth whitening light",
+            "bleaching light",
+            "philips zoom",
+            "whitening lamp",
+            "zoom"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Electric pulp tester",
+          "aliases": [
+            "pulp tester",
+            "vitality tester",
+            "EPT"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pulse oximeter",
+          "aliases": [
+            "pulse ox",
+            "oximeter"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Blood pressure monitor",
+          "aliases": [
+            "blood pressure cuff",
+            "bp cuff",
+            "sphygmomanometer",
+            "bp monitor"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Air purifier",
+          "aliases": [
+            "air filtration",
+            "hepa filter",
+            "air filter",
+            "extraoral suction",
+            "extraoral vacuum",
+            "aerosol suction"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Patient portal",
+          "aliases": [
+            "online booking",
+            "online scheduling",
+            "text reminders",
+            "appointment reminders",
+            "automated reminders",
+            "digital forms",
+            "paperless forms",
+            "online forms"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Phosphor plates",
+          "aliases": [
+            "psp",
+            "phosphor storage plates",
+            "psp plates"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Headlight",
+          "aliases": [
+            "dental headlight",
+            "headlamp"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Shade-matching device",
+          "aliases": [
+            "spectrophotometer",
+            "easyshade",
+            "digital shade guide",
+            "shade scanner",
+            "shade matching",
+            "shade matcher"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Teledentistry",
+          "aliases": [
+            "telehealth",
+            "virtual consults",
+            "video consults"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Digital smile design",
+          "aliases": [
+            "smile design software",
+            "smile simulation",
+            "smile design"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Electrosurgery unit",
+          "aliases": [
+            "electrosurge",
+            "electrocautery",
+            "cautery",
+            "bovie"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Implant motor",
+          "aliases": [
+            "surgical motor",
+            "physiodispenser",
+            "implant drill"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Robot",
+          "aliases": [
+            "robotic surgery",
+            "yomi",
+            "dental robot",
+            "robotic implant system"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cephalometric X-ray",
+          "aliases": [
+            "ceph",
+            "cephalometric",
+            "lateral ceph"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Piezosurgery",
+          "aliases": [
+            "piezo surgery"
+          ],
+          "count": 2
+        },
+        {
+          "text": "T-Scan",
+          "aliases": [
+            "tscan",
+            "digital bite analysis",
+            "occlusal analyzer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ozone generator",
+          "aliases": [
+            "ozone therapy",
+            "ozone"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Transillumination",
+          "aliases": [
+            "caries detection camera",
+            "near-infrared imaging",
+            "NIRI",
+            "CariVu",
+            "fiber optic transillumination"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Amalgam separator",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Suction system",
+          "aliases": [
+            "vacuum system",
+            "dental vacuum",
+            "vacuum pump",
+            "suction"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Air polisher",
+          "aliases": [
+            "airflow",
+            "air flow",
+            "prophy jet",
+            "prophyjet",
+            "air polishing",
+            "guided biofilm therapy",
+            "gbt"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Facial scanner",
+          "aliases": [
+            "face scanner"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jaw tracking",
+          "aliases": [
+            "jaw motion tracker",
+            "digital articulator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "VR headset",
+          "aliases": [
+            "virtual reality",
+            "vr goggles",
+            "vr"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Noise-canceling headphones",
+          "aliases": [
+            "headphones"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Air compressor",
+          "aliases": [
+            "compressor"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sintering furnace",
+          "aliases": [
+            "furnace",
+            "zirconia furnace",
+            "porcelain oven",
+            "porcelain furnace"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Phone system",
+          "aliases": [
+            "voip",
+            "weave",
+            "phones"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Card reader",
+          "aliases": [
+            "payment terminal",
+            "credit card machine",
+            "card machine",
+            "pos system"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Check-in kiosk",
+          "aliases": [
+            "kiosk",
+            "self check-in"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wi-Fi",
+          "aliases": [
+            "wifi",
+            "wireless internet",
+            "internet"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fax machine",
+          "aliases": [
+            "fax"
+          ],
+          "count": 1
+        },
+        {
+          "text": "DentalVibe",
+          "aliases": [
+            "vibration device",
+            "vibration anesthesia"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Instrument washer",
+          "aliases": [
+            "washer disinfector",
+            "thermodisinfector",
+            "hydrim"
+          ],
+          "count": 1
+        },
+        {
+          "text": "UV disinfection",
+          "aliases": [
+            "uv sanitizer",
+            "uv sterilizer",
+            "uvc light"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Obturation system",
+          "aliases": [
+            "gutta percha heater",
+            "calamus",
+            "downpack",
+            "backfill"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Centrifuge",
+          "aliases": [
+            "prf centrifuge"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capnograph",
+          "aliases": [
+            "capnography",
+            "end tidal co2"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oxygen tank",
+          "aliases": [
+            "oxygen",
+            "o2 tank",
+            "oxygen cylinder"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Amalgamator",
+          "aliases": [
+            "triturator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Composite warmer",
+          "aliases": [
+            "calset"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Needle-free injector",
+          "aliases": [
+            "needle free anesthesia",
+            "jet injector",
+            "injex"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p5",
+      "prompt": "Name a Muppet or Sesame Street character",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Kermit the Frog",
+          "aliases": [
+            "kermit",
+            "kermit frog",
+            "kermy"
+          ],
+          "count": 198
+        },
+        {
+          "text": "Elmo",
+          "count": 170,
+          "aliases": []
+        },
+        {
+          "text": "Big Bird",
+          "aliases": [
+            "bigbird"
+          ],
+          "count": 100
+        },
+        {
+          "text": "Cookie Monster",
+          "aliases": [
+            "cookie",
+            "cookiemonster",
+            "cookies"
+          ],
+          "count": 95
+        },
+        {
+          "text": "Miss Piggy",
+          "aliases": [
+            "piggy",
+            "ms piggy",
+            "miss piggie"
+          ],
+          "count": 85
+        },
+        {
+          "text": "Oscar the Grouch",
+          "aliases": [
+            "oscar",
+            "grouch",
+            "oscar the grouchy"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Bert",
+          "count": 32,
+          "aliases": [
+            "bert and ernie"
+          ]
+        },
+        {
+          "text": "Ernie",
+          "count": 31,
+          "aliases": [
+            "ernie and bert"
+          ]
+        },
+        {
+          "text": "Fozzie Bear",
+          "aliases": [
+            "fozzie",
+            "fozzy",
+            "fozzy bear"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Grover",
+          "aliases": [
+            "super grover"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Animal",
+          "count": 20,
+          "aliases": []
+        },
+        {
+          "text": "Gonzo",
+          "aliases": [
+            "the great gonzo",
+            "gonzo the great"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Count von Count",
+          "aliases": [
+            "count"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Swedish Chef",
+          "aliases": [
+            "chef"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Statler and Waldorf",
+          "aliases": [
+            "statler",
+            "waldorf",
+            "waldorf and statler"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Abby Cadabby",
+          "aliases": [
+            "abby"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Beaker",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Mr. Snuffleupagus",
+          "aliases": [
+            "snuffleupagus",
+            "snuffy",
+            "snuffalupagus",
+            "snufflupagus",
+            "snuffleupagas"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Rowlf the Dog",
+          "aliases": [
+            "rowlf",
+            "rolf"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Dr. Bunsen Honeydew",
+          "aliases": [
+            "bunsen",
+            "bunsen honeydew",
+            "dr bunsen",
+            "dr honeydew",
+            "doctor bunsen honeydew"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dr. Teeth",
+          "aliases": [
+            "doctor teeth",
+            "dr teeth and the electric mayhem",
+            "electric mayhem"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Zoe",
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "text": "Telly Monster",
+          "aliases": [
+            "telly"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rosita",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Sam Eagle",
+          "aliases": [
+            "sam the eagle",
+            "sam"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scooter",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Pepe the King Prawn",
+          "aliases": [
+            "pepe"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rizzo the Rat",
+          "aliases": [
+            "rizzo"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Baby Bear",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Prairie Dawn",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Janice",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Walter",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Robin the Frog",
+          "aliases": [
+            "robin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mahna Mahna",
+          "aliases": [
+            "manamana",
+            "mah na mah na",
+            "mahnamahna"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Julia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Mr. Noodle",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Mr. Hooper",
+          "aliases": [
+            "hooper"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fraggles",
+          "aliases": [
+            "gobo",
+            "red fraggle",
+            "wembley",
+            "mokey",
+            "boober",
+            "fraggle rock"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Yip Yips",
+          "aliases": [
+            "martians"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Herry Monster",
+          "aliases": [
+            "herry",
+            "harry monster"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Floyd Pepper",
+          "aliases": [
+            "floyd"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zoot",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lips",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lew Zealand",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Crazy Harry",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Camilla the Chicken",
+          "aliases": [
+            "camilla"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sweetums",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Uncle Deadly",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Bean Bunny",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Guy Smiley",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Mr. Johnson",
+          "aliases": [
+            "fat blue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hoots the Owl",
+          "aliases": [
+            "hoots"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Slimey",
+          "aliases": [
+            "slimey the worm"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Murray Monster",
+          "aliases": [
+            "murray"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dorothy",
+          "aliases": [
+            "dorothy the goldfish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Two-Headed Monster",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Forgetful Jones",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Sherlock Hemlock",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Marvin Suggs",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Link Hogthrob",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Dr. Strangepork",
+          "aliases": [
+            "strangepork"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Skeeter",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Ji-Young",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Gordon",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Maria",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Bob",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Luis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Susan",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Alan",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lefty the Salesman",
+          "aliases": [
+            "lefty"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Grundgetta",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Alice Snuffleupagus",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Rubber Duckie",
+          "aliases": [
+            "rubber ducky",
+            "rubber duck"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Benny Rabbit",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Biff and Sully",
+          "aliases": [
+            "biff",
+            "sully"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gladys the Cow",
+          "aliases": [
+            "gladys"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Roosevelt Franklin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Betty Lou",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Honkers",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "The Amazing Mumford",
+          "aliases": [
+            "mumford"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bobo the Bear",
+          "aliases": [
+            "bobo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Johnny Fiama",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Sal Minella",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Clifford",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Constantine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Big Mean Carl",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pops",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Wayne and Wanda",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Foo-Foo",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Snowths",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "The Newsman",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Nanny",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Bernice",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p6",
+      "prompt": "Name a systemic disease that can show signs in the mouth",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Diabetes",
+          "aliases": [
+            "diabetes mellitus",
+            "type 2 diabetes",
+            "type 1 diabetes",
+            "diabetic",
+            "diabeties",
+            "t2d",
+            "diabetis"
+          ],
+          "count": 205
+        },
+        {
+          "text": "HIV/AIDS",
+          "aliases": [
+            "hiv",
+            "aids",
+            "human immunodeficiency virus"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Scurvy",
+          "aliases": [
+            "vitamin c deficiency"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Sjögren's syndrome",
+          "aliases": [
+            "sjogrens",
+            "sjogren syndrome",
+            "sjoegrens",
+            "sjogrens disease"
+          ],
+          "count": 45
+        },
+        {
+          "text": "GERD",
+          "aliases": [
+            "acid reflux",
+            "reflux",
+            "gastroesophageal reflux disease",
+            "heartburn",
+            "gord"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Leukemia",
+          "aliases": [
+            "leukaemia",
+            "acute leukemia",
+            "aml",
+            "cml"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Anemia",
+          "aliases": [
+            "iron deficiency anemia",
+            "anaemia",
+            "iron deficiency",
+            "aplastic anemia",
+            "aplastic anaemia"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Crohn's disease",
+          "aliases": [
+            "crohns",
+            "crohn disease",
+            "IBD",
+            "inflammatory bowel disease",
+            "orofacial granulomatosis"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Celiac disease",
+          "aliases": [
+            "celiac",
+            "coeliac",
+            "coeliac disease",
+            "dermatitis herpetiformis"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Bulimia",
+          "aliases": [
+            "bulimia nervosa",
+            "eating disorder"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Lupus",
+          "aliases": [
+            "SLE",
+            "systemic lupus erythematosus"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Hand, foot and mouth disease",
+          "aliases": [
+            "hand foot and mouth",
+            "hfmd",
+            "hand foot mouth disease",
+            "coxsackie",
+            "coxsackievirus"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Measles",
+          "aliases": [
+            "rubeola",
+            "koplik spots"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Syphilis",
+          "aliases": [
+            "congenital syphilis"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Hemophilia",
+          "aliases": [
+            "haemophilia"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Kidney disease",
+          "aliases": [
+            "chronic kidney disease",
+            "ckd",
+            "renal failure",
+            "kidney failure",
+            "renal disease",
+            "uremia"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Pemphigus vulgaris",
+          "aliases": [
+            "pemphigus"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Lichen planus",
+          "aliases": [
+            "oral lichen planus"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Scarlet fever",
+          "aliases": [
+            "scarlatina",
+            "strawberry tongue"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Addison's disease",
+          "aliases": [
+            "addisons",
+            "adrenal insufficiency",
+            "addison disease"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Behçet's disease",
+          "aliases": [
+            "behcets",
+            "behcet disease",
+            "behcet syndrome"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Herpes",
+          "aliases": [
+            "hsv",
+            "herpes simplex",
+            "primary herpetic gingivostomatitis",
+            "herpetic gingivostomatitis"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Vitamin deficiency",
+          "aliases": [
+            "nutritional deficiency",
+            "malnutrition",
+            "malnourishment"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Kawasaki disease",
+          "aliases": [
+            "kawasaki"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Mononucleosis",
+          "aliases": [
+            "mono",
+            "epstein-barr virus",
+            "ebv",
+            "glandular fever",
+            "infectious mononucleosis"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Osteoporosis",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Lymphoma",
+          "aliases": [
+            "non-hodgkin lymphoma",
+            "hodgkin lymphoma",
+            "hodgkins"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Vitamin B12 deficiency",
+          "aliases": [
+            "b12 deficiency",
+            "pernicious anemia",
+            "pernicious anaemia",
+            "b12"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Liver disease",
+          "aliases": [
+            "cirrhosis",
+            "liver failure",
+            "jaundice"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hypothyroidism",
+          "aliases": [
+            "underactive thyroid",
+            "cretinism",
+            "congenital hypothyroidism"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hyperparathyroidism",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Rheumatoid arthritis",
+          "aliases": [
+            "ra",
+            "rheumatoid",
+            "arthritis"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Down syndrome",
+          "aliases": [
+            "downs syndrome",
+            "trisomy 21"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Anorexia",
+          "aliases": [
+            "anorexia nervosa"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pemphigoid",
+          "aliases": [
+            "mucous membrane pemphigoid",
+            "cicatricial pemphigoid",
+            "bullous pemphigoid"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Acromegaly",
+          "aliases": [
+            "gigantism"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Mumps",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Tuberculosis",
+          "aliases": [
+            "tb"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Neutropenia",
+          "aliases": [
+            "cyclic neutropenia"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Thrombocytopenia",
+          "aliases": [
+            "low platelets",
+            "itp"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Lead poisoning",
+          "aliases": [
+            "plumbism",
+            "heavy metal poisoning",
+            "burton line",
+            "burtonian line"
+          ],
+          "count": 4
+        },
+        {
+          "text": "COVID-19",
+          "aliases": [
+            "covid",
+            "coronavirus"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Sickle cell anemia",
+          "aliases": [
+            "sickle cell",
+            "sickle cell disease"
+          ],
+          "count": 4
+        },
+        {
+          "text": "HPV",
+          "aliases": [
+            "human papillomavirus"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Scleroderma",
+          "aliases": [
+            "systemic sclerosis"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Heart disease",
+          "aliases": [
+            "cardiovascular disease",
+            "coronary artery disease",
+            "heart attack",
+            "angina",
+            "heart problems"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hyperthyroidism",
+          "aliases": [
+            "graves disease",
+            "graves",
+            "overactive thyroid"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cushing's syndrome",
+          "aliases": [
+            "cushings",
+            "cushing disease"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ectodermal dysplasia",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Peutz-Jeghers syndrome",
+          "aliases": [
+            "peutz jeghers"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Von Willebrand disease",
+          "aliases": [
+            "von willebrand",
+            "vwd"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rickets",
+          "aliases": [
+            "vitamin d deficiency",
+            "x-linked hypophosphatemia",
+            "hypophosphatemic rickets"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Erythema multiforme",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Stevens-Johnson syndrome",
+          "aliases": [
+            "sjs",
+            "stevens johnson"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Paget's disease",
+          "aliases": [
+            "pagets",
+            "paget disease of bone"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Osteogenesis imperfecta",
+          "aliases": [
+            "brittle bone disease"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chickenpox",
+          "aliases": [
+            "varicella",
+            "chicken pox"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Shingles",
+          "aliases": [
+            "herpes zoster",
+            "zoster"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ulcerative colitis",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Hepatitis",
+          "aliases": [
+            "hepatitis b",
+            "hepatitis c"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pellagra",
+          "aliases": [
+            "niacin deficiency"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Thalassemia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Multiple myeloma",
+          "aliases": [
+            "myeloma"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Amyloidosis",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Sarcoidosis",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Granulomatosis with polyangiitis",
+          "aliases": [
+            "wegeners",
+            "wegeners granulomatosis",
+            "gpa"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Psoriasis",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Hypophosphatasia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Langerhans cell histiocytosis",
+          "aliases": [
+            "histiocytosis x",
+            "lch",
+            "histiocytosis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Papillon-Lefèvre syndrome",
+          "aliases": [
+            "papillon lefevre"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gardner syndrome",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Graft-versus-host disease",
+          "aliases": [
+            "gvhd",
+            "graft versus host"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Neurofibromatosis",
+          "aliases": [
+            "nf1"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ehlers-Danlos syndrome",
+          "aliases": [
+            "ehlers danlos",
+            "eds"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Marfan syndrome",
+          "aliases": [
+            "marfans"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gonorrhea",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Strep throat",
+          "aliases": [
+            "streptococcal pharyngitis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cancer",
+          "aliases": [
+            "metastatic cancer",
+            "metastasis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Tetanus",
+          "aliases": [
+            "lockjaw"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Riboflavin deficiency",
+          "aliases": [
+            "vitamin b2 deficiency"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Folate deficiency",
+          "aliases": [
+            "folic acid deficiency"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Leukocyte adhesion deficiency",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Chediak-Higashi syndrome",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Agranulocytosis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Hemochromatosis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Leprosy",
+          "aliases": [
+            "hansens disease"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diphtheria",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Histoplasmosis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Hereditary hemorrhagic telangiectasia",
+          "aliases": [
+            "hht",
+            "osler-weber-rendu"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tuberous sclerosis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Cowden syndrome",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Herpangina",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Cleidocranial dysplasia",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Osteopetrosis",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Fibrous dysplasia",
+          "aliases": [
+            "mccune albright syndrome",
+            "mccune-albright"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypoparathyroidism",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Zinc deficiency",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Plummer-Vinson syndrome",
+          "aliases": [
+            "paterson kelly syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Epidermolysis bullosa",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Reactive arthritis",
+          "aliases": [
+            "reiters syndrome",
+            "reiter syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubella",
+          "aliases": [
+            "german measles"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cytomegalovirus",
+          "aliases": [
+            "cmv"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mucormycosis",
+          "aliases": [
+            "black fungus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dengue",
+          "aliases": [
+            "dengue fever"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cystic fibrosis",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Hyper-IgE syndrome",
+          "aliases": [
+            "job syndrome",
+            "jobs syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kaposi sarcoma",
+          "aliases": [
+            "kaposis sarcoma"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Parkinson's disease",
+          "aliases": [
+            "parkinsons",
+            "parkinson disease"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Alcoholism",
+          "aliases": [
+            "alcohol use disorder",
+            "alcohol abuse"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d14p7",
+      "prompt": "Name a word or phrase with \"lip\" in it",
+      "category": "general",
+      "mustContain": "lip",
+      "answers": [
+        {
+          "text": "Lipstick",
+          "aliases": [
+            "lip stick"
+          ],
+          "count": 175
+        },
+        {
+          "text": "Tulip",
+          "count": 80,
+          "aliases": []
+        },
+        {
+          "text": "Lip",
+          "count": 70,
+          "aliases": []
+        },
+        {
+          "text": "Eclipse",
+          "aliases": [
+            "solar eclipse",
+            "lunar eclipse",
+            "eclipsed",
+            "eclipsing"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Clip",
+          "aliases": [
+            "clipped",
+            "clipping",
+            "hair clip",
+            "video clip"
+          ],
+          "count": 55
+        },
+        {
+          "text": "Slip",
+          "aliases": [
+            "slipped",
+            "slipping",
+            "slipped disc",
+            "slip dress"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Flip",
+          "aliases": [
+            "flipped",
+            "flipping"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Lollipop",
+          "aliases": [
+            "lolipop"
+          ],
+          "count": 50
+        },
+        {
+          "text": "Lip balm",
+          "aliases": [
+            "lipbalm"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Slipper",
+          "count": 35,
+          "aliases": []
+        },
+        {
+          "text": "Flip-flop",
+          "aliases": [
+            "flipflop"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Lip gloss",
+          "aliases": [
+            "lipgloss"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Lipid",
+          "count": 25,
+          "aliases": []
+        },
+        {
+          "text": "Liposuction",
+          "aliases": [
+            "lipo"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Philip",
+          "aliases": [
+            "phillip",
+            "prince philip",
+            "phillips head",
+            "philippe",
+            "phillipe",
+            "phillips screwdriver"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Paperclip",
+          "aliases": [
+            "paper clip"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Clipboard",
+          "aliases": [
+            "clip board"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ellipse",
+          "count": 15,
+          "aliases": []
+        },
+        {
+          "text": "Clipper",
+          "aliases": [
+            "nail clipper",
+            "hair clippers",
+            "la clippers",
+            "clipper ship",
+            "toenail clippers"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Slippery",
+          "count": 12,
+          "aliases": []
+        },
+        {
+          "text": "Philippines",
+          "aliases": [
+            "phillipines"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Lip sync",
+          "aliases": [
+            "lipsync",
+            "lip synch",
+            "lip syncing"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Flipper",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Ellipsis",
+          "count": 8,
+          "aliases": []
+        },
+        {
+          "text": "Lipase",
+          "count": 6,
+          "aliases": []
+        },
+        {
+          "text": "Caliper",
+          "aliases": [
+            "calliper"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Elliptical",
+          "aliases": [
+            "elliptic"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lipton",
+          "aliases": [
+            "lipton tea"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Slipknot",
+          "count": 5,
+          "aliases": []
+        },
+        {
+          "text": "Lip liner",
+          "aliases": [
+            "lipliner",
+            "lip pencil"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip service",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Cleft lip",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Flippant",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Lipoma",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Lipitor",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Lipoprotein",
+          "count": 3,
+          "aliases": []
+        },
+        {
+          "text": "Dua Lipa",
+          "aliases": [
+            "lipa"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Filipino",
+          "aliases": [
+            "filipina"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lip ring",
+          "count": 2,
+          "aliases": [
+            "lip piercing"
+          ]
+        },
+        {
+          "text": "Tight-lipped",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Lipreading",
+          "aliases": [
+            "lip reading",
+            "lip reader",
+            "lip read"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Clip-on",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Slip-up",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Slipstream",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Flipbook",
+          "aliases": [
+            "flip book"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Flip phone",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Hyperlipidemia",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Phospholipid",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Lilliputian",
+          "aliases": [
+            "lilliput"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Caliph",
+          "aliases": [
+            "caliphate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lip Smacker",
+          "count": 2,
+          "aliases": []
+        },
+        {
+          "text": "Slip 'n Slide",
+          "aliases": [
+            "slip and slide"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Backflip",
+          "aliases": [
+            "back flip"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lip filler",
+          "aliases": [
+            "lip injections"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Gallipoli",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lipizzaner",
+          "aliases": [
+            "lipizzan"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fillip",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Slipshod",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Slipcover",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Unclip",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Clip art",
+          "aliases": [
+            "clipart"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lipolysis",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lippy",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Philippians",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Ellipsoid",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Payslip",
+          "aliases": [
+            "pay slip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Landslip",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Flipside",
+          "aliases": [
+            "flip side"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Slipway",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lipogram",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Lip-smacking",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Felipe",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Philippa",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Thin-lipped",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Glycolipid",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Liposome",
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "text": "Frontflip",
+          "aliases": [
+            "front flip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Flip cup",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Flipchart",
+          "aliases": [
+            "flip chart"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clippy",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Slip-on",
+          "aliases": [
+            "slip ons",
+            "slipons"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Slippy",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Pink slip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Slipcase",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Cowslip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Oxlip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Nonslip",
+          "aliases": [
+            "non-slip"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Freudian slip",
+          "aliases": [
+            "slip of the tongue"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Slippage",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lipophilic",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Dyslipidemia",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lipogenesis",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lip-lock",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lip tint",
+          "aliases": [
+            "lip stain"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lip oil",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lip plumper",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Chapped lips",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Stiff upper lip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Upper lip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lower lip",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Clipse",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

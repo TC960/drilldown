@@ -1,0 +1,6001 @@
+{
+  "day": 20,
+  "prompts": [
+    {
+      "id": "d20p1",
+      "prompt": "Name a power tool",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Drill",
+          "aliases": [
+            "power drill",
+            "cordless drill",
+            "electric drill",
+            "drill driver",
+            "battery drill",
+            "drill gun",
+            "driver drill",
+            "right angle drill",
+            "angle drill",
+            "corded drill"
+          ],
+          "count": 265
+        },
+        {
+          "text": "Chainsaw",
+          "aliases": [
+            "chain saw"
+          ],
+          "count": 107
+        },
+        {
+          "text": "Circular saw",
+          "aliases": [
+            "skil saw",
+            "skilsaw",
+            "skill saw",
+            "circ saw",
+            "buzz saw"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Nail gun",
+          "aliases": [
+            "nailer",
+            "brad nailer",
+            "framing nailer",
+            "finish nailer",
+            "pneumatic nailer",
+            "nailgun",
+            "brad gun",
+            "flooring nailer",
+            "pin nailer",
+            "air nailer",
+            "roofing nailer"
+          ],
+          "count": 44
+        },
+        {
+          "text": "Jigsaw",
+          "aliases": [
+            "jig saw",
+            "saber saw",
+            "sabre saw"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Sander",
+          "aliases": [
+            "orbital sander",
+            "belt sander",
+            "palm sander",
+            "random orbit sander",
+            "random orbital sander",
+            "power sander",
+            "electric sander",
+            "detail sander",
+            "floor sander",
+            "disc sander",
+            "spindle sander",
+            "mouse sander",
+            "sanding machine",
+            "drum sander",
+            "drywall sander",
+            "orbit sander"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Table saw",
+          "aliases": [
+            "tablesaw",
+            "bench saw",
+            "cabinet saw",
+            "contractor saw",
+            "jobsite table saw"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Miter saw",
+          "aliases": [
+            "mitre saw",
+            "chop saw",
+            "compound miter saw",
+            "sliding miter saw"
+          ],
+          "count": 27
+        },
+        {
+          "text": "Angle grinder",
+          "aliases": [
+            "grinder",
+            "side grinder",
+            "disc grinder"
+          ],
+          "count": 27
+        },
+        {
+          "text": "Leaf blower",
+          "aliases": [
+            "blower",
+            "leafblower",
+            "backpack blower",
+            "leaf vacuum",
+            "leaf vac",
+            "blower vac"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Impact driver",
+          "aliases": [
+            "impact"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Reciprocating saw",
+          "aliases": [
+            "sawzall",
+            "recip saw",
+            "sawsall",
+            "sawz all"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Router",
+          "aliases": [
+            "wood router",
+            "plunge router",
+            "trim router",
+            "laminate trimmer",
+            "router table"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Lawn mower",
+          "aliases": [
+            "lawnmower",
+            "mower",
+            "riding mower",
+            "push mower",
+            "ride on mower"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Weed whacker",
+          "aliases": [
+            "weed eater",
+            "weedeater",
+            "string trimmer",
+            "weedwacker",
+            "weed wacker",
+            "line trimmer",
+            "weed trimmer",
+            "whipper snipper",
+            "strimmer",
+            "weed whip",
+            "weedwhacker"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Jackhammer",
+          "aliases": [
+            "jack hammer",
+            "demolition hammer",
+            "pneumatic drill",
+            "breaker"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Electric screwdriver",
+          "aliases": [
+            "power screwdriver",
+            "screw gun",
+            "cordless screwdriver",
+            "screwgun",
+            "electric screw driver",
+            "drywall screw gun"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Band saw",
+          "aliases": [
+            "bandsaw"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Rotary tool",
+          "aliases": [
+            "dremel",
+            "dremel tool",
+            "rotary multitool",
+            "rotary multi tool",
+            "spiral saw",
+            "rotozip",
+            "cutout tool"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Power saw",
+          "aliases": [
+            "electric saw",
+            "saw"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Hedge trimmer",
+          "aliases": [
+            "hedge clipper",
+            "hedge cutter",
+            "hedger"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Pressure washer",
+          "aliases": [
+            "power washer",
+            "jet washer"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Impact wrench",
+          "aliases": [
+            "impact gun",
+            "air wrench",
+            "pneumatic wrench",
+            "rattle gun"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Heat gun",
+          "aliases": [
+            "hot air gun"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Drill press",
+          "aliases": [
+            "pillar drill",
+            "drill presses"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hammer drill",
+          "aliases": [
+            "rotary hammer",
+            "SDS drill",
+            "sds",
+            "rotohammer",
+            "hammerdrill"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Glue gun",
+          "aliases": [
+            "hot glue gun"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Planer",
+          "aliases": [
+            "thickness planer",
+            "power planer",
+            "electric plane",
+            "electric planer",
+            "thicknesser"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lathe",
+          "aliases": [
+            "wood lathe",
+            "metal lathe"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Air compressor",
+          "aliases": [
+            "compressor"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Shop vac",
+          "aliases": [
+            "wet dry vac",
+            "shop vacuum",
+            "wet vac",
+            "shopvac",
+            "dust extractor",
+            "dust collector"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Welder",
+          "aliases": [
+            "welding machine",
+            "mig welder",
+            "arc welder",
+            "tig welder",
+            "stick welder",
+            "welding torch"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Oscillating multi-tool",
+          "aliases": [
+            "multitool",
+            "oscillating tool",
+            "multi tool",
+            "oscillating multitool",
+            "oscillating saw"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Staple gun",
+          "aliases": [
+            "electric stapler",
+            "electric staple gun",
+            "power stapler",
+            "pneumatic stapler"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Paint sprayer",
+          "aliases": [
+            "spray gun",
+            "airless sprayer",
+            "paint gun",
+            "hvlp sprayer",
+            "sprayer"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Scroll saw",
+          "aliases": [
+            "scrollsaw",
+            "fret saw"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Tile saw",
+          "aliases": [
+            "wet saw",
+            "tile cutter"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Soldering iron",
+          "aliases": [
+            "soldering gun",
+            "solder iron"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Snow blower",
+          "aliases": [
+            "snowblower",
+            "snow thrower"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dental drill",
+          "aliases": [
+            "dental handpiece",
+            "handpiece",
+            "high speed handpiece",
+            "dentist drill",
+            "dentists drill"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Jointer",
+          "aliases": [
+            "planer jointer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bench grinder",
+          "aliases": [],
+          "count": 3
+        },
+        {
+          "text": "Wood chipper",
+          "aliases": [
+            "chipper",
+            "wood shredder",
+            "chipper shredder"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tiller",
+          "aliases": [
+            "rototiller",
+            "rotavator",
+            "cultivator",
+            "garden tiller"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Polisher",
+          "aliases": [
+            "buffer",
+            "car buffer",
+            "orbital polisher",
+            "floor buffer",
+            "floor polisher",
+            "buffing machine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Plasma cutter",
+          "aliases": [
+            "plasma torch"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ratchet",
+          "aliases": [
+            "power ratchet",
+            "electric ratchet",
+            "cordless ratchet",
+            "air ratchet"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Edger",
+          "aliases": [
+            "lawn edger",
+            "stick edger"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Auger",
+          "aliases": [
+            "power auger",
+            "earth auger",
+            "post hole digger",
+            "ice auger",
+            "drain auger",
+            "drain snake",
+            "plumbing snake",
+            "electric snake",
+            "electric drain snake"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Biscuit joiner",
+          "aliases": [
+            "plate joiner",
+            "biscuit cutter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Die grinder",
+          "aliases": [
+            "air grinder",
+            "cutoff tool",
+            "cut off tool"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Track saw",
+          "aliases": [
+            "plunge saw",
+            "plunge cut saw"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Radial arm saw",
+          "aliases": [
+            "radial saw"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Concrete mixer",
+          "aliases": [
+            "cement mixer",
+            "mortar mixer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pole saw",
+          "aliases": [
+            "pole pruner",
+            "polesaw"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Log splitter",
+          "aliases": [
+            "wood splitter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stump grinder",
+          "aliases": [
+            "stump remover"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Rivet gun",
+          "aliases": [
+            "riveter",
+            "power riveter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Concrete saw",
+          "aliases": [
+            "cut off saw",
+            "cutoff saw",
+            "demo saw",
+            "quick cut saw",
+            "abrasive saw"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mortiser",
+          "aliases": [
+            "mortising machine",
+            "hollow chisel mortiser"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Domino joiner",
+          "aliases": [
+            "festool domino",
+            "domino"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Panel saw",
+          "aliases": [
+            "vertical panel saw"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Core drill",
+          "aliases": [
+            "diamond core drill"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nibbler",
+          "aliases": [
+            "metal nibbler"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Power shears",
+          "aliases": [
+            "metal shears",
+            "electric shears",
+            "sheet metal shears"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plate compactor",
+          "aliases": [
+            "compactor",
+            "whacker plate",
+            "jumping jack"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Engraver",
+          "aliases": [
+            "electric engraver",
+            "engraving tool"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Grease gun",
+          "aliases": [
+            "cordless grease gun"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spindle moulder",
+          "aliases": [
+            "spindle molder",
+            "shaper",
+            "wood shaper"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Brush cutter",
+          "aliases": [
+            "brushcutter",
+            "clearing saw"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Electric pruner",
+          "aliases": [
+            "cordless pruner",
+            "electric secateurs",
+            "power pruner"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Belt grinder",
+          "aliases": [
+            "knife grinder"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Milling machine",
+          "aliases": [
+            "mill",
+            "vertical mill",
+            "metal mill",
+            "bridgeport"
+          ],
+          "count": 1
+        },
+        {
+          "text": "CNC machine",
+          "aliases": [
+            "cnc",
+            "cnc router",
+            "cnc mill"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Magnetic drill",
+          "aliases": [
+            "mag drill",
+            "magnetic drill press"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Air hammer",
+          "aliases": [
+            "air chisel",
+            "pneumatic hammer",
+            "rivet buster",
+            "pneumatic chisel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Electric caulking gun",
+          "aliases": [
+            "caulk gun",
+            "caulking gun",
+            "cordless caulking gun"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Power trowel",
+          "aliases": [
+            "concrete trowel machine",
+            "helicopter trowel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nail drill",
+          "aliases": [
+            "electric nail file",
+            "e file",
+            "nail file drill"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wood burning tool",
+          "aliases": [
+            "pyrography pen",
+            "woodburner",
+            "pyrography tool"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Paint mixer",
+          "aliases": [
+            "drill mixer",
+            "mud mixer",
+            "paddle mixer"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pipe threader",
+          "aliases": [
+            "power threader"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Electric chisel",
+          "aliases": [
+            "power chisel",
+            "power carver"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hot wire foam cutter",
+          "aliases": [
+            "foam cutter",
+            "hot wire cutter"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lawn aerator",
+          "aliases": [
+            "aerator",
+            "core aerator"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dethatcher",
+          "aliases": [
+            "power rake",
+            "scarifier"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p2",
+      "prompt": "Name a medical condition a dentist should know about before treatment",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Diabetes",
+          "aliases": [
+            "diabetic",
+            "type 1 diabetes",
+            "type 2 diabetes",
+            "diabetes mellitus",
+            "DM",
+            "diabetis",
+            "diabetes type 2",
+            "diabetes type 1",
+            "high blood sugar",
+            "T2D",
+            "T1D",
+            "insulin",
+            "prediabetes",
+            "gestational diabetes",
+            "insulin dependent"
+          ],
+          "count": 138
+        },
+        {
+          "text": "High blood pressure",
+          "aliases": [
+            "hypertension",
+            "HBP",
+            "HTN",
+            "blood pressure",
+            "high bp",
+            "hypertensive"
+          ],
+          "count": 80
+        },
+        {
+          "text": "Heart disease",
+          "aliases": [
+            "heart problems",
+            "heart condition",
+            "cardiovascular disease",
+            "CVD",
+            "coronary artery disease",
+            "CAD",
+            "heart issues",
+            "cardiac disease",
+            "coronary heart disease"
+          ],
+          "count": 73
+        },
+        {
+          "text": "Pregnancy",
+          "aliases": [
+            "pregnant",
+            "being pregnant",
+            "expecting"
+          ],
+          "count": 48
+        },
+        {
+          "text": "Allergies",
+          "aliases": [
+            "drug allergy",
+            "medication allergy",
+            "allergic reaction",
+            "anaphylaxis"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Bleeding disorder",
+          "aliases": [
+            "clotting disorder",
+            "coagulopathy",
+            "blood clotting disorder",
+            "bleeding problems",
+            "bleeding tendency"
+          ],
+          "count": 32
+        },
+        {
+          "text": "Blood thinners",
+          "aliases": [
+            "anticoagulants",
+            "warfarin",
+            "on blood thinners",
+            "coumadin",
+            "eliquis",
+            "xarelto",
+            "anticoagulation",
+            "plavix",
+            "apixaban",
+            "rivaroxaban",
+            "clopidogrel",
+            "aspirin therapy",
+            "antiplatelets"
+          ],
+          "count": 28
+        },
+        {
+          "text": "Hemophilia",
+          "aliases": [
+            "haemophilia",
+            "hemophiliac",
+            "hemophilia a",
+            "hemophilia b"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Asthma",
+          "aliases": [
+            "asthmatic"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Epilepsy",
+          "aliases": [
+            "seizures",
+            "seizure disorder",
+            "epileptic",
+            "convulsions"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Latex allergy",
+          "aliases": [
+            "latex",
+            "allergic to latex"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Penicillin allergy",
+          "aliases": [
+            "penicillin",
+            "allergic to penicillin",
+            "amoxicillin allergy",
+            "antibiotic allergy",
+            "allergic to antibiotics"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Heart murmur",
+          "aliases": [
+            "murmur"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Artificial heart valve",
+          "aliases": [
+            "prosthetic heart valve",
+            "heart valve replacement",
+            "valve replacement",
+            "mechanical valve",
+            "prosthetic valve",
+            "replaced heart valve",
+            "artificial valve",
+            "heart valve"
+          ],
+          "count": 16
+        },
+        {
+          "text": "HIV",
+          "aliases": [
+            "AIDS",
+            "HIV/AIDS",
+            "human immunodeficiency virus"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Hepatitis",
+          "aliases": [
+            "hepatitis b",
+            "hepatitis c",
+            "hep b",
+            "hep c",
+            "hepatitis a",
+            "hep a",
+            "HBV",
+            "HCV"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Cancer",
+          "aliases": [
+            "chemo",
+            "chemotherapy",
+            "cancer treatment",
+            "oncology",
+            "tumor",
+            "tumour",
+            "lymphoma",
+            "oral cancer",
+            "head and neck cancer",
+            "throat cancer",
+            "breast cancer"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Heart attack",
+          "aliases": [
+            "MI",
+            "myocardial infarction",
+            "recent heart attack",
+            "history of heart attack",
+            "previous heart attack"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Endocarditis",
+          "aliases": [
+            "infective endocarditis",
+            "history of endocarditis",
+            "bacterial endocarditis",
+            "previous endocarditis"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Pacemaker",
+          "aliases": [
+            "ICD",
+            "defibrillator",
+            "implanted defibrillator",
+            "cardiac device",
+            "implantable cardioverter defibrillator"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Joint replacement",
+          "aliases": [
+            "hip replacement",
+            "knee replacement",
+            "prosthetic joint",
+            "artificial joint",
+            "artificial hip",
+            "artificial knee",
+            "total joint replacement"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Kidney disease",
+          "aliases": [
+            "renal failure",
+            "kidney failure",
+            "CKD",
+            "dialysis",
+            "renal disease",
+            "chronic kidney disease",
+            "kidney problems",
+            "hemodialysis",
+            "end stage renal disease",
+            "ESRD"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Anxiety",
+          "aliases": [
+            "dental anxiety",
+            "dental phobia",
+            "anxiety disorder",
+            "dental fear",
+            "fear of dentist",
+            "panic attacks",
+            "panic disorder",
+            "needle phobia",
+            "fear of needles"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Osteoporosis",
+          "aliases": [
+            "brittle bones",
+            "low bone density",
+            "osteopenia"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Stroke",
+          "aliases": [
+            "history of stroke",
+            "CVA",
+            "cerebrovascular accident",
+            "TIA",
+            "mini stroke"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Bisphosphonate use",
+          "aliases": [
+            "bisphosphonates",
+            "fosamax",
+            "alendronate",
+            "zometa",
+            "zoledronic acid",
+            "prolia",
+            "denosumab",
+            "antiresorptives",
+            "antiresorptive drugs",
+            "boniva"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Head and neck radiation",
+          "aliases": [
+            "radiation",
+            "radiation therapy",
+            "radiotherapy",
+            "head and neck radiation therapy",
+            "radiation treatment",
+            "radiation to the jaw",
+            "osteoradionecrosis",
+            "ORN"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Liver disease",
+          "aliases": [
+            "cirrhosis",
+            "liver failure",
+            "liver problems",
+            "fatty liver"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Thyroid disease",
+          "aliases": [
+            "hyperthyroidism",
+            "hypothyroidism",
+            "thyroid problems",
+            "thyroid",
+            "thyroid disorder",
+            "graves disease",
+            "hashimotos",
+            "overactive thyroid",
+            "underactive thyroid"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Smoking",
+          "aliases": [
+            "smoker",
+            "tobacco use",
+            "cigarettes",
+            "vaping",
+            "tobacco",
+            "nicotine"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Arrhythmia",
+          "aliases": [
+            "atrial fibrillation",
+            "afib",
+            "a fib",
+            "irregular heartbeat",
+            "irregular heart rhythm",
+            "dysrhythmia",
+            "tachycardia"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Congestive heart failure",
+          "aliases": [
+            "heart failure",
+            "CHF"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Immunocompromised",
+          "aliases": [
+            "weakened immune system",
+            "immunosuppression",
+            "immune deficiency",
+            "immunosuppressed",
+            "immunodeficiency",
+            "compromised immune system",
+            "weak immune system",
+            "neutropenia"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Organ transplant",
+          "aliases": [
+            "transplant",
+            "kidney transplant",
+            "heart transplant",
+            "liver transplant",
+            "transplant patient"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Angina",
+          "aliases": [
+            "chest pain",
+            "angina pectoris"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Drug abuse",
+          "aliases": [
+            "substance abuse",
+            "drug use",
+            "meth use",
+            "cocaine use",
+            "addiction",
+            "cocaine",
+            "meth",
+            "opioid addiction",
+            "substance use disorder",
+            "recreational drugs",
+            "illicit drugs"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Rheumatic fever",
+          "aliases": [
+            "rheumatic heart disease"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Mitral valve prolapse",
+          "aliases": [
+            "MVP"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sickle cell disease",
+          "aliases": [
+            "sickle cell anemia",
+            "sickle cell",
+            "SCD"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Anemia",
+          "aliases": [
+            "anaemia",
+            "low iron",
+            "iron deficiency anemia"
+          ],
+          "count": 6
+        },
+        {
+          "text": "COPD",
+          "aliases": [
+            "emphysema",
+            "chronic bronchitis",
+            "chronic obstructive pulmonary disease",
+            "lung disease"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sleep apnea",
+          "aliases": [
+            "OSA",
+            "obstructive sleep apnea",
+            "sleep apnoea",
+            "CPAP"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tuberculosis",
+          "aliases": [
+            "TB"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Von Willebrand disease",
+          "aliases": [
+            "VWD",
+            "von willebrands",
+            "von willebrands disease"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Congenital heart defect",
+          "aliases": [
+            "congenital heart disease",
+            "heart defect",
+            "hole in the heart"
+          ],
+          "count": 5
+        },
+        {
+          "text": "GERD",
+          "aliases": [
+            "acid reflux",
+            "reflux",
+            "heartburn",
+            "GORD",
+            "gastroesophageal reflux"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Eating disorder",
+          "aliases": [
+            "bulimia",
+            "anorexia",
+            "bulimia nervosa",
+            "anorexia nervosa"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Alcoholism",
+          "aliases": [
+            "alcohol abuse",
+            "alcohol use disorder",
+            "heavy drinking",
+            "alcoholic"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Dementia",
+          "aliases": [
+            "alzheimers",
+            "alzheimers disease",
+            "memory loss"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Parkinson's disease",
+          "aliases": [
+            "parkinsons"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Autism",
+          "aliases": [
+            "autism spectrum disorder",
+            "autistic"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Leukemia",
+          "aliases": [
+            "leukaemia",
+            "blood cancer"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Low platelets",
+          "aliases": [
+            "thrombocytopenia",
+            "low platelet count"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Local anesthetic allergy",
+          "aliases": [
+            "lidocaine allergy",
+            "novocaine allergy",
+            "anesthetic allergy",
+            "allergy to anesthetic",
+            "allergic to novocaine",
+            "allergic to lidocaine",
+            "local anaesthetic allergy"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Long-term steroid use",
+          "aliases": [
+            "corticosteroids",
+            "prednisone",
+            "steroids",
+            "steroid use",
+            "adrenal suppression",
+            "steroid therapy"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Adrenal insufficiency",
+          "aliases": [
+            "addisons disease",
+            "addisons",
+            "adrenal crisis"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Cardiac stent",
+          "aliases": [
+            "stent",
+            "coronary stent",
+            "heart stent"
+          ],
+          "count": 3
+        },
+        {
+          "text": "TMJ disorder",
+          "aliases": [
+            "TMJ",
+            "TMD",
+            "jaw problems",
+            "jaw joint disorder"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lupus",
+          "aliases": [
+            "SLE",
+            "systemic lupus erythematosus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rheumatoid arthritis",
+          "aliases": [
+            "RA",
+            "arthritis"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sjögren's syndrome",
+          "aliases": [
+            "sjogrens",
+            "sjogren syndrome"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Down syndrome",
+          "aliases": [
+            "downs syndrome",
+            "trisomy 21"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Breastfeeding",
+          "aliases": [
+            "nursing",
+            "lactation",
+            "breast feeding",
+            "lactating"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Herpes",
+          "aliases": [
+            "cold sores",
+            "HSV",
+            "oral herpes",
+            "herpes labialis",
+            "active cold sore"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Psychiatric condition",
+          "aliases": [
+            "depression",
+            "bipolar",
+            "bipolar disorder",
+            "schizophrenia",
+            "mental illness",
+            "psychiatric disorder",
+            "PTSD"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Fainting history",
+          "aliases": [
+            "syncope",
+            "vasovagal",
+            "fainting",
+            "passing out",
+            "vasovagal syncope"
+          ],
+          "count": 2
+        },
+        {
+          "text": "ADHD",
+          "aliases": [
+            "attention deficit disorder",
+            "ADD"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cerebral palsy",
+          "aliases": [
+            "CP"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Multiple sclerosis",
+          "aliases": [
+            "MS"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Myasthenia gravis",
+          "aliases": [
+            "myasthenia"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hypoglycemia",
+          "aliases": [
+            "low blood sugar",
+            "hypoglycaemia"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Obesity",
+          "aliases": [
+            "obese",
+            "morbid obesity"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Heart bypass",
+          "aliases": [
+            "bypass surgery",
+            "CABG",
+            "coronary bypass",
+            "bypass",
+            "heart surgery",
+            "open heart surgery"
+          ],
+          "count": 2
+        },
+        {
+          "text": "COVID-19",
+          "aliases": [
+            "covid",
+            "coronavirus"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sulfite allergy",
+          "aliases": [
+            "sulfites",
+            "sulfite sensitivity",
+            "sulphite allergy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Malignant hyperthermia",
+          "aliases": [
+            "MH"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cold or flu",
+          "aliases": [
+            "flu",
+            "cold",
+            "fever",
+            "respiratory infection",
+            "influenza",
+            "sick",
+            "common cold"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Metal allergy",
+          "aliases": [
+            "nickel allergy",
+            "allergic to metal",
+            "amalgam allergy",
+            "mercury allergy",
+            "allergic to nickel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "High cholesterol",
+          "aliases": [
+            "cholesterol",
+            "hyperlipidemia",
+            "statins"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dry mouth",
+          "aliases": [
+            "xerostomia"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Glaucoma",
+          "aliases": [
+            "angle closure glaucoma",
+            "narrow angle glaucoma"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Methemoglobinemia",
+          "aliases": [
+            "methaemoglobinemia",
+            "methemoglobin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "G6PD deficiency",
+          "aliases": [
+            "G6PD",
+            "favism"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Porphyria",
+          "aliases": [
+            "acute porphyria"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pheochromocytoma",
+          "aliases": [
+            "phaeochromocytoma",
+            "pheo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pseudocholinesterase deficiency",
+          "aliases": [
+            "cholinesterase deficiency",
+            "succinylcholine sensitivity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ehlers-Danlos syndrome",
+          "aliases": [
+            "ehlers danlos",
+            "EDS",
+            "hypermobility"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Marfan syndrome",
+          "aliases": [
+            "marfans"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MAOI use",
+          "aliases": [
+            "MAOIs",
+            "MAO inhibitors",
+            "monoamine oxidase inhibitors"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hyperparathyroidism",
+          "aliases": [
+            "parathyroid disease"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cystic fibrosis",
+          "aliases": [
+            "CF"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Scleroderma",
+          "aliases": [
+            "systemic sclerosis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypotension",
+          "aliases": [
+            "low blood pressure",
+            "orthostatic hypotension"
+          ],
+          "count": 1
+        },
+        {
+          "text": "NSAID allergy",
+          "aliases": [
+            "aspirin allergy",
+            "ibuprofen allergy",
+            "nsaid sensitivity",
+            "allergic to aspirin"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thalassemia",
+          "aliases": [
+            "thalassaemia"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cushing's syndrome",
+          "aliases": [
+            "cushings",
+            "cushing syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Oral contraceptives",
+          "aliases": [
+            "birth control",
+            "birth control pill",
+            "the pill",
+            "contraceptives"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crohn's disease",
+          "aliases": [
+            "crohns",
+            "inflammatory bowel disease",
+            "IBD",
+            "ulcerative colitis",
+            "colitis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Celiac disease",
+          "aliases": [
+            "celiac",
+            "coeliac",
+            "gluten intolerance"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Strong gag reflex",
+          "aliases": [
+            "gag reflex",
+            "gagging",
+            "gagger",
+            "sensitive gag reflex"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Claustrophobia",
+          "aliases": [
+            "claustrophobic"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cleft palate",
+          "aliases": [
+            "cleft lip",
+            "cleft lip and palate"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Syphilis",
+          "aliases": [
+            "std",
+            "sti",
+            "sexually transmitted disease"
+          ],
+          "count": 1
+        },
+        {
+          "text": "MRSA",
+          "aliases": [
+            "staph infection"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Shingles",
+          "aliases": [
+            "herpes zoster"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Valvular heart disease",
+          "aliases": [
+            "aortic stenosis",
+            "valve disease",
+            "heart valve disease",
+            "mitral regurgitation"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spina bifida",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Recent surgery",
+          "aliases": [
+            "surgery",
+            "recent operation"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cochlear implant",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p3",
+      "prompt": "Name a packaged snack cake or pastry",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Twinkies",
+          "aliases": [
+            "twinkie",
+            "hostess twinkies",
+            "twinkie cake"
+          ],
+          "count": 196
+        },
+        {
+          "text": "Pop-Tarts",
+          "aliases": [
+            "poptart",
+            "toaster pastry"
+          ],
+          "count": 72
+        },
+        {
+          "text": "Oatmeal Creme Pies",
+          "aliases": [
+            "oatmeal creme pie",
+            "oatmeal cream pie",
+            "oatmeal cream pies",
+            "oatmeal pie",
+            "oatmeal pies",
+            "little debbie oatmeal pie",
+            "oatmeal cookie pie"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Honey Buns",
+          "aliases": [
+            "honeybun",
+            "little debbie honey bun"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Cosmic Brownies",
+          "aliases": [
+            "cosmic brownie",
+            "cosmic",
+            "little debbie cosmic brownies"
+          ],
+          "count": 45
+        },
+        {
+          "text": "Ding Dongs",
+          "aliases": [
+            "dingdong",
+            "king dons"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Ho Hos",
+          "aliases": [
+            "ho ho",
+            "hoho"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Swiss Rolls",
+          "aliases": [
+            "swiss cake roll",
+            "little debbie swiss rolls",
+            "swiss cake",
+            "jelly roll",
+            "cake roll",
+            "chocolate roll"
+          ],
+          "count": 36
+        },
+        {
+          "text": "Zebra Cakes",
+          "aliases": [
+            "zebra",
+            "zebra cakes little debbie"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Hostess CupCakes",
+          "aliases": [
+            "cupcakes",
+            "chocolate cupcake",
+            "hostess chocolate cupcakes"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Moon Pie",
+          "aliases": [
+            "moonpie",
+            "moon pies",
+            "moonpies",
+            "marshmallow pie"
+          ],
+          "count": 27
+        },
+        {
+          "text": "Christmas Tree Cakes",
+          "aliases": [
+            "christmas tree",
+            "tree cakes",
+            "little debbie christmas tree",
+            "christmas tree brownies",
+            "christmas cakes"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Little Debbie",
+          "aliases": [
+            "little debbies",
+            "little debbie cakes",
+            "little debbie snack cake",
+            "snack cakes"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Snowballs",
+          "aliases": [
+            "sno balls",
+            "snoballs",
+            "snow balls"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Toaster Strudel",
+          "aliases": [
+            "strudel"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Nutty Buddy",
+          "aliases": [
+            "nutty bars",
+            "nutty buddy bars"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Donettes",
+          "aliases": [
+            "mini donuts",
+            "powdered donuts",
+            "hostess donettes",
+            "powdered donettes",
+            "powdered doughnuts",
+            "mini doughnuts",
+            "crunch donettes"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Choco Pie",
+          "aliases": [
+            "chocopie",
+            "orion choco pie",
+            "choco pies",
+            "lotte choco pie"
+          ],
+          "count": 14
+        },
+        {
+          "text": "Fruit pies",
+          "aliases": [
+            "hostess fruit pie",
+            "fruit pie",
+            "cherry pie",
+            "apple pie",
+            "hubigs pie",
+            "hubigs",
+            "fried pie",
+            "fried pies",
+            "lemon pie",
+            "apple pies",
+            "lemon pies"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Star Crunch",
+          "aliases": [
+            "starcrunch"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Tastykake",
+          "aliases": [
+            "tasty cake",
+            "tastycake",
+            "tastykake cupcakes"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Brownies",
+          "aliases": [
+            "brownie",
+            "fudge brownies",
+            "fudge brownie",
+            "packaged brownies",
+            "brownie bites"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Donuts",
+          "aliases": [
+            "doughnut",
+            "packaged donuts",
+            "glazed donuts",
+            "entenmanns donuts"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Danish",
+          "aliases": [
+            "cheese danish",
+            "packaged danish",
+            "fruit danish"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Coffee cake",
+          "aliases": [
+            "crumb cake",
+            "drakes coffee cake"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Devil Dogs",
+          "aliases": [
+            "drakes devil dogs"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Fudge Rounds",
+          "aliases": [],
+          "count": 8
+        },
+        {
+          "text": "Muffins",
+          "aliases": [
+            "mini muffins",
+            "hostess mini muffins",
+            "packaged muffins"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Hostess",
+          "aliases": [
+            "hostess cakes",
+            "hostess snack cakes"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Gansito",
+          "aliases": [
+            "marinela gansito"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Raspberry Zingers",
+          "aliases": [
+            "zingers",
+            "hostess zingers"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Suzy Q's",
+          "aliases": [
+            "suzy q",
+            "suzie q",
+            "suzie qs"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Yodels",
+          "aliases": [
+            "drakes yodels"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cinnamon rolls",
+          "aliases": [
+            "cinnamon bun",
+            "cinnamon swirl",
+            "sweet rolls",
+            "big texas",
+            "big texas cinnamon roll"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Jaffa Cakes",
+          "aliases": [
+            "jaffa"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Entenmann's",
+          "aliases": [],
+          "count": 5
+        },
+        {
+          "text": "Little Bites",
+          "aliases": [
+            "entenmanns little bites",
+            "little bites muffins"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ring Dings",
+          "aliases": [
+            "drakes ring dings",
+            "ringdings"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Krimpets",
+          "aliases": [
+            "butterscotch krimpets",
+            "tastykake krimpets"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pound cake",
+          "aliases": [
+            "poundcake",
+            "sara lee",
+            "sara lee pound cake"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Drake's",
+          "aliases": [
+            "drakes cakes",
+            "drake cakes"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Funny Bones",
+          "aliases": [
+            "drakes funny bones"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Strawberry Shortcake Rolls",
+          "aliases": [
+            "strawberry shortcake",
+            "strawberry rolls"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pecan pie",
+          "aliases": [
+            "little debbie pecan pie",
+            "pecan pies",
+            "mini pecan pie"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pingüinos",
+          "aliases": [
+            "marinela pinguinos"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bear claw",
+          "aliases": [],
+          "count": 3
+        },
+        {
+          "text": "Croissants",
+          "aliases": [
+            "7 days croissant",
+            "7days croissant",
+            "packaged croissant",
+            "pain au chocolat",
+            "chocolate croissant",
+            "brioche pasquier"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Madeleines",
+          "aliases": [
+            "st michel madeleines"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Conchas",
+          "aliases": [
+            "pan dulce"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mr Kipling",
+          "aliases": [
+            "mr kipling cakes",
+            "mister kipling"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chocodiles",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Yankee Doodles",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Pecan Spinwheels",
+          "aliases": [
+            "spinwheels"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Be My Valentine Cakes",
+          "aliases": [
+            "valentine cakes",
+            "valentines cakes",
+            "be my valentine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Kandy Kakes",
+          "aliases": [
+            "tastykake kandy kakes",
+            "tandy kakes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wagon Wheels",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Tunnock's Teacakes",
+          "aliases": [
+            "tunnocks",
+            "tunnocks tea cakes",
+            "teacakes",
+            "tea cakes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mini Rolls",
+          "aliases": [
+            "cadbury mini rolls",
+            "chocolate mini rolls"
+          ],
+          "count": 2
+        },
+        {
+          "text": "French Fancies",
+          "aliases": [
+            "mr kipling french fancies",
+            "fondant fancies"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Oreo Cakesters",
+          "aliases": [
+            "cakesters"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Apple fritter",
+          "aliases": [
+            "fritter"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Turnovers",
+          "aliases": [
+            "apple turnover",
+            "fruit turnover"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pumpkin roll",
+          "aliases": [
+            "pumpkin delights"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Stroopwafel",
+          "aliases": [
+            "stroop waffle",
+            "stroopwaffle"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Submarinos",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Mantecadas",
+          "aliases": [
+            "bimbo muffins"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Mrs. Freshley's",
+          "aliases": [
+            "mrs freshleys",
+            "mrs freshley"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sunny Doodles",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Kringle",
+          "aliases": [
+            "racine kringle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bakewell tart",
+          "aliases": [
+            "cherry bakewell",
+            "mr kipling bakewell tart"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Banana Twins",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Cloud Cakes",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Peanut Butter Bars",
+          "aliases": [
+            "little debbie peanut butter bars"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fancy Cakes",
+          "aliases": [
+            "little debbie fancy cakes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tastykake Juniors",
+          "aliases": [
+            "juniors"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dolly Madison",
+          "aliases": [
+            "dolly madison cakes",
+            "dolly madison zingers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Marinela",
+          "aliases": [
+            "bimbo",
+            "bimbo cakes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Barritas",
+          "aliases": [
+            "marinela barritas",
+            "barritas de fresa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nito",
+          "aliases": [
+            "bimbo nito"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Choco Roles",
+          "aliases": [
+            "chocoroles"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Custard cake",
+          "aliases": [
+            "orion custard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Panettone",
+          "aliases": [
+            "panetone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fruitcake",
+          "aliases": [
+            "fruit cake"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Viennese whirls",
+          "aliases": [
+            "mr kipling viennese whirls"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jam tarts",
+          "aliases": [
+            "mr kipling jam tarts"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Angel slices",
+          "aliases": [
+            "mr kipling angel slices"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Battenberg",
+          "aliases": [
+            "battenburg",
+            "battenberg cake"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p4",
+      "prompt": "Name a surface landmark of the face",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Nose",
+          "aliases": [
+            "nasal"
+          ],
+          "count": 129
+        },
+        {
+          "text": "Chin",
+          "aliases": [
+            "chin point",
+            "mental protuberance",
+            "chin prominence"
+          ],
+          "count": 96
+        },
+        {
+          "text": "Philtrum",
+          "aliases": [
+            "philtral groove",
+            "filtrum",
+            "philtum",
+            "philtrem",
+            "infranasal depression",
+            "groove above lip",
+            "groove above upper lip",
+            "groove under nose"
+          ],
+          "count": 85
+        },
+        {
+          "text": "Nasolabial fold",
+          "aliases": [
+            "nasolabial groove",
+            "smile lines",
+            "laugh lines",
+            "nasolabial sulcus",
+            "nasolabial crease",
+            "naso labial fold",
+            "nasolabial line"
+          ],
+          "count": 58
+        },
+        {
+          "text": "Cheekbones",
+          "aliases": [
+            "zygoma",
+            "zygomatic arch",
+            "malar eminence",
+            "zygomatic bone",
+            "malar prominence",
+            "zygomatic prominence",
+            "cheek bone",
+            "zygomatic"
+          ],
+          "count": 58
+        },
+        {
+          "text": "Lips",
+          "aliases": [
+            "upper lip",
+            "lower lip"
+          ],
+          "count": 41
+        },
+        {
+          "text": "Eyebrows",
+          "aliases": [
+            "eye brow"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Forehead",
+          "aliases": [
+            "frontal region"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Cheek",
+          "aliases": [
+            "buccal region",
+            "apple of the cheek",
+            "apples of the cheeks",
+            "cheek apple"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Jawline",
+          "aliases": [
+            "jaw line",
+            "jaw",
+            "mandible",
+            "lower jaw",
+            "mandibular border",
+            "inferior border of mandible"
+          ],
+          "count": 29
+        },
+        {
+          "text": "Vermilion border",
+          "aliases": [
+            "vermillion border",
+            "vermilion",
+            "vermillion",
+            "lip line",
+            "lip border",
+            "vermilion zone",
+            "red of the lip",
+            "vermilion margin",
+            "vermilion line"
+          ],
+          "count": 29
+        },
+        {
+          "text": "Cupid's bow",
+          "aliases": [
+            "cupid bow",
+            "cupids bow of lip"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Glabella",
+          "aliases": [
+            "between the eyebrows",
+            "glabellar region",
+            "soft tissue glabella"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Temple",
+          "aliases": [
+            "temporal region"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Bridge of the nose",
+          "aliases": [
+            "nasal bridge",
+            "nose bridge",
+            "nasal dorsum",
+            "dorsum of nose",
+            "bridge",
+            "dorsum",
+            "bridge of nose",
+            "dorsal hump",
+            "nasal hump",
+            "nose hump"
+          ],
+          "count": 17
+        },
+        {
+          "text": "Nasion",
+          "aliases": [
+            "soft tissue nasion",
+            "nasal root",
+            "root of the nose",
+            "radix"
+          ],
+          "count": 17
+        },
+        {
+          "text": "Eyes",
+          "aliases": [],
+          "count": 17
+        },
+        {
+          "text": "Angle of the mandible",
+          "aliases": [
+            "jaw angle",
+            "gonion",
+            "mandibular angle",
+            "angle of jaw",
+            "angle of the jaw",
+            "soft tissue gonion"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Labial commissure",
+          "aliases": [
+            "commissure",
+            "corner of mouth",
+            "corners of mouth",
+            "oral commissure",
+            "angle of mouth",
+            "corner of the mouth",
+            "lip commissure",
+            "cheilion",
+            "corners of the mouth"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Nostrils",
+          "aliases": [
+            "nares",
+            "naris",
+            "external nares"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Ala of the nose",
+          "aliases": [
+            "ala",
+            "alae",
+            "nasal ala",
+            "alar base",
+            "wing of nose",
+            "nose wing",
+            "alar",
+            "alar rim",
+            "ala nasi",
+            "nasal alae",
+            "wing of the nose",
+            "alare"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Dimples",
+          "aliases": [
+            "cheek dimple"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Mouth",
+          "aliases": [
+            "oral fissure",
+            "mouth opening",
+            "rima oris"
+          ],
+          "count": 13
+        },
+        {
+          "text": "Canthus",
+          "aliases": [
+            "medial canthus",
+            "lateral canthus",
+            "inner canthus",
+            "outer canthus",
+            "inner corner of eye",
+            "outer corner of eye",
+            "corner of the eye",
+            "canthi",
+            "endocanthion",
+            "exocanthion",
+            "corner of eye"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Tip of the nose",
+          "aliases": [
+            "nose tip",
+            "pronasale",
+            "nasal tip",
+            "tip of nose"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Columella",
+          "aliases": [
+            "nasal columella",
+            "columella nasi",
+            "septum",
+            "nasal septum"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Eyelids",
+          "aliases": [
+            "eye lid",
+            "upper eyelid",
+            "lower eyelid"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Subnasale",
+          "aliases": [
+            "subnasal point"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Mentolabial sulcus",
+          "aliases": [
+            "labiomental fold",
+            "mentolabial fold",
+            "chin crease",
+            "mental crease",
+            "labiomental crease",
+            "labiomental sulcus",
+            "mentolabial groove",
+            "supramentale",
+            "b point",
+            "soft tissue b point"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Soft tissue pogonion",
+          "aliases": [
+            "pogonion",
+            "soft tissue chin point"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Marionette lines",
+          "aliases": [
+            "marionette folds"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Brow ridge",
+          "aliases": [
+            "supraorbital ridge",
+            "brow bone",
+            "superciliary arch",
+            "eyebrow ridge",
+            "browbone",
+            "supraorbital rim",
+            "superciliary ridge"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Cleft chin",
+          "aliases": [
+            "chin dimple",
+            "butt chin",
+            "chin cleft"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Facial midline",
+          "aliases": [
+            "midline",
+            "midline of face"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Tragus",
+          "aliases": [
+            "tragi",
+            "ear tragus",
+            "tragion"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Crow's feet",
+          "aliases": [
+            "lateral canthal lines"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Frown lines",
+          "aliases": [
+            "glabellar lines",
+            "eleven lines",
+            "11 lines"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Menton",
+          "aliases": [
+            "soft tissue menton",
+            "lowest point of chin"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Trichion",
+          "aliases": [
+            "hairline",
+            "hair line",
+            "widows peak"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Nasolabial angle",
+          "aliases": [
+            "columella labial angle"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Labial tubercle",
+          "aliases": [
+            "tubercle of upper lip",
+            "tubercle of the lip",
+            "procheilon"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Philtral columns",
+          "aliases": [
+            "philtral ridges",
+            "philtrum columns",
+            "philtral crest"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Orbital rim",
+          "aliases": [
+            "orbitale",
+            "eye socket",
+            "orbit",
+            "infraorbital rim",
+            "infraorbital margin",
+            "orbital margin"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Stomion",
+          "aliases": [
+            "lip junction"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Forehead lines",
+          "aliases": [
+            "forehead wrinkles",
+            "worry lines",
+            "horizontal forehead lines"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tear trough",
+          "aliases": [
+            "under eye",
+            "under eye hollow",
+            "nasojugal fold",
+            "nasojugal groove",
+            "bags under eyes",
+            "under eye bags"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Gnathion",
+          "aliases": [
+            "soft tissue gnathion"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Camper's line",
+          "aliases": [
+            "ala tragus line",
+            "campers plane",
+            "ala tragus plane"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Frankfort horizontal",
+          "aliases": [
+            "frankfort plane",
+            "frankfort horizontal plane",
+            "FH plane",
+            "frankfort line"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pupils",
+          "aliases": [
+            "interpupillary line",
+            "pupillary line",
+            "midpupillary line"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Palpebral fissure",
+          "aliases": [
+            "eye opening"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Jowls",
+          "aliases": [],
+          "count": 3
+        },
+        {
+          "text": "Temporomandibular joint",
+          "aliases": [
+            "TMJ",
+            "jaw joint",
+            "TMJ area"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Labrale superius",
+          "aliases": [
+            "labrale inferius",
+            "labrale",
+            "labrale superior",
+            "labrale inferior"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Alar crease",
+          "aliases": [
+            "alar groove",
+            "alar facial groove",
+            "alar facial crease"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Upper eyelid crease",
+          "aliases": [
+            "eyelid crease",
+            "supratarsal crease",
+            "supratarsal fold",
+            "lid crease"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wet-dry line",
+          "aliases": [
+            "wet line",
+            "wet-dry border"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Masseter",
+          "aliases": [
+            "masseter muscle",
+            "masseteric prominence",
+            "masseter bulge"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ears",
+          "aliases": [
+            "ear",
+            "earlobe",
+            "ear lobe",
+            "auricle",
+            "pinna"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Eyelashes",
+          "aliases": [
+            "lashes",
+            "eye lashes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Supratip",
+          "aliases": [
+            "supratip break",
+            "supratip area"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sellion",
+          "aliases": [
+            "soft tissue sellion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Porion",
+          "aliases": [
+            "soft tissue porion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zygion",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Supraorbital notch",
+          "aliases": [
+            "supraorbital foramen"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Infraorbital foramen",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Double chin",
+          "aliases": [
+            "submental fat",
+            "under the chin",
+            "submental area"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Buccal corridor",
+          "aliases": [
+            "buccal corridors"
+          ],
+          "count": 1
+        },
+        {
+          "text": "E-line",
+          "aliases": [
+            "esthetic line",
+            "aesthetic line",
+            "ricketts e line",
+            "ricketts line",
+            "e plane"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Facial thirds",
+          "aliases": [
+            "thirds of the face",
+            "upper third",
+            "middle third",
+            "lower third"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nasal sill",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Subspinale",
+          "aliases": [
+            "a point",
+            "soft tissue a point",
+            "superior labial sulcus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rhinion",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p5",
+      "prompt": "Name a magazine you might find in a waiting room",
+      "category": "general",
+      "answers": [
+        {
+          "text": "People",
+          "aliases": [
+            "people magazine",
+            "people weekly"
+          ],
+          "count": 155
+        },
+        {
+          "text": "Time",
+          "aliases": [
+            "time magazine"
+          ],
+          "count": 70
+        },
+        {
+          "text": "National Geographic",
+          "aliases": [
+            "nat geo",
+            "natgeo",
+            "national geographic magazine",
+            "national geo",
+            "nat geographic",
+            "natl geographic"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Reader's Digest",
+          "aliases": [
+            "reader digest",
+            "readers digest magazine"
+          ],
+          "count": 46
+        },
+        {
+          "text": "Highlights",
+          "aliases": [
+            "highlights for children",
+            "highlights magazine"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Sports Illustrated",
+          "aliases": [
+            "SI",
+            "sports illustrated magazine",
+            "sport illustrated"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Vogue",
+          "aliases": [
+            "vogue magazine"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Cosmopolitan",
+          "aliases": [
+            "cosmo",
+            "cosmo magazine",
+            "Cosmopolitan magazine"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Good Housekeeping",
+          "aliases": [
+            "good house keeping",
+            "Good Housekeeping magazine"
+          ],
+          "count": 23
+        },
+        {
+          "text": "Better Homes & Gardens",
+          "aliases": [
+            "BHG",
+            "better homes",
+            "Better Homes & Gardens magazine"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Us Weekly",
+          "aliases": [
+            "us",
+            "us magazine",
+            "us weekly magazine"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Newsweek",
+          "aliases": [
+            "news week",
+            "Newsweek magazine"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Parents",
+          "aliases": [
+            "parents magazine",
+            "parent magazine"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Golf Digest",
+          "aliases": [
+            "golf magazine",
+            "golf",
+            "Golf Digest magazine"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Car and Driver",
+          "aliases": [
+            "car n driver",
+            "Car and Driver magazine"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Entertainment Weekly",
+          "aliases": [
+            "EW",
+            "entertainment weekly magazine"
+          ],
+          "count": 9
+        },
+        {
+          "text": "The New Yorker",
+          "aliases": [
+            "The New Yorker magazine"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Men's Health",
+          "aliases": [
+            "Men's Health magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Elle",
+          "aliases": [
+            "elle magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Glamour",
+          "aliases": [
+            "glamour magazine",
+            "glamor"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Consumer Reports",
+          "aliases": [
+            "Consumer Reports magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Forbes",
+          "aliases": [
+            "forbes magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Real Simple",
+          "aliases": [
+            "realsimple",
+            "Real Simple magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "O, The Oprah Magazine",
+          "aliases": [
+            "oprah",
+            "o magazine",
+            "oprah magazine",
+            "o"
+          ],
+          "count": 8
+        },
+        {
+          "text": "TV Guide",
+          "aliases": [
+            "tvguide",
+            "TV Guide magazine"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Field & Stream",
+          "aliases": [
+            "Field & Stream magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Vanity Fair",
+          "aliases": [
+            "vanity fair magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "The Economist",
+          "aliases": [
+            "The Economist magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Prevention",
+          "aliases": [
+            "prevention magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Women's Health",
+          "aliases": [
+            "Women's Health magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Southern Living",
+          "aliases": [
+            "southern living magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Taste of Home",
+          "aliases": [
+            "taste of home magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Woman's Day",
+          "aliases": [
+            "womens day",
+            "Woman's Day magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Rolling Stone",
+          "aliases": [
+            "rolling stone magazine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "AARP The Magazine",
+          "aliases": [
+            "aarp",
+            "aarp magazine",
+            "aarp bulletin"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Seventeen",
+          "aliases": [
+            "seventeen magazine",
+            "17 magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Health",
+          "aliases": [
+            "health magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Shape",
+          "aliases": [
+            "shape magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "InStyle",
+          "aliases": [
+            "in style",
+            "instyle magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Marie Claire",
+          "aliases": [
+            "marie clare",
+            "Marie Claire magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Fortune",
+          "aliases": [
+            "fortune magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Architectural Digest",
+          "aliases": [
+            "AD",
+            "arch digest",
+            "Architectural Digest magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Martha Stewart Living",
+          "aliases": [
+            "martha stewart",
+            "Martha Stewart Living magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bon Appétit",
+          "aliases": [
+            "Bon Appétit magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Family Circle",
+          "aliases": [
+            "family circle magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Popular Science",
+          "aliases": [
+            "popsci",
+            "pop sci",
+            "Popular Science magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Popular Mechanics",
+          "aliases": [
+            "pop mechanics",
+            "Popular Mechanics magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Smithsonian",
+          "aliases": [
+            "smithsonian magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Motor Trend",
+          "aliases": [
+            "motortrend",
+            "Motor Trend magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ranger Rick",
+          "aliases": [
+            "ranger rick magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Woman's World",
+          "aliases": [
+            "womens world",
+            "Woman's World magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Travel + Leisure",
+          "aliases": [
+            "travel and leisure",
+            "Travel + Leisure magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "GQ",
+          "aliases": [
+            "gentlemens quarterly",
+            "GQ magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Life",
+          "aliases": [
+            "life magazine"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Country Living",
+          "aliases": [
+            "country living magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "House Beautiful",
+          "aliases": [
+            "house beautiful magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Food & Wine",
+          "aliases": [
+            "Food & Wine magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ladies' Home Journal",
+          "aliases": [
+            "Ladies' Home Journal magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Teen Vogue",
+          "aliases": [
+            "teenvogue",
+            "Teen Vogue magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scientific American",
+          "aliases": [
+            "sci am",
+            "Scientific American magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Wired",
+          "aliases": [
+            "wired magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "ESPN The Magazine",
+          "aliases": [
+            "espn",
+            "espn magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Sports Illustrated Kids",
+          "aliases": [
+            "SI kids",
+            "sports illustrated for kids",
+            "Sports Illustrated Kids magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "National Geographic Kids",
+          "aliases": [
+            "nat geo kids",
+            "natgeo kids",
+            "national geographic for kids",
+            "National Geographic Kids magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Allure",
+          "aliases": [
+            "allure magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Harper's Bazaar",
+          "aliases": [
+            "bazaar",
+            "harpers bazar",
+            "Harper's Bazaar magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Esquire",
+          "aliases": [
+            "esquire magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Runner's World",
+          "aliases": [
+            "Runner's World magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "The Atlantic",
+          "aliases": [
+            "atlantic monthly",
+            "The Atlantic magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "The Week",
+          "aliases": [
+            "the week magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Star",
+          "aliases": [
+            "star magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "In Touch Weekly",
+          "aliases": [
+            "in touch",
+            "intouch",
+            "In Touch Weekly magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "MAD",
+          "aliases": [
+            "mad magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Family Handyman",
+          "aliases": [
+            "Family Handyman magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "This Old House",
+          "aliases": [
+            "this old house magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "HGTV Magazine",
+          "aliases": [
+            "hgtv"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Ebony",
+          "aliases": [
+            "ebony magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Essence",
+          "aliases": [
+            "essence magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Parenting",
+          "aliases": [
+            "parenting magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bloomberg Businessweek",
+          "aliases": [
+            "businessweek",
+            "business week",
+            "bloomberg",
+            "Bloomberg Businessweek magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Money",
+          "aliases": [
+            "money magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "National Enquirer",
+          "aliases": [
+            "enquirer",
+            "the enquirer",
+            "national inquirer",
+            "National Enquirer magazine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Redbook",
+          "aliases": [
+            "red book",
+            "Redbook magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cooking Light",
+          "aliases": [
+            "cooking light magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Condé Nast Traveler",
+          "aliases": [
+            "conde nast traveller",
+            "cn traveler",
+            "Condé Nast Traveler magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Road & Track",
+          "aliases": [
+            "Road & Track magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Men's Journal",
+          "aliases": [
+            "Men's Journal magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Boys' Life",
+          "aliases": [
+            "scout life",
+            "Boys' Life magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Zoobooks",
+          "aliases": [
+            "zoo books",
+            "Zoobooks magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "OK!",
+          "aliases": [
+            "ok magazine",
+            "okay magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hello!",
+          "aliases": [
+            "hello magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jet",
+          "aliases": [
+            "jet magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "U.S. News & World Report",
+          "aliases": [
+            "us news",
+            "us news and world report",
+            "u s news",
+            "U.S. News & World Report magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "First for Women",
+          "aliases": [
+            "first for women magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "American Baby",
+          "aliases": [
+            "american baby magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Guns & Ammo",
+          "aliases": [
+            "Guns & Ammo magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Outdoor Life",
+          "aliases": [
+            "outdoor life magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Outside",
+          "aliases": [
+            "outside magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Psychology Today",
+          "aliases": [
+            "psychology today magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Discover",
+          "aliases": [
+            "discover magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sunset",
+          "aliases": [
+            "sunset magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Food Network Magazine",
+          "aliases": [
+            "food network"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Self",
+          "aliases": [
+            "self magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "WebMD Magazine",
+          "aliases": [
+            "webmd",
+            "web md"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Game Informer",
+          "aliases": [
+            "gameinformer",
+            "Game Informer magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Local magazine",
+          "aliases": [
+            "city magazine",
+            "community magazine",
+            "hometown magazine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Kiplinger's",
+          "aliases": [
+            "kiplinger personal finance",
+            "Kiplinger's magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Time for Kids",
+          "aliases": [
+            "time for kids magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cricket",
+          "aliases": [
+            "cricket magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Life & Style",
+          "aliases": [
+            "life & style weekly",
+            "Life & Style magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Maxim",
+          "aliases": [
+            "maxim magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Garden & Gun",
+          "aliases": [
+            "Garden & Gun magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Highlights High Five",
+          "aliases": [
+            "high five",
+            "high five magazine",
+            "Highlights High Five magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "WW Magazine",
+          "aliases": [
+            "weight watchers magazine",
+            "weight watchers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fitness",
+          "aliases": [
+            "fitness magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Guideposts",
+          "aliases": [
+            "Guideposts magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Costco Connection",
+          "aliases": [
+            "costco magazine",
+            "costco",
+            "Costco Connection magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Globe",
+          "aliases": [
+            "globe magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Soap Opera Digest",
+          "aliases": [
+            "Soap Opera Digest magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Variety",
+          "aliases": [
+            "Variety magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Billboard",
+          "aliases": [
+            "Billboard magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spin",
+          "aliases": [
+            "spin magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "The New York Times Magazine",
+          "aliases": [
+            "nyt magazine",
+            "new york times magazine",
+            "ny times magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Harper's Magazine",
+          "aliases": [
+            "harpers magazine",
+            "harpers"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mother Jones",
+          "aliases": [
+            "Mother Jones magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inc.",
+          "aliases": [
+            "inc magazine",
+            "inc"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fast Company",
+          "aliases": [
+            "Fast Company magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Entrepreneur",
+          "aliases": [
+            "entrepreneur magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Barron's",
+          "aliases": [
+            "barrons",
+            "Barron's magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Harvard Business Review",
+          "aliases": [
+            "hbr",
+            "Harvard Business Review magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "J-14",
+          "aliases": [
+            "j14",
+            "J-14 magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tiger Beat",
+          "aliases": [
+            "Tiger Beat magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Brides",
+          "aliases": [
+            "brides magazine",
+            "the knot",
+            "modern bride"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Elle Decor",
+          "aliases": [
+            "Elle Decor magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dwell",
+          "aliases": [
+            "Dwell magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Veranda",
+          "aliases": [
+            "Veranda magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Traditional Home",
+          "aliases": [
+            "Traditional Home magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Midwest Living",
+          "aliases": [
+            "Midwest Living magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Birds & Blooms",
+          "aliases": [
+            "birds and blooms",
+            "Birds & Blooms magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Magnolia Journal",
+          "aliases": [
+            "magnolia",
+            "Magnolia Journal magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "EatingWell",
+          "aliases": [
+            "eating well",
+            "EatingWell magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Saveur",
+          "aliases": [
+            "Saveur magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cook's Illustrated",
+          "aliases": [
+            "cooks illustrated",
+            "cooks country",
+            "Cook's Illustrated magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gourmet",
+          "aliases": [
+            "Gourmet magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rachael Ray Every Day",
+          "aliases": [
+            "rachael ray",
+            "rachel ray",
+            "Rachael Ray Every Day magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Allrecipes",
+          "aliases": [
+            "allrecipes magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sporting News",
+          "aliases": [
+            "Sporting News magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bicycling",
+          "aliases": [
+            "Bicycling magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Muscle & Fitness",
+          "aliases": [
+            "muscle and fitness",
+            "Muscle & Fitness magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Men's Fitness",
+          "aliases": [
+            "Men's Fitness magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yoga Journal",
+          "aliases": [
+            "Yoga Journal magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Automobile",
+          "aliases": [
+            "automobile magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hot Rod",
+          "aliases": [
+            "Hot Rod magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "New Scientist",
+          "aliases": [
+            "New Scientist magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Astronomy",
+          "aliases": [
+            "Astronomy magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Audubon",
+          "aliases": [
+            "Audubon magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "National Wildlife",
+          "aliases": [
+            "National Wildlife magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PC Magazine",
+          "aliases": [
+            "pcmag",
+            "pc mag"
+          ],
+          "count": 1
+        },
+        {
+          "text": "AAA magazine",
+          "aliases": [
+            "aaa",
+            "westways",
+            "aaa living"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arizona Highways",
+          "aliases": [
+            "Arizona Highways magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diabetes Forecast",
+          "aliases": [
+            "Diabetes Forecast magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Diabetic Living",
+          "aliases": [
+            "Diabetic Living magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arthritis Today",
+          "aliases": [
+            "Arthritis Today magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fit Pregnancy",
+          "aliases": [
+            "Fit Pregnancy magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "FamilyFun",
+          "aliases": [
+            "family fun",
+            "FamilyFun magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Working Mother",
+          "aliases": [
+            "Working Mother magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "The Watchtower",
+          "aliases": [
+            "watchtower",
+            "awake",
+            "The Watchtower magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dog Fancy",
+          "aliases": [
+            "Dog Fancy magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cat Fancy",
+          "aliases": [
+            "Cat Fancy magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Town & Country",
+          "aliases": [
+            "town and country",
+            "Town & Country magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nintendo Power",
+          "aliases": [
+            "Nintendo Power magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mother Earth News",
+          "aliases": [
+            "Mother Earth News magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Texas Monthly",
+          "aliases": [
+            "Texas Monthly magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "New York",
+          "aliases": [
+            "new york magazine",
+            "ny mag",
+            "new york mag"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ladybug",
+          "aliases": [
+            "Ladybug magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Humpty Dumpty",
+          "aliases": [
+            "Humpty Dumpty magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "American Girl",
+          "aliases": [
+            "american girl magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nickelodeon Magazine",
+          "aliases": [
+            "nick magazine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kids Discover",
+          "aliases": [
+            "Kids Discover magazine"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p6",
+      "prompt": "Name something found in saliva",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Water",
+          "aliases": [
+            "h2o",
+            "mostly water"
+          ],
+          "count": 206
+        },
+        {
+          "text": "Amylase",
+          "aliases": [
+            "salivary amylase",
+            "ptyalin",
+            "alpha amylase",
+            "amalyse",
+            "amylase enzyme"
+          ],
+          "count": 125
+        },
+        {
+          "text": "Bacteria",
+          "aliases": [
+            "germs",
+            "microbes",
+            "oral bacteria",
+            "bacterium",
+            "microorganisms",
+            "bugs",
+            "oral microbiome",
+            "microbiome"
+          ],
+          "count": 104
+        },
+        {
+          "text": "Enzymes",
+          "aliases": [
+            "digestive enzymes"
+          ],
+          "count": 83
+        },
+        {
+          "text": "Mucin",
+          "aliases": [
+            "mucus",
+            "mucous",
+            "glycoproteins",
+            "MUC5B",
+            "MUC7"
+          ],
+          "count": 62
+        },
+        {
+          "text": "Lysozyme",
+          "aliases": [
+            "muramidase",
+            "lysosyme"
+          ],
+          "count": 42
+        },
+        {
+          "text": "Electrolytes",
+          "aliases": [
+            "salts",
+            "ions",
+            "minerals"
+          ],
+          "count": 33
+        },
+        {
+          "text": "Antibodies",
+          "aliases": [
+            "IgA",
+            "secretory IgA",
+            "immunoglobulins",
+            "sIgA",
+            "immunoglobulin A",
+            "IgG",
+            "IgM"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Calcium",
+          "aliases": [
+            "calcium ions",
+            "Ca",
+            "calcium phosphate"
+          ],
+          "count": 31
+        },
+        {
+          "text": "DNA",
+          "aliases": [
+            "genetic material",
+            "your dna"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Lipase",
+          "aliases": [
+            "lingual lipase",
+            "salivary lipase"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Proteins",
+          "aliases": [],
+          "count": 16
+        },
+        {
+          "text": "Phosphate",
+          "aliases": [
+            "phosphorus",
+            "phosphate ions"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Sodium",
+          "aliases": [
+            "Na",
+            "sodium ions"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Bicarbonate",
+          "aliases": [
+            "bicarb",
+            "HCO3",
+            "bicarbonate ions",
+            "buffer",
+            "bicarbonate buffer"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Food particles",
+          "aliases": [
+            "food",
+            "food debris",
+            "crumbs",
+            "food bits",
+            "food remnants"
+          ],
+          "count": 16
+        },
+        {
+          "text": "Potassium",
+          "aliases": [
+            "K",
+            "potassium ions"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Viruses",
+          "aliases": [
+            "virus",
+            "herpes virus",
+            "HSV",
+            "EBV",
+            "epstein barr virus",
+            "covid",
+            "coronavirus",
+            "viral particles",
+            "cold virus",
+            "flu virus",
+            "rabies",
+            "rabies virus",
+            "hpv",
+            "mumps virus"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Chloride",
+          "aliases": [
+            "chloride ions",
+            "Cl"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Fluoride",
+          "aliases": [
+            "fluoride ions"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Epithelial cells",
+          "aliases": [
+            "cheek cells",
+            "cells",
+            "skin cells",
+            "dead cells",
+            "shed cells",
+            "desquamated cells",
+            "epithelium",
+            "buccal cells"
+          ],
+          "count": 10
+        },
+        {
+          "text": "White blood cells",
+          "aliases": [
+            "leukocytes",
+            "neutrophils",
+            "WBCs",
+            "white cells",
+            "leucocytes"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Cortisol",
+          "aliases": [
+            "stress hormone"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Lactoferrin",
+          "aliases": [
+            "lactoferin"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Glucose",
+          "aliases": [
+            "sugar",
+            "blood sugar"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Streptococcus mutans",
+          "aliases": [
+            "s mutans",
+            "strep mutans",
+            "mutans",
+            "mutans streptococci",
+            "strep",
+            "streptococcus",
+            "streptococci"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Hormones",
+          "aliases": [
+            "testosterone",
+            "estrogen",
+            "progesterone",
+            "oestrogen",
+            "DHEA",
+            "insulin",
+            "oxytocin",
+            "leptin",
+            "ghrelin"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Histatins",
+          "aliases": [],
+          "count": 4
+        },
+        {
+          "text": "Urea",
+          "aliases": [],
+          "count": 4
+        },
+        {
+          "text": "Drugs",
+          "aliases": [
+            "medications",
+            "drug residue",
+            "medicine",
+            "marijuana",
+            "THC",
+            "cannabis",
+            "drug metabolites"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Candida",
+          "aliases": [
+            "yeast",
+            "fungi",
+            "fungus",
+            "candida albicans"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Blood",
+          "aliases": [
+            "blood traces",
+            "traces of blood",
+            "red blood cells",
+            "rbcs",
+            "red cells"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Statherin",
+          "aliases": [],
+          "count": 3
+        },
+        {
+          "text": "Peroxidase",
+          "aliases": [
+            "salivary peroxidase",
+            "lactoperoxidase",
+            "sialoperoxidase"
+          ],
+          "count": 3
+        },
+        {
+          "text": "RNA",
+          "aliases": [
+            "mRNA",
+            "microRNA",
+            "miRNA"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Air bubbles",
+          "aliases": [
+            "bubbles",
+            "air",
+            "foam"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Proline-rich proteins",
+          "aliases": [
+            "PRPs"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cystatins",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Ammonia",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Uric acid",
+          "aliases": [
+            "urate"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Magnesium",
+          "aliases": [
+            "Mg"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Thiocyanate",
+          "aliases": [
+            "SCN",
+            "hypothiocyanite",
+            "OSCN"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nitrate",
+          "aliases": [
+            "nitrite"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Growth factors",
+          "aliases": [
+            "EGF",
+            "epidermal growth factor",
+            "NGF",
+            "nerve growth factor"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Alcohol",
+          "aliases": [
+            "ethanol"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nicotine",
+          "aliases": [
+            "cotinine"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Lactobacillus",
+          "aliases": [
+            "lactobacilli"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Amino acids",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Albumin",
+          "aliases": [
+            "serum albumin"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Blood group antigens",
+          "aliases": [
+            "ABO antigens",
+            "blood type antigens",
+            "blood type",
+            "blood group substances"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Defensins",
+          "aliases": [
+            "beta defensins",
+            "antimicrobial peptides"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cathelicidin",
+          "aliases": [
+            "LL-37"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Kallikrein",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Gustin",
+          "aliases": [
+            "carbonic anhydrase VI",
+            "carbonic anhydrase",
+            "carbonic anhydrase 6"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Opiorphin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Melatonin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Iodide",
+          "aliases": [
+            "iodine"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Salivary agglutinin",
+          "aliases": [
+            "agglutinin",
+            "gp340"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lipids",
+          "aliases": [
+            "fats",
+            "cholesterol",
+            "fatty acids",
+            "triglycerides"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Exosomes",
+          "aliases": [
+            "extracellular vesicles"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Haptocorrin",
+          "aliases": [
+            "R protein",
+            "transcobalamin I"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Zinc",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Lactate",
+          "aliases": [
+            "lactic acid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cytokines",
+          "aliases": [
+            "interleukins"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "aliases": [
+            "h2o2",
+            "peroxide"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pepsin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Caffeine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Creatinine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Sialic acid",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Iron",
+          "aliases": [
+            "fe"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Copper",
+          "aliases": [
+            "cu"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dissolved gases",
+          "aliases": [
+            "oxygen",
+            "carbon dioxide",
+            "co2",
+            "o2",
+            "gases"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Porphyromonas gingivalis",
+          "aliases": [
+            "p gingivalis",
+            "porphyromonas"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fusobacterium",
+          "aliases": [
+            "fusobacteria",
+            "fusobacterium nucleatum"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d20p7",
+      "prompt": "Name a word that contains the letters \"cap\"",
+      "category": "general",
+      "mustContain": "cap",
+      "answers": [
+        {
+          "text": "Captain",
+          "aliases": [
+            "captian",
+            "capt",
+            "captaincy",
+            "captain america",
+            "captain hook"
+          ],
+          "count": 162
+        },
+        {
+          "text": "Capital",
+          "aliases": [
+            "capital letter",
+            "capital city",
+            "capital one",
+            "washington capitals"
+          ],
+          "count": 124
+        },
+        {
+          "text": "Escape",
+          "aliases": [
+            "escaped",
+            "escaping",
+            "escape room",
+            "escaper",
+            "escape artist",
+            "escapable",
+            "escape key"
+          ],
+          "count": 94
+        },
+        {
+          "text": "Capture",
+          "aliases": [
+            "captured",
+            "capturing",
+            "recapture",
+            "capture the flag"
+          ],
+          "count": 73
+        },
+        {
+          "text": "Landscape",
+          "aliases": [
+            "landscaping",
+            "landscaper",
+            "landscaped"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Cap",
+          "aliases": [
+            "capped",
+            "capping",
+            "baseball cap",
+            "bottle cap",
+            "bottlecap",
+            "cap gun",
+            "mushroom cap",
+            "thinking cap",
+            "shower cap",
+            "swim cap",
+            "cap and gown",
+            "ballcap",
+            "dunce cap",
+            "hard cap",
+            "salary cap",
+            "market cap"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Cape",
+          "aliases": [
+            "cape cod",
+            "cape town",
+            "cape canaveral",
+            "cape buffalo",
+            "caped crusader"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Capable",
+          "aliases": [
+            "capably",
+            "capability"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Capacity",
+          "aliases": [
+            "full capacity"
+          ],
+          "count": 31
+        },
+        {
+          "text": "Capsule",
+          "aliases": [
+            "time capsule",
+            "encapsulate",
+            "encapsulated",
+            "capsular",
+            "capsule hotel",
+            "encapsulation"
+          ],
+          "count": 26
+        },
+        {
+          "text": "Cappuccino",
+          "aliases": [
+            "capuccino",
+            "cappucino",
+            "cappuchino",
+            "capuchino"
+          ],
+          "count": 26
+        },
+        {
+          "text": "Caption",
+          "aliases": [
+            "captioned",
+            "captioning"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Kneecap",
+          "aliases": [
+            "knee cap",
+            "kneecapping",
+            "kneecapped"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Handicap",
+          "aliases": [
+            "handicapped",
+            "handicapper"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Capitol",
+          "aliases": [
+            "capitol hill",
+            "capitol building"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Captive",
+          "aliases": [
+            "captivity",
+            "captor"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Capri",
+          "aliases": [
+            "capri pants",
+            "capris",
+            "capri sun"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Capricorn",
+          "aliases": [],
+          "count": 8
+        },
+        {
+          "text": "Capillary",
+          "aliases": [
+            "capilary"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Capsize",
+          "aliases": [
+            "capsized",
+            "capsizing"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Caper",
+          "aliases": [
+            "caper berries"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Recap",
+          "aliases": [
+            "recapped",
+            "recapping",
+            "recapitulate",
+            "recapitulation"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Capybara",
+          "aliases": [
+            "capibara"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hubcap",
+          "aliases": [
+            "hub cap"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Nightcap",
+          "aliases": [
+            "night cap"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Icecap",
+          "aliases": [
+            "ice cap",
+            "polar ice cap"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Capitalism",
+          "aliases": [
+            "capitalist",
+            "capitalistic"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Captivate",
+          "aliases": [
+            "captivating",
+            "captivated",
+            "captivation"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Escapade",
+          "aliases": [],
+          "count": 4
+        },
+        {
+          "text": "Cityscape",
+          "aliases": [
+            "city scape"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Scapegoat",
+          "aliases": [
+            "scape goat",
+            "scapegoating"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Capstone",
+          "aliases": [
+            "cap stone"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Capsaicin",
+          "aliases": [
+            "capsacin"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Decapitate",
+          "aliases": [
+            "decapitated",
+            "decapitation",
+            "decapitating"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Capitalize",
+          "aliases": [
+            "capitalized",
+            "capitalization",
+            "capitalise",
+            "recapitalize"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Capitulate",
+          "aliases": [
+            "capitulation",
+            "capitulated"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Per capita",
+          "aliases": [
+            "capita"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Incapable",
+          "aliases": [
+            "incapability"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Capacitor",
+          "aliases": [
+            "flux capacitor",
+            "capacitance",
+            "capacitive"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Seascape",
+          "aliases": [
+            "sea scape"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Scapula",
+          "aliases": [
+            "scapulae",
+            "scapular"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Captcha",
+          "aliases": [],
+          "count": 3
+        },
+        {
+          "text": "Capitation",
+          "aliases": [
+            "capitation fee"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pulp cap",
+          "aliases": [
+            "pulp capping",
+            "direct pulp cap",
+            "indirect pulp cap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Escapism",
+          "aliases": [
+            "escapist",
+            "escapologist"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Caprice",
+          "aliases": [
+            "capricious",
+            "capriciously"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Incapacitate",
+          "aliases": [
+            "incapacitated",
+            "incapacity",
+            "incapacitation"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Capon",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Capo",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Caplet",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Capiche",
+          "aliases": [
+            "capisce",
+            "capeesh",
+            "capish"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Capoeira",
+          "aliases": [
+            "capoeria"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Capsicum",
+          "aliases": [],
+          "count": 2
+        },
+        {
+          "text": "Caprese",
+          "aliases": [
+            "caprese salad"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Capuchin",
+          "aliases": [
+            "capuchin monkey"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Skullcap",
+          "aliases": [
+            "skull cap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Snowcapped",
+          "aliases": [
+            "snowcap",
+            "snow capped",
+            "snow cap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hellscape",
+          "aliases": [
+            "hell scape"
+          ],
+          "count": 2
+        },
+        {
+          "text": "A cappella",
+          "aliases": [
+            "acapella",
+            "a capella",
+            "cappella",
+            "acappella"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Inescapable",
+          "aliases": [
+            "inescapably"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Caps lock",
+          "aliases": [
+            "capslock",
+            "caps lock key",
+            "all caps"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Madcap",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Foolscap",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Toecap",
+          "aliases": [
+            "toe cap",
+            "steel toe cap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whitecap",
+          "aliases": [
+            "white cap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capacious",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capful",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capstan",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capsid",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Escapee",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Escapement",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capellini",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capicola",
+          "aliases": [
+            "capocollo",
+            "capicolla"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capote",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Moonscape",
+          "aliases": [
+            "moon scape"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dreamscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Soundscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Streetscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Townscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Snowscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Uncapped",
+          "aliases": [
+            "uncap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capercaillie",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Caprine",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Garlic scape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Mindscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Netscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Cloudscape",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capelet",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Caponata",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capulet",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capone",
+          "aliases": [
+            "al capone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capriccio",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capitate",
+          "aliases": [
+            "capitate bone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Capitellum",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capsulitis",
+          "aliases": [
+            "adhesive capsulitis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Caparison",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capelin",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Cap'n Crunch",
+          "aliases": [
+            "capn crunch",
+            "captain crunch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "CapCut",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capcom",
+          "aliases": [],
+          "count": 1
+        },
+        {
+          "text": "Capex",
+          "aliases": [
+            "capital expenditure"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Decapod",
+          "aliases": [],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

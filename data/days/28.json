@@ -1,0 +1,5565 @@
+{
+  "day": 28,
+  "prompts": [
+    {
+      "id": "d28p1",
+      "prompt": "Name something you can do with your mouth besides eating",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Talk",
+          "count": 165,
+          "aliases": [
+            "talking",
+            "speak",
+            "speaking",
+            "speech",
+            "chat",
+            "chatting",
+            "communicate",
+            "converse",
+            "conversation",
+            "say words",
+            "give a speech",
+            "public speaking",
+            "make a phone call",
+            "pronounce words"
+          ]
+        },
+        {
+          "text": "Kiss",
+          "count": 104,
+          "aliases": [
+            "kissing",
+            "smooch",
+            "smooching",
+            "make out",
+            "making out",
+            "french kiss",
+            "peck",
+            "blow a kiss",
+            "blow kisses"
+          ]
+        },
+        {
+          "text": "Sing",
+          "count": 83,
+          "aliases": [
+            "singing",
+            "sing a song",
+            "sing songs",
+            "chant",
+            "chanting",
+            "karaoke",
+            "throat singing"
+          ]
+        },
+        {
+          "text": "Whistle",
+          "count": 52,
+          "aliases": [
+            "whistling",
+            "wolf whistle",
+            "blow a whistle"
+          ]
+        },
+        {
+          "text": "Smile",
+          "count": 48,
+          "aliases": [
+            "smiling",
+            "grin",
+            "grinning"
+          ]
+        },
+        {
+          "text": "Breathe",
+          "count": 40,
+          "aliases": [
+            "breathing",
+            "breath",
+            "mouth breathing",
+            "inhale",
+            "exhale",
+            "hold your breath",
+            "hold my breath"
+          ]
+        },
+        {
+          "text": "Drink",
+          "count": 35,
+          "aliases": [
+            "drinking",
+            "sip",
+            "sipping",
+            "slurp",
+            "drink water"
+          ]
+        },
+        {
+          "text": "Laugh",
+          "count": 21,
+          "aliases": [
+            "laughing",
+            "giggle",
+            "giggling",
+            "chuckle",
+            "cackle"
+          ]
+        },
+        {
+          "text": "Spit",
+          "count": 17,
+          "aliases": [
+            "spitting",
+            "spit seeds",
+            "hock a loogie",
+            "loogie",
+            "spit take",
+            "loogies"
+          ]
+        },
+        {
+          "text": "Play an instrument",
+          "count": 17,
+          "aliases": [
+            "play trumpet",
+            "play the trumpet",
+            "trumpet",
+            "harmonica",
+            "play harmonica",
+            "flute",
+            "play the flute",
+            "saxophone",
+            "play saxophone",
+            "clarinet",
+            "kazoo",
+            "play kazoo",
+            "wind instrument",
+            "play a wind instrument",
+            "tuba",
+            "trombone",
+            "recorder",
+            "bagpipes",
+            "didgeridoo"
+          ]
+        },
+        {
+          "text": "Yawn",
+          "count": 15,
+          "aliases": [
+            "yawning"
+          ]
+        },
+        {
+          "text": "Lick",
+          "count": 14,
+          "aliases": [
+            "licking",
+            "lick your lips",
+            "lick lips",
+            "lick a stamp",
+            "lick an envelope",
+            "lick my lips"
+          ]
+        },
+        {
+          "text": "Chew gum",
+          "count": 13,
+          "aliases": [
+            "chewing gum",
+            "chew",
+            "chewing",
+            "gum"
+          ]
+        },
+        {
+          "text": "Blow bubbles",
+          "count": 13,
+          "aliases": [
+            "bubbles",
+            "blowing bubbles",
+            "blow a bubble",
+            "bubble gum bubbles"
+          ]
+        },
+        {
+          "text": "Hum",
+          "count": 13,
+          "aliases": [
+            "humming"
+          ]
+        },
+        {
+          "text": "Bite",
+          "count": 13,
+          "aliases": [
+            "biting",
+            "bite your lip",
+            "bite lip",
+            "bite my lip"
+          ]
+        },
+        {
+          "text": "Smoke",
+          "count": 13,
+          "aliases": [
+            "smoking",
+            "vape",
+            "vaping",
+            "smoke a cigarette",
+            "smoke a pipe",
+            "hookah",
+            "smoke rings",
+            "blow smoke rings"
+          ]
+        },
+        {
+          "text": "Blow",
+          "count": 13,
+          "aliases": [
+            "blowing",
+            "blow out candles",
+            "blowing out candles",
+            "blow air",
+            "blow on food"
+          ]
+        },
+        {
+          "text": "Yell",
+          "count": 12,
+          "aliases": [
+            "yelling",
+            "shout",
+            "shouting",
+            "holler",
+            "hollering",
+            "cheer",
+            "cheering",
+            "boo",
+            "booing"
+          ]
+        },
+        {
+          "text": "Taste",
+          "count": 12,
+          "aliases": [
+            "tasting",
+            "taste wine",
+            "wine tasting"
+          ]
+        },
+        {
+          "text": "Burp",
+          "count": 12,
+          "aliases": [
+            "burping",
+            "belch",
+            "belching"
+          ]
+        },
+        {
+          "text": "Stick out your tongue",
+          "count": 10,
+          "aliases": [
+            "stick tongue out",
+            "stick out tongue",
+            "tongue out",
+            "sticking tongue out",
+            "stick out my tongue"
+          ]
+        },
+        {
+          "text": "Scream",
+          "count": 10,
+          "aliases": [
+            "screaming",
+            "shriek"
+          ]
+        },
+        {
+          "text": "Whisper",
+          "count": 10,
+          "aliases": [
+            "whispering"
+          ]
+        },
+        {
+          "text": "Blow up a balloon",
+          "count": 10,
+          "aliases": [
+            "inflate a balloon",
+            "balloon",
+            "blow up balloons",
+            "blowing up balloons",
+            "inflate",
+            "inflate a pool float",
+            "blow up a pool float"
+          ]
+        },
+        {
+          "text": "Grind your teeth",
+          "count": 10,
+          "aliases": [
+            "grind teeth",
+            "grinding",
+            "teeth grinding",
+            "grinding teeth",
+            "bruxism",
+            "clench",
+            "clenching",
+            "clench teeth",
+            "clench your jaw",
+            "grind my teeth",
+            "clench my jaw"
+          ]
+        },
+        {
+          "text": "Cough",
+          "count": 8,
+          "aliases": [
+            "coughing"
+          ]
+        },
+        {
+          "text": "Gargle",
+          "count": 8,
+          "aliases": [
+            "gargling"
+          ]
+        },
+        {
+          "text": "Beatbox",
+          "count": 8,
+          "aliases": [
+            "beatboxing",
+            "beat box",
+            "beat boxing",
+            "human beatbox"
+          ]
+        },
+        {
+          "text": "Suck",
+          "count": 8,
+          "aliases": [
+            "sucking",
+            "suck on a straw",
+            "use a straw",
+            "straw",
+            "suck on candy",
+            "suck a lollipop",
+            "pacifier",
+            "suck a pacifier",
+            "suck out venom"
+          ]
+        },
+        {
+          "text": "Swallow",
+          "count": 8,
+          "aliases": [
+            "swallowing",
+            "gulp",
+            "gulping",
+            "swallow pills"
+          ]
+        },
+        {
+          "text": "Snore",
+          "count": 8,
+          "aliases": [
+            "snoring"
+          ]
+        },
+        {
+          "text": "Bite your nails",
+          "count": 8,
+          "aliases": [
+            "bite nails",
+            "nail biting",
+            "biting nails",
+            "chew nails",
+            "chew your nails",
+            "bite my nails",
+            "chew my nails"
+          ]
+        },
+        {
+          "text": "Raspberry",
+          "count": 6,
+          "aliases": [
+            "blow a raspberry",
+            "blowing raspberries",
+            "zerbert",
+            "blow raspberries",
+            "pfft",
+            "lip trill",
+            "buzz your lips",
+            "lip buzz",
+            "buzz my lips"
+          ]
+        },
+        {
+          "text": "Pout",
+          "count": 6,
+          "aliases": [
+            "pouting"
+          ]
+        },
+        {
+          "text": "Frown",
+          "count": 6,
+          "aliases": [
+            "frowning"
+          ]
+        },
+        {
+          "text": "Rap",
+          "count": 6,
+          "aliases": [
+            "rapping",
+            "freestyle"
+          ]
+        },
+        {
+          "text": "Rinse",
+          "count": 6,
+          "aliases": [
+            "rinsing",
+            "swish",
+            "swishing",
+            "rinse your mouth",
+            "use mouthwash",
+            "mouthwash",
+            "rinse my mouth"
+          ]
+        },
+        {
+          "text": "Vomit",
+          "count": 6,
+          "aliases": [
+            "vomiting",
+            "throw up",
+            "throwing up",
+            "puke",
+            "puking",
+            "barf",
+            "barfing"
+          ]
+        },
+        {
+          "text": "Roll your tongue",
+          "count": 6,
+          "aliases": [
+            "roll tongue",
+            "tongue roll",
+            "tongue rolling",
+            "curl your tongue",
+            "taco tongue",
+            "roll your rs",
+            "trill your rs",
+            "roll my tongue",
+            "curl my tongue",
+            "roll my rs",
+            "trill my rs"
+          ]
+        },
+        {
+          "text": "Drool",
+          "count": 6,
+          "aliases": [
+            "drooling",
+            "slobber",
+            "slobbering",
+            "salivate",
+            "salivating"
+          ]
+        },
+        {
+          "text": "Make noise",
+          "count": 6,
+          "aliases": [
+            "noise",
+            "make sounds",
+            "sounds",
+            "make a sound"
+          ]
+        },
+        {
+          "text": "CPR",
+          "count": 6,
+          "aliases": [
+            "mouth to mouth",
+            "rescue breathing",
+            "give cpr",
+            "rescue breaths"
+          ]
+        },
+        {
+          "text": "Suck your thumb",
+          "count": 6,
+          "aliases": [
+            "thumb sucking",
+            "suck thumb",
+            "thumbsucking",
+            "sucking thumb",
+            "suck my thumb"
+          ]
+        },
+        {
+          "text": "Brush your teeth",
+          "count": 5,
+          "aliases": [
+            "brush teeth",
+            "brushing",
+            "brushing teeth",
+            "brush",
+            "floss",
+            "flossing",
+            "brush my teeth"
+          ]
+        },
+        {
+          "text": "Make faces",
+          "count": 5,
+          "aliases": [
+            "make a face",
+            "funny faces",
+            "pull faces",
+            "pull a face",
+            "making faces"
+          ]
+        },
+        {
+          "text": "Tie a cherry stem",
+          "count": 5,
+          "aliases": [
+            "cherry stem",
+            "tie a cherry stem in a knot",
+            "tie cherry stems",
+            "knot a cherry stem"
+          ]
+        },
+        {
+          "text": "Swear",
+          "count": 5,
+          "aliases": [
+            "swearing",
+            "curse",
+            "cursing",
+            "cuss",
+            "cussing",
+            "say bad words"
+          ]
+        },
+        {
+          "text": "Sigh",
+          "count": 4,
+          "aliases": [
+            "sighing"
+          ]
+        },
+        {
+          "text": "Lie",
+          "count": 4,
+          "aliases": [
+            "lying",
+            "tell lies",
+            "tell a lie",
+            "fib",
+            "lies",
+            "tell lie"
+          ]
+        },
+        {
+          "text": "Lip sync",
+          "count": 4,
+          "aliases": [
+            "lip syncing",
+            "lipsync",
+            "mouth the words",
+            "mouthing words"
+          ]
+        },
+        {
+          "text": "Smirk",
+          "count": 4,
+          "aliases": [
+            "smirking"
+          ]
+        },
+        {
+          "text": "Pucker",
+          "count": 4,
+          "aliases": [
+            "puckering",
+            "pucker up",
+            "duck face",
+            "duckface",
+            "fish face",
+            "make a fish face"
+          ]
+        },
+        {
+          "text": "Hiccup",
+          "count": 4,
+          "aliases": [
+            "hiccupping",
+            "hiccough"
+          ]
+        },
+        {
+          "text": "Click your tongue",
+          "count": 4,
+          "aliases": [
+            "click tongue",
+            "tongue click",
+            "clicking",
+            "cluck",
+            "tsk",
+            "click my tongue"
+          ]
+        },
+        {
+          "text": "Hold things",
+          "count": 4,
+          "aliases": [
+            "hold something",
+            "carry things",
+            "carry",
+            "hold a pen",
+            "hold in your mouth",
+            "carry in mouth",
+            "third hand",
+            "hold in my mouth"
+          ]
+        },
+        {
+          "text": "Gasp",
+          "count": 3,
+          "aliases": [
+            "gasping"
+          ]
+        },
+        {
+          "text": "Moan",
+          "count": 3,
+          "aliases": [
+            "moaning",
+            "groan",
+            "groaning"
+          ]
+        },
+        {
+          "text": "Chatter your teeth",
+          "count": 3,
+          "aliases": [
+            "teeth chattering",
+            "chattering",
+            "chatter teeth",
+            "chatter my teeth"
+          ]
+        },
+        {
+          "text": "Puff your cheeks",
+          "count": 3,
+          "aliases": [
+            "puff cheeks",
+            "puff out cheeks",
+            "blow up cheeks",
+            "chipmunk cheeks",
+            "puff my cheeks"
+          ]
+        },
+        {
+          "text": "Fire breathing",
+          "count": 3,
+          "aliases": [
+            "breathe fire",
+            "fire eating",
+            "eat fire"
+          ]
+        },
+        {
+          "text": "Yodel",
+          "count": 3,
+          "aliases": [
+            "yodeling",
+            "yodelling"
+          ]
+        },
+        {
+          "text": "Grimace",
+          "count": 3,
+          "aliases": [
+            "grimacing"
+          ]
+        },
+        {
+          "text": "Argue",
+          "count": 3,
+          "aliases": [
+            "arguing",
+            "bicker",
+            "argue with someone",
+            "debate",
+            "debating"
+          ]
+        },
+        {
+          "text": "Tell a joke",
+          "count": 3,
+          "aliases": [
+            "tell jokes",
+            "joke",
+            "joking"
+          ]
+        },
+        {
+          "text": "Open packages",
+          "count": 3,
+          "aliases": [
+            "rip open",
+            "tear open",
+            "open a bag",
+            "open things",
+            "tear tape",
+            "open a wrapper",
+            "open bottles",
+            "open a bottle",
+            "untie a knot",
+            "untie knots"
+          ]
+        },
+        {
+          "text": "Chew on a pen",
+          "count": 3,
+          "aliases": [
+            "chew pen",
+            "chew pencil",
+            "chew on a pencil",
+            "chewing pens"
+          ]
+        },
+        {
+          "text": "Say ah",
+          "count": 3,
+          "aliases": [
+            "say ahh",
+            "open wide",
+            "open your mouth",
+            "open mouth",
+            "open my mouth"
+          ]
+        },
+        {
+          "text": "Chew tobacco",
+          "count": 3,
+          "aliases": [
+            "chewing tobacco",
+            "dip",
+            "snuff",
+            "snus",
+            "nicotine pouch",
+            "zyn"
+          ]
+        },
+        {
+          "text": "Sneeze",
+          "count": 3,
+          "aliases": [
+            "sneezing"
+          ]
+        },
+        {
+          "text": "Pant",
+          "count": 2,
+          "aliases": [
+            "panting"
+          ]
+        },
+        {
+          "text": "Gag",
+          "count": 2,
+          "aliases": [
+            "gagging"
+          ]
+        },
+        {
+          "text": "Growl",
+          "count": 2,
+          "aliases": [
+            "growling"
+          ]
+        },
+        {
+          "text": "Hiss",
+          "count": 2,
+          "aliases": [
+            "hissing"
+          ]
+        },
+        {
+          "text": "Gossip",
+          "count": 2,
+          "aliases": [
+            "gossiping"
+          ]
+        },
+        {
+          "text": "Swallow a sword",
+          "count": 2,
+          "aliases": [
+            "sword swallowing",
+            "swallow swords"
+          ]
+        },
+        {
+          "text": "Pop your cheek",
+          "count": 2,
+          "aliases": [
+            "cheek pop",
+            "mouth pop",
+            "popping sound",
+            "pop",
+            "pop my cheek"
+          ]
+        },
+        {
+          "text": "Paint with your mouth",
+          "count": 2,
+          "aliases": [
+            "mouth painting",
+            "paint",
+            "draw with your mouth",
+            "mouth stick",
+            "use a mouth stick",
+            "type with your mouth",
+            "paint with my mouth",
+            "draw with my mouth",
+            "type with my mouth"
+          ]
+        },
+        {
+          "text": "Talk back",
+          "count": 2,
+          "aliases": [
+            "sass",
+            "mouth off",
+            "backtalk",
+            "back talk",
+            "sassing"
+          ]
+        },
+        {
+          "text": "Bare your teeth",
+          "count": 2,
+          "aliases": [
+            "snarl",
+            "snarling",
+            "show your teeth",
+            "show teeth",
+            "bare my teeth",
+            "show my teeth"
+          ]
+        },
+        {
+          "text": "Do impressions",
+          "count": 2,
+          "aliases": [
+            "impressions",
+            "impersonate",
+            "mimic",
+            "do voices",
+            "voice acting"
+          ]
+        },
+        {
+          "text": "Smack your lips",
+          "count": 2,
+          "aliases": [
+            "smack lips",
+            "lip smack",
+            "lip smacking",
+            "smacking",
+            "smack my lips"
+          ]
+        },
+        {
+          "text": "Blow glass",
+          "count": 2,
+          "aliases": [
+            "glassblowing",
+            "glass blowing"
+          ]
+        },
+        {
+          "text": "Tell a story",
+          "count": 2,
+          "aliases": [
+            "tell stories",
+            "storytelling"
+          ]
+        },
+        {
+          "text": "Flirt",
+          "count": 2,
+          "aliases": [
+            "flirting"
+          ]
+        },
+        {
+          "text": "Mumble",
+          "count": 2,
+          "aliases": [
+            "mumbling",
+            "mutter",
+            "muttering"
+          ]
+        },
+        {
+          "text": "Clear your throat",
+          "count": 2,
+          "aliases": [
+            "clear throat",
+            "throat clearing",
+            "ahem",
+            "clear my throat"
+          ]
+        },
+        {
+          "text": "Chew ice",
+          "count": 2,
+          "aliases": [
+            "chewing ice",
+            "crunch ice"
+          ]
+        },
+        {
+          "text": "Hold a thermometer",
+          "count": 2,
+          "aliases": [
+            "take your temperature",
+            "take temperature",
+            "oral thermometer",
+            "thermometer",
+            "take my temperature"
+          ]
+        },
+        {
+          "text": "Pray",
+          "count": 1,
+          "aliases": [
+            "praying",
+            "recite",
+            "recite a prayer"
+          ]
+        },
+        {
+          "text": "Read aloud",
+          "count": 1,
+          "aliases": [
+            "read out loud",
+            "read out loud to someone"
+          ]
+        },
+        {
+          "text": "Sneer",
+          "count": 1,
+          "aliases": [
+            "sneering"
+          ]
+        },
+        {
+          "text": "Bark",
+          "count": 1,
+          "aliases": [
+            "barking",
+            "howl",
+            "howling",
+            "meow",
+            "animal noises",
+            "animal sounds",
+            "moo",
+            "oink",
+            "quack"
+          ]
+        },
+        {
+          "text": "Blow darts",
+          "count": 1,
+          "aliases": [
+            "blowgun",
+            "blowpipe",
+            "blow dart",
+            "pea shooter",
+            "peashooter",
+            "spitball",
+            "spitballs",
+            "spit wad"
+          ]
+        },
+        {
+          "text": "Shush",
+          "count": 1,
+          "aliases": [
+            "shushing",
+            "shh",
+            "hush"
+          ]
+        },
+        {
+          "text": "Siphon",
+          "count": 1,
+          "aliases": [
+            "siphon gas",
+            "siphoning"
+          ]
+        },
+        {
+          "text": "Ventriloquism",
+          "count": 1,
+          "aliases": [
+            "ventriloquist",
+            "throw your voice",
+            "throw my voice"
+          ]
+        },
+        {
+          "text": "Say a tongue twister",
+          "count": 1,
+          "aliases": [
+            "tongue twister",
+            "tongue twisters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p2",
+      "prompt": "Name a surgical suture material or suturing technique",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Silk",
+          "count": 271,
+          "aliases": [
+            "silk suture",
+            "black silk",
+            "braided silk",
+            "mersilk",
+            "perma-hand",
+            "silk thread"
+          ]
+        },
+        {
+          "text": "Vicryl",
+          "count": 140,
+          "aliases": [
+            "vicryl suture",
+            "polyglactin",
+            "polyglactin 910",
+            "coated vicryl",
+            "vycril",
+            "vicril",
+            "vicryl plus"
+          ]
+        },
+        {
+          "text": "Chromic gut",
+          "count": 80,
+          "aliases": [
+            "chromic",
+            "chromic catgut",
+            "chromic suture"
+          ]
+        },
+        {
+          "text": "Nylon",
+          "count": 60,
+          "aliases": [
+            "ethilon",
+            "monosof",
+            "nurolon",
+            "polyamide",
+            "nylon suture",
+            "supramid",
+            "dermalon"
+          ]
+        },
+        {
+          "text": "Simple interrupted",
+          "count": 55,
+          "aliases": [
+            "interrupted",
+            "interrupted suture",
+            "simple interrupted suture",
+            "single interrupted",
+            "interrupted stitch",
+            "interdental",
+            "interrupted interdental",
+            "simple loop",
+            "loop suture",
+            "simple loop suture"
+          ]
+        },
+        {
+          "text": "Absorbable",
+          "count": 45,
+          "aliases": [
+            "absorbable suture",
+            "resorbable",
+            "resorbable suture",
+            "dissolvable",
+            "dissolving stitches",
+            "dissolvable stitches",
+            "dissolving"
+          ]
+        },
+        {
+          "text": "Catgut",
+          "count": 35,
+          "aliases": [
+            "gut",
+            "cat gut",
+            "surgical gut",
+            "gut suture"
+          ]
+        },
+        {
+          "text": "Continuous",
+          "count": 30,
+          "aliases": [
+            "continuous suture",
+            "running",
+            "running suture",
+            "simple continuous",
+            "running stitch",
+            "continuous running"
+          ]
+        },
+        {
+          "text": "Polypropylene",
+          "count": 25,
+          "aliases": [
+            "prolene",
+            "surgipro",
+            "polypropylene suture",
+            "propylene",
+            "surgilene"
+          ]
+        },
+        {
+          "text": "Non-absorbable",
+          "count": 22,
+          "aliases": [
+            "nonabsorbable",
+            "non-resorbable",
+            "nonresorbable",
+            "permanent suture",
+            "non-dissolvable"
+          ]
+        },
+        {
+          "text": "Plain gut",
+          "count": 18,
+          "aliases": [
+            "plain",
+            "plain catgut",
+            "plain gut suture"
+          ]
+        },
+        {
+          "text": "Monocryl",
+          "count": 18,
+          "aliases": [
+            "poliglecaprone",
+            "poliglecaprone 25",
+            "monocryl suture",
+            "polyglecaprone",
+            "pgcl"
+          ]
+        },
+        {
+          "text": "PTFE",
+          "count": 16,
+          "aliases": [
+            "gore-tex",
+            "goretex",
+            "cytoplast",
+            "teflon",
+            "e-ptfe",
+            "eptfe",
+            "polytetrafluoroethylene",
+            "ptfe suture"
+          ]
+        },
+        {
+          "text": "Mattress",
+          "count": 14,
+          "aliases": [
+            "mattress suture",
+            "mattress stitch"
+          ]
+        },
+        {
+          "text": "Horizontal mattress",
+          "count": 12,
+          "aliases": [
+            "horizontal mattress suture",
+            "horizontal"
+          ]
+        },
+        {
+          "text": "Vertical mattress",
+          "count": 10,
+          "aliases": [
+            "vertical mattress suture",
+            "vertical"
+          ]
+        },
+        {
+          "text": "Figure-of-eight",
+          "count": 10,
+          "aliases": [
+            "figure 8",
+            "figure eight",
+            "figure of 8"
+          ]
+        },
+        {
+          "text": "PGA",
+          "count": 10,
+          "aliases": [
+            "polyglycolic acid",
+            "dexon",
+            "polyglycolide",
+            "pga suture",
+            "safil",
+            "polyglycolic"
+          ]
+        },
+        {
+          "text": "PDS",
+          "count": 10,
+          "aliases": [
+            "polydioxanone",
+            "pds ii",
+            "pds suture",
+            "pdo"
+          ]
+        },
+        {
+          "text": "Monofilament",
+          "count": 10,
+          "aliases": [
+            "monofilament suture",
+            "mono"
+          ]
+        },
+        {
+          "text": "Braided",
+          "count": 8,
+          "aliases": [
+            "braided suture",
+            "multifilament",
+            "multifilament suture",
+            "braid"
+          ]
+        },
+        {
+          "text": "Polyester",
+          "count": 7,
+          "aliases": [
+            "ethibond",
+            "mersilene",
+            "dacron",
+            "ti-cron",
+            "ticron",
+            "polyester suture",
+            "tevdek"
+          ]
+        },
+        {
+          "text": "Sling",
+          "count": 7,
+          "aliases": [
+            "sling suture",
+            "suspensory suture",
+            "double sling",
+            "suspensory sling",
+            "continuous sling",
+            "independent sling"
+          ]
+        },
+        {
+          "text": "Stainless steel wire",
+          "count": 7,
+          "aliases": [
+            "steel",
+            "stainless steel",
+            "wire",
+            "steel wire",
+            "surgical steel",
+            "surgical wire"
+          ]
+        },
+        {
+          "text": "Locking continuous",
+          "count": 6,
+          "aliases": [
+            "locking",
+            "locked",
+            "running locked",
+            "continuous locking",
+            "blanket stitch",
+            "baseball stitch",
+            "lock stitch",
+            "blanket"
+          ]
+        },
+        {
+          "text": "Subcuticular",
+          "count": 6,
+          "aliases": [
+            "subcuticular suture",
+            "intradermal",
+            "running subcuticular"
+          ]
+        },
+        {
+          "text": "Vicryl Rapide",
+          "count": 4,
+          "aliases": [
+            "vicryl rapid",
+            "rapide"
+          ]
+        },
+        {
+          "text": "Fast-absorbing gut",
+          "count": 4,
+          "aliases": [
+            "fast gut",
+            "fast absorbing",
+            "fast-absorbing plain gut"
+          ]
+        },
+        {
+          "text": "Synthetic",
+          "count": 4,
+          "aliases": [
+            "synthetic suture",
+            "synthetic absorbable"
+          ]
+        },
+        {
+          "text": "Natural",
+          "count": 3,
+          "aliases": [
+            "natural suture",
+            "natural fiber"
+          ]
+        },
+        {
+          "text": "Barbed",
+          "count": 3,
+          "aliases": [
+            "barbed suture",
+            "v-loc",
+            "vloc",
+            "quill",
+            "stratafix"
+          ]
+        },
+        {
+          "text": "Purse-string",
+          "count": 3,
+          "aliases": [
+            "pursestring",
+            "purse-string suture"
+          ]
+        },
+        {
+          "text": "Criss-cross",
+          "count": 3,
+          "aliases": [
+            "crisscross",
+            "x suture",
+            "cross suture",
+            "figure x",
+            "x-stitch",
+            "cross mattress"
+          ]
+        },
+        {
+          "text": "Cotton",
+          "count": 2,
+          "aliases": [
+            "cotton suture"
+          ]
+        },
+        {
+          "text": "Linen",
+          "count": 2,
+          "aliases": [
+            "linen thread"
+          ]
+        },
+        {
+          "text": "Collagen",
+          "count": 2,
+          "aliases": [
+            "collagen suture"
+          ]
+        },
+        {
+          "text": "Maxon",
+          "count": 2,
+          "aliases": [
+            "polyglyconate"
+          ]
+        },
+        {
+          "text": "Polysorb",
+          "count": 2,
+          "aliases": [
+            "lactomer"
+          ]
+        },
+        {
+          "text": "Periosteal",
+          "count": 2,
+          "aliases": [
+            "periosteal suture"
+          ]
+        },
+        {
+          "text": "Anchor",
+          "count": 2,
+          "aliases": [
+            "anchor suture",
+            "anchoring suture"
+          ]
+        },
+        {
+          "text": "Buried",
+          "count": 2,
+          "aliases": [
+            "buried suture",
+            "deep suture",
+            "buried interrupted"
+          ]
+        },
+        {
+          "text": "Biosyn",
+          "count": 1,
+          "aliases": [
+            "glycomer 631"
+          ]
+        },
+        {
+          "text": "Caprosyn",
+          "count": 1,
+          "aliases": [
+            "polyglytone 6211"
+          ]
+        },
+        {
+          "text": "Novafil",
+          "count": 1,
+          "aliases": [
+            "polybutester"
+          ]
+        },
+        {
+          "text": "Laurell-Gottlow",
+          "count": 1,
+          "aliases": [
+            "modified mattress"
+          ]
+        },
+        {
+          "text": "Horsehair",
+          "count": 1,
+          "aliases": [
+            "horse hair",
+            "horsehair suture"
+          ]
+        },
+        {
+          "text": "Kangaroo tendon",
+          "count": 1,
+          "aliases": [
+            "kangaroo"
+          ]
+        },
+        {
+          "text": "Retention suture",
+          "count": 1,
+          "aliases": [
+            "retention",
+            "tension suture"
+          ]
+        },
+        {
+          "text": "Corner stitch",
+          "count": 1,
+          "aliases": [
+            "corner suture",
+            "half-buried horizontal mattress",
+            "half buried mattress"
+          ]
+        },
+        {
+          "text": "PVDF",
+          "count": 1,
+          "aliases": [
+            "polyvinylidene fluoride"
+          ]
+        },
+        {
+          "text": "Stay suture",
+          "count": 1,
+          "aliases": [
+            "traction suture",
+            "holding suture",
+            "stay stitch"
+          ]
+        },
+        {
+          "text": "Polyethylene",
+          "count": 1,
+          "aliases": [
+            "uhmwpe",
+            "fiberwire",
+            "ultra high molecular weight polyethylene"
+          ]
+        },
+        {
+          "text": "Monosyn",
+          "count": 1,
+          "aliases": [
+            "glyconate"
+          ]
+        },
+        {
+          "text": "Lembert",
+          "count": 1,
+          "aliases": [
+            "lembert suture"
+          ]
+        },
+        {
+          "text": "Connell",
+          "count": 1,
+          "aliases": [
+            "connell suture"
+          ]
+        },
+        {
+          "text": "Pulley suture",
+          "count": 1,
+          "aliases": [
+            "pulley",
+            "far-near-near-far"
+          ]
+        },
+        {
+          "text": "Surgeon's knot",
+          "count": 3,
+          "aliases": [
+            "surgeons knot",
+            "surgical knot"
+          ]
+        },
+        {
+          "text": "Square knot",
+          "count": 2,
+          "aliases": [
+            "reef knot"
+          ]
+        },
+        {
+          "text": "Instrument tie",
+          "count": 2,
+          "aliases": [
+            "instrument knot",
+            "instrument tied knot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p3",
+      "prompt": "Name something in a first aid kit",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Bandages",
+          "count": 244,
+          "aliases": [
+            "band-aid",
+            "bandaid",
+            "plaster",
+            "adhesive bandage",
+            "sticking plaster",
+            "bandaide",
+            "bandage strips",
+            "fabric bandages",
+            "knuckle bandages",
+            "fingertip bandages"
+          ]
+        },
+        {
+          "text": "Gauze",
+          "count": 80,
+          "aliases": [
+            "gauze pad",
+            "gauze roll",
+            "gauze sponge",
+            "gause",
+            "guaze",
+            "roller gauze",
+            "roller bandage",
+            "conforming bandage",
+            "kling",
+            "4x4",
+            "4x4 gauze",
+            "gauzes"
+          ]
+        },
+        {
+          "text": "Antibiotic ointment",
+          "count": 65,
+          "aliases": [
+            "neosporin",
+            "polysporin",
+            "triple antibiotic",
+            "bacitracin",
+            "antibiotic cream",
+            "ointment",
+            "antiseptic cream",
+            "neosporine"
+          ]
+        },
+        {
+          "text": "Alcohol wipes",
+          "count": 50,
+          "aliases": [
+            "alcohol pads",
+            "alcohol prep pads",
+            "alcohol swabs",
+            "alcohol prep",
+            "prep pads"
+          ]
+        },
+        {
+          "text": "Medical tape",
+          "count": 40,
+          "aliases": [
+            "tape",
+            "adhesive tape",
+            "surgical tape",
+            "first aid tape",
+            "micropore",
+            "athletic tape",
+            "duct tape"
+          ]
+        },
+        {
+          "text": "Scissors",
+          "count": 35,
+          "aliases": [
+            "bandage scissors"
+          ]
+        },
+        {
+          "text": "Tweezers",
+          "count": 35,
+          "aliases": [
+            "splinter remover",
+            "forceps",
+            "tick remover",
+            "tick key"
+          ]
+        },
+        {
+          "text": "Antiseptic wipes",
+          "count": 30,
+          "aliases": [
+            "antiseptic",
+            "antiseptic towelettes",
+            "bzk wipes",
+            "wipes",
+            "cleansing wipes",
+            "disinfectant",
+            "disinfectant wipes",
+            "chlorhexidine",
+            "hibiclens"
+          ]
+        },
+        {
+          "text": "Gloves",
+          "count": 30,
+          "aliases": [
+            "latex gloves",
+            "nitrile gloves",
+            "disposable gloves",
+            "medical gloves",
+            "rubber gloves"
+          ]
+        },
+        {
+          "text": "Cold pack",
+          "count": 25,
+          "aliases": [
+            "ice pack",
+            "instant cold pack",
+            "cold compress",
+            "instant ice pack",
+            "freeze spray",
+            "cold spray"
+          ]
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "count": 22,
+          "aliases": [
+            "peroxide",
+            "h2o2"
+          ]
+        },
+        {
+          "text": "Elastic bandage",
+          "count": 20,
+          "aliases": [
+            "ace bandage",
+            "ace wrap",
+            "compression bandage",
+            "elastic wrap",
+            "ace",
+            "crepe bandage"
+          ]
+        },
+        {
+          "text": "Rubbing alcohol",
+          "count": 18,
+          "aliases": [
+            "isopropyl alcohol",
+            "alcohol",
+            "isopropyl"
+          ]
+        },
+        {
+          "text": "Aspirin",
+          "count": 15,
+          "aliases": [
+            "asprin",
+            "bayer"
+          ]
+        },
+        {
+          "text": "Ibuprofen",
+          "count": 15,
+          "aliases": [
+            "advil",
+            "motrin",
+            "nurofen"
+          ]
+        },
+        {
+          "text": "Thermometer",
+          "count": 15,
+          "aliases": [
+            "digital thermometer"
+          ]
+        },
+        {
+          "text": "Cotton balls",
+          "count": 15,
+          "aliases": [
+            "cotton",
+            "cotton pads",
+            "cotton wool",
+            "cotton rolls"
+          ]
+        },
+        {
+          "text": "Pain reliever",
+          "count": 12,
+          "aliases": [
+            "painkiller",
+            "pain killers",
+            "pain medicine",
+            "pain meds",
+            "pain pills",
+            "meds",
+            "medicine",
+            "medication"
+          ]
+        },
+        {
+          "text": "Acetaminophen",
+          "count": 12,
+          "aliases": [
+            "tylenol",
+            "paracetamol",
+            "acetaminophin",
+            "panadol"
+          ]
+        },
+        {
+          "text": "Splint",
+          "count": 10,
+          "aliases": [
+            "finger splint",
+            "sam splint"
+          ]
+        },
+        {
+          "text": "Triangular bandage",
+          "count": 10,
+          "aliases": [
+            "sling",
+            "arm sling",
+            "triangle bandage"
+          ]
+        },
+        {
+          "text": "Safety pins",
+          "count": 10,
+          "aliases": [
+            "pins",
+            "bandage clips"
+          ]
+        },
+        {
+          "text": "Hand sanitizer",
+          "count": 10,
+          "aliases": [
+            "sanitizer",
+            "purell",
+            "hand sanitiser",
+            "hand gel"
+          ]
+        },
+        {
+          "text": "Antihistamine",
+          "count": 10,
+          "aliases": [
+            "benadryl",
+            "diphenhydramine",
+            "allergy medicine",
+            "allergy pills",
+            "claritin",
+            "zyrtec",
+            "loratadine",
+            "cetirizine",
+            "allegra"
+          ]
+        },
+        {
+          "text": "Dressings",
+          "count": 10,
+          "aliases": [
+            "wound dressing",
+            "sterile dressing",
+            "sterile pads",
+            "non-stick pads",
+            "telfa",
+            "telfa pad",
+            "abd pad",
+            "dressing pads",
+            "trauma pad",
+            "tegaderm",
+            "transparent dressing",
+            "israeli bandage",
+            "emergency bandage",
+            "pressure dressing",
+            "pressure bandage"
+          ]
+        },
+        {
+          "text": "Cotton swabs",
+          "count": 10,
+          "aliases": [
+            "q-tips",
+            "qtips",
+            "cotton buds",
+            "swabs",
+            "cotton tip applicators"
+          ]
+        },
+        {
+          "text": "Hydrocortisone cream",
+          "count": 10,
+          "aliases": [
+            "hydrocortisone",
+            "anti-itch cream",
+            "cortisone cream",
+            "cortizone",
+            "itch cream"
+          ]
+        },
+        {
+          "text": "CPR mask",
+          "count": 8,
+          "aliases": [
+            "cpr face shield",
+            "face shield",
+            "pocket mask",
+            "rescue mask",
+            "cpr shield",
+            "breathing barrier"
+          ]
+        },
+        {
+          "text": "Burn cream",
+          "count": 8,
+          "aliases": [
+            "burn gel",
+            "burn ointment",
+            "burn spray",
+            "water-jel",
+            "burn dressing"
+          ]
+        },
+        {
+          "text": "Tourniquet",
+          "count": 8,
+          "aliases": [
+            "cat tourniquet"
+          ]
+        },
+        {
+          "text": "EpiPen",
+          "count": 8,
+          "aliases": [
+            "epi pen",
+            "epinephrine",
+            "epinephrine auto-injector",
+            "auto-injector"
+          ]
+        },
+        {
+          "text": "Butterfly bandages",
+          "count": 6,
+          "aliases": [
+            "butterfly strips",
+            "steri-strips",
+            "wound closure strips",
+            "butterfly closures",
+            "butterfly"
+          ]
+        },
+        {
+          "text": "Eyewash",
+          "count": 6,
+          "aliases": [
+            "eye wash",
+            "saline eye wash",
+            "eye rinse",
+            "eyewash solution"
+          ]
+        },
+        {
+          "text": "Emergency blanket",
+          "count": 6,
+          "aliases": [
+            "space blanket",
+            "mylar blanket",
+            "thermal blanket",
+            "foil blanket",
+            "blanket"
+          ]
+        },
+        {
+          "text": "Iodine",
+          "count": 6,
+          "aliases": [
+            "povidone-iodine",
+            "betadine"
+          ]
+        },
+        {
+          "text": "Flashlight",
+          "count": 5,
+          "aliases": [
+            "penlight",
+            "torch",
+            "pen light",
+            "light"
+          ]
+        },
+        {
+          "text": "First aid manual",
+          "count": 5,
+          "aliases": [
+            "first aid guide",
+            "manual",
+            "booklet",
+            "first aid book",
+            "instructions",
+            "instruction booklet",
+            "guide"
+          ]
+        },
+        {
+          "text": "Aloe vera",
+          "count": 5,
+          "aliases": [
+            "aloe",
+            "aloe gel"
+          ]
+        },
+        {
+          "text": "Saline",
+          "count": 4,
+          "aliases": [
+            "saline solution",
+            "saline wash",
+            "wound wash",
+            "sterile water"
+          ]
+        },
+        {
+          "text": "Moleskin",
+          "count": 4,
+          "aliases": [
+            "blister pads",
+            "blister bandages",
+            "blister plasters",
+            "compeed"
+          ]
+        },
+        {
+          "text": "Petroleum jelly",
+          "count": 4,
+          "aliases": [
+            "vaseline",
+            "petrolatum"
+          ]
+        },
+        {
+          "text": "Face mask",
+          "count": 4,
+          "aliases": [
+            "mask",
+            "surgical mask"
+          ]
+        },
+        {
+          "text": "Tongue depressors",
+          "count": 3,
+          "aliases": [
+            "popsicle sticks",
+            "tongue blade"
+          ]
+        },
+        {
+          "text": "Instant heat pack",
+          "count": 3,
+          "aliases": [
+            "heat pack",
+            "hand warmers",
+            "hot pack"
+          ]
+        },
+        {
+          "text": "Calamine lotion",
+          "count": 3,
+          "aliases": [
+            "calamine"
+          ]
+        },
+        {
+          "text": "Hemostatic gauze",
+          "count": 3,
+          "aliases": [
+            "quikclot",
+            "quick clot",
+            "celox",
+            "clotting powder",
+            "blood clotting gauze"
+          ]
+        },
+        {
+          "text": "Antiseptic spray",
+          "count": 3,
+          "aliases": [
+            "bactine"
+          ]
+        },
+        {
+          "text": "Sting relief",
+          "count": 3,
+          "aliases": [
+            "sting swabs",
+            "bite and sting wipes",
+            "after bite",
+            "afterbite",
+            "sting wipes"
+          ]
+        },
+        {
+          "text": "Glucose tablets",
+          "count": 3,
+          "aliases": [
+            "glucose gel",
+            "glucose tabs",
+            "sugar tablets",
+            "dextrose"
+          ]
+        },
+        {
+          "text": "Whistle",
+          "count": 3,
+          "aliases": [
+            "emergency whistle"
+          ]
+        },
+        {
+          "text": "Eye pad",
+          "count": 3,
+          "aliases": [
+            "eye patch",
+            "eye shield"
+          ]
+        },
+        {
+          "text": "Trauma shears",
+          "count": 2,
+          "aliases": [
+            "shears",
+            "ems shears",
+            "paramedic shears"
+          ]
+        },
+        {
+          "text": "Liquid bandage",
+          "count": 2,
+          "aliases": [
+            "new-skin",
+            "skin glue",
+            "liquid skin",
+            "dermabond",
+            "spray bandage"
+          ]
+        },
+        {
+          "text": "Ammonia inhalants",
+          "count": 2,
+          "aliases": [
+            "smelling salts",
+            "ammonia",
+            "ammonia capsules"
+          ]
+        },
+        {
+          "text": "Eye drops",
+          "count": 2,
+          "aliases": [
+            "eyedrops",
+            "visine"
+          ]
+        },
+        {
+          "text": "Antacid",
+          "count": 2,
+          "aliases": [
+            "tums",
+            "pepto",
+            "pepto-bismol"
+          ]
+        },
+        {
+          "text": "Naloxone",
+          "count": 2,
+          "aliases": [
+            "narcan"
+          ]
+        },
+        {
+          "text": "Sunscreen",
+          "count": 2,
+          "aliases": [
+            "sunblock"
+          ]
+        },
+        {
+          "text": "Irrigation syringe",
+          "count": 2,
+          "aliases": [
+            "syringe",
+            "bulb syringe",
+            "irrigation"
+          ]
+        },
+        {
+          "text": "Sewing needle",
+          "count": 2,
+          "aliases": [
+            "needle"
+          ]
+        },
+        {
+          "text": "Cough drops",
+          "count": 2,
+          "aliases": [
+            "throat lozenges",
+            "lozenges",
+            "halls",
+            "cough lozenges"
+          ]
+        },
+        {
+          "text": "Antidiarrheal",
+          "count": 2,
+          "aliases": [
+            "imodium",
+            "loperamide",
+            "anti-diarrheal",
+            "diarrhea medicine"
+          ]
+        },
+        {
+          "text": "Naproxen",
+          "count": 2,
+          "aliases": [
+            "aleve",
+            "naprosyn"
+          ]
+        },
+        {
+          "text": "Numbing gel",
+          "count": 2,
+          "aliases": [
+            "benzocaine",
+            "orajel",
+            "anbesol",
+            "lidocaine",
+            "lidocaine cream",
+            "topical anesthetic"
+          ]
+        },
+        {
+          "text": "Stethoscope",
+          "count": 2
+        },
+        {
+          "text": "Cohesive bandage",
+          "count": 2,
+          "aliases": [
+            "coban",
+            "self-adhesive wrap",
+            "vet wrap",
+            "self adherent wrap",
+            "cohesive wrap"
+          ]
+        },
+        {
+          "text": "Finger cots",
+          "count": 1
+        },
+        {
+          "text": "Snake bite kit",
+          "count": 1,
+          "aliases": [
+            "snakebite kit",
+            "venom extractor"
+          ]
+        },
+        {
+          "text": "Activated charcoal",
+          "count": 1,
+          "aliases": [
+            "charcoal"
+          ]
+        },
+        {
+          "text": "Syrup of ipecac",
+          "count": 1,
+          "aliases": [
+            "ipecac"
+          ]
+        },
+        {
+          "text": "Oral rehydration salts",
+          "count": 1,
+          "aliases": [
+            "ors",
+            "electrolyte packets",
+            "rehydration salts"
+          ]
+        },
+        {
+          "text": "Magnifying glass",
+          "count": 1,
+          "aliases": [
+            "magnifier"
+          ]
+        },
+        {
+          "text": "Insect repellent",
+          "count": 1,
+          "aliases": [
+            "bug spray",
+            "bug repellent",
+            "deet",
+            "mosquito repellent"
+          ]
+        },
+        {
+          "text": "Lip balm",
+          "count": 1,
+          "aliases": [
+            "chapstick",
+            "chap stick"
+          ]
+        },
+        {
+          "text": "Notepad",
+          "count": 1,
+          "aliases": [
+            "pen",
+            "paper",
+            "pencil",
+            "notebook"
+          ]
+        },
+        {
+          "text": "Biohazard bag",
+          "count": 1,
+          "aliases": [
+            "plastic bag",
+            "ziploc bag",
+            "waste bag",
+            "zip bags"
+          ]
+        },
+        {
+          "text": "Blood pressure cuff",
+          "count": 1,
+          "aliases": [
+            "bp cuff",
+            "sphygmomanometer"
+          ]
+        },
+        {
+          "text": "Pulse oximeter",
+          "count": 1,
+          "aliases": [
+            "pulse ox",
+            "oximeter"
+          ]
+        },
+        {
+          "text": "Scalpel",
+          "count": 1,
+          "aliases": [
+            "razor blade",
+            "blade"
+          ]
+        },
+        {
+          "text": "Suture kit",
+          "count": 1,
+          "aliases": [
+            "sutures",
+            "stitches",
+            "skin stapler"
+          ]
+        },
+        {
+          "text": "Cervical collar",
+          "count": 1,
+          "aliases": [
+            "c-collar",
+            "neck brace"
+          ]
+        },
+        {
+          "text": "Chest seal",
+          "count": 1,
+          "aliases": [
+            "vented chest seal"
+          ]
+        },
+        {
+          "text": "Airway",
+          "count": 1,
+          "aliases": [
+            "oral airway",
+            "nasal airway",
+            "npa",
+            "opa",
+            "nasopharyngeal airway"
+          ]
+        },
+        {
+          "text": "Motion sickness pills",
+          "count": 1,
+          "aliases": [
+            "dramamine",
+            "meclizine",
+            "motion sickness"
+          ]
+        },
+        {
+          "text": "Clove oil",
+          "count": 1,
+          "aliases": [
+            "eugenol"
+          ]
+        },
+        {
+          "text": "Tooth preservation kit",
+          "count": 1,
+          "aliases": [
+            "save-a-tooth",
+            "save a tooth",
+            "tooth saver"
+          ]
+        },
+        {
+          "text": "Temporary filling",
+          "count": 1,
+          "aliases": [
+            "dentemp",
+            "temporary filling material",
+            "dental cement",
+            "dental first aid kit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p4",
+      "prompt": "Name a vital sign or lab value a dentist might check before treatment",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Blood pressure",
+          "count": 300,
+          "aliases": [
+            "bp",
+            "b p",
+            "blood pressure reading",
+            "systolic",
+            "diastolic",
+            "systolic blood pressure",
+            "diastolic blood pressure",
+            "bloodpressure",
+            "blood presure"
+          ]
+        },
+        {
+          "text": "Heart rate",
+          "count": 180,
+          "aliases": [
+            "pulse",
+            "hr",
+            "pulse rate",
+            "heartbeat",
+            "heart beat",
+            "beats per minute",
+            "bpm",
+            "heart rhythm"
+          ]
+        },
+        {
+          "text": "Temperature",
+          "count": 90,
+          "aliases": [
+            "temp",
+            "body temperature",
+            "fever",
+            "body temp"
+          ]
+        },
+        {
+          "text": "Oxygen saturation",
+          "count": 90,
+          "aliases": [
+            "o2 sat",
+            "spo2",
+            "pulse ox",
+            "pulse oximetry",
+            "oxygen level",
+            "sats",
+            "o2",
+            "oxygen",
+            "blood oxygen",
+            "sp02",
+            "pulse oximeter",
+            "o2 saturation",
+            "oxygen sat"
+          ]
+        },
+        {
+          "text": "Blood sugar",
+          "count": 65,
+          "aliases": [
+            "blood glucose",
+            "glucose",
+            "sugar level",
+            "blood sugar level",
+            "finger stick",
+            "fingerstick",
+            "glucose level",
+            "fasting glucose",
+            "blood glucose level",
+            "sugar"
+          ]
+        },
+        {
+          "text": "Respiratory rate",
+          "count": 50,
+          "aliases": [
+            "respiration",
+            "breathing rate",
+            "rr",
+            "resp rate",
+            "breaths per minute",
+            "respiration rate",
+            "breathing"
+          ]
+        },
+        {
+          "text": "INR",
+          "count": 35,
+          "aliases": [
+            "international normalized ratio",
+            "inr level"
+          ]
+        },
+        {
+          "text": "A1c",
+          "count": 34,
+          "aliases": [
+            "hba1c",
+            "hemoglobin a1c",
+            "haemoglobin a1c",
+            "glycated hemoglobin",
+            "glycosylated hemoglobin",
+            "a1c level",
+            "hgba1c",
+            "hemoglobin a1 c"
+          ]
+        },
+        {
+          "text": "Platelet count",
+          "count": 22,
+          "aliases": [
+            "platelets",
+            "plt",
+            "platelet level"
+          ]
+        },
+        {
+          "text": "Weight",
+          "count": 18,
+          "aliases": [
+            "body weight"
+          ]
+        },
+        {
+          "text": "CBC",
+          "count": 18,
+          "aliases": [
+            "complete blood count",
+            "blood count",
+            "full blood count",
+            "fbc"
+          ]
+        },
+        {
+          "text": "Prothrombin time",
+          "count": 8,
+          "aliases": [
+            "pt",
+            "pro time",
+            "protime",
+            "prothrombin",
+            "pt inr"
+          ]
+        },
+        {
+          "text": "Hemoglobin",
+          "count": 8,
+          "aliases": [
+            "hgb",
+            "hb",
+            "haemoglobin",
+            "hemoglobin level"
+          ]
+        },
+        {
+          "text": "PTT",
+          "count": 6,
+          "aliases": [
+            "aptt",
+            "partial thromboplastin time",
+            "activated partial thromboplastin time"
+          ]
+        },
+        {
+          "text": "BMI",
+          "count": 6,
+          "aliases": [
+            "body mass index"
+          ]
+        },
+        {
+          "text": "Pain scale",
+          "count": 6,
+          "aliases": [
+            "pain level",
+            "pain score",
+            "pain"
+          ]
+        },
+        {
+          "text": "Bleeding time",
+          "count": 6,
+          "aliases": [
+            "bleed time"
+          ]
+        },
+        {
+          "text": "White blood cell count",
+          "count": 6,
+          "aliases": [
+            "wbc",
+            "white count",
+            "white blood cells",
+            "wbc count",
+            "white cell count",
+            "leukocyte count",
+            "leukocytes"
+          ]
+        },
+        {
+          "text": "Height",
+          "count": 3
+        },
+        {
+          "text": "Neutrophil count",
+          "count": 3,
+          "aliases": [
+            "anc",
+            "absolute neutrophil count",
+            "neutrophils"
+          ]
+        },
+        {
+          "text": "Hematocrit",
+          "count": 3,
+          "aliases": [
+            "hct",
+            "haematocrit"
+          ]
+        },
+        {
+          "text": "Creatinine",
+          "count": 3,
+          "aliases": [
+            "serum creatinine",
+            "creatinine clearance"
+          ]
+        },
+        {
+          "text": "eGFR",
+          "count": 3,
+          "aliases": [
+            "gfr",
+            "glomerular filtration rate",
+            "kidney function"
+          ]
+        },
+        {
+          "text": "Liver function tests",
+          "count": 3,
+          "aliases": [
+            "lft",
+            "liver enzymes",
+            "alt",
+            "ast",
+            "liver function",
+            "liver panel"
+          ]
+        },
+        {
+          "text": "ECG",
+          "count": 3,
+          "aliases": [
+            "ekg",
+            "electrocardiogram",
+            "cardiac rhythm",
+            "ecg rhythm"
+          ]
+        },
+        {
+          "text": "End-tidal CO2",
+          "count": 2,
+          "aliases": [
+            "etco2",
+            "capnography",
+            "end tidal carbon dioxide",
+            "co2"
+          ]
+        },
+        {
+          "text": "CTX",
+          "count": 2,
+          "aliases": [
+            "serum ctx",
+            "c-terminal telopeptide",
+            "ctx test"
+          ]
+        },
+        {
+          "text": "Capillary refill",
+          "count": 2,
+          "aliases": [
+            "cap refill",
+            "capillary refill time"
+          ]
+        },
+        {
+          "text": "Clotting time",
+          "count": 2,
+          "aliases": [
+            "coagulation time"
+          ]
+        },
+        {
+          "text": "CD4 count",
+          "count": 2,
+          "aliases": [
+            "cd4",
+            "t cell count"
+          ]
+        },
+        {
+          "text": "Electrolytes",
+          "count": 2,
+          "aliases": [
+            "potassium",
+            "sodium",
+            "calcium",
+            "bmp",
+            "basic metabolic panel",
+            "cmp",
+            "comprehensive metabolic panel",
+            "electrolyte panel"
+          ]
+        },
+        {
+          "text": "Salivary flow rate",
+          "count": 2,
+          "aliases": [
+            "saliva flow",
+            "salivary flow",
+            "saliva test",
+            "stimulated salivary flow",
+            "unstimulated salivary flow"
+          ]
+        },
+        {
+          "text": "Mean arterial pressure",
+          "count": 1,
+          "aliases": [
+            "map"
+          ]
+        },
+        {
+          "text": "Level of consciousness",
+          "count": 1,
+          "aliases": [
+            "consciousness",
+            "loc",
+            "responsiveness",
+            "gcs",
+            "glasgow coma scale"
+          ]
+        },
+        {
+          "text": "Viral load",
+          "count": 1,
+          "aliases": [
+            "hiv viral load"
+          ]
+        },
+        {
+          "text": "BUN",
+          "count": 1,
+          "aliases": [
+            "blood urea nitrogen"
+          ]
+        },
+        {
+          "text": "Albumin",
+          "count": 1,
+          "aliases": [
+            "serum albumin"
+          ]
+        },
+        {
+          "text": "Bilirubin",
+          "count": 1
+        },
+        {
+          "text": "TSH",
+          "count": 1,
+          "aliases": [
+            "thyroid stimulating hormone",
+            "thyroid function",
+            "thyroid levels",
+            "thyroid panel"
+          ]
+        },
+        {
+          "text": "Fibrinogen",
+          "count": 1
+        },
+        {
+          "text": "Pregnancy test",
+          "count": 1,
+          "aliases": [
+            "hcg",
+            "urine pregnancy test",
+            "beta hcg"
+          ]
+        },
+        {
+          "text": "Red blood cell count",
+          "count": 1,
+          "aliases": [
+            "rbc",
+            "red count"
+          ]
+        },
+        {
+          "text": "Saliva pH",
+          "count": 1,
+          "aliases": [
+            "salivary ph",
+            "oral ph",
+            "ph"
+          ]
+        },
+        {
+          "text": "Salivary bacteria count",
+          "count": 1,
+          "aliases": [
+            "s mutans count",
+            "bacteria count",
+            "caries risk test",
+            "mutans count"
+          ]
+        },
+        {
+          "text": "Clotting factor levels",
+          "count": 1,
+          "aliases": [
+            "factor viii",
+            "factor 8",
+            "factor levels",
+            "factor ix",
+            "von willebrand factor"
+          ]
+        },
+        {
+          "text": "Anti-Xa level",
+          "count": 1,
+          "aliases": [
+            "anti-xa",
+            "anti xa",
+            "anti factor xa"
+          ]
+        },
+        {
+          "text": "Peak flow",
+          "count": 1,
+          "aliases": [
+            "peak expiratory flow",
+            "pef",
+            "peak flow meter"
+          ]
+        },
+        {
+          "text": "Pupil response",
+          "count": 1,
+          "aliases": [
+            "pupils",
+            "pupil size",
+            "perrla"
+          ]
+        },
+        {
+          "text": "Vitamin D",
+          "count": 1,
+          "aliases": [
+            "vitamin d level",
+            "25-oh vitamin d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p5",
+      "prompt": "Name an autoimmune disease",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Lupus",
+          "count": 162,
+          "aliases": [
+            "sle",
+            "systemic lupus erythematosus",
+            "systemic lupus",
+            "lupus erythematosus",
+            "lupis",
+            "lupus nephritis",
+            "drug-induced lupus"
+          ]
+        },
+        {
+          "text": "Rheumatoid arthritis",
+          "count": 150,
+          "aliases": [
+            "ra",
+            "rheumatoid",
+            "rheumatiod arthritis",
+            "rhuematoid arthritis"
+          ]
+        },
+        {
+          "text": "Type 1 diabetes",
+          "count": 100,
+          "aliases": [
+            "t1d",
+            "type one diabetes",
+            "juvenile diabetes",
+            "diabetes type 1",
+            "type i diabetes",
+            "t1dm",
+            "dm1",
+            "dm type 1",
+            "insulin dependent diabetes",
+            "iddm",
+            "diabetes mellitus type 1",
+            "type 1 diabetes mellitus",
+            "type 1",
+            "type one",
+            "type 1 diabetic"
+          ]
+        },
+        {
+          "text": "Multiple sclerosis",
+          "count": 85,
+          "aliases": [
+            "ms",
+            "multiple scelerosis"
+          ]
+        },
+        {
+          "text": "Celiac disease",
+          "count": 70,
+          "aliases": [
+            "celiac",
+            "coeliac",
+            "coeliac disease",
+            "celiac sprue"
+          ]
+        },
+        {
+          "text": "Crohn's disease",
+          "count": 45,
+          "aliases": [
+            "crohns",
+            "chrons",
+            "chrohns",
+            "crohn disease"
+          ]
+        },
+        {
+          "text": "Hashimoto's",
+          "count": 40,
+          "aliases": [
+            "hashimoto's thyroiditis",
+            "hashimoto thyroiditis",
+            "autoimmune thyroiditis",
+            "hashimoto's disease"
+          ]
+        },
+        {
+          "text": "Psoriasis",
+          "count": 40,
+          "aliases": [
+            "plaque psoriasis",
+            "psoriasis vulgaris",
+            "psoraisis"
+          ]
+        },
+        {
+          "text": "Sjögren's syndrome",
+          "count": 40,
+          "aliases": [
+            "sjogrens",
+            "sjogren syndrome",
+            "sjoegren",
+            "shogrens",
+            "sjorgens",
+            "sicca syndrome",
+            "sjogren disease"
+          ]
+        },
+        {
+          "text": "Graves' disease",
+          "count": 30,
+          "aliases": [
+            "graves",
+            "grave disease"
+          ]
+        },
+        {
+          "text": "Ulcerative colitis",
+          "count": 25,
+          "aliases": [
+            "uc",
+            "colitis"
+          ]
+        },
+        {
+          "text": "Pemphigus vulgaris",
+          "count": 20,
+          "aliases": [
+            "pemphigus",
+            "pv"
+          ]
+        },
+        {
+          "text": "Myasthenia gravis",
+          "count": 15,
+          "aliases": [
+            "mg",
+            "myasthenia"
+          ]
+        },
+        {
+          "text": "Scleroderma",
+          "count": 15,
+          "aliases": [
+            "systemic sclerosis",
+            "ssc"
+          ]
+        },
+        {
+          "text": "Vitiligo",
+          "count": 15,
+          "aliases": [
+            "vitaligo"
+          ]
+        },
+        {
+          "text": "Addison's disease",
+          "count": 12,
+          "aliases": [
+            "addisons",
+            "adrenal insufficiency",
+            "primary adrenal insufficiency"
+          ]
+        },
+        {
+          "text": "Lichen planus",
+          "count": 12,
+          "aliases": [
+            "oral lichen planus",
+            "olp",
+            "lichen"
+          ]
+        },
+        {
+          "text": "Alopecia areata",
+          "count": 10,
+          "aliases": [
+            "alopecia"
+          ]
+        },
+        {
+          "text": "Guillain-Barré syndrome",
+          "count": 10,
+          "aliases": [
+            "guillain barre",
+            "gbs",
+            "guillan barre"
+          ]
+        },
+        {
+          "text": "Inflammatory bowel disease",
+          "count": 8,
+          "aliases": [
+            "ibd"
+          ]
+        },
+        {
+          "text": "Ankylosing spondylitis",
+          "count": 6,
+          "aliases": [
+            "as",
+            "axial spondyloarthritis"
+          ]
+        },
+        {
+          "text": "Psoriatic arthritis",
+          "count": 6,
+          "aliases": [
+            "psa"
+          ]
+        },
+        {
+          "text": "Behçet's disease",
+          "count": 6,
+          "aliases": [
+            "behcets",
+            "behcet disease"
+          ]
+        },
+        {
+          "text": "Pemphigoid",
+          "count": 6
+        },
+        {
+          "text": "Bullous pemphigoid",
+          "count": 6,
+          "aliases": [
+            "bp"
+          ]
+        },
+        {
+          "text": "Mucous membrane pemphigoid",
+          "count": 5,
+          "aliases": [
+            "mmp",
+            "cicatricial pemphigoid",
+            "benign mucous membrane pemphigoid"
+          ]
+        },
+        {
+          "text": "Pernicious anemia",
+          "count": 5,
+          "aliases": [
+            "pernicious anaemia"
+          ]
+        },
+        {
+          "text": "Dermatomyositis",
+          "count": 4
+        },
+        {
+          "text": "Polymyositis",
+          "count": 3
+        },
+        {
+          "text": "Autoimmune hepatitis",
+          "count": 3,
+          "aliases": [
+            "aih"
+          ]
+        },
+        {
+          "text": "Juvenile idiopathic arthritis",
+          "count": 3,
+          "aliases": [
+            "jia",
+            "juvenile arthritis",
+            "juvenile rheumatoid arthritis",
+            "jra"
+          ]
+        },
+        {
+          "text": "Antiphospholipid syndrome",
+          "count": 3,
+          "aliases": [
+            "aps",
+            "antiphospholipid",
+            "hughes syndrome",
+            "antiphospholipid antibody syndrome"
+          ]
+        },
+        {
+          "text": "Granulomatosis with polyangiitis",
+          "count": 3,
+          "aliases": [
+            "gpa",
+            "wegeners",
+            "wegener's granulomatosis"
+          ]
+        },
+        {
+          "text": "Giant cell arteritis",
+          "count": 3,
+          "aliases": [
+            "temporal arteritis",
+            "gca"
+          ]
+        },
+        {
+          "text": "Primary biliary cholangitis",
+          "count": 2,
+          "aliases": [
+            "pbc",
+            "primary biliary cirrhosis"
+          ]
+        },
+        {
+          "text": "Goodpasture syndrome",
+          "count": 2,
+          "aliases": [
+            "goodpastures",
+            "anti-gbm disease"
+          ]
+        },
+        {
+          "text": "Immune thrombocytopenia",
+          "count": 2,
+          "aliases": [
+            "itp",
+            "idiopathic thrombocytopenic purpura",
+            "immune thrombocytopenic purpura"
+          ]
+        },
+        {
+          "text": "Dermatitis herpetiformis",
+          "count": 2
+        },
+        {
+          "text": "Rheumatic fever",
+          "count": 2,
+          "aliases": [
+            "acute rheumatic fever"
+          ]
+        },
+        {
+          "text": "Reactive arthritis",
+          "count": 2,
+          "aliases": [
+            "reiter's syndrome",
+            "reiters",
+            "reiter syndrome"
+          ]
+        },
+        {
+          "text": "Vasculitis",
+          "count": 2,
+          "aliases": [
+            "autoimmune vasculitis"
+          ]
+        },
+        {
+          "text": "Sarcoidosis",
+          "count": 2,
+          "aliases": [
+            "sarcoid"
+          ]
+        },
+        {
+          "text": "Polymyalgia rheumatica",
+          "count": 2,
+          "aliases": [
+            "pmr"
+          ]
+        },
+        {
+          "text": "Primary sclerosing cholangitis",
+          "count": 1,
+          "aliases": [
+            "psc"
+          ]
+        },
+        {
+          "text": "Autoimmune hemolytic anemia",
+          "count": 1,
+          "aliases": [
+            "aiha",
+            "autoimmune haemolytic anaemia",
+            "cold agglutinin disease",
+            "warm autoimmune hemolytic anemia"
+          ]
+        },
+        {
+          "text": "Mixed connective tissue disease",
+          "count": 1,
+          "aliases": [
+            "mctd"
+          ]
+        },
+        {
+          "text": "Lambert-Eaton syndrome",
+          "count": 1,
+          "aliases": [
+            "lambert eaton",
+            "lems",
+            "lambert-eaton myasthenic syndrome"
+          ]
+        },
+        {
+          "text": "CIDP",
+          "count": 1,
+          "aliases": [
+            "chronic inflammatory demyelinating polyneuropathy"
+          ]
+        },
+        {
+          "text": "Neuromyelitis optica",
+          "count": 1,
+          "aliases": [
+            "nmo",
+            "devic's disease",
+            "devics",
+            "nmosd"
+          ]
+        },
+        {
+          "text": "Takayasu arteritis",
+          "count": 1,
+          "aliases": [
+            "takayasu"
+          ]
+        },
+        {
+          "text": "Linear IgA disease",
+          "count": 1,
+          "aliases": [
+            "linear iga",
+            "linear iga bullous dermatosis"
+          ]
+        },
+        {
+          "text": "Epidermolysis bullosa acquisita",
+          "count": 1,
+          "aliases": [
+            "eba"
+          ]
+        },
+        {
+          "text": "Morphea",
+          "count": 1,
+          "aliases": [
+            "localized scleroderma"
+          ]
+        },
+        {
+          "text": "CREST syndrome",
+          "count": 1,
+          "aliases": [
+            "crest",
+            "limited scleroderma"
+          ]
+        },
+        {
+          "text": "Stiff person syndrome",
+          "count": 1,
+          "aliases": [
+            "stiff man syndrome",
+            "sps"
+          ]
+        },
+        {
+          "text": "Sympathetic ophthalmia",
+          "count": 1,
+          "aliases": [
+            "sympathetic ophthalmitis"
+          ]
+        },
+        {
+          "text": "IgG4-related disease",
+          "count": 1,
+          "aliases": [
+            "igg4",
+            "igg4-rd",
+            "autoimmune pancreatitis"
+          ]
+        },
+        {
+          "text": "Autoimmune encephalitis",
+          "count": 1,
+          "aliases": [
+            "anti-nmda receptor encephalitis",
+            "anti nmda encephalitis"
+          ]
+        },
+        {
+          "text": "EGPA",
+          "count": 1,
+          "aliases": [
+            "churg-strauss",
+            "eosinophilic granulomatosis with polyangiitis"
+          ]
+        },
+        {
+          "text": "Microscopic polyangiitis",
+          "count": 1,
+          "aliases": [
+            "mpa"
+          ]
+        },
+        {
+          "text": "Lichen sclerosus",
+          "count": 1
+        },
+        {
+          "text": "Discoid lupus",
+          "count": 1,
+          "aliases": [
+            "discoid lupus erythematosus",
+            "dle",
+            "cutaneous lupus"
+          ]
+        },
+        {
+          "text": "LADA",
+          "count": 1,
+          "aliases": [
+            "latent autoimmune diabetes in adults",
+            "type 1.5 diabetes"
+          ]
+        },
+        {
+          "text": "Narcolepsy",
+          "count": 1,
+          "aliases": [
+            "narcolepsy type 1"
+          ]
+        },
+        {
+          "text": "Kawasaki disease",
+          "count": 1,
+          "aliases": [
+            "kawasaki"
+          ]
+        },
+        {
+          "text": "Thyroid eye disease",
+          "count": 1,
+          "aliases": [
+            "graves ophthalmopathy",
+            "graves orbitopathy",
+            "ted"
+          ]
+        },
+        {
+          "text": "Autoimmune uveitis",
+          "count": 1,
+          "aliases": [
+            "uveitis"
+          ]
+        },
+        {
+          "text": "Autoimmune myocarditis",
+          "count": 1
+        },
+        {
+          "text": "Autoimmune inner ear disease",
+          "count": 1,
+          "aliases": [
+            "aied"
+          ]
+        },
+        {
+          "text": "Autoimmune gastritis",
+          "count": 1,
+          "aliases": [
+            "atrophic gastritis"
+          ]
+        },
+        {
+          "text": "Polyarteritis nodosa",
+          "count": 1,
+          "aliases": [
+            "pan"
+          ]
+        },
+        {
+          "text": "IgA vasculitis",
+          "count": 1,
+          "aliases": [
+            "henoch-schonlein purpura",
+            "henoch schonlein purpura",
+            "hsp"
+          ]
+        },
+        {
+          "text": "IgA nephropathy",
+          "count": 1,
+          "aliases": [
+            "berger's disease",
+            "bergers disease"
+          ]
+        },
+        {
+          "text": "Membranous nephropathy",
+          "count": 1,
+          "aliases": [
+            "membranous glomerulonephritis"
+          ]
+        },
+        {
+          "text": "Autoimmune polyglandular syndrome",
+          "count": 1,
+          "aliases": [
+            "polyglandular autoimmune syndrome",
+            "schmidt syndrome",
+            "apeced"
+          ]
+        },
+        {
+          "text": "Evans syndrome",
+          "count": 1
+        },
+        {
+          "text": "Pemphigus foliaceus",
+          "count": 1,
+          "aliases": [
+            "pemphigus foliaceous"
+          ]
+        },
+        {
+          "text": "Paraneoplastic pemphigus",
+          "count": 1
+        },
+        {
+          "text": "Hypophysitis",
+          "count": 1,
+          "aliases": [
+            "autoimmune hypophysitis",
+            "lymphocytic hypophysitis"
+          ]
+        },
+        {
+          "text": "Aplastic anemia",
+          "count": 1,
+          "aliases": [
+            "aplastic anaemia"
+          ]
+        },
+        {
+          "text": "Acquired TTP",
+          "count": 1,
+          "aliases": [
+            "ttp",
+            "thrombotic thrombocytopenic purpura",
+            "immune ttp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p6",
+      "prompt": "Name a word that comes before \"paste\"",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Tooth",
+          "count": 360,
+          "aliases": [
+            "toothpaste",
+            "tooth paste"
+          ]
+        },
+        {
+          "text": "Tomato",
+          "count": 150,
+          "aliases": [
+            "tomato paste",
+            "tomatoe",
+            "sun-dried tomato",
+            "sundried tomato"
+          ]
+        },
+        {
+          "text": "Copy",
+          "count": 75,
+          "aliases": [
+            "copy paste",
+            "copy and paste"
+          ]
+        },
+        {
+          "text": "Curry",
+          "count": 64,
+          "aliases": [
+            "curry paste",
+            "red curry",
+            "green curry",
+            "yellow curry",
+            "thai curry",
+            "tikka",
+            "tikka masala",
+            "masala",
+            "tandoori",
+            "vindaloo",
+            "massaman",
+            "panang",
+            "korma",
+            "rendang",
+            "jungle curry"
+          ]
+        },
+        {
+          "text": "Wallpaper",
+          "count": 35,
+          "aliases": [
+            "wallpaper paste",
+            "wall paper"
+          ]
+        },
+        {
+          "text": "Chili",
+          "count": 32,
+          "aliases": [
+            "chilli",
+            "chile",
+            "chili paste",
+            "chilli paste",
+            "hot pepper",
+            "gochujang",
+            "sambal",
+            "chili garlic",
+            "red chili"
+          ]
+        },
+        {
+          "text": "Almond",
+          "count": 31,
+          "aliases": [
+            "almond paste",
+            "marzipan"
+          ]
+        },
+        {
+          "text": "Thermal",
+          "count": 17,
+          "aliases": [
+            "thermal paste",
+            "heat sink",
+            "heatsink",
+            "cpu"
+          ]
+        },
+        {
+          "text": "Bean",
+          "count": 16,
+          "aliases": [
+            "bean paste",
+            "broad bean",
+            "doubanjiang",
+            "yellow bean",
+            "mung bean"
+          ]
+        },
+        {
+          "text": "Garlic",
+          "count": 16,
+          "aliases": [
+            "garlic paste",
+            "ginger garlic",
+            "black garlic"
+          ]
+        },
+        {
+          "text": "Cut",
+          "count": 10,
+          "aliases": [
+            "cut and paste",
+            "cut paste"
+          ]
+        },
+        {
+          "text": "Anchovy",
+          "count": 10,
+          "aliases": [
+            "anchovy paste"
+          ]
+        },
+        {
+          "text": "Prophy",
+          "count": 10,
+          "aliases": [
+            "prophy paste",
+            "prophylaxis",
+            "prophylaxis paste",
+            "prophy angle"
+          ]
+        },
+        {
+          "text": "Shrimp",
+          "count": 8,
+          "aliases": [
+            "shrimp paste",
+            "prawn",
+            "belacan"
+          ]
+        },
+        {
+          "text": "Red bean",
+          "count": 8,
+          "aliases": [
+            "red bean paste",
+            "adzuki",
+            "azuki",
+            "adzuki bean",
+            "anko"
+          ]
+        },
+        {
+          "text": "Miso",
+          "count": 8,
+          "aliases": [
+            "miso paste"
+          ]
+        },
+        {
+          "text": "Ginger",
+          "count": 6,
+          "aliases": [
+            "ginger paste"
+          ]
+        },
+        {
+          "text": "Sesame",
+          "count": 6,
+          "aliases": [
+            "sesame paste",
+            "tahini",
+            "black sesame"
+          ]
+        },
+        {
+          "text": "Fish",
+          "count": 6,
+          "aliases": [
+            "fish paste"
+          ]
+        },
+        {
+          "text": "Butt",
+          "count": 6,
+          "aliases": [
+            "butt paste",
+            "boudreaux's butt paste",
+            "boudreaux",
+            "diaper",
+            "diaper paste"
+          ]
+        },
+        {
+          "text": "Flour",
+          "count": 5,
+          "aliases": [
+            "flour paste",
+            "flour and water"
+          ]
+        },
+        {
+          "text": "Wheat",
+          "count": 4,
+          "aliases": [
+            "wheat paste",
+            "wheatpaste"
+          ]
+        },
+        {
+          "text": "Gum",
+          "count": 4,
+          "aliases": [
+            "gum paste",
+            "gumpaste"
+          ]
+        },
+        {
+          "text": "Solder",
+          "count": 4,
+          "aliases": [
+            "solder paste",
+            "soldering"
+          ]
+        },
+        {
+          "text": "Wasabi",
+          "count": 4,
+          "aliases": [
+            "wasabi paste"
+          ]
+        },
+        {
+          "text": "Rice",
+          "count": 3,
+          "aliases": [
+            "rice paste"
+          ]
+        },
+        {
+          "text": "Sugar",
+          "count": 3,
+          "aliases": [
+            "sugar paste",
+            "sugarpaste"
+          ]
+        },
+        {
+          "text": "Zinc",
+          "count": 3,
+          "aliases": [
+            "zinc paste",
+            "zinc oxide",
+            "zinc oxide paste",
+            "lassar",
+            "lassars paste",
+            "zoe"
+          ]
+        },
+        {
+          "text": "Liver",
+          "count": 3,
+          "aliases": [
+            "liver paste",
+            "leverpostej"
+          ]
+        },
+        {
+          "text": "Meat",
+          "count": 3,
+          "aliases": [
+            "meat paste"
+          ]
+        },
+        {
+          "text": "Tamarind",
+          "count": 3,
+          "aliases": [
+            "tamarind paste"
+          ]
+        },
+        {
+          "text": "Guava",
+          "count": 3,
+          "aliases": [
+            "guava paste"
+          ]
+        },
+        {
+          "text": "Vanilla",
+          "count": 3,
+          "aliases": [
+            "vanilla bean",
+            "vanilla paste",
+            "vanilla bean paste"
+          ]
+        },
+        {
+          "text": "Polishing",
+          "count": 3,
+          "aliases": [
+            "polishing paste",
+            "polish"
+          ]
+        },
+        {
+          "text": "School",
+          "count": 3,
+          "aliases": [
+            "school paste"
+          ]
+        },
+        {
+          "text": "Diamond",
+          "count": 2,
+          "aliases": [
+            "diamond paste",
+            "diamond polishing paste"
+          ]
+        },
+        {
+          "text": "Pumice",
+          "count": 2,
+          "aliases": [
+            "pumice paste"
+          ]
+        },
+        {
+          "text": "Fluoride",
+          "count": 2,
+          "aliases": [
+            "fluoride paste"
+          ]
+        },
+        {
+          "text": "Salmon",
+          "count": 2,
+          "aliases": [
+            "salmon paste",
+            "salmon and shrimp"
+          ]
+        },
+        {
+          "text": "Sandwich",
+          "count": 2,
+          "aliases": [
+            "sandwich paste"
+          ]
+        },
+        {
+          "text": "Crab",
+          "count": 2,
+          "aliases": [
+            "crab paste"
+          ]
+        },
+        {
+          "text": "Harissa",
+          "count": 2,
+          "aliases": [
+            "harissa paste"
+          ]
+        },
+        {
+          "text": "Pistachio",
+          "count": 2,
+          "aliases": [
+            "pistachio paste"
+          ]
+        },
+        {
+          "text": "Hazelnut",
+          "count": 2,
+          "aliases": [
+            "hazelnut paste",
+            "praline paste",
+            "praline"
+          ]
+        },
+        {
+          "text": "Peanut",
+          "count": 2,
+          "aliases": [
+            "peanut paste"
+          ]
+        },
+        {
+          "text": "Date",
+          "count": 2,
+          "aliases": [
+            "date paste"
+          ]
+        },
+        {
+          "text": "Quince",
+          "count": 2,
+          "aliases": [
+            "quince paste",
+            "membrillo"
+          ]
+        },
+        {
+          "text": "Library",
+          "count": 2,
+          "aliases": [
+            "library paste"
+          ]
+        },
+        {
+          "text": "Olive",
+          "count": 2,
+          "aliases": [
+            "olive paste",
+            "tapenade"
+          ]
+        },
+        {
+          "text": "Truffle",
+          "count": 2,
+          "aliases": [
+            "truffle paste"
+          ]
+        },
+        {
+          "text": "Lotus",
+          "count": 2,
+          "aliases": [
+            "lotus seed",
+            "lotus paste",
+            "lotus seed paste"
+          ]
+        },
+        {
+          "text": "Black bean",
+          "count": 2,
+          "aliases": [
+            "black bean paste"
+          ]
+        },
+        {
+          "text": "Soybean",
+          "count": 2,
+          "aliases": [
+            "soybean paste",
+            "soy",
+            "soy bean",
+            "doenjang",
+            "fermented bean"
+          ]
+        },
+        {
+          "text": "Pepper",
+          "count": 2,
+          "aliases": [
+            "pepper paste",
+            "red pepper",
+            "red pepper paste",
+            "biber salcasi"
+          ]
+        },
+        {
+          "text": "Flux",
+          "count": 2,
+          "aliases": [
+            "flux paste"
+          ]
+        },
+        {
+          "text": "Fruit",
+          "count": 2,
+          "aliases": [
+            "fruit paste"
+          ]
+        },
+        {
+          "text": "Baking soda",
+          "count": 2,
+          "aliases": [
+            "baking soda paste",
+            "bicarb",
+            "bicarbonate"
+          ]
+        },
+        {
+          "text": "MI",
+          "count": 2,
+          "aliases": [
+            "mi paste",
+            "mi paste plus"
+          ]
+        },
+        {
+          "text": "Calcium hydroxide",
+          "count": 2,
+          "aliases": [
+            "calcium hydroxide paste",
+            "caoh",
+            "ultracal",
+            "calasept"
+          ]
+        },
+        {
+          "text": "Lemongrass",
+          "count": 1,
+          "aliases": [
+            "lemongrass paste",
+            "lemon grass"
+          ]
+        },
+        {
+          "text": "Chestnut",
+          "count": 1,
+          "aliases": [
+            "chestnut paste"
+          ]
+        },
+        {
+          "text": "Taro",
+          "count": 1,
+          "aliases": [
+            "taro paste"
+          ]
+        },
+        {
+          "text": "Coconut",
+          "count": 1,
+          "aliases": [
+            "coconut paste"
+          ]
+        },
+        {
+          "text": "Chicken",
+          "count": 1,
+          "aliases": [
+            "chicken paste"
+          ]
+        },
+        {
+          "text": "Nut",
+          "count": 1,
+          "aliases": [
+            "nut paste"
+          ]
+        },
+        {
+          "text": "Lapping",
+          "count": 1,
+          "aliases": [
+            "lapping paste",
+            "valve grinding paste",
+            "grinding",
+            "grinding paste"
+          ]
+        },
+        {
+          "text": "Electrode",
+          "count": 1,
+          "aliases": [
+            "electrode paste",
+            "conductive",
+            "conductive paste",
+            "ten20",
+            "eeg paste"
+          ]
+        },
+        {
+          "text": "Silver",
+          "count": 1,
+          "aliases": [
+            "silver paste"
+          ]
+        },
+        {
+          "text": "Desensitizing",
+          "count": 1,
+          "aliases": [
+            "desensitizing paste",
+            "desensitising"
+          ]
+        },
+        {
+          "text": "Abrasive",
+          "count": 1,
+          "aliases": [
+            "abrasive paste"
+          ]
+        },
+        {
+          "text": "Mustard",
+          "count": 1,
+          "aliases": [
+            "mustard paste"
+          ]
+        },
+        {
+          "text": "Onion",
+          "count": 1,
+          "aliases": [
+            "onion paste"
+          ]
+        },
+        {
+          "text": "Cashew",
+          "count": 1,
+          "aliases": [
+            "cashew paste"
+          ]
+        },
+        {
+          "text": "Poppy seed",
+          "count": 1,
+          "aliases": [
+            "poppy seed paste",
+            "posto",
+            "poppy"
+          ]
+        },
+        {
+          "text": "Plum",
+          "count": 1,
+          "aliases": [
+            "plum paste",
+            "ume",
+            "umeboshi"
+          ]
+        },
+        {
+          "text": "Fig",
+          "count": 1,
+          "aliases": [
+            "fig paste"
+          ]
+        },
+        {
+          "text": "Barium",
+          "count": 1,
+          "aliases": [
+            "barium paste"
+          ]
+        },
+        {
+          "text": "Chipotle",
+          "count": 1,
+          "aliases": [
+            "chipotle paste"
+          ]
+        },
+        {
+          "text": "Achiote",
+          "count": 1,
+          "aliases": [
+            "achiote paste",
+            "annatto",
+            "recado rojo"
+          ]
+        },
+        {
+          "text": "Tom yum",
+          "count": 1,
+          "aliases": [
+            "tom yum paste",
+            "tom yam"
+          ]
+        },
+        {
+          "text": "Laksa",
+          "count": 1,
+          "aliases": [
+            "laksa paste"
+          ]
+        },
+        {
+          "text": "Herb",
+          "count": 1,
+          "aliases": [
+            "herb paste",
+            "basil",
+            "basil paste",
+            "cilantro paste"
+          ]
+        },
+        {
+          "text": "Turmeric",
+          "count": 1,
+          "aliases": [
+            "turmeric paste",
+            "haldi"
+          ]
+        },
+        {
+          "text": "Sandalwood",
+          "count": 1,
+          "aliases": [
+            "sandalwood paste",
+            "chandan"
+          ]
+        },
+        {
+          "text": "Henna",
+          "count": 1,
+          "aliases": [
+            "henna paste",
+            "mehndi"
+          ]
+        },
+        {
+          "text": "Cornstarch",
+          "count": 1,
+          "aliases": [
+            "corn starch",
+            "cornflour",
+            "cornstarch paste"
+          ]
+        },
+        {
+          "text": "Flower",
+          "count": 1,
+          "aliases": [
+            "flower paste",
+            "florist paste",
+            "petal paste"
+          ]
+        },
+        {
+          "text": "Modeling",
+          "count": 1,
+          "aliases": [
+            "modelling",
+            "modeling paste",
+            "molding paste",
+            "texture paste"
+          ]
+        },
+        {
+          "text": "Triple",
+          "count": 1,
+          "aliases": [
+            "triple paste"
+          ]
+        },
+        {
+          "text": "Oral",
+          "count": 1,
+          "aliases": [
+            "oral paste",
+            "orabase",
+            "kenalog in orabase"
+          ]
+        },
+        {
+          "text": "Antibiotic",
+          "count": 1,
+          "aliases": [
+            "triple antibiotic",
+            "triple antibiotic paste",
+            "antibiotic paste"
+          ]
+        },
+        {
+          "text": "Iodoform",
+          "count": 1,
+          "aliases": [
+            "iodoform paste",
+            "kri paste",
+            "vitapex"
+          ]
+        },
+        {
+          "text": "Impression",
+          "count": 1,
+          "aliases": [
+            "impression paste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28p7",
+      "prompt": "Name a brand-name product a dentist uses chairside",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Novocain",
+          "count": 130,
+          "aliases": [
+            "novocaine",
+            "novacaine",
+            "novacain",
+            "procaine"
+          ]
+        },
+        {
+          "text": "Xylocaine",
+          "count": 90,
+          "aliases": [
+            "lidocaine",
+            "lignocaine",
+            "xylocain",
+            "lidocane"
+          ]
+        },
+        {
+          "text": "Septocaine",
+          "count": 70,
+          "aliases": [
+            "articaine",
+            "septanest",
+            "septocain"
+          ]
+        },
+        {
+          "text": "Cavitron",
+          "count": 45,
+          "aliases": [
+            "cavitron scaler"
+          ]
+        },
+        {
+          "text": "Dycal",
+          "count": 35,
+          "aliases": [
+            "dycal liner"
+          ]
+        },
+        {
+          "text": "Hurricaine",
+          "count": 35,
+          "aliases": [
+            "hurricane",
+            "benzocaine",
+            "hurricaine gel",
+            "hurricane gel",
+            "huricaine",
+            "gingicaine"
+          ]
+        },
+        {
+          "text": "Carbocaine",
+          "count": 25,
+          "aliases": [
+            "mepivacaine",
+            "carbocain"
+          ]
+        },
+        {
+          "text": "Fuji",
+          "count": 25,
+          "aliases": [
+            "gc fuji",
+            "fuji ix",
+            "fuji ii lc",
+            "fuji 9",
+            "fuji ii",
+            "fuji i",
+            "fuji plus",
+            "fuji triage"
+          ]
+        },
+        {
+          "text": "Vaseline",
+          "count": 18,
+          "aliases": [
+            "petroleum jelly"
+          ]
+        },
+        {
+          "text": "Filtek",
+          "count": 18,
+          "aliases": [
+            "filtek supreme",
+            "filtek z250",
+            "z250",
+            "z100",
+            "filtek z100",
+            "filtek one",
+            "filtek bulk fill",
+            "z350"
+          ]
+        },
+        {
+          "text": "TempBond",
+          "count": 18,
+          "aliases": [
+            "temp bond",
+            "tempbond ne",
+            "temp bond ne"
+          ]
+        },
+        {
+          "text": "Opalescence",
+          "count": 15,
+          "aliases": [
+            "opalescence boost",
+            "opalesence"
+          ]
+        },
+        {
+          "text": "Philips Zoom",
+          "count": 15,
+          "aliases": [
+            "zoom",
+            "zoom whitening"
+          ]
+        },
+        {
+          "text": "Vitrebond",
+          "count": 15,
+          "aliases": [
+            "vitrebond liner"
+          ]
+        },
+        {
+          "text": "RelyX",
+          "count": 15,
+          "aliases": [
+            "rely x",
+            "relyx unicem",
+            "unicem",
+            "relyx luting",
+            "relyx ultimate"
+          ]
+        },
+        {
+          "text": "Cavit",
+          "count": 15,
+          "aliases": [
+            "cavit g",
+            "cavit w"
+          ]
+        },
+        {
+          "text": "CEREC",
+          "count": 15,
+          "aliases": [
+            "cerec machine"
+          ]
+        },
+        {
+          "text": "Peridex",
+          "count": 12,
+          "aliases": [
+            "chlorhexidine",
+            "periogard",
+            "peridex rinse"
+          ]
+        },
+        {
+          "text": "IRM",
+          "count": 10,
+          "aliases": [
+            "intermediate restorative material"
+          ]
+        },
+        {
+          "text": "Invisalign",
+          "count": 8,
+          "aliases": [
+            "invisalign aligners"
+          ]
+        },
+        {
+          "text": "Tofflemire",
+          "count": 8,
+          "aliases": [
+            "tofflemire matrix",
+            "tofflemire retainer",
+            "toffelmire",
+            "toflemire"
+          ]
+        },
+        {
+          "text": "Citanest",
+          "count": 8,
+          "aliases": [
+            "prilocaine",
+            "citanest plain",
+            "citanest forte"
+          ]
+        },
+        {
+          "text": "Optibond",
+          "count": 8,
+          "aliases": [
+            "optibond fl",
+            "optibond solo",
+            "optibond universal"
+          ]
+        },
+        {
+          "text": "Scotchbond",
+          "count": 8,
+          "aliases": [
+            "scotchbond universal",
+            "scotch bond"
+          ]
+        },
+        {
+          "text": "Duraphat",
+          "count": 8,
+          "aliases": [
+            "duraphat varnish"
+          ]
+        },
+        {
+          "text": "MI Paste",
+          "count": 8,
+          "aliases": [
+            "mi paste plus",
+            "recaldent",
+            "mi varnish"
+          ]
+        },
+        {
+          "text": "Arestin",
+          "count": 8,
+          "aliases": [
+            "arestin microspheres"
+          ]
+        },
+        {
+          "text": "iTero",
+          "count": 8,
+          "aliases": [
+            "itero scanner",
+            "itero element"
+          ]
+        },
+        {
+          "text": "CaviWipes",
+          "count": 8,
+          "aliases": [
+            "cavi wipes",
+            "cavicide"
+          ]
+        },
+        {
+          "text": "Tetric",
+          "count": 8,
+          "aliases": [
+            "tetric evoceram",
+            "tetric evoflow",
+            "tetric n-ceram"
+          ]
+        },
+        {
+          "text": "Ketac",
+          "count": 8,
+          "aliases": [
+            "ketac molar",
+            "ketac cem",
+            "ketac fil"
+          ]
+        },
+        {
+          "text": "Oraqix",
+          "count": 6,
+          "aliases": [
+            "oraqix gel"
+          ]
+        },
+        {
+          "text": "Isolite",
+          "count": 6,
+          "aliases": [
+            "isolite system",
+            "isodry"
+          ]
+        },
+        {
+          "text": "Gelfoam",
+          "count": 6,
+          "aliases": [
+            "gel foam"
+          ]
+        },
+        {
+          "text": "Panavia",
+          "count": 6,
+          "aliases": [
+            "panavia v5",
+            "panavia f"
+          ]
+        },
+        {
+          "text": "Gluma",
+          "count": 6,
+          "aliases": [
+            "gluma desensitizer"
+          ]
+        },
+        {
+          "text": "Luxatemp",
+          "count": 6,
+          "aliases": [
+            "luxatemp star"
+          ]
+        },
+        {
+          "text": "Protemp",
+          "count": 6,
+          "aliases": [
+            "protemp 4"
+          ]
+        },
+        {
+          "text": "ProTaper",
+          "count": 6,
+          "aliases": [
+            "protaper gold",
+            "protaper next"
+          ]
+        },
+        {
+          "text": "Listerine",
+          "count": 6
+        },
+        {
+          "text": "Vanish",
+          "count": 5,
+          "aliases": [
+            "vanish varnish",
+            "3m vanish"
+          ]
+        },
+        {
+          "text": "Biodentine",
+          "count": 5
+        },
+        {
+          "text": "ProRoot MTA",
+          "count": 4,
+          "aliases": [
+            "proroot",
+            "mta",
+            "mineral trioxide aggregate"
+          ]
+        },
+        {
+          "text": "Herculite",
+          "count": 4,
+          "aliases": [
+            "herculite ultra"
+          ]
+        },
+        {
+          "text": "SDR",
+          "count": 4,
+          "aliases": [
+            "sdr flow",
+            "smart dentin replacement"
+          ]
+        },
+        {
+          "text": "Clearfil",
+          "count": 4,
+          "aliases": [
+            "clearfil se bond",
+            "clearfil se",
+            "clearfil majesty"
+          ]
+        },
+        {
+          "text": "Clinpro",
+          "count": 4,
+          "aliases": [
+            "clinpro white varnish",
+            "clinpro sealant",
+            "clinpro 5000"
+          ]
+        },
+        {
+          "text": "Bio-Oss",
+          "count": 4,
+          "aliases": [
+            "biooss"
+          ]
+        },
+        {
+          "text": "Aquasil",
+          "count": 4,
+          "aliases": [
+            "aquasil ultra"
+          ]
+        },
+        {
+          "text": "TheraCal",
+          "count": 4,
+          "aliases": [
+            "theracal lc"
+          ]
+        },
+        {
+          "text": "DIAGNOdent",
+          "count": 4,
+          "aliases": [
+            "diagnodent pen"
+          ]
+        },
+        {
+          "text": "VELscope",
+          "count": 4,
+          "aliases": [
+            "velscope vx"
+          ]
+        },
+        {
+          "text": "Valo",
+          "count": 4,
+          "aliases": [
+            "valo curing light"
+          ]
+        },
+        {
+          "text": "The Wand",
+          "count": 4,
+          "aliases": [
+            "sta",
+            "sta wand",
+            "compudent"
+          ]
+        },
+        {
+          "text": "Nupro",
+          "count": 4,
+          "aliases": [
+            "nupro prophy paste"
+          ]
+        },
+        {
+          "text": "OraVerse",
+          "count": 4,
+          "aliases": [
+            "phentolamine"
+          ]
+        },
+        {
+          "text": "Sof-Lex",
+          "count": 4,
+          "aliases": [
+            "soflex",
+            "sof-lex discs"
+          ]
+        },
+        {
+          "text": "Hu-Friedy",
+          "count": 4,
+          "aliases": [
+            "hufriedy",
+            "hu-friedy instruments"
+          ]
+        },
+        {
+          "text": "Single Bond",
+          "count": 3,
+          "aliases": [
+            "adper single bond",
+            "adper",
+            "single bond universal"
+          ]
+        },
+        {
+          "text": "Prime & Bond",
+          "count": 3,
+          "aliases": [
+            "prime bond"
+          ]
+        },
+        {
+          "text": "Ultra-Etch",
+          "count": 3,
+          "aliases": [
+            "ultraetch"
+          ]
+        },
+        {
+          "text": "Surgicel",
+          "count": 3
+        },
+        {
+          "text": "CollaPlug",
+          "count": 3,
+          "aliases": [
+            "colla plug",
+            "collatape",
+            "colla tape",
+            "collacote"
+          ]
+        },
+        {
+          "text": "Alvogyl",
+          "count": 3
+        },
+        {
+          "text": "Dri-Angle",
+          "count": 3,
+          "aliases": [
+            "dry angles"
+          ]
+        },
+        {
+          "text": "ViscoStat",
+          "count": 3,
+          "aliases": [
+            "visco stat",
+            "viscostat clear"
+          ]
+        },
+        {
+          "text": "Ultrapak",
+          "count": 3,
+          "aliases": [
+            "ultrapak cord",
+            "ultra pak"
+          ]
+        },
+        {
+          "text": "Impregum",
+          "count": 3
+        },
+        {
+          "text": "Imprint",
+          "count": 3,
+          "aliases": [
+            "3m imprint",
+            "imprint 4"
+          ]
+        },
+        {
+          "text": "Cetacaine",
+          "count": 3,
+          "aliases": [
+            "cetacaine spray"
+          ]
+        },
+        {
+          "text": "Marcaine",
+          "count": 3,
+          "aliases": [
+            "bupivacaine",
+            "vivacaine"
+          ]
+        },
+        {
+          "text": "AH Plus",
+          "count": 3,
+          "aliases": [
+            "ah plus sealer",
+            "ah26"
+          ]
+        },
+        {
+          "text": "Endo-Ice",
+          "count": 3,
+          "aliases": [
+            "endoice",
+            "endo frost",
+            "roeko endo-frost"
+          ]
+        },
+        {
+          "text": "Trios",
+          "count": 3,
+          "aliases": [
+            "3shape trios",
+            "3shape"
+          ]
+        },
+        {
+          "text": "Waterlase",
+          "count": 3,
+          "aliases": [
+            "biolase"
+          ]
+        },
+        {
+          "text": "Variolink",
+          "count": 3,
+          "aliases": [
+            "variolink esthetic"
+          ]
+        },
+        {
+          "text": "3M",
+          "count": 3,
+          "aliases": [
+            "3m espe",
+            "solventum",
+            "3m products"
+          ]
+        },
+        {
+          "text": "Dentsply",
+          "count": 3,
+          "aliases": [
+            "dentsply sirona",
+            "sirona"
+          ]
+        },
+        {
+          "text": "Ultradent",
+          "count": 3,
+          "aliases": [
+            "ultradent products"
+          ]
+        },
+        {
+          "text": "Expasyl",
+          "count": 2
+        },
+        {
+          "text": "Hemodent",
+          "count": 2
+        },
+        {
+          "text": "Astringedent",
+          "count": 2
+        },
+        {
+          "text": "OptraGate",
+          "count": 2,
+          "aliases": [
+            "optra gate"
+          ]
+        },
+        {
+          "text": "DryShield",
+          "count": 2,
+          "aliases": [
+            "dry shield"
+          ]
+        },
+        {
+          "text": "Jeltrate",
+          "count": 2
+        },
+        {
+          "text": "Blu-Mousse",
+          "count": 2,
+          "aliases": [
+            "blue mousse"
+          ]
+        },
+        {
+          "text": "WaveOne",
+          "count": 2,
+          "aliases": [
+            "wave one",
+            "waveone gold"
+          ]
+        },
+        {
+          "text": "RC-Prep",
+          "count": 2
+        },
+        {
+          "text": "UltraCal",
+          "count": 2,
+          "aliases": [
+            "ultracal xs"
+          ]
+        },
+        {
+          "text": "Tooth Slooth",
+          "count": 2,
+          "aliases": [
+            "toothslooth",
+            "tooth sleuth"
+          ]
+        },
+        {
+          "text": "Palodent",
+          "count": 2,
+          "aliases": [
+            "palodent plus"
+          ]
+        },
+        {
+          "text": "Icon",
+          "count": 2,
+          "aliases": [
+            "icon resin infiltration",
+            "drillless icon"
+          ]
+        },
+        {
+          "text": "Advantage Arrest",
+          "count": 2
+        },
+        {
+          "text": "Primescan",
+          "count": 2,
+          "aliases": [
+            "prime scan"
+          ]
+        },
+        {
+          "text": "Bluephase",
+          "count": 2,
+          "aliases": [
+            "blue phase"
+          ]
+        },
+        {
+          "text": "Elipar",
+          "count": 2
+        },
+        {
+          "text": "DentalVibe",
+          "count": 2,
+          "aliases": [
+            "dental vibe"
+          ]
+        },
+        {
+          "text": "Topex",
+          "count": 2
+        },
+        {
+          "text": "Clorox",
+          "count": 2,
+          "aliases": [
+            "clorox wipes",
+            "clorox healthcare"
+          ]
+        },
+        {
+          "text": "Scandonest",
+          "count": 2
+        },
+        {
+          "text": "Kovanaze",
+          "count": 2
+        },
+        {
+          "text": "PerioChip",
+          "count": 2,
+          "aliases": [
+            "perio chip"
+          ]
+        },
+        {
+          "text": "Estelite",
+          "count": 2,
+          "aliases": [
+            "estelite sigma",
+            "tokuyama"
+          ]
+        },
+        {
+          "text": "SonicFill",
+          "count": 2,
+          "aliases": [
+            "sonic fill"
+          ]
+        },
+        {
+          "text": "Maxcem",
+          "count": 2,
+          "aliases": [
+            "maxcem elite"
+          ]
+        },
+        {
+          "text": "Piezon",
+          "count": 2,
+          "aliases": [
+            "ems piezon"
+          ]
+        },
+        {
+          "text": "Prophy-Jet",
+          "count": 2,
+          "aliases": [
+            "prophyjet"
+          ]
+        },
+        {
+          "text": "Charisma",
+          "count": 2
+        },
+        {
+          "text": "Esthet-X",
+          "count": 2,
+          "aliases": [
+            "esthetx"
+          ]
+        },
+        {
+          "text": "Multilink",
+          "count": 2,
+          "aliases": [
+            "multilink automix"
+          ]
+        },
+        {
+          "text": "Kerr",
+          "count": 2,
+          "aliases": [
+            "kerr dental"
+          ]
+        },
+        {
+          "text": "Ivoclar",
+          "count": 2,
+          "aliases": [
+            "ivoclar vivadent",
+            "vivadent"
+          ]
+        },
+        {
+          "text": "Septodont",
+          "count": 2
+        },
+        {
+          "text": "PreviDent",
+          "count": 2,
+          "aliases": [
+            "prevident varnish",
+            "colgate prevident"
+          ]
+        },
+        {
+          "text": "Colgate",
+          "count": 2,
+          "aliases": [
+            "colgate oral pharmaceuticals"
+          ]
+        },
+        {
+          "text": "Lumineers",
+          "count": 2,
+          "aliases": [
+            "lumineer"
+          ]
+        },
+        {
+          "text": "Dentrix",
+          "count": 2
+        },
+        {
+          "text": "Vita",
+          "count": 2,
+          "aliases": [
+            "vita shade guide",
+            "vita classical",
+            "vitapan"
+          ]
+        },
+        {
+          "text": "Composi-Tight",
+          "count": 1,
+          "aliases": [
+            "garrison"
+          ]
+        },
+        {
+          "text": "Young",
+          "count": 1,
+          "aliases": [
+            "young dental",
+            "young prophy angle",
+            "young angles"
+          ]
+        },
+        {
+          "text": "Coltene",
+          "count": 1,
+          "aliases": [
+            "coltene whaledent",
+            "whaledent"
+          ]
+        },
+        {
+          "text": "Kuraray",
+          "count": 1,
+          "aliases": [
+            "kuraray noritake"
+          ]
+        },
+        {
+          "text": "Premier",
+          "count": 1,
+          "aliases": [
+            "premier dental"
+          ]
+        },
+        {
+          "text": "A-dec",
+          "count": 1,
+          "aliases": [
+            "adec"
+          ]
+        },
+        {
+          "text": "Ubistesin",
+          "count": 1
+        },
+        {
+          "text": "Orabloc",
+          "count": 1
+        },
+        {
+          "text": "Articadent",
+          "count": 1
+        },
+        {
+          "text": "Zorcaine",
+          "count": 1
+        },
+        {
+          "text": "Lignospan",
+          "count": 1
+        },
+        {
+          "text": "Octocaine",
+          "count": 1
+        },
+        {
+          "text": "Polocaine",
+          "count": 1
+        },
+        {
+          "text": "Isocaine",
+          "count": 1
+        },
+        {
+          "text": "Cook-Waite",
+          "count": 1,
+          "aliases": [
+            "cook waite"
+          ]
+        },
+        {
+          "text": "Planmeca",
+          "count": 1
+        },
+        {
+          "text": "Dexis",
+          "count": 1
+        },
+        {
+          "text": "Schick",
+          "count": 1,
+          "aliases": [
+            "schick sensor"
+          ]
+        },
+        {
+          "text": "KaVo",
+          "count": 1
+        },
+        {
+          "text": "NSK",
+          "count": 1
+        },
+        {
+          "text": "Bien-Air",
+          "count": 1,
+          "aliases": [
+            "bienair"
+          ]
+        },
+        {
+          "text": "GC",
+          "count": 1,
+          "aliases": [
+            "gc america",
+            "gc corporation"
+          ]
+        },
+        {
+          "text": "Kulzer",
+          "count": 1,
+          "aliases": [
+            "heraeus",
+            "heraeus kulzer"
+          ]
+        },
+        {
+          "text": "VOCO",
+          "count": 1
+        },
+        {
+          "text": "Shofu",
+          "count": 1
+        },
+        {
+          "text": "Bisco",
+          "count": 1
+        },
+        {
+          "text": "Ultraseal XT",
+          "count": 1,
+          "aliases": [
+            "ultraseal"
+          ]
+        },
+        {
+          "text": "Helioseal",
+          "count": 1
+        },
+        {
+          "text": "Delton",
+          "count": 1,
+          "aliases": [
+            "delton sealant"
+          ]
+        },
+        {
+          "text": "Traxodent",
+          "count": 1
+        },
+        {
+          "text": "Integrity",
+          "count": 1,
+          "aliases": [
+            "integrity temp"
+          ]
+        },
+        {
+          "text": "OpalDam",
+          "count": 1,
+          "aliases": [
+            "opal dam"
+          ]
+        },
+        {
+          "text": "Vitapex",
+          "count": 1
+        },
+        {
+          "text": "Sealapex",
+          "count": 1
+        },
+        {
+          "text": "Obtura",
+          "count": 1
+        },
+        {
+          "text": "Reciproc",
+          "count": 1
+        },
+        {
+          "text": "HyFlex",
+          "count": 1,
+          "aliases": [
+            "hyflex edm",
+            "hyflex cm"
+          ]
+        },
+        {
+          "text": "Glyde",
+          "count": 1
+        },
+        {
+          "text": "Root ZX",
+          "count": 1,
+          "aliases": [
+            "rootzx"
+          ]
+        },
+        {
+          "text": "Mr. Thirsty",
+          "count": 1,
+          "aliases": [
+            "mr thirsty",
+            "mister thirsty"
+          ]
+        },
+        {
+          "text": "Bioclear",
+          "count": 1,
+          "aliases": [
+            "bioclear matrix"
+          ]
+        },
+        {
+          "text": "Optim",
+          "count": 1,
+          "aliases": [
+            "optim 33",
+            "optim wipes"
+          ]
+        },
+        {
+          "text": "Sani-Cloth",
+          "count": 1,
+          "aliases": [
+            "sani cloth",
+            "pdi wipes"
+          ]
+        },
+        {
+          "text": "Bio-Gide",
+          "count": 1,
+          "aliases": [
+            "biogide"
+          ]
+        },
+        {
+          "text": "Emdogain",
+          "count": 1
+        },
+        {
+          "text": "Atridox",
+          "count": 1
+        },
+        {
+          "text": "Straumann",
+          "count": 1
+        },
+        {
+          "text": "Nobel Biocare",
+          "count": 1,
+          "aliases": [
+            "nobel"
+          ]
+        },
+        {
+          "text": "IPS e.max",
+          "count": 1,
+          "aliases": [
+            "emax",
+            "e.max",
+            "ips emax"
+          ]
+        },
+        {
+          "text": "KöR",
+          "count": 1,
+          "aliases": [
+            "kor whitening",
+            "kor"
+          ]
+        },
+        {
+          "text": "Enamelast",
+          "count": 1
+        },
+        {
+          "text": "Enamel Pro",
+          "count": 1,
+          "aliases": [
+            "enamelpro"
+          ]
+        },
+        {
+          "text": "Express",
+          "count": 1,
+          "aliases": [
+            "3m express",
+            "express vps"
+          ]
+        },
+        {
+          "text": "Air-Flow",
+          "count": 1,
+          "aliases": [
+            "airflow",
+            "ems airflow",
+            "guided biofilm therapy"
+          ]
+        },
+        {
+          "text": "Eaglesoft",
+          "count": 1
+        },
+        {
+          "text": "Open Dental",
+          "count": 1,
+          "aliases": [
+            "opendental"
+          ]
+        },
+        {
+          "text": "Florida Probe",
+          "count": 1
+        },
+        {
+          "text": "Identafi",
+          "count": 1
+        },
+        {
+          "text": "Henry Schein",
+          "count": 1,
+          "aliases": [
+            "schein"
+          ]
+        },
+        {
+          "text": "Accufilm",
+          "count": 1,
+          "aliases": [
+            "accu-film",
+            "bausch",
+            "bausch articulating paper"
+          ]
+        }
+      ]
+    }
+  ]
+}

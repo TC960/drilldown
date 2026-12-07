@@ -1,0 +1,5393 @@
+{
+  "day": 9,
+  "prompts": [
+    {
+      "id": "d09p1",
+      "prompt": "Name a brand of chewing gum",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Extra",
+          "aliases": [
+            "extra gum",
+            "wrigleys extra",
+            "extra polar ice",
+            "extra spearmint"
+          ],
+          "count": 163
+        },
+        {
+          "text": "Trident",
+          "aliases": [
+            "trident gum",
+            "trident layers",
+            "trident white",
+            "trident splash",
+            "tridant"
+          ],
+          "count": 129
+        },
+        {
+          "text": "Orbit",
+          "aliases": [
+            "orbit gum",
+            "wrigleys orbit",
+            "orbit white"
+          ],
+          "count": 83
+        },
+        {
+          "text": "Juicy Fruit",
+          "aliases": [
+            "juicyfruit",
+            "juicy fruit gum",
+            "juicey fruit",
+            "juicy"
+          ],
+          "count": 69
+        },
+        {
+          "text": "Wrigley's",
+          "aliases": [
+            "wrigley gum",
+            "wrigleys gum",
+            "wrigleys chewing gum"
+          ],
+          "count": 53
+        },
+        {
+          "text": "Hubba Bubba",
+          "aliases": [
+            "hubba bubba gum",
+            "huba buba",
+            "hubba buba",
+            "hubbabubba",
+            "hubba bubba max"
+          ],
+          "count": 53
+        },
+        {
+          "text": "Doublemint",
+          "aliases": [
+            "double mint",
+            "doublemint gum",
+            "wrigleys doublemint"
+          ],
+          "count": 44
+        },
+        {
+          "text": "5 Gum",
+          "aliases": [
+            "5",
+            "five",
+            "five gum",
+            "wrigleys 5"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Big Red",
+          "aliases": [
+            "big red gum",
+            "wrigleys big red",
+            "bigred"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Dentyne",
+          "aliases": [
+            "dentyne ice",
+            "dentyne fire",
+            "dentine",
+            "dentyne gum"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Bazooka",
+          "aliases": [
+            "bazooka joe",
+            "bazooka gum",
+            "bazooka bubble gum"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Bubble Yum",
+          "aliases": [
+            "bubbleyum",
+            "bubble yum gum"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Big League Chew",
+          "aliases": [
+            "big league",
+            "big league chew gum",
+            "bigleague chew"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Stride",
+          "aliases": [
+            "stride gum"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Ice Breakers",
+          "aliases": [
+            "icebreakers",
+            "ice breakers ice cubes",
+            "ice cubes",
+            "ice breakers gum"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Spearmint",
+          "aliases": [
+            "wrigleys spearmint",
+            "spearmint gum"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Eclipse",
+          "aliases": [
+            "eclipse gum",
+            "wrigleys eclipse"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Bubblicious",
+          "aliases": [
+            "bubbalicious",
+            "bubblicous",
+            "bubbleicious"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Dubble Bubble",
+          "aliases": [
+            "double bubble",
+            "dubble bubble gum",
+            "dubble bubble gumballs",
+            "fleer"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Bubble Tape",
+          "aliases": [
+            "hubba bubba bubble tape",
+            "bubbletape",
+            "bubble gum tape"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Chiclets",
+          "aliases": [
+            "chicklets",
+            "chiclets gum"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Winterfresh",
+          "aliases": [
+            "winter fresh",
+            "wrigleys winterfresh"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Fruit Stripe",
+          "aliases": [
+            "fruit stripe gum",
+            "fruitstripe"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Nicorette",
+          "aliases": [
+            "nicotine gum",
+            "nicorette gum",
+            "nicotine replacement gum"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Mentos",
+          "aliases": [
+            "mentos gum",
+            "mentos pure fresh"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Freedent",
+          "aliases": [
+            "free dent"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Beemans",
+          "aliases": [
+            "beemans gum",
+            "beeman's pepsin gum"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Razzles",
+          "aliases": [
+            "razzles candy gum"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Carefree",
+          "aliases": [
+            "care free",
+            "carefree koolerz"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Freshen Up",
+          "aliases": [
+            "freshen up gum",
+            "freshenup"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Airwaves",
+          "aliases": [
+            "wrigleys airwaves"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Black Jack",
+          "aliases": [
+            "blackjack gum",
+            "black jack gum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Excel",
+          "aliases": [
+            "excel gum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "PUR",
+          "aliases": [
+            "pur gum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Spry",
+          "aliases": [
+            "spry gum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lotte",
+          "aliases": [
+            "lotte xylitol",
+            "xylitol lotte",
+            "lotte gum"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Blow Pop",
+          "aliases": [
+            "blowpop",
+            "charms blow pop"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Clove",
+          "aliases": [
+            "clove gum",
+            "adams clove"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Super Bubble",
+          "aliases": [
+            "super bubble gum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bubbaloo",
+          "aliases": [
+            "bubbaloo gum"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Simply Gum",
+          "aliases": [
+            "simply"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Trident Vibes",
+          "aliases": [
+            "vibes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Glee Gum",
+          "aliases": [
+            "glee"
+          ],
+          "count": 1
+        },
+        {
+          "text": "XyliChew",
+          "aliases": [
+            "xyli chew"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hollywood",
+          "aliases": [
+            "hollywood chewing gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Stimorol",
+          "count": 1
+        },
+        {
+          "text": "Big Babol",
+          "aliases": [
+            "bigbabol"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Boomer",
+          "aliases": [
+            "boomer gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Teaberry",
+          "aliases": [
+            "clark's teaberry"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chewels",
+          "count": 1
+        },
+        {
+          "text": "Epic Dental",
+          "aliases": [
+            "epic xylitol gum",
+            "epic gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Run Gum",
+          "aliases": [
+            "rungum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Project 7",
+          "aliases": [
+            "project seven"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chicza",
+          "aliases": [
+            "chicza organic gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tutti Frutti",
+          "aliases": [
+            "tutti frutti gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Malabar",
+          "aliases": [
+            "malabar gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Military Energy Gum",
+          "aliases": [
+            "energy gum",
+            "stay alert gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Topps",
+          "aliases": [
+            "topps gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Adams",
+          "aliases": [
+            "adams gum",
+            "american chicle",
+            "cadbury adams"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wrigley's Pk",
+          "aliases": [
+            "pk",
+            "pk gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fini",
+          "aliases": [
+            "fini bubble gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Juicy Drop Gum",
+          "aliases": [
+            "juicy drop"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cry Baby",
+          "aliases": [
+            "cry baby gum",
+            "crybaby sour gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cinnaburst",
+          "aliases": [
+            "cinna burst"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clorets",
+          "count": 1
+        },
+        {
+          "text": "Peppersmith",
+          "count": 1
+        },
+        {
+          "text": "Neuro Gum",
+          "aliases": [
+            "neurogum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Falim",
+          "count": 1
+        },
+        {
+          "text": "Turbo",
+          "aliases": [
+            "turbo gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Love Is",
+          "aliases": [
+            "love is gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rain-Blo",
+          "aliases": [
+            "rainblo"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Swell",
+          "aliases": [
+            "swell bubble gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gold Mine",
+          "aliases": [
+            "gold mine gum",
+            "gold nugget gum",
+            "gold rush"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ouch!",
+          "aliases": [
+            "ouch gum",
+            "ouch bubble gum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "V6",
+          "aliases": [
+            "v6 gum"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p2",
+      "prompt": "Name a dental emergency",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Knocked-out tooth",
+          "aliases": [
+            "avulsion",
+            "avulsed tooth",
+            "tooth knocked out",
+            "tooth avulsion",
+            "lost tooth",
+            "knocked tooth"
+          ],
+          "count": 213
+        },
+        {
+          "text": "Abscess",
+          "aliases": [
+            "dental abscess",
+            "tooth abscess",
+            "abscessed tooth",
+            "absess",
+            "abcess",
+            "facial abscess",
+            "periapical abscess"
+          ],
+          "count": 124
+        },
+        {
+          "text": "Toothache",
+          "aliases": [
+            "severe toothache",
+            "tooth pain",
+            "severe tooth pain",
+            "tooth ache",
+            "dental pain"
+          ],
+          "count": 105
+        },
+        {
+          "text": "Broken tooth",
+          "aliases": [
+            "fractured tooth",
+            "tooth fracture",
+            "broke tooth",
+            "crown fracture"
+          ],
+          "count": 82
+        },
+        {
+          "text": "Chipped tooth",
+          "aliases": [
+            "chip",
+            "chipped front tooth"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Cracked tooth",
+          "aliases": [
+            "crack",
+            "split tooth"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Lost filling",
+          "aliases": [
+            "filling fell out",
+            "broken filling",
+            "loose filling",
+            "missing filling",
+            "dislodged filling",
+            "filling came out"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Swelling",
+          "aliases": [
+            "facial swelling",
+            "swollen face",
+            "swollen jaw",
+            "swollen cheek",
+            "face swelling",
+            "swelling of the face"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Lost crown",
+          "aliases": [
+            "crown fell off",
+            "loose crown",
+            "dislodged crown",
+            "broken crown",
+            "lost cap",
+            "cap fell off",
+            "crown came off",
+            "lost temporary crown",
+            "temporary crown fell off"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Bleeding",
+          "aliases": [
+            "uncontrolled bleeding",
+            "bleeding after extraction",
+            "excessive bleeding",
+            "hemorrhage",
+            "haemorrhage",
+            "post extraction bleeding",
+            "bleeding that wont stop",
+            "bleeding gums",
+            "gum bleeding"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Dry socket",
+          "aliases": [
+            "alveolar osteitis",
+            "drysocket"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Jaw fracture",
+          "aliases": [
+            "broken jaw",
+            "fractured jaw",
+            "mandible fracture",
+            "mandibular fracture",
+            "jaw broken",
+            "fractured mandible"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Infection",
+          "aliases": [
+            "tooth infection",
+            "dental infection",
+            "infected tooth",
+            "spreading infection",
+            "oral infection"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Loose tooth",
+          "aliases": [
+            "wobbly tooth",
+            "loose adult tooth",
+            "mobile tooth"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Dislocated jaw",
+          "aliases": [
+            "jaw dislocation",
+            "tmj dislocation",
+            "dislocated tmj",
+            "jaw locked open",
+            "open lock",
+            "mandible dislocation"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Trauma",
+          "aliases": [
+            "dental trauma",
+            "facial trauma",
+            "mouth injury",
+            "sports injury",
+            "tooth injury",
+            "injury",
+            "accident",
+            "hit in the mouth"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ludwig's angina",
+          "aliases": [
+            "ludwig angina",
+            "ludwig's"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Broken braces",
+          "aliases": [
+            "broken bracket",
+            "loose bracket",
+            "bracket came off",
+            "orthodontic emergency",
+            "bracket fell off"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Soft tissue injury",
+          "aliases": [
+            "laceration",
+            "cut lip",
+            "bitten tongue",
+            "bitten lip",
+            "cut tongue",
+            "cut gums",
+            "bit tongue",
+            "lip laceration",
+            "tongue laceration",
+            "gum laceration",
+            "torn frenum"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Luxation",
+          "aliases": [
+            "luxated tooth",
+            "lateral luxation",
+            "displaced tooth",
+            "shifted tooth",
+            "pushed tooth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Object stuck between teeth",
+          "aliases": [
+            "food stuck",
+            "something stuck between teeth",
+            "popcorn stuck",
+            "food stuck between teeth",
+            "popcorn kernel",
+            "foreign object",
+            "foreign body"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Wisdom tooth pain",
+          "aliases": [
+            "impacted wisdom tooth",
+            "infected wisdom tooth",
+            "wisdom teeth",
+            "wisdom tooth infection"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Cellulitis",
+          "aliases": [
+            "facial cellulitis",
+            "orofacial cellulitis"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Poking wire",
+          "aliases": [
+            "broken wire",
+            "loose wire",
+            "wire poking",
+            "poking brace wire",
+            "sharp wire",
+            "protruding wire"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Broken denture",
+          "aliases": [
+            "cracked denture",
+            "denture broke",
+            "snapped denture",
+            "broken false teeth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pericoronitis",
+          "aliases": [
+            "gum flap infection",
+            "operculum infection"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pulp exposure",
+          "aliases": [
+            "exposed nerve",
+            "exposed pulp",
+            "nerve exposed"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Intrusion",
+          "aliases": [
+            "intruded tooth",
+            "intrusive luxation",
+            "tooth pushed in"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Necrotizing gingivitis",
+          "aliases": [
+            "trench mouth",
+            "anug",
+            "nug",
+            "necrotizing ulcerative gingivitis",
+            "acute necrotizing ulcerative gingivitis",
+            "vincent's angina"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Pulpitis",
+          "aliases": [
+            "irreversible pulpitis",
+            "acute pulpitis",
+            "inflamed pulp"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Periodontal abscess",
+          "aliases": [
+            "gum abscess",
+            "gingival abscess",
+            "gum boil",
+            "gum infection"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Swollen gums",
+          "aliases": [
+            "gum swelling",
+            "gingival swelling"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Root fracture",
+          "aliases": [
+            "fractured root",
+            "broken root",
+            "vertical root fracture",
+            "horizontal root fracture"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Swallowed object",
+          "aliases": [
+            "swallowed crown",
+            "swallowed tooth",
+            "aspiration",
+            "aspirated crown",
+            "aspirated instrument",
+            "ingested object",
+            "swallowed filling"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Allergic reaction",
+          "aliases": [
+            "anaphylaxis",
+            "allergic reaction to anesthetic",
+            "latex allergy"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Extrusion",
+          "aliases": [
+            "extruded tooth",
+            "extrusive luxation",
+            "tooth pushed out"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Trismus",
+          "aliases": [
+            "lockjaw",
+            "lock jaw",
+            "cant open mouth",
+            "limited mouth opening"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Broken bridge",
+          "aliases": [
+            "bridge fell off",
+            "loose bridge",
+            "dislodged bridge",
+            "lost bridge"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Flare-up",
+          "aliases": [
+            "endodontic flare up",
+            "flareup",
+            "post root canal pain",
+            "pain after root canal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Sinus perforation",
+          "aliases": [
+            "oroantral communication",
+            "oroantral fistula",
+            "sinus exposure",
+            "sinus opening"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Implant failure",
+          "aliases": [
+            "loose implant",
+            "failed implant",
+            "implant came out",
+            "broken implant"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fainting",
+          "aliases": [
+            "syncope",
+            "passing out",
+            "vasovagal syncope",
+            "fainted",
+            "vasovagal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Broken veneer",
+          "aliases": [
+            "chipped veneer",
+            "veneer fell off",
+            "lost veneer",
+            "loose veneer",
+            "cracked veneer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Difficulty swallowing or breathing",
+          "aliases": [
+            "difficulty swallowing",
+            "difficulty breathing",
+            "trouble breathing",
+            "trouble swallowing",
+            "dysphagia",
+            "airway compromise"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Facial fracture",
+          "aliases": [
+            "le fort fracture",
+            "zygomatic fracture",
+            "broken cheekbone",
+            "cheekbone fracture",
+            "orbital fracture",
+            "midface fracture",
+            "broken face"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Subluxation",
+          "aliases": [
+            "subluxated tooth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Concussion",
+          "aliases": [
+            "dental concussion",
+            "tooth concussion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Alveolar fracture",
+          "aliases": [
+            "alveolar bone fracture",
+            "dentoalveolar fracture",
+            "fractured alveolus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Osteomyelitis",
+          "aliases": [
+            "jaw bone infection",
+            "jaw infection"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cavernous sinus thrombosis",
+          "aliases": [
+            "cavernous sinus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Primary herpetic gingivostomatitis",
+          "aliases": [
+            "herpetic gingivostomatitis",
+            "gingivostomatitis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Broken retainer",
+          "aliases": [
+            "lost retainer",
+            "retainer broke",
+            "broken invisalign"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Severe sensitivity",
+          "aliases": [
+            "sensitive tooth",
+            "extreme sensitivity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Post-op infection",
+          "aliases": [
+            "infection after extraction",
+            "post operative infection"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Paresthesia",
+          "aliases": [
+            "numbness that wont go away",
+            "nerve injury",
+            "prolonged numbness"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Seizure",
+          "aliases": [
+            "epileptic seizure",
+            "convulsions"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypoglycemia",
+          "aliases": [
+            "low blood sugar",
+            "diabetic emergency",
+            "hypoglycaemia",
+            "insulin shock"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Asthma attack",
+          "aliases": [
+            "asthma",
+            "bronchospasm"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Local anesthetic toxicity",
+          "aliases": [
+            "anesthetic toxicity",
+            "lidocaine toxicity",
+            "la toxicity",
+            "local anaesthetic toxicity",
+            "anesthetic overdose",
+            "overdose"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hyperventilation",
+          "aliases": [
+            "panic attack",
+            "anxiety attack"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chest pain",
+          "aliases": [
+            "angina",
+            "heart attack",
+            "myocardial infarction",
+            "cardiac arrest"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Choking",
+          "aliases": [
+            "airway obstruction",
+            "blocked airway"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hematoma",
+          "aliases": [
+            "haematoma",
+            "anesthetic hematoma",
+            "bruising"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Broken needle",
+          "aliases": [
+            "needle breakage",
+            "needle fracture",
+            "separated needle"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Separated instrument",
+          "aliases": [
+            "broken file",
+            "file separation",
+            "broken endo file",
+            "separated file",
+            "broken instrument"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypochlorite accident",
+          "aliases": [
+            "sodium hypochlorite accident",
+            "bleach accident",
+            "hypochlorite extrusion",
+            "naocl accident"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Subcutaneous emphysema",
+          "aliases": [
+            "air emphysema",
+            "surgical emphysema",
+            "emphysema"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mouth burn",
+          "aliases": [
+            "burned mouth",
+            "burnt mouth",
+            "pizza burn",
+            "chemical burn",
+            "burn"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Jaw pain",
+          "aliases": [
+            "tmj pain",
+            "jaw ache",
+            "tmj flare up",
+            "tmj",
+            "closed lock"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sepsis",
+          "aliases": [
+            "septicemia",
+            "septicaemia",
+            "blood infection"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Necrotizing fasciitis",
+          "aliases": [
+            "necrotising fasciitis",
+            "flesh eating bacteria"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p3",
+      "prompt": "Name a way people try to whiten their teeth",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Whitening strips",
+          "aliases": [
+            "crest whitestrips",
+            "whitestrips",
+            "white strips",
+            "strips",
+            "teeth whitening strips",
+            "crest white strips",
+            "crest strips",
+            "crest"
+          ],
+          "count": 174
+        },
+        {
+          "text": "Whitening toothpaste",
+          "aliases": [
+            "whitening paste",
+            "toothpaste",
+            "tooth paste",
+            "white toothpaste",
+            "crest 3d white",
+            "colgate optic white",
+            "optic white",
+            "3d white",
+            "sensodyne true white",
+            "colgate"
+          ],
+          "count": 148
+        },
+        {
+          "text": "Baking soda",
+          "aliases": [
+            "bicarbonate of soda",
+            "sodium bicarbonate",
+            "bicarb",
+            "baking powder",
+            "arm & hammer",
+            "bicarb soda"
+          ],
+          "count": 97
+        },
+        {
+          "text": "Professional whitening",
+          "aliases": [
+            "in office whitening",
+            "dentist whitening",
+            "chairside whitening",
+            "whitening at the dentist",
+            "dental whitening",
+            "teeth whitening at dentist",
+            "zoom",
+            "zoom whitening",
+            "philips zoom",
+            "in-office bleaching",
+            "power bleaching"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Hydrogen peroxide",
+          "aliases": [
+            "peroxide",
+            "h2o2",
+            "hydrogen peroxide rinse",
+            "peroxide rinse"
+          ],
+          "count": 48
+        },
+        {
+          "text": "Charcoal",
+          "aliases": [
+            "activated charcoal",
+            "charcoal toothpaste",
+            "charcoal powder",
+            "charcol",
+            "wood ash",
+            "ash"
+          ],
+          "count": 48
+        },
+        {
+          "text": "Bleaching",
+          "aliases": [
+            "teeth bleaching",
+            "tooth bleaching",
+            "bleach",
+            "bleaching teeth"
+          ],
+          "count": 48
+        },
+        {
+          "text": "Whitening trays",
+          "aliases": [
+            "custom trays",
+            "bleaching trays",
+            "take home trays",
+            "trays",
+            "tray whitening",
+            "custom whitening trays",
+            "take home whitening"
+          ],
+          "count": 40
+        },
+        {
+          "text": "Brushing",
+          "aliases": [
+            "brushing teeth",
+            "brushing more",
+            "brush",
+            "brushing your teeth",
+            "brushing harder",
+            "brushing often",
+            "brushing my teeth"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Veneers",
+          "aliases": [
+            "porcelain veneers",
+            "composite veneers",
+            "hollywood smile"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Oil pulling",
+          "aliases": [
+            "coconut oil pulling",
+            "coconut oil",
+            "oil swishing",
+            "sesame oil pulling",
+            "mustard oil"
+          ],
+          "count": 25
+        },
+        {
+          "text": "LED light",
+          "aliases": [
+            "whitening light",
+            "blue light",
+            "led whitening kit",
+            "led light whitening",
+            "uv light",
+            "led",
+            "light activated whitening"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Laser whitening",
+          "aliases": [
+            "laser",
+            "laser teeth whitening",
+            "laser bleaching"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Whitening pen",
+          "aliases": [
+            "bleach pen",
+            "paint on whitener",
+            "whitening brush pen",
+            "pen"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Mouthwash",
+          "aliases": [
+            "whitening mouthwash",
+            "whitening rinse",
+            "mouth wash",
+            "listerine whitening"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Cleaning",
+          "aliases": [
+            "dental cleaning",
+            "professional cleaning",
+            "teeth cleaning",
+            "scaling",
+            "prophy",
+            "going to the dentist",
+            "dentist",
+            "dental visit"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Lemon juice",
+          "aliases": [
+            "lemon",
+            "lemon and baking soda"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Strawberries",
+          "aliases": [
+            "strawberries and baking soda",
+            "mashed strawberries"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Whitening kit",
+          "aliases": [
+            "at home whitening kit",
+            "home whitening",
+            "at-home kit",
+            "home kit",
+            "teeth whitening kit",
+            "diy whitening kit"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Apple cider vinegar",
+          "aliases": [
+            "vinegar",
+            "acv",
+            "cider vinegar",
+            "white vinegar"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Banana peel",
+          "aliases": [
+            "banana",
+            "rubbing banana peel"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Bonding",
+          "aliases": [
+            "dental bonding",
+            "composite bonding",
+            "cosmetic bonding"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Whitening gel",
+          "aliases": [
+            "bleaching gel",
+            "teeth whitening gel",
+            "gel"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Crowns",
+          "aliases": [
+            "caps",
+            "porcelain crowns"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Turmeric",
+          "aliases": [
+            "turmeric paste",
+            "tumeric"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Electric toothbrush",
+          "aliases": [
+            "electric brush",
+            "sonicare",
+            "oral b",
+            "power toothbrush",
+            "spin brush"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Purple toothpaste",
+          "aliases": [
+            "color corrector",
+            "colour corrector",
+            "v34",
+            "hismile v34",
+            "purple serum",
+            "purple whitening",
+            "color correcting toothpaste",
+            "purple strips",
+            "blue covarine"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Avoiding coffee",
+          "aliases": [
+            "cutting out coffee",
+            "avoid stains",
+            "avoid staining foods",
+            "stopping coffee",
+            "no coffee",
+            "avoid red wine",
+            "cutting out soda",
+            "quit coffee",
+            "avoiding staining foods"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Carbamide peroxide",
+          "aliases": [
+            "carbamide",
+            "urea peroxide",
+            "10% carbamide peroxide"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Salt",
+          "aliases": [
+            "salt water",
+            "sea salt",
+            "salt scrub"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Whitening gum",
+          "aliases": [
+            "whitening chewing gum",
+            "chewing gum",
+            "gum",
+            "trident white"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Using a straw",
+          "aliases": [
+            "drinking through a straw",
+            "straw"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Quitting smoking",
+          "aliases": [
+            "stop smoking",
+            "quit smoking",
+            "stopping smoking"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Polishing",
+          "aliases": [
+            "tooth polishing",
+            "air polishing",
+            "prophy paste",
+            "polish",
+            "air flow"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hismile",
+          "aliases": [
+            "hi smile",
+            "hismile kit"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Opalescence",
+          "aliases": [
+            "opalescence go",
+            "opal",
+            "opalescence boost"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Microabrasion",
+          "aliases": [
+            "enamel microabrasion",
+            "micro abrasion",
+            "enamel abrasion"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Internal bleaching",
+          "aliases": [
+            "walking bleach",
+            "non vital bleaching",
+            "nonvital bleaching",
+            "inside bleaching"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Tooth powder",
+          "aliases": [
+            "whitening powder",
+            "teeth whitening powder",
+            "dental powder"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Crunchy fruits and veggies",
+          "aliases": [
+            "apples",
+            "celery",
+            "carrots",
+            "crunchy vegetables",
+            "eating apples",
+            "raw vegetables"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Photo filters",
+          "aliases": [
+            "photoshop",
+            "filter",
+            "editing photos",
+            "instagram filter",
+            "facetune",
+            "snapchat filter",
+            "editing"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Snow",
+          "aliases": [
+            "snow teeth whitening",
+            "snow whitening kit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Whitening floss",
+          "aliases": [
+            "white floss",
+            "whitening dental floss"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pineapple",
+          "aliases": [
+            "bromelain",
+            "pineapple juice"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Clay",
+          "aliases": [
+            "bentonite clay",
+            "bentonite"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Orange peel",
+          "aliases": [
+            "lemon peel"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Wearing dark lipstick",
+          "aliases": [
+            "red lipstick",
+            "blue toned lipstick",
+            "lipstick"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Tanning",
+          "aliases": [
+            "tan",
+            "fake tan",
+            "getting a tan",
+            "bronzer"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Flossing",
+          "aliases": [
+            "floss",
+            "flossing more"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Snap-on veneers",
+          "aliases": [
+            "snap on smile",
+            "press on veneers",
+            "clip on veneers",
+            "fake veneers",
+            "removable veneers",
+            "fake teeth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Milk",
+          "aliases": [
+            "dairy",
+            "cheese",
+            "eating cheese"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Aloe vera",
+          "aliases": [
+            "aloe",
+            "aloe vera gel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sage",
+          "aliases": [
+            "sage leaves",
+            "basil leaves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whitening drops",
+          "aliases": [
+            "whitening serum",
+            "tooth serum",
+            "whitening toothpaste booster"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vitamin C",
+          "aliases": [
+            "vitamin c powder",
+            "ascorbic acid"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ultrasonic toothbrush",
+          "aliases": [
+            "ultrasonic brush"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rinse with water",
+          "aliases": [
+            "rinsing with water",
+            "rinsing after eating",
+            "water"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Glo",
+          "aliases": [
+            "glo science",
+            "glo whitening"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lumineers",
+          "count": 1
+        },
+        {
+          "text": "Paint",
+          "aliases": [
+            "tooth paint",
+            "tooth polish",
+            "nail polish",
+            "whitening varnish",
+            "tooth whitening nail polish"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Whitening foam",
+          "aliases": [
+            "foam"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Scraping",
+          "aliases": [
+            "scraping teeth",
+            "tartar scraper",
+            "dental scraper",
+            "scaling at home",
+            "scraping tartar",
+            "plaque scraper"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lumineux",
+          "count": 1
+        },
+        {
+          "text": "AuraGlow",
+          "aliases": [
+            "aura glow"
+          ],
+          "count": 1
+        },
+        {
+          "text": "KöR",
+          "aliases": [
+            "kor whitening"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rembrandt",
+          "count": 1
+        },
+        {
+          "text": "Supersmile",
+          "aliases": [
+            "super smile"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Smile Brilliant",
+          "count": 1
+        },
+        {
+          "text": "Miswak",
+          "aliases": [
+            "siwak",
+            "neem stick",
+            "chewing stick",
+            "neem twig",
+            "neem",
+            "meswak"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hydroxyapatite toothpaste",
+          "aliases": [
+            "nano hydroxyapatite",
+            "hydroxyapatite",
+            "nano ha"
+          ],
+          "count": 1
+        },
+        {
+          "text": "PAP whitening",
+          "aliases": [
+            "pap",
+            "phthalimidoperoxycaproic acid",
+            "pap plus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Eggshell powder",
+          "aliases": [
+            "eggshells",
+            "egg shells"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p4",
+      "prompt": "Name a cavity or hollow space in the human body",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Mouth",
+          "aliases": [
+            "oral cavity",
+            "buccal cavity",
+            "oral",
+            "mouth cavity"
+          ],
+          "count": 159
+        },
+        {
+          "text": "Sinuses",
+          "aliases": [
+            "sinus",
+            "paranasal sinuses",
+            "paranasal sinus",
+            "sinus cavity"
+          ],
+          "count": 123
+        },
+        {
+          "text": "Nasal cavity",
+          "aliases": [
+            "nose",
+            "nasal passage",
+            "nostrils",
+            "nose cavity"
+          ],
+          "count": 78
+        },
+        {
+          "text": "Thoracic cavity",
+          "aliases": [
+            "chest cavity",
+            "chest",
+            "thorax",
+            "thoracic"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Abdominal cavity",
+          "aliases": [
+            "abdomen",
+            "abdominal",
+            "belly",
+            "tummy"
+          ],
+          "count": 63
+        },
+        {
+          "text": "Stomach",
+          "aliases": [
+            "gastric cavity",
+            "stomach cavity"
+          ],
+          "count": 37
+        },
+        {
+          "text": "Cranial cavity",
+          "aliases": [
+            "skull",
+            "braincase",
+            "cranium",
+            "cranial vault",
+            "brain cavity",
+            "cranial"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Pelvic cavity",
+          "aliases": [
+            "pelvis",
+            "pelvic",
+            "true pelvis"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Pulp chamber",
+          "aliases": [
+            "pulp cavity",
+            "pulp",
+            "tooth pulp",
+            "pulpal chamber"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Maxillary sinus",
+          "aliases": [
+            "maxillary",
+            "antrum",
+            "maxillary antrum",
+            "antrum of highmore",
+            "maxillary sinuses"
+          ],
+          "count": 22
+        },
+        {
+          "text": "Ventricles",
+          "aliases": [
+            "left ventricle",
+            "right ventricle",
+            "lateral ventricles",
+            "third ventricle",
+            "fourth ventricle",
+            "brain ventricles",
+            "heart ventricles",
+            "cerebral ventricles"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Bladder",
+          "aliases": [
+            "urinary bladder",
+            "bladder cavity"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Uterus",
+          "aliases": [
+            "womb",
+            "uterine cavity"
+          ],
+          "count": 18
+        },
+        {
+          "text": "Orbit",
+          "aliases": [
+            "eye socket",
+            "orbital cavity",
+            "orbital"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Ear canal",
+          "aliases": [
+            "external auditory canal",
+            "auditory canal",
+            "external acoustic meatus",
+            "external auditory meatus",
+            "ear hole",
+            "ear"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Pleural cavity",
+          "aliases": [
+            "pleural space",
+            "pleura"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Frontal sinus",
+          "aliases": [
+            "frontal sinuses",
+            "frontal"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Middle ear",
+          "aliases": [
+            "tympanic cavity",
+            "middle ear cavity",
+            "tympanum"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Pericardial cavity",
+          "aliases": [
+            "pericardium",
+            "pericardial sac",
+            "pericardial space"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Peritoneal cavity",
+          "aliases": [
+            "peritoneum",
+            "peritoneal space",
+            "greater sac"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Spinal canal",
+          "aliases": [
+            "vertebral canal",
+            "spinal cavity",
+            "vertebral cavity",
+            "vertebral foramen"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Root canal",
+          "aliases": [
+            "pulp canal",
+            "root canal space"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Throat",
+          "aliases": [
+            "pharynx",
+            "pharyngeal cavity",
+            "oropharynx",
+            "laryngopharynx",
+            "hypopharynx",
+            "oropharyngeal cavity"
+          ],
+          "count": 9
+        },
+        {
+          "text": "Atrium",
+          "aliases": [
+            "atria",
+            "left atrium",
+            "right atrium",
+            "heart atrium"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Heart chambers",
+          "aliases": [
+            "heart",
+            "chambers of the heart",
+            "cardiac chambers"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Tooth socket",
+          "aliases": [
+            "socket",
+            "dental alveolus",
+            "alveolar socket"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Lungs",
+          "aliases": [
+            "lung cavity"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Tooth cavity",
+          "aliases": [
+            "dental cavity",
+            "caries",
+            "dental caries",
+            "tooth decay",
+            "cavity in a tooth",
+            "carious cavity",
+            "cavity in tooth"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Vagina",
+          "aliases": [
+            "vaginal canal",
+            "vaginal cavity"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Abdominopelvic cavity",
+          "aliases": [
+            "abdominopelvic",
+            "abdomino pelvic cavity"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Alveoli",
+          "aliases": [
+            "alveolus",
+            "air sacs",
+            "lung alveoli",
+            "pulmonary alveoli"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ethmoid sinus",
+          "aliases": [
+            "ethmoid sinuses",
+            "ethmoidal sinus",
+            "ethmoid air cells",
+            "ethmoidal air cells",
+            "ethmoid"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sphenoid sinus",
+          "aliases": [
+            "sphenoidal sinus",
+            "sphenoid sinuses",
+            "sphenoid"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Medullary cavity",
+          "aliases": [
+            "marrow cavity",
+            "bone marrow cavity",
+            "medullary canal",
+            "marrow"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Gallbladder",
+          "aliases": [
+            "gall bladder"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Intestines",
+          "aliases": [
+            "bowel",
+            "gut",
+            "small intestine",
+            "large intestine",
+            "colon",
+            "duodenum",
+            "jejunum",
+            "ileum",
+            "intestinal tract",
+            "digestive tract",
+            "gi tract"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Dorsal cavity",
+          "aliases": [
+            "dorsal body cavity",
+            "posterior body cavity"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Ventral cavity",
+          "aliases": [
+            "ventral body cavity",
+            "anterior body cavity"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Mediastinum",
+          "aliases": [
+            "mediastinal cavity",
+            "mediastinal space"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Joint cavity",
+          "aliases": [
+            "synovial cavity",
+            "joint space",
+            "articular cavity",
+            "synovial joint cavity"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Subarachnoid space",
+          "aliases": [
+            "subarachnoid"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Oral vestibule",
+          "aliases": [
+            "vestibule",
+            "buccal vestibule",
+            "vestibule of the mouth",
+            "labial vestibule"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Gingival sulcus",
+          "aliases": [
+            "sulcus",
+            "gum sulcus",
+            "gingival crevice",
+            "sulcus around tooth"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Fascial space",
+          "aliases": [
+            "potential space",
+            "submandibular space",
+            "sublingual space",
+            "buccal space",
+            "pterygomandibular space",
+            "parapharyngeal space",
+            "retropharyngeal space",
+            "masticator space",
+            "canine space",
+            "submental space",
+            "infratemporal space"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Glenoid cavity",
+          "aliases": [
+            "glenoid",
+            "shoulder socket",
+            "glenoid fossa of scapula"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Epidural space",
+          "aliases": [
+            "epidural"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Acetabulum",
+          "aliases": [
+            "hip socket",
+            "acetabular cavity"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Mastoid air cells",
+          "aliases": [
+            "mastoid cells",
+            "mastoid antrum",
+            "mastoid sinus"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Periodontal pocket",
+          "aliases": [
+            "pocket",
+            "gum pocket",
+            "perio pocket"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Lumen",
+          "aliases": [
+            "gut lumen",
+            "intestinal lumen",
+            "lumen of the gut",
+            "bowel lumen",
+            "lumen of intestine"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Belly button",
+          "aliases": [
+            "navel",
+            "umbilicus",
+            "bellybutton"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Axilla",
+          "aliases": [
+            "armpit",
+            "axillary cavity",
+            "axillary fossa"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Cochlea",
+          "aliases": [
+            "cochlear duct",
+            "cochlear canal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Nasopharynx",
+          "aliases": [
+            "postnasal space",
+            "nasopharyngeal cavity"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Renal pelvis",
+          "aliases": [
+            "kidney pelvis"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Amniotic cavity",
+          "aliases": [
+            "amniotic sac",
+            "amnion"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Retroperitoneum",
+          "aliases": [
+            "retroperitoneal space",
+            "retroperitoneal"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pouch of Douglas",
+          "aliases": [
+            "rectouterine pouch",
+            "rectouterine space",
+            "cul de sac",
+            "douglas pouch"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Esophagus",
+          "aliases": [
+            "oesophagus",
+            "gullet",
+            "food pipe"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Trachea",
+          "aliases": [
+            "windpipe",
+            "airway"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Bursa",
+          "aliases": [
+            "bursae",
+            "bursal cavity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lesser sac",
+          "aliases": [
+            "omental bursa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coelom",
+          "aliases": [
+            "celom"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Central canal",
+          "aliases": [
+            "central canal of spinal cord",
+            "ependymal canal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cisterna magna",
+          "aliases": [
+            "cerebellomedullary cistern",
+            "cisterns"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cavernous sinus",
+          "aliases": [
+            "dural venous sinus",
+            "venous sinus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Laryngeal ventricle",
+          "aliases": [
+            "ventricle of the larynx",
+            "laryngeal sinus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bony labyrinth",
+          "aliases": [
+            "labyrinth",
+            "inner ear",
+            "vestibule of inner ear",
+            "semicircular canals"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bowman's space",
+          "aliases": [
+            "bowman's capsule",
+            "urinary space"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pulp horn",
+          "count": 1
+        },
+        {
+          "text": "Larynx",
+          "aliases": [
+            "laryngeal cavity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rectum",
+          "aliases": [
+            "rectal cavity",
+            "rectal ampulla"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blastocoel",
+          "aliases": [
+            "blastocoele",
+            "blastocyst cavity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Yolk sac",
+          "aliases": [
+            "yolk sac cavity"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Retropubic space",
+          "aliases": [
+            "space of retzius",
+            "cave of retzius"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vesicouterine pouch",
+          "aliases": [
+            "vesico uterine pouch"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rectovesical pouch",
+          "aliases": [
+            "rectovesical space"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Infratemporal fossa",
+          "aliases": [
+            "infratemporal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pterygopalatine fossa",
+          "aliases": [
+            "pterygopalatine",
+            "pterygopalatine space"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pharyngeal recess",
+          "aliases": [
+            "fossa of rosenmuller",
+            "rosenmuller fossa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sella turcica",
+          "aliases": [
+            "hypophyseal fossa",
+            "pituitary fossa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lacrimal sac",
+          "aliases": [
+            "tear sac"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tonsillar crypts",
+          "aliases": [
+            "tonsil crypts",
+            "tonsillar fossa"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Popliteal fossa",
+          "aliases": [
+            "back of the knee",
+            "knee pit",
+            "popliteal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cubital fossa",
+          "aliases": [
+            "elbow pit",
+            "inside of elbow",
+            "antecubital fossa",
+            "elbow crease"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Anatomical snuffbox",
+          "aliases": [
+            "snuffbox",
+            "snuff box"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Inguinal canal",
+          "aliases": [
+            "inguinal"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Carpal tunnel",
+          "count": 1
+        },
+        {
+          "text": "Urethra",
+          "count": 1
+        },
+        {
+          "text": "Ureter",
+          "count": 1
+        },
+        {
+          "text": "Fallopian tubes",
+          "aliases": [
+            "oviducts",
+            "uterine tubes"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cervical canal",
+          "aliases": [
+            "endocervical canal",
+            "cervix"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Appendix",
+          "count": 1
+        },
+        {
+          "text": "Eustachian tube",
+          "aliases": [
+            "auditory tube",
+            "pharyngotympanic tube"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Vallecula",
+          "aliases": [
+            "valleculae"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Piriform recess",
+          "aliases": [
+            "piriform fossa",
+            "pyriform sinus",
+            "piriform sinus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Morison's pouch",
+          "aliases": [
+            "hepatorenal pouch",
+            "hepatorenal recess"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Anal canal",
+          "aliases": [
+            "anus"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Subdural space",
+          "aliases": [
+            "subdural"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lacunae",
+          "aliases": [
+            "lacuna",
+            "bone lacunae"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Haversian canal",
+          "aliases": [
+            "osteonal canal",
+            "central canal of osteon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Supraclavicular fossa",
+          "aliases": [
+            "supraclavicular"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Blood vessels",
+          "aliases": [
+            "arteries",
+            "veins",
+            "vessel lumen",
+            "blood vessel lumen"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p5",
+      "prompt": "Name a piece of protective gear",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Helmet",
+          "aliases": [
+            "bike helmet",
+            "bicycle helmet",
+            "football helmet",
+            "motorcycle helmet",
+            "hockey helmet",
+            "batting helmet",
+            "climbing helmet",
+            "ski helmet",
+            "crash helmet",
+            "kevlar helmet",
+            "combat helmet",
+            "army helmet",
+            "ballistic helmet",
+            "riding helmet",
+            "equestrian helmet",
+            "skate helmet",
+            "fire helmet",
+            "firefighter helmet",
+            "helm"
+          ],
+          "count": 179
+        },
+        {
+          "text": "Gloves",
+          "aliases": [
+            "work gloves",
+            "latex gloves",
+            "nitrile gloves",
+            "rubber gloves",
+            "boxing gloves",
+            "safety gloves",
+            "protective gloves",
+            "gardening gloves",
+            "leather gloves",
+            "cut resistant gloves",
+            "batting gloves",
+            "welding gloves",
+            "chemical gloves",
+            "surgical gloves",
+            "medical gloves",
+            "disposable gloves",
+            "goalie gloves",
+            "hockey gloves",
+            "lacrosse gloves",
+            "exam gloves"
+          ],
+          "count": 107
+        },
+        {
+          "text": "Mouthguard",
+          "aliases": [
+            "mouth guard",
+            "gum shield",
+            "mouthpiece",
+            "mouth piece",
+            "sports mouthguard",
+            "mouth protector",
+            "night guard",
+            "nightguard",
+            "occlusal guard",
+            "bite guard",
+            "occlusal splint",
+            "tooth guard",
+            "teeth guard"
+          ],
+          "count": 74
+        },
+        {
+          "text": "Goggles",
+          "aliases": [
+            "safety goggles",
+            "ski goggles",
+            "swim goggles",
+            "protective goggles",
+            "googles"
+          ],
+          "count": 65
+        },
+        {
+          "text": "Knee pads",
+          "aliases": [
+            "kneepads",
+            "knee guards",
+            "pads"
+          ],
+          "count": 53
+        },
+        {
+          "text": "Face mask",
+          "aliases": [
+            "mask",
+            "surgical mask",
+            "medical mask",
+            "dust mask",
+            "cloth mask",
+            "procedure mask"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Shin guards",
+          "aliases": [
+            "shin pads",
+            "shinguards"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Safety glasses",
+          "aliases": [
+            "protective eyewear",
+            "eye protection",
+            "protective glasses",
+            "eyewear",
+            "safety specs",
+            "safety spectacles"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Bulletproof vest",
+          "aliases": [
+            "body armor",
+            "body armour",
+            "kevlar vest",
+            "flak jacket",
+            "kevlar",
+            "bullet proof vest",
+            "ballistic vest",
+            "flak vest",
+            "plate carrier",
+            "tactical vest",
+            "stab vest",
+            "stab proof vest"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Elbow pads",
+          "aliases": [
+            "elbow guards"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Shoulder pads",
+          "count": 25
+        },
+        {
+          "text": "Hard hat",
+          "aliases": [
+            "hardhat",
+            "construction helmet",
+            "safety helmet"
+          ],
+          "count": 25
+        },
+        {
+          "text": "Face shield",
+          "aliases": [
+            "faceshield",
+            "visor shield"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Life jacket",
+          "aliases": [
+            "life vest",
+            "pfd",
+            "life preserver",
+            "personal flotation device",
+            "lifejacket",
+            "buoyancy aid"
+          ],
+          "count": 20
+        },
+        {
+          "text": "Earplugs",
+          "aliases": [
+            "ear plugs"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Steel-toe boots",
+          "aliases": [
+            "work boots",
+            "safety boots",
+            "steel toes",
+            "steel toed boots",
+            "safety shoes",
+            "steel toe shoes",
+            "boots"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Gas mask",
+          "aliases": [
+            "gasmask"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Respirator",
+          "aliases": [
+            "n95",
+            "kn95",
+            "n95 mask",
+            "ffp2",
+            "ffp3",
+            "respirator mask",
+            "p100",
+            "half mask respirator",
+            "papr",
+            "powered air purifying respirator"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Ear muffs",
+          "aliases": [
+            "earmuffs",
+            "ear defenders",
+            "hearing protection",
+            "ear protection",
+            "hearing protectors"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Hazmat suit",
+          "aliases": [
+            "hazmat",
+            "tyvek suit",
+            "protective suit",
+            "radiation suit",
+            "biohazard suit",
+            "cleanroom suit"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Lead apron",
+          "aliases": [
+            "x ray apron",
+            "lead vest",
+            "xray apron",
+            "lead shield",
+            "radiation apron",
+            "lead blanket"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Cup",
+          "aliases": [
+            "athletic cup",
+            "protective cup",
+            "jockstrap",
+            "jock strap",
+            "groin guard",
+            "box",
+            "groin protector"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Lab coat",
+          "aliases": [
+            "labcoat",
+            "white coat"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Apron",
+          "aliases": [
+            "smock",
+            "welding apron",
+            "leather apron"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Armor",
+          "aliases": [
+            "suit of armor",
+            "armour",
+            "suit of armour",
+            "plate armor",
+            "plate armour",
+            "breastplate",
+            "cuirass",
+            "pauldrons",
+            "greaves"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Reflective vest",
+          "aliases": [
+            "hi vis vest",
+            "high visibility vest",
+            "safety vest",
+            "hi vis",
+            "high vis",
+            "hi-vis jacket",
+            "reflective jacket",
+            "high visibility clothing",
+            "vest"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Chest protector",
+          "aliases": [
+            "chest guard",
+            "catchers chest protector"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Wrist guards",
+          "aliases": [
+            "wrist protectors",
+            "wrist brace",
+            "wrist pads"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Gown",
+          "aliases": [
+            "isolation gown",
+            "surgical gown",
+            "hospital gown",
+            "protective gown",
+            "disposable gown"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Welding mask",
+          "aliases": [
+            "welding helmet",
+            "welding hood",
+            "welders mask",
+            "welding shield"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Shield",
+          "aliases": [
+            "riot shield",
+            "ballistic shield",
+            "riot gear"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Safety harness",
+          "aliases": [
+            "harness",
+            "fall arrest harness",
+            "climbing harness",
+            "fall protection harness",
+            "lanyard",
+            "safety lanyard"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Oven mitts",
+          "aliases": [
+            "pot holder",
+            "oven glove",
+            "potholder"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sunglasses",
+          "aliases": [
+            "sun glasses",
+            "shades"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Headgear",
+          "aliases": [
+            "head guard",
+            "boxing headgear",
+            "headguard",
+            "wrestling headgear",
+            "scrum cap",
+            "protective headgear"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Turnout gear",
+          "aliases": [
+            "fire suit",
+            "fireproof suit",
+            "bunker gear",
+            "firefighter gear",
+            "fire fighter suit",
+            "firefighting gear",
+            "fire resistant suit",
+            "racing suit",
+            "fire retardant suit"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Visor",
+          "aliases": [
+            "eye shield",
+            "helmet visor"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Catcher's mask",
+          "aliases": [
+            "catchers gear",
+            "hockey goalie mask",
+            "goalie mask"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Beekeeper suit",
+          "aliases": [
+            "bee suit",
+            "beekeeping suit",
+            "beekeeping veil",
+            "bee veil",
+            "beekeepers suit"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Seatbelt",
+          "aliases": [
+            "seat belt",
+            "safety belt"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Motorcycle jacket",
+          "aliases": [
+            "motorcycle leathers",
+            "riding jacket",
+            "leathers",
+            "leather jacket",
+            "armored jacket",
+            "biker jacket"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Hair net",
+          "aliases": [
+            "hairnet",
+            "bouffant cap",
+            "surgical cap",
+            "scrub cap",
+            "hair cover",
+            "head cover"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Thyroid collar",
+          "aliases": [
+            "thyroid shield",
+            "lead collar",
+            "thyroid guard"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Goalie pads",
+          "aliases": [
+            "leg pads",
+            "goalie leg pads",
+            "goalkeeper pads",
+            "leg guards",
+            "cricket pads",
+            "batting pads"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Chainmail",
+          "aliases": [
+            "chain mail",
+            "mail armor",
+            "chainmail armor",
+            "chainmail gloves",
+            "chain mail gloves"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Back brace",
+          "aliases": [
+            "back support belt",
+            "lifting belt",
+            "back support",
+            "weightlifting belt",
+            "back belt"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Knee brace",
+          "aliases": [
+            "knee support"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ankle brace",
+          "aliases": [
+            "ankle support",
+            "ankle guard"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shoe covers",
+          "aliases": [
+            "booties",
+            "boot covers",
+            "bootie"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hip pads",
+          "aliases": [
+            "padded shorts",
+            "crash pants",
+            "impact shorts",
+            "sliding shorts",
+            "slider shorts"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Arm guards",
+          "aliases": [
+            "bracer",
+            "forearm guard",
+            "arm pads",
+            "archery arm guard"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chaps",
+          "aliases": [
+            "chainsaw chaps",
+            "leather chaps"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Spacesuit",
+          "aliases": [
+            "space suit",
+            "astronaut suit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Fencing mask",
+          "aliases": [
+            "fencing jacket",
+            "fencing gear"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Coveralls",
+          "aliases": [
+            "overalls",
+            "boiler suit",
+            "jumpsuit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Scrubs",
+          "aliases": [
+            "scrub suit",
+            "surgical scrubs"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Rib protector",
+          "aliases": [
+            "rib guard",
+            "rib pads",
+            "flak jacket football"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Neck guard",
+          "aliases": [
+            "neck protector",
+            "neck roll",
+            "throat guard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cut-resistant sleeves",
+          "aliases": [
+            "kevlar sleeves",
+            "arm sleeves"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Thigh pads",
+          "aliases": [
+            "thigh guards"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Spine protector",
+          "aliases": [
+            "back protector",
+            "back armor",
+            "body protector",
+            "riding vest",
+            "equestrian vest"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sparring gear",
+          "aliases": [
+            "sparring pads",
+            "foot pads",
+            "shin instep guards"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Raincoat",
+          "aliases": [
+            "rain jacket",
+            "poncho",
+            "rain gear"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gaiters",
+          "aliases": [
+            "snake gaiters",
+            "leg gaiters"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bump cap",
+          "aliases": [
+            "bump hat"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Nose guard",
+          "aliases": [
+            "nose protector",
+            "face cage",
+            "face guard",
+            "facemask cage"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chin strap",
+          "aliases": [
+            "chinstrap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Patient bib",
+          "aliases": [
+            "bib",
+            "dental bib",
+            "napkin",
+            "lead bib"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubber dam",
+          "aliases": [
+            "dental dam"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sun hat",
+          "aliases": [
+            "hat",
+            "wide brim hat",
+            "bucket hat",
+            "cap"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Balaclava",
+          "aliases": [
+            "ski mask"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wetsuit",
+          "aliases": [
+            "wet suit",
+            "drysuit",
+            "dry suit",
+            "rash guard",
+            "rashguard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hand wraps",
+          "aliases": [
+            "boxing wraps",
+            "wraps"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Breathing apparatus",
+          "aliases": [
+            "scba",
+            "self contained breathing apparatus",
+            "air tank",
+            "oxygen mask"
+          ],
+          "count": 1
+        },
+        {
+          "text": "HANS device",
+          "aliases": [
+            "hans",
+            "head and neck support",
+            "neck restraint"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Rubber boots",
+          "aliases": [
+            "wellies",
+            "wellingtons",
+            "galoshes",
+            "rain boots",
+            "waders",
+            "gumboots",
+            "wellie"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Crash pad",
+          "aliases": [
+            "bouldering pad"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Airbag vest",
+          "aliases": [
+            "airbag",
+            "air bag",
+            "airbag jacket"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gauntlets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p6",
+      "prompt": "Name a developmental anomaly of the teeth",
+      "category": "clinical",
+      "answers": [
+        {
+          "text": "Supernumerary teeth",
+          "aliases": [
+            "supernumerary",
+            "extra teeth",
+            "hyperdontia",
+            "supernumary teeth",
+            "supernumery teeth",
+            "supplemental teeth"
+          ],
+          "count": 143
+        },
+        {
+          "text": "Amelogenesis imperfecta",
+          "aliases": [
+            "ai",
+            "amelogenesis",
+            "amelogenisis imperfecta",
+            "amelogenesis imperfect",
+            "amelogenesis inperfecta"
+          ],
+          "count": 78
+        },
+        {
+          "text": "Dentinogenesis imperfecta",
+          "aliases": [
+            "di",
+            "dentinogenesis",
+            "dentinogenisis imperfecta",
+            "dentinogenesis imperfect",
+            "opalescent dentin",
+            "hereditary opalescent dentin",
+            "shell teeth"
+          ],
+          "count": 69
+        },
+        {
+          "text": "Hypodontia",
+          "aliases": [
+            "missing teeth",
+            "congenitally missing teeth",
+            "tooth agenesis",
+            "agenesis",
+            "missing lateral incisors",
+            "hypodonia",
+            "dental agenesis"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Mesiodens",
+          "aliases": [
+            "mesiodentes",
+            "mesiodense",
+            "mesio dens"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Microdontia",
+          "aliases": [
+            "small teeth",
+            "microdont",
+            "microdontism"
+          ],
+          "count": 39
+        },
+        {
+          "text": "Fusion",
+          "aliases": [
+            "fused teeth",
+            "tooth fusion",
+            "synodontia",
+            "double tooth"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Gemination",
+          "aliases": [
+            "geminated tooth",
+            "twinning",
+            "twin tooth",
+            "germination",
+            "schizodontia",
+            "bifid crown"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Peg lateral",
+          "aliases": [
+            "peg shaped lateral incisor",
+            "peg-shaped lateral",
+            "peg tooth",
+            "peg shaped teeth",
+            "peg lateral incisor",
+            "peg"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Macrodontia",
+          "aliases": [
+            "large teeth",
+            "megadontia",
+            "macrodont",
+            "big teeth",
+            "megalodontia"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Enamel hypoplasia",
+          "aliases": [
+            "hypoplasia",
+            "enamel defects",
+            "hypoplastic enamel",
+            "dental hypoplasia"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Fluorosis",
+          "aliases": [
+            "dental fluorosis",
+            "mottled enamel",
+            "mottled teeth",
+            "fluoride stains"
+          ],
+          "count": 30
+        },
+        {
+          "text": "Anodontia",
+          "aliases": [
+            "complete anodontia",
+            "no teeth",
+            "total anodontia"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Taurodontism",
+          "aliases": [
+            "taurodont",
+            "bull teeth",
+            "taurodont teeth",
+            "tarodontism"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Dilaceration",
+          "aliases": [
+            "dilacerated root",
+            "dilacerated tooth",
+            "dilaceration of root",
+            "bent root",
+            "dialaceration"
+          ],
+          "count": 24
+        },
+        {
+          "text": "Concrescence",
+          "aliases": [
+            "concrescent teeth",
+            "cemental fusion",
+            "concresence"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Dens invaginatus",
+          "aliases": [
+            "dens in dente",
+            "invaginated tooth",
+            "tooth within a tooth",
+            "dens invaginitus"
+          ],
+          "count": 19
+        },
+        {
+          "text": "Oligodontia",
+          "aliases": [
+            "oligodontia hypodontia"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Dens evaginatus",
+          "aliases": [
+            "evaginated tooth",
+            "leong's premolar",
+            "evaginated odontome",
+            "dens evaginitus"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Talon cusp",
+          "aliases": [
+            "eagle's talon",
+            "eagle talon cusp"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Enamel pearl",
+          "aliases": [
+            "enameloma",
+            "enamel drop",
+            "enamel nodule"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Hutchinson's incisors",
+          "aliases": [
+            "hutchinson incisors",
+            "hutchinson's teeth",
+            "screwdriver incisors",
+            "notched incisors",
+            "congenital syphilis teeth",
+            "hutchinson"
+          ],
+          "count": 15
+        },
+        {
+          "text": "MIH",
+          "aliases": [
+            "molar incisor hypomineralization",
+            "molar incisor hypomineralisation",
+            "chalky teeth",
+            "cheese molars",
+            "hypomineralization",
+            "hypomineralisation"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Odontoma",
+          "aliases": [
+            "compound odontoma",
+            "complex odontoma",
+            "odontome"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Mulberry molars",
+          "aliases": [
+            "moon's molars",
+            "fournier molars",
+            "fournier's molars"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Turner's tooth",
+          "aliases": [
+            "turner hypoplasia",
+            "turner's hypoplasia",
+            "turner tooth"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Natal teeth",
+          "aliases": [
+            "neonatal teeth",
+            "teeth at birth",
+            "born with teeth"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Dentin dysplasia",
+          "aliases": [
+            "dentin dysplasia type i",
+            "rootless teeth",
+            "dentine dysplasia",
+            "radicular dentin dysplasia",
+            "coronal dentin dysplasia",
+            "dentinal dysplasia"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Impaction",
+          "aliases": [
+            "impacted tooth",
+            "impacted canine",
+            "impacted wisdom teeth"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Regional odontodysplasia",
+          "aliases": [
+            "ghost teeth",
+            "odontodysplasia"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Ectodermal dysplasia",
+          "aliases": [
+            "hypohidrotic ectodermal dysplasia",
+            "ectodermal displasia"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ankylosis",
+          "aliases": [
+            "ankylosed tooth",
+            "submerged tooth",
+            "infraocclusion",
+            "submerged primary molar"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Transposition",
+          "aliases": [
+            "transposed teeth",
+            "tooth transposition"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Hypercementosis",
+          "aliases": [
+            "cementum hyperplasia",
+            "excess cementum"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Shovel-shaped incisors",
+          "aliases": [
+            "shovel incisors",
+            "shoveling",
+            "shovel teeth"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Tetracycline staining",
+          "aliases": [
+            "tetracycline stain",
+            "tetracycline teeth",
+            "tetracycline discoloration",
+            "tetracycline"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Carabelli cusp",
+          "aliases": [
+            "cusp of carabelli",
+            "carabelli's cusp",
+            "carabelli"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Ectopic eruption",
+          "aliases": [
+            "ectopic teeth",
+            "ectopic canine"
+          ],
+          "count": 5
+        },
+        {
+          "text": "Supernumerary roots",
+          "aliases": [
+            "extra root",
+            "accessory root"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Paramolar",
+          "aliases": [
+            "para molar"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Distomolar",
+          "aliases": [
+            "fourth molar",
+            "disto molar",
+            "distodens"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Enamel hypocalcification",
+          "aliases": [
+            "hypocalcification",
+            "hypomaturation",
+            "hypocalcified enamel"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cervical enamel projection",
+          "aliases": [
+            "cep"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Conical teeth",
+          "aliases": [
+            "cone shaped teeth",
+            "cone teeth",
+            "barrel shaped incisor",
+            "barrel shaped lateral"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cleidocranial dysplasia",
+          "aliases": [
+            "cleidocranial dysostosis",
+            "cleidocranial"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Radix entomolaris",
+          "aliases": [
+            "radix paramolaris",
+            "radix"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Short root anomaly",
+          "aliases": [
+            "short roots",
+            "dwarfed roots",
+            "rhizomicry"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Delayed eruption",
+          "aliases": [
+            "late eruption",
+            "delayed tooth eruption"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Osteogenesis imperfecta",
+          "aliases": [
+            "brittle bone disease",
+            "oi"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Retained primary teeth",
+          "aliases": [
+            "retained baby teeth",
+            "over retained primary teeth",
+            "persistent primary teeth",
+            "retained deciduous teeth"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Hypophosphatasia",
+          "aliases": [
+            "early loss of baby teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Globodontia",
+          "aliases": [
+            "otodental syndrome"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lobodontia",
+          "count": 1
+        },
+        {
+          "text": "Snow-capped teeth",
+          "aliases": [
+            "snowcapped teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Premature eruption",
+          "aliases": [
+            "early eruption"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fused roots",
+          "aliases": [
+            "pyramidal roots"
+          ],
+          "count": 1
+        },
+        {
+          "text": "C-shaped canal",
+          "aliases": [
+            "c shaped root"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Enamel opacities",
+          "aliases": [
+            "opacities",
+            "white spots",
+            "demarcated opacities",
+            "diffuse opacities"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Accessory cusps",
+          "aliases": [
+            "extra cusp",
+            "tuberculum dentale"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Molarization",
+          "aliases": [
+            "molarized premolar",
+            "premolarization"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Segmental odontomaxillary dysplasia",
+          "aliases": [
+            "hemimaxillofacial dysplasia"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pulpal dysplasia",
+          "count": 1
+        },
+        {
+          "text": "Enamel agenesis",
+          "aliases": [
+            "aplasia of enamel"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Erythrodontia",
+          "aliases": [
+            "congenital erythropoietic porphyria",
+            "porphyria",
+            "red teeth"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Green teeth",
+          "aliases": [
+            "hyperbilirubinemia staining",
+            "neonatal jaundice",
+            "bilirubin staining",
+            "chlorodontia",
+            "biliverdin staining"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Primary failure of eruption",
+          "aliases": [
+            "pfe",
+            "failure of eruption"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Gardner syndrome",
+          "aliases": [
+            "gardners syndrome",
+            "familial adenomatous polyposis"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hypophosphatemic rickets",
+          "aliases": [
+            "vitamin d resistant rickets",
+            "x linked hypophosphatemia",
+            "rickets",
+            "xlh"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Flexion",
+          "aliases": [
+            "root flexion"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Peridens",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d09p7",
+      "prompt": "Name something besides a tooth that can get chipped",
+      "category": "general",
+      "answers": [
+        {
+          "text": "Nail polish",
+          "aliases": [
+            "manicure",
+            "nail varnish",
+            "polish",
+            "nail paint",
+            "gel polish",
+            "gel manicure",
+            "gel nails",
+            "chipped nail polish",
+            "nail lacquer",
+            "mani",
+            "shellac"
+          ],
+          "count": 160
+        },
+        {
+          "text": "Plate",
+          "aliases": [
+            "dinner plate",
+            "dish plate",
+            "saucer",
+            "platter",
+            "serving plate"
+          ],
+          "count": 104
+        },
+        {
+          "text": "Fingernail",
+          "aliases": [
+            "nail",
+            "finger nail",
+            "toenail",
+            "toe nail"
+          ],
+          "count": 68
+        },
+        {
+          "text": "Windshield",
+          "aliases": [
+            "windscreen",
+            "car windshield",
+            "windshield glass",
+            "windsheild",
+            "front windshield"
+          ],
+          "count": 68
+        },
+        {
+          "text": "Mug",
+          "aliases": [
+            "coffee mug",
+            "tea mug"
+          ],
+          "count": 60
+        },
+        {
+          "text": "Glass",
+          "aliases": [
+            "drinking glass",
+            "glassware",
+            "wine glass",
+            "wineglass",
+            "glass cup",
+            "pint glass",
+            "champagne flute",
+            "tumbler"
+          ],
+          "count": 52
+        },
+        {
+          "text": "Paint",
+          "aliases": [
+            "car paint",
+            "paint job",
+            "wall paint",
+            "paintwork",
+            "chipped paint",
+            "paint chip"
+          ],
+          "count": 43
+        },
+        {
+          "text": "Bone",
+          "aliases": [
+            "chipped bone",
+            "bone chip",
+            "bone fragment",
+            "ankle bone",
+            "elbow bone"
+          ],
+          "count": 35
+        },
+        {
+          "text": "Bowl",
+          "aliases": [
+            "cereal bowl",
+            "ramekin",
+            "mixing bowl"
+          ],
+          "count": 26
+        },
+        {
+          "text": "Cup",
+          "aliases": [
+            "teacup",
+            "tea cup",
+            "coffee cup",
+            "china cup"
+          ],
+          "count": 21
+        },
+        {
+          "text": "Tile",
+          "aliases": [
+            "floor tile",
+            "bathroom tile",
+            "ceramic tile",
+            "grout",
+            "backsplash"
+          ],
+          "count": 15
+        },
+        {
+          "text": "Acrylic nails",
+          "aliases": [
+            "acrylics",
+            "fake nails",
+            "nail extensions",
+            "press on nails",
+            "press ons",
+            "false nails"
+          ],
+          "count": 12
+        },
+        {
+          "text": "Window",
+          "aliases": [
+            "window pane",
+            "windowpane"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Mirror",
+          "count": 11
+        },
+        {
+          "text": "Vase",
+          "count": 11
+        },
+        {
+          "text": "Ceramics",
+          "aliases": [
+            "pottery",
+            "earthenware",
+            "stoneware"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Countertop",
+          "aliases": [
+            "counter",
+            "granite countertop",
+            "marble countertop",
+            "granite",
+            "quartz countertop",
+            "kitchen counter",
+            "laminate",
+            "laminate countertop"
+          ],
+          "count": 11
+        },
+        {
+          "text": "Dishes",
+          "aliases": [
+            "dishware",
+            "plates and bowls",
+            "dinnerware",
+            "crockery",
+            "tableware"
+          ],
+          "count": 10
+        },
+        {
+          "text": "Furniture",
+          "aliases": [
+            "wooden furniture",
+            "dresser",
+            "chair",
+            "desk"
+          ],
+          "count": 10
+        },
+        {
+          "text": "China",
+          "aliases": [
+            "fine china",
+            "bone china",
+            "china dishes"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Phone screen",
+          "aliases": [
+            "screen",
+            "phone",
+            "cell phone",
+            "iphone",
+            "screen protector",
+            "smartphone",
+            "tv screen",
+            "tablet",
+            "ipad"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Car",
+          "aliases": [
+            "car door",
+            "car body",
+            "car hood"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Rock",
+          "aliases": [
+            "stone",
+            "boulder"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Knife",
+          "aliases": [
+            "knife blade",
+            "blade",
+            "knives",
+            "kitchen knife"
+          ],
+          "count": 8
+        },
+        {
+          "text": "Porcelain",
+          "aliases": [
+            "porcelain dish",
+            "porcelain figurine",
+            "porcelain doll"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Ice",
+          "aliases": [
+            "ice sculpture",
+            "block of ice",
+            "ice cube",
+            "ice block"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Table",
+          "aliases": [
+            "coffee table",
+            "dining table",
+            "tabletop",
+            "table top",
+            "wooden table"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Diamond",
+          "count": 6
+        },
+        {
+          "text": "Marble",
+          "aliases": [
+            "marble statue",
+            "marble slab",
+            "marble floor"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bottle",
+          "aliases": [
+            "glass bottle",
+            "beer bottle",
+            "wine bottle"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Pet",
+          "aliases": [
+            "dog",
+            "cat",
+            "microchip",
+            "microchipped pet",
+            "microchipping"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Skateboard",
+          "aliases": [
+            "skate deck",
+            "skateboard deck",
+            "deck",
+            "board"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Statue",
+          "aliases": [
+            "sculpture",
+            "monument",
+            "bust"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Wall",
+          "aliases": [
+            "drywall",
+            "plaster wall",
+            "plaster",
+            "stucco"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Brick",
+          "aliases": [
+            "brick wall",
+            "cinder block",
+            "mortar",
+            "breeze block"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Bathtub",
+          "aliases": [
+            "tub",
+            "porcelain tub",
+            "bath tub",
+            "bath"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Sink",
+          "aliases": [
+            "porcelain sink",
+            "basin"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Wood",
+          "aliases": [
+            "tree",
+            "branches",
+            "logs",
+            "lumber",
+            "tree branches"
+          ],
+          "count": 6
+        },
+        {
+          "text": "Gemstone",
+          "aliases": [
+            "gem",
+            "ruby",
+            "sapphire",
+            "emerald",
+            "jewel",
+            "crystal",
+            "pearl",
+            "jade",
+            "opal",
+            "amethyst",
+            "geode",
+            "quartz crystal"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Concrete",
+          "aliases": [
+            "sidewalk",
+            "cement",
+            "pavement",
+            "curb",
+            "concrete step",
+            "stairs",
+            "steps",
+            "asphalt",
+            "patio",
+            "pavers"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Enamelware",
+          "aliases": [
+            "enamel pot",
+            "dutch oven",
+            "enameled cast iron",
+            "le creuset",
+            "enamel pan",
+            "enamel mug",
+            "enamelware mug",
+            "enamel",
+            "cast iron",
+            "enamel cookware"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Eyeglasses",
+          "aliases": [
+            "eye glasses",
+            "lens",
+            "lenses",
+            "spectacles",
+            "glasses lens",
+            "specs"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Guitar",
+          "aliases": [
+            "guitar body",
+            "bass guitar"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Figurine",
+          "aliases": [
+            "ornament",
+            "christmas ornament",
+            "knick knack",
+            "garden gnome",
+            "gnome",
+            "snow globe"
+          ],
+          "count": 4
+        },
+        {
+          "text": "Bumper",
+          "aliases": [
+            "car bumper"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Rims",
+          "aliases": [
+            "wheel",
+            "alloy wheels",
+            "hubcap"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Bowling ball",
+          "count": 3
+        },
+        {
+          "text": "Baseball bat",
+          "aliases": [
+            "bat",
+            "wooden bat",
+            "cricket bat"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Cartilage",
+          "aliases": [
+            "knee cartilage",
+            "chipped cartilage"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Kneecap",
+          "aliases": [
+            "patella",
+            "knee cap",
+            "knee"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Watch face",
+          "aliases": [
+            "watch",
+            "watch crystal",
+            "watch glass"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Teapot",
+          "aliases": [
+            "tea pot"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Laptop",
+          "aliases": [
+            "laptop corner",
+            "computer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Pan",
+          "aliases": [
+            "nonstick pan",
+            "non stick pan",
+            "frying pan",
+            "nonstick coating",
+            "non-stick coating",
+            "pot"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Axe",
+          "aliases": [
+            "axe head",
+            "ax",
+            "hatchet"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Veneer",
+          "aliases": [
+            "porcelain veneer",
+            "dental veneer"
+          ],
+          "count": 3
+        },
+        {
+          "text": "Hooves",
+          "aliases": [
+            "hoof",
+            "horse hoof",
+            "horse hooves"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Piano keys",
+          "aliases": [
+            "piano",
+            "keys"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jar",
+          "aliases": [
+            "mason jar"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Pyrex",
+          "aliases": [
+            "baking dish",
+            "casserole dish",
+            "glass baking dish"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Headlight",
+          "aliases": [
+            "headlamp"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Record",
+          "aliases": [
+            "vinyl",
+            "vinyl record"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Drill bit",
+          "aliases": [
+            "bit"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Chisel",
+          "count": 2
+        },
+        {
+          "text": "Hockey stick",
+          "count": 2
+        },
+        {
+          "text": "Potato",
+          "aliases": [
+            "potatoes"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shell",
+          "aliases": [
+            "turtle shell",
+            "eggshell",
+            "egg shell",
+            "egg",
+            "snail shell"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Ivory",
+          "aliases": [
+            "tusk",
+            "elephant tusk"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Toilet",
+          "aliases": [
+            "toilet bowl",
+            "toilet seat"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Shoulder",
+          "aliases": [
+            "chip on your shoulder",
+            "chip on my shoulder",
+            "chip on his shoulder",
+            "chip on her shoulder"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Jewelry",
+          "aliases": [
+            "jewellery",
+            "ring",
+            "engagement ring",
+            "earrings",
+            "necklace",
+            "bracelet",
+            "wedding ring"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Crown",
+          "aliases": [
+            "dental crown",
+            "porcelain crown",
+            "cap"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Dentures",
+          "aliases": [
+            "false teeth",
+            "partial denture"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Filling",
+          "aliases": [
+            "dental filling",
+            "composite filling"
+          ],
+          "count": 2
+        },
+        {
+          "text": "Glass door",
+          "aliases": [
+            "sliding door",
+            "shower door",
+            "glass table"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Tombstone",
+          "aliases": [
+            "gravestone",
+            "headstone"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bowling pin",
+          "count": 1
+        },
+        {
+          "text": "Chess piece",
+          "count": 1
+        },
+        {
+          "text": "Cue ball",
+          "aliases": [
+            "pool ball",
+            "billiard ball"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Golf ball",
+          "aliases": [
+            "golf club"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Dice",
+          "aliases": [
+            "die",
+            "dice set"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lego",
+          "aliases": [
+            "lego brick"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Beak",
+          "aliases": [
+            "bird beak"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Antler",
+          "aliases": [
+            "horn"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fence",
+          "aliases": [
+            "wooden fence",
+            "fence post"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Door",
+          "aliases": [
+            "door frame",
+            "doorframe"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Saw blade",
+          "aliases": [
+            "saw",
+            "circular saw blade"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Camera lens",
+          "aliases": [
+            "camera",
+            "camera lenses"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chalk",
+          "aliases": [
+            "chalkboard",
+            "blackboard chalk"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Pencil",
+          "aliases": [
+            "pencil lead",
+            "pencil tip",
+            "crayon"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Plastic",
+          "aliases": [
+            "plastic container",
+            "tupperware"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cutting board",
+          "aliases": [
+            "chopping board"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Lamp",
+          "aliases": [
+            "lamp base",
+            "lightbulb",
+            "light bulb",
+            "chandelier"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Coffee pot",
+          "aliases": [
+            "carafe",
+            "coffee carafe"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Clay pot",
+          "aliases": [
+            "flower pot",
+            "plant pot",
+            "terracotta pot",
+            "flowerpot"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Cabinet",
+          "aliases": [
+            "kitchen cabinets",
+            "cupboard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Floor",
+          "aliases": [
+            "hardwood floor",
+            "flooring"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Wooden spoon",
+          "aliases": [
+            "spatula"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Ice skate blade",
+          "aliases": [
+            "ice skates",
+            "skates",
+            "skate blade"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Mosaic",
+          "aliases": [
+            "stained glass"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Drumsticks",
+          "aliases": [
+            "drum sticks",
+            "cymbal",
+            "drum"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Skis",
+          "aliases": [
+            "snowboard",
+            "ski edges"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Surfboard",
+          "aliases": [
+            "surf board",
+            "bodyboard",
+            "paddleboard"
+          ],
+          "count": 1
+        },
+        {
+          "text": "CD",
+          "aliases": [
+            "dvd",
+            "compact disc",
+            "disc",
+            "blu ray"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Picture frame",
+          "aliases": [
+            "frame",
+            "photo frame"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Bicycle",
+          "aliases": [
+            "bike",
+            "bike frame",
+            "bicycle frame",
+            "bike paint"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Boat",
+          "aliases": [
+            "boat hull",
+            "hull",
+            "fiberglass hull",
+            "canoe",
+            "kayak"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Sword",
+          "aliases": [
+            "katana",
+            "sword blade"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Arrowhead",
+          "aliases": [
+            "flint",
+            "flint arrowhead",
+            "obsidian",
+            "flint knapping",
+            "stone tool",
+            "spearhead"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Chocolate",
+          "aliases": [
+            "chocolate bar",
+            "chocolate chips"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Enamel pin",
+          "aliases": [
+            "lapel pin",
+            "pin badge"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Claws",
+          "aliases": [
+            "dog nails",
+            "cat claws",
+            "talons",
+            "dog claws"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Hockey puck",
+          "aliases": [
+            "puck"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fish tank",
+          "aliases": [
+            "aquarium"
+          ],
+          "count": 1
+        },
+        {
+          "text": "Fireplace",
+          "aliases": [
+            "hearth",
+            "mantel",
+            "mantle"
+          ],
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5399 @@
+{
+ "day": 17,
+ "prompts": [
+  {
+   "id": "d17p1",
+   "prompt": "Name a vampire from books, movies, or TV",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Dracula",
+     "aliases": [
+      "count dracula",
+      "drac",
+      "bram stokers dracula",
+      "vlad dracula",
+      "dracula hotel transylvania",
+      "vlad tepes",
+      "dracula tepes",
+      "vlad dracula tepes"
+     ],
+     "count": 240
+    },
+    {
+     "text": "Edward Cullen",
+     "aliases": [
+      "edward",
+      "edward cullen twilight",
+      "edward from twilight",
+      "edward twilight"
+     ],
+     "count": 140
+    },
+    {
+     "text": "Count von Count",
+     "aliases": [
+      "the count",
+      "count von count sesame street",
+      "sesame street count",
+      "count from sesame street",
+      "von count"
+     ],
+     "count": 65
+    },
+    {
+     "text": "Lestat",
+     "aliases": [
+      "lestat de lioncourt"
+     ],
+     "count": 62
+    },
+    {
+     "text": "Damon Salvatore",
+     "aliases": [
+      "damon"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Count Orlok",
+     "aliases": [
+      "nosferatu",
+      "orlok",
+      "graf orlok",
+      "count orlock"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Blade",
+     "aliases": [
+      "eric brooks",
+      "daywalker",
+      "blade the daywalker"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Stefan Salvatore",
+     "aliases": [
+      "stefan",
+      "stephan",
+      "stephan salvatore"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Angel",
+     "aliases": [
+      "angelus",
+      "angel buffy"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Spike",
+     "aliases": [
+      "william the bloody",
+      "spike buffy"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Bella Swan",
+     "aliases": [
+      "bella",
+      "bella cullen",
+      "isabella",
+      "isabella swan"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Count Chocula",
+     "aliases": [
+      "chocula"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Louis de Pointe du Lac",
+     "aliases": [
+      "louis"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Mavis",
+     "aliases": [
+      "mavis dracula",
+      "mavis hotel transylvania"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Alucard",
+     "aliases": [
+      "alucard hellsing",
+      "alucard castlevania"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Marceline",
+     "aliases": [
+      "marceline the vampire queen",
+      "marceline abadeer"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Klaus Mikaelson",
+     "aliases": [
+      "klaus",
+      "niklaus"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Morbius",
+     "aliases": [
+      "michael morbius",
+      "morbius the living vampire"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Carmilla",
+     "aliases": [
+      "carmilla karnstein",
+      "mircalla"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Eric Northman",
+     "aliases": [
+      "eric"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Bill Compton",
+     "aliases": [
+      "vampire bill",
+      "bill"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Selene",
+     "aliases": [
+      "selene underworld"
+     ],
+     "count": 7
+    },
+    {
+     "text": "Claudia",
+     "aliases": [
+      "claudia interview with the vampire"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Barnabas Collins",
+     "aliases": [
+      "barnabas"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Alice Cullen",
+     "aliases": [
+      "alice"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Bunnicula",
+     "aliases": [
+      "bunnicula the rabbit"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Nandor",
+     "aliases": [
+      "nandor the relentless"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Draculaura",
+     "aliases": [
+      "draculara"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Vampirina",
+     "aliases": [
+      "vampirina hauntley"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Grandpa Munster",
+     "aliases": [
+      "grandpa",
+      "sam dracula",
+      "the munsters grandpa"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Colin Robinson",
+     "aliases": [
+      "colin",
+      "energy vampire"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Elijah Mikaelson",
+     "aliases": [
+      "elijah"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Jasper Hale",
+     "aliases": [
+      "jasper"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Rosalie Hale",
+     "aliases": [
+      "rosalie"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Carlisle Cullen",
+     "aliases": [
+      "carlisle"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Aro",
+     "aliases": [
+      "aro volturi"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Akasha",
+     "aliases": [
+      "queen akasha",
+      "queen of the damned"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Laszlo",
+     "aliases": [
+      "laszlo cravensworth"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Nadja",
+     "aliases": [
+      "nadja of antipaxos"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Count Duckula",
+     "aliases": [
+      "duckula"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Blacula",
+     "aliases": [
+      "mamuwalde"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Emmett Cullen",
+     "aliases": [
+      "emmett",
+      "emmet"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Caroline Forbes",
+     "aliases": [
+      "caroline"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Katherine Pierce",
+     "aliases": [
+      "katherine",
+      "katerina petrova"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Victoria",
+     "aliases": [
+      "victoria twilight"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Drusilla",
+     "aliases": [
+      "dru"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Armand",
+     "aliases": [
+      "armand anne rice"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Vladislav",
+     "aliases": [
+      "vladislav the poker"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Vlad",
+     "aliases": [
+      "vlad hotel transylvania"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Lucy Westenra",
+     "aliases": [
+      "lucy"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Eli",
+     "aliases": [
+      "eli let the right one in",
+      "abby",
+      "abby let me in"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Jerry Dandrige",
+     "aliases": [
+      "jerry",
+      "jerry dandridge",
+      "fright night vampire"
+     ],
+     "count": 3
+    },
+    {
+     "text": "David",
+     "aliases": [
+      "david lost boys",
+      "the lost boys"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Vampirella",
+     "aliases": [
+      "vampirella comic"
+     ],
+     "count": 3
+    },
+    {
+     "text": "The Cullens",
+     "aliases": [
+      "cullen family"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Astarion",
+     "aliases": [
+      "astarion ancunin",
+      "astarion baldurs gate"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Rebekah Mikaelson",
+     "aliases": [
+      "rebekah",
+      "rebecca mikaelson"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Elena Gilbert",
+     "aliases": [
+      "elena"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Esme Cullen",
+     "aliases": [
+      "esme"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Renesmee",
+     "aliases": [
+      "renesmee cullen",
+      "nessie"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Jane",
+     "aliases": [
+      "jane volturi"
+     ],
+     "count": 2
+    },
+    {
+     "text": "The Volturi",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "James",
+     "aliases": [
+      "james twilight"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Darla",
+     "aliases": [
+      "darla buffy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Pam",
+     "aliases": [
+      "pam swynford de beaufort",
+      "pamela",
+      "pam true blood"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Deacon Frost",
+     "aliases": [
+      "frost",
+      "deacon"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Lily Munster",
+     "aliases": [
+      "lily"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Viago",
+     "aliases": [
+      "viago von"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Brides of Dracula",
+     "aliases": [
+      "draculas brides",
+      "the brides"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Lord Ruthven",
+     "aliases": [
+      "ruthven"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Varney",
+     "aliases": [
+      "varney the vampire",
+      "sir francis varney"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Kurt Barlow",
+     "aliases": [
+      "barlow",
+      "mr barlow"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Seras Victoria",
+     "aliases": [
+      "seras"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Santanico Pandemonium",
+     "aliases": [
+      "santanico"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Shinobu Oshino",
+     "aliases": [
+      "shinobu",
+      "kiss shot",
+      "kiss shot acerola orion heart under blade"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Vampire Hunter D",
+     "aliases": [
+      "d"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Strahd von Zarovich",
+     "aliases": [
+      "strahd",
+      "count strahd"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Dio Brando",
+     "aliases": [
+      "dio",
+      "dio jojo"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Danny Glick",
+     "aliases": [
+      "glick"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Marlow",
+     "aliases": [
+      "marlow 30 days of night"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kaname Kuran",
+     "aliases": [
+      "kaname"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Caius",
+     "aliases": [
+      "caius volturi"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Marcus",
+     "aliases": [
+      "marcus volturi",
+      "marcus corvinus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Laurent",
+     "aliases": [
+      "laurent twilight"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Harmony Kendall",
+     "aliases": [
+      "harmony"
+     ],
+     "count": 1
+    },
+    {
+     "text": "The Master",
+     "aliases": [
+      "the master buffy"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Viktor",
+     "aliases": [
+      "viktor underworld"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kraven",
+     "aliases": [
+      "kraven underworld"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Marius",
+     "aliases": [
+      "marius de romanus"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Jessica Hamby",
+     "aliases": [
+      "jessica"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Russell Edgington",
+     "aliases": [
+      "russell"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Godric",
+     "aliases": [
+      "godric true blood"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Petyr",
+     "aliases": [
+      "petyr shadows"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Evil Ed",
+     "aliases": [
+      "evil ed fright night"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Count Yorga",
+     "aliases": [
+      "yorga"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Krul Tepes",
+     "aliases": [
+      "krul"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Moka Akashiya",
+     "aliases": [
+      "moka"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mikaela Hyakuya",
+     "aliases": [
+      "mika",
+      "mikaela"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mitchell",
+     "aliases": [
+      "john mitchell",
+      "mitchell being human"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hal Yorke",
+     "aliases": [
+      "hal being human"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nick Knight",
+     "aliases": [
+      "forever knight"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mick St. John",
+     "aliases": [
+      "mick"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Henry Fitzroy",
+     "aliases": [
+      "henry fitzroy blood ties"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cassidy",
+     "aliases": [
+      "proinsias cassidy",
+      "cassidy preacher"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sanguini",
+     "aliases": [
+      "sanguini harry potter"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lenore",
+     "aliases": [
+      "lenore castlevania"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Enzo",
+     "aliases": [
+      "lorenzo st john"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lexi Branson",
+     "aliases": [
+      "lexi"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kol Mikaelson",
+     "aliases": [
+      "kol"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Marcel Gerard",
+     "aliases": [
+      "marcel"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lissa Dragomir",
+     "aliases": [
+      "lissa",
+      "vasilisa dragomir"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dimitri Belikov",
+     "aliases": [
+      "dimitri"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Max",
+     "aliases": [
+      "max lost boys"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Bree Tanner",
+     "aliases": [
+      "bree"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Riley Biers",
+     "aliases": [
+      "riley"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mina Harker",
+     "aliases": [
+      "mina",
+      "mina murray"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hannibal King",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Michael Emerson",
+     "aliases": [
+      "michael lost boys"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tyler Lockwood",
+     "aliases": [
+      "tyler"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mikael Mikaelson",
+     "aliases": [
+      "mikael"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Saya Otonashi",
+     "aliases": [
+      "saya"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Arcueid Brunestud",
+     "aliases": [
+      "arcueid"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Zero Kiryu",
+     "aliases": [
+      "zero kiryuu"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dennis",
+     "aliases": [
+      "dennis hotel transylvania",
+      "dennis loughran"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Striga",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Morana",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Jean-Claude",
+     "aliases": [
+      "jean claude anita blake"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rudolph Sackville-Bagg",
+     "aliases": [
+      "the little vampire",
+      "rudolph"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Kain",
+     "aliases": [
+      "legacy of kain",
+      "kain legacy of kain"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Serana",
+     "aliases": [
+      "serana skyrim"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Demitri Maximoff",
+     "aliases": [
+      "demitri"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rayne",
+     "aliases": [
+      "bloodrayne",
+      "blood rayne"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Michael Corvin",
+     "aliases": [],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p2",
+   "prompt": "Name something that helps prevent cavities",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Fluoride",
+     "aliases": [
+      "flouride",
+      "sodium fluoride",
+      "naf",
+      "floride"
+     ],
+     "count": 210
+    },
+    {
+     "text": "Brushing",
+     "aliases": [
+      "brush",
+      "brushing teeth",
+      "brush teeth",
+      "brush your teeth",
+      "brushing your teeth",
+      "toothbrush",
+      "toothbrushing",
+      "tooth brushing",
+      "brushing twice a day",
+      "brush twice a day",
+      "brushing twice daily",
+      "regular brushing",
+      "brushing before bed",
+      "brush at night",
+      "tooth brush",
+      "brush after meals",
+      "brush after eating",
+      "brushing after meals",
+      "brush my teeth",
+      "brushing my teeth"
+     ],
+     "count": 180
+    },
+    {
+     "text": "Flossing",
+     "aliases": [
+      "floss",
+      "dental floss",
+      "flossing daily",
+      "floss daily",
+      "flossing teeth",
+      "floss your teeth",
+      "flossing your teeth",
+      "floss picks",
+      "flosser",
+      "floss my teeth",
+      "flossing my teeth"
+     ],
+     "count": 120
+    },
+    {
+     "text": "Sealants",
+     "aliases": [
+      "dental sealants",
+      "pit and fissure sealant",
+      "fissure sealant"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Limiting sugar",
+     "aliases": [
+      "less sugar",
+      "limit sugar",
+      "avoid sugar",
+      "avoiding sugar",
+      "no sugar",
+      "cutting sugar",
+      "reduce sugar",
+      "reducing sugar",
+      "low sugar diet",
+      "not eating sugar",
+      "avoid sweets",
+      "less candy",
+      "no candy",
+      "avoid candy",
+      "sugar free diet",
+      "cut back on sugar",
+      "limiting sweets",
+      "less sweets",
+      "avoiding sweets",
+      "cutting out sugar",
+      "avoid sugary foods"
+     ],
+     "count": 62
+    },
+    {
+     "text": "Mouthwash",
+     "aliases": [
+      "mouth wash",
+      "mouthrinse",
+      "mouth rinse",
+      "listerine",
+      "antibacterial mouthwash",
+      "rinse"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Dental checkups",
+     "aliases": [
+      "checkups",
+      "check ups",
+      "dentist",
+      "going to the dentist",
+      "dentist visits",
+      "regular checkups",
+      "dental visits",
+      "dental exams",
+      "regular dentist visits",
+      "seeing the dentist",
+      "exams",
+      "regular dental visits",
+      "dentist appointments"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Toothpaste",
+     "aliases": [
+      "fluoride toothpaste",
+      "fluoridated toothpaste",
+      "tooth paste",
+      "fluoride tooth paste",
+      "crest",
+      "colgate",
+      "sensodyne"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Xylitol",
+     "aliases": [
+      "xylitol gum",
+      "xylitol mints",
+      "xylitol candy",
+      "birch sugar",
+      "zylitol"
+     ],
+     "count": 30
+    },
+    {
+     "text": "Sugar-free gum",
+     "aliases": [
+      "gum",
+      "chewing gum",
+      "sugarless gum",
+      "chewing sugar free gum",
+      "trident",
+      "extra gum",
+      "orbit gum",
+      "chew gum",
+      "chewing gum after meals"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Fluoride varnish",
+     "aliases": [
+      "varnish",
+      "fluoride treatment",
+      "topical fluoride",
+      "professional fluoride",
+      "fluoride application",
+      "duraphat",
+      "vanish",
+      "fluoride varnish treatment"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Professional cleanings",
+     "aliases": [
+      "cleaning",
+      "dental cleaning",
+      "teeth cleaning",
+      "prophylaxis",
+      "prophy",
+      "hygienist",
+      "hygiene visits"
+     ],
+     "count": 17
+    },
+    {
+     "text": "Drinking water",
+     "aliases": [
+      "water",
+      "drink water",
+      "drinking more water",
+      "drink more water",
+      "staying hydrated",
+      "hydration"
+     ],
+     "count": 17
+    },
+    {
+     "text": "Fluoridated water",
+     "aliases": [
+      "water fluoridation",
+      "community water fluoridation",
+      "fluoride in water",
+      "tap water",
+      "fluoridated tap water",
+      "fluoridation",
+      "fluoride water"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Good oral hygiene",
+     "aliases": [
+      "oral hygiene",
+      "good hygiene",
+      "dental hygiene",
+      "hygiene",
+      "taking care of your teeth",
+      "good habits",
+      "good oral health",
+      "oral care",
+      "taking care of my teeth"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Healthy diet",
+     "aliases": [
+      "diet",
+      "good diet",
+      "balanced diet",
+      "eating healthy",
+      "healthy eating",
+      "nutrition",
+      "good nutrition",
+      "healthy food"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Avoiding soda",
+     "aliases": [
+      "no soda",
+      "less soda",
+      "avoid soda",
+      "avoiding soft drinks",
+      "cut out soda",
+      "avoid sugary drinks",
+      "less sugary drinks",
+      "no sugary drinks",
+      "avoid juice",
+      "no pop",
+      "avoid pop",
+      "less juice",
+      "avoiding sugary drinks",
+      "avoid acidic drinks",
+      "less acidic drinks",
+      "avoid sports drinks",
+      "avoid energy drinks"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Silver diamine fluoride",
+     "aliases": [
+      "sdf",
+      "silver diamine",
+      "advantage arrest",
+      "riva star",
+      "silver diammine fluoride"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Electric toothbrush",
+     "aliases": [
+      "electric brush",
+      "power toothbrush",
+      "sonicare",
+      "oral b",
+      "sonic toothbrush",
+      "electric tooth brush"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Hydroxyapatite",
+     "aliases": [
+      "nano hydroxyapatite",
+      "hydroxyapatite toothpaste",
+      "nha",
+      "nano ha"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Less snacking",
+     "aliases": [
+      "no snacking",
+      "limit snacking",
+      "fewer snacks",
+      "not grazing",
+      "avoid snacking between meals",
+      "snacking less",
+      "no snacks",
+      "limit snacks",
+      "avoid snacking",
+      "less grazing"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Cheese",
+     "aliases": [
+      "eating cheese",
+      "cheddar"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Chlorhexidine",
+     "aliases": [
+      "chx",
+      "peridex",
+      "chlorhexidine rinse",
+      "chlorhexidine varnish",
+      "chlorhexidine mouthwash"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Fluoride rinse",
+     "aliases": [
+      "fluoride mouthwash",
+      "act mouthwash",
+      "act",
+      "fluoride mouth rinse",
+      "act rinse"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Water flosser",
+     "aliases": [
+      "waterpik",
+      "water pik",
+      "water flossing",
+      "oral irrigator"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Rinsing with water after eating",
+     "aliases": [
+      "rinse with water",
+      "rinsing after meals",
+      "rinse after eating",
+      "rinse after meals",
+      "rinsing with water",
+      "rinse mouth after eating",
+      "swish with water"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Saliva",
+     "aliases": [
+      "salivary flow",
+      "saliva flow",
+      "stimulating saliva",
+      "more saliva",
+      "saliva production"
+     ],
+     "count": 4
+    },
+    {
+     "text": "MI Paste",
+     "aliases": [
+      "cpp acp",
+      "recaldent",
+      "mi paste plus",
+      "casein phosphopeptide",
+      "tooth mousse",
+      "recaldent gum"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Stannous fluoride",
+     "aliases": [
+      "snf2",
+      "stannous",
+      "stannous fluoride toothpaste"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Prescription toothpaste",
+     "aliases": [
+      "prevident",
+      "prevident 5000",
+      "clinpro 5000",
+      "high fluoride toothpaste",
+      "5000 ppm toothpaste",
+      "prescription fluoride toothpaste",
+      "rx toothpaste",
+      "prescription fluoride"
+     ],
+     "count": 3
+    },
+    {
+     "text": "No bottle at bedtime",
+     "aliases": [
+      "no bottle in bed",
+      "avoid bedtime bottle",
+      "no juice at bedtime",
+      "no bedtime bottle",
+      "dont put baby to bed with a bottle",
+      "no milk at bedtime",
+      "avoid baby bottle tooth decay"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Calcium",
+     "aliases": [
+      "calcium phosphate",
+      "calcium rich foods",
+      "amorphous calcium phosphate",
+      "acp"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Crunchy fruits and vegetables",
+     "aliases": [
+      "crunchy vegetables",
+      "crunchy veggies",
+      "apples",
+      "carrots",
+      "celery",
+      "raw vegetables",
+      "fruits and vegetables",
+      "vegetables",
+      "veggies",
+      "crunchy fruits",
+      "veggie"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Fluoride supplements",
+     "aliases": [
+      "fluoride tablets",
+      "fluoride drops",
+      "fluoride vitamins",
+      "fluoride pills",
+      "fluoride lozenges"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Fluoride gel",
+     "aliases": [
+      "fluoride foam",
+      "fluoride trays",
+      "apf gel",
+      "fluoride gel trays",
+      "neutral sodium fluoride gel"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Interdental brushes",
+     "aliases": [
+      "proxabrush",
+      "proxy brush",
+      "between teeth brushes",
+      "tepe"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Milk",
+     "aliases": [
+      "dairy",
+      "drinking milk"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Probiotics",
+     "aliases": [
+      "oral probiotics",
+      "probiotic lozenges"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Baking soda",
+     "aliases": [
+      "sodium bicarbonate",
+      "baking soda toothpaste",
+      "arm and hammer"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Sugar substitutes",
+     "aliases": [
+      "sweeteners",
+      "artificial sweeteners",
+      "stevia",
+      "splenda",
+      "sucralose",
+      "aspartame",
+      "monk fruit"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Avoiding sticky foods",
+     "aliases": [
+      "no sticky food",
+      "avoid sticky foods",
+      "avoid sticky candy",
+      "avoid caramel",
+      "less sticky food",
+      "avoid gummies"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Spit, don't rinse",
+     "aliases": [
+      "dont rinse after brushing",
+      "not rinsing after brushing",
+      "spit but dont rinse",
+      "dont rinse",
+      "spit",
+      "spit after brushing"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Remineralizing toothpaste",
+     "aliases": [
+      "remineralization",
+      "remineralizing",
+      "remineralisation",
+      "enamel repair toothpaste"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Arginine",
+     "aliases": [
+      "arginine toothpaste"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Erythritol",
+     "aliases": [
+      "erythritol gum"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Not sharing utensils",
+     "aliases": [
+      "not sharing spoons",
+      "dont share utensils",
+      "dont share spoons",
+      "avoid sharing utensils",
+      "not sharing spoons with babies"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Drinking through a straw",
+     "aliases": [
+      "straw",
+      "using a straw",
+      "drink with a straw"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Green tea",
+     "aliases": [
+      "tea",
+      "green tea extract"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Fluoridated salt or milk",
+     "aliases": [
+      "fluoride salt",
+      "fluoridated salt",
+      "fluoridated milk",
+      "fluoride milk"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Glass ionomer sealant",
+     "aliases": [
+      "glass ionomer",
+      "gic sealant"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Resin infiltration",
+     "aliases": [
+      "icon resin infiltration",
+      "icon"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vitamin D",
+     "aliases": [
+      "vitamin d supplements",
+      "vit d"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Povidone-iodine",
+     "aliases": [
+      "iodine",
+      "betadine"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Wiping baby's gums",
+     "aliases": [
+      "wipe baby gums",
+      "clean baby gums",
+      "wiping gums",
+      "wipe gums",
+      "clean infant gums"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Disclosing tablets",
+     "aliases": [
+      "disclosing solution",
+      "plaque disclosing tablets",
+      "disclosing agent",
+      "plaque dye"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Curodont",
+     "aliases": [
+      "self assembling peptide",
+      "p11 4",
+      "curodont repair"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nano silver fluoride",
+     "aliases": [
+      "nsf",
+      "nanosilver fluoride"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p3",
+   "prompt": "Name a product that comes in a sugar-free version",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Gum",
+     "aliases": [
+      "chewing gum",
+      "sugar free gum",
+      "sugarless gum",
+      "bubble gum",
+      "bubblegum"
+     ],
+     "count": 232
+    },
+    {
+     "text": "Soda",
+     "aliases": [
+      "diet soda",
+      "pop",
+      "soft drinks",
+      "zero sugar soda",
+      "diet pop",
+      "diet drinks",
+      "fizzy drinks"
+     ],
+     "count": 120
+    },
+    {
+     "text": "Candy",
+     "aliases": [
+      "sugar free candy",
+      "sweets",
+      "sugarless candy"
+     ],
+     "count": 70
+    },
+    {
+     "text": "Coke",
+     "aliases": [
+      "coke zero",
+      "diet coke",
+      "coca cola",
+      "coca cola zero",
+      "coke zero sugar"
+     ],
+     "count": 60
+    },
+    {
+     "text": "Syrup",
+     "aliases": [
+      "pancake syrup",
+      "maple syrup",
+      "sugar free syrup",
+      "mrs butterworths",
+      "waffle syrup"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Jell-O",
+     "aliases": [
+      "jello",
+      "gelatin",
+      "jello cups",
+      "gelatin dessert"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Red Bull",
+     "aliases": [
+      "red bull sugarfree",
+      "red bull sugar free",
+      "redbull"
+     ],
+     "count": 30
+    },
+    {
+     "text": "Pudding",
+     "aliases": [
+      "pudding cups",
+      "snack pack",
+      "jello pudding",
+      "sugar free pudding"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Chocolate",
+     "aliases": [
+      "sugar free chocolate",
+      "chocolate bar",
+      "dark chocolate"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Cough drops",
+     "aliases": [
+      "throat lozenges",
+      "lozenges",
+      "throat drops"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Mints",
+     "aliases": [
+      "breath mints",
+      "sugar free mints"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Energy drinks",
+     "aliases": [
+      "sugar free energy drink"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Pepsi",
+     "aliases": [
+      "diet pepsi",
+      "pepsi zero",
+      "pepsi max",
+      "pepsi zero sugar"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Ice cream",
+     "aliases": [
+      "sugar free ice cream",
+      "no sugar added ice cream",
+      "breyers",
+      "frozen yogurt"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Monster",
+     "aliases": [
+      "monster energy",
+      "monster zero",
+      "monster ultra",
+      "monster zero ultra"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Coffee creamer",
+     "aliases": [
+      "creamer",
+      "coffee mate",
+      "coffeemate",
+      "sugar free creamer",
+      "international delight"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Coffee syrup",
+     "aliases": [
+      "torani",
+      "monin",
+      "flavored syrup",
+      "vanilla syrup",
+      "starbucks syrup",
+      "sugar free vanilla",
+      "latte syrup",
+      "sugar free vanilla syrup"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Jam",
+     "aliases": [
+      "jelly",
+      "preserves",
+      "fruit spread",
+      "smuckers",
+      "marmalade",
+      "jams and jellies"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Kool-Aid",
+     "aliases": [
+      "koolaid",
+      "drink mix"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Jolly Rancher",
+     "aliases": [
+      "sugar free jolly ranchers"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Cookies",
+     "aliases": [
+      "cookie",
+      "sugar free cookies"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ketchup",
+     "aliases": [
+      "catsup",
+      "heinz",
+      "heinz ketchup",
+      "no sugar added ketchup"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Popsicles",
+     "aliases": [
+      "ice pops",
+      "freeze pops",
+      "ice lollies"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Hot chocolate",
+     "aliases": [
+      "hot cocoa",
+      "cocoa mix",
+      "swiss miss",
+      "hot cocoa mix",
+      "cocoa"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Gummy bears",
+     "aliases": [
+      "gummies",
+      "haribo",
+      "sugar free gummy bears",
+      "gummy candy",
+      "gummi bears"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Gatorade",
+     "aliases": [
+      "gatorade zero",
+      "g zero",
+      "g2"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Dr Pepper",
+     "aliases": [
+      "diet dr pepper",
+      "dr pepper zero",
+      "doctor pepper"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Trident",
+     "aliases": [
+      "trident gum"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Extra",
+     "aliases": [
+      "extra gum",
+      "wrigleys extra",
+      "wrigleys"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Sprite",
+     "aliases": [
+      "sprite zero",
+      "diet sprite",
+      "sprite zero sugar"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Yogurt",
+     "aliases": [
+      "yoghurt",
+      "greek yogurt",
+      "no sugar added yogurt"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Applesauce",
+     "aliases": [
+      "apple sauce",
+      "unsweetened applesauce",
+      "mott's"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Cough syrup",
+     "aliases": [
+      "cough medicine",
+      "sugar free cough syrup",
+      "childrens medicine",
+      "liquid medicine"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Hard candy",
+     "aliases": [
+      "sugar free hard candy"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Orbit",
+     "aliases": [
+      "orbit gum"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Lemonade",
+     "aliases": [
+      "sugar free lemonade",
+      "lemonade mix",
+      "minute maid zero"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Iced tea",
+     "aliases": [
+      "diet iced tea",
+      "tea",
+      "sweet tea",
+      "diet tea",
+      "bottled tea",
+      "lipton",
+      "lipton diet",
+      "pure leaf"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Werther's",
+     "aliases": [
+      "werthers original",
+      "sugar free werthers"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Reese's",
+     "aliases": [
+      "reeses cups",
+      "reeses zero sugar",
+      "peanut butter cups"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Hershey's",
+     "aliases": [
+      "hersheys chocolate"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Peanut butter",
+     "aliases": [
+      "pb",
+      "natural peanut butter",
+      "no sugar added peanut butter"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Lollipops",
+     "aliases": [
+      "suckers",
+      "sugar free lollipops",
+      "dum dums"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Russell Stover",
+     "aliases": [
+      "russel stover"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Halls",
+     "aliases": [
+      "halls cough drops"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Almond milk",
+     "aliases": [
+      "unsweetened almond milk",
+      "almondmilk"
+     ],
+     "count": 3
+    },
+    {
+     "text": "BBQ sauce",
+     "aliases": [
+      "barbecue sauce",
+      "barbeque sauce",
+      "bbq",
+      "g hughes"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Protein bars",
+     "aliases": [
+      "quest bars"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Ice Breakers",
+     "aliases": [
+      "icebreakers",
+      "ice breakers mints",
+      "ice breakers gum"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Cool Whip",
+     "aliases": [
+      "whipped cream",
+      "whipped topping",
+      "cool whip sugar free",
+      "reddi wip"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Crystal Light",
+     "aliases": [
+      "crystal lite"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Mountain Dew",
+     "aliases": [
+      "diet mountain dew",
+      "diet mtn dew",
+      "mtn dew",
+      "mountain dew zero"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Ricola",
+     "aliases": [
+      "ricola cough drops"
+     ],
+     "count": 2
+    },
+    {
+     "text": "7 Up",
+     "aliases": [
+      "7up",
+      "seven up",
+      "diet 7up",
+      "7up zero"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Ginger ale",
+     "aliases": [
+      "diet ginger ale",
+      "canada dry",
+      "canada dry zero"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Root beer",
+     "aliases": [
+      "diet root beer",
+      "a&w",
+      "barqs",
+      "mug root beer"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Tonic water",
+     "aliases": [
+      "diet tonic",
+      "slimline tonic",
+      "tonic",
+      "diet tonic water",
+      "schweppes",
+      "fever tree"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Powerade",
+     "aliases": [
+      "powerade zero"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Vitaminwater",
+     "aliases": [
+      "vitamin water",
+      "vitaminwater zero",
+      "vitamin water zero"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Rockstar",
+     "aliases": [
+      "rockstar sugar free",
+      "rockstar energy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Altoids",
+     "aliases": [
+      "altoids smalls"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Marshmallows",
+     "aliases": [
+      "sugar free marshmallows"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Cake mix",
+     "aliases": [
+      "cake",
+      "sugar free cake mix",
+      "brownie mix",
+      "muffin mix",
+      "pillsbury"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Frosting",
+     "aliases": [
+      "icing",
+      "sugar free frosting"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Chocolate chips",
+     "aliases": [
+      "lilys",
+      "lilys chocolate"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Cheesecake",
+     "aliases": [
+      "sugar free cheesecake"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Life Savers",
+     "aliases": [
+      "lifesavers"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Snapple",
+     "aliases": [
+      "diet snapple",
+      "snapple zero"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Cereal",
+     "aliases": [
+      "breakfast cereal"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Granola bars",
+     "aliases": [
+      "cereal bar"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Fruit cups",
+     "aliases": [
+      "canned fruit",
+      "diced peaches",
+      "fruit cocktail"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Soy milk",
+     "aliases": [
+      "unsweetened soy milk",
+      "oat milk",
+      "unsweetened oat milk"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Arizona",
+     "aliases": [
+      "arizona tea",
+      "arizona zero"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Fanta",
+     "aliases": [
+      "fanta zero",
+      "diet fanta"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dentyne",
+     "aliases": [
+      "dentyne ice"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Eclipse",
+     "aliases": [
+      "eclipse gum"
+     ],
+     "count": 1
+    },
+    {
+     "text": "5 Gum",
+     "aliases": [
+      "five gum"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Zollipops",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Pie",
+     "aliases": [
+      "sugar free pie",
+      "pies"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Brownies",
+     "aliases": [
+      "brownie",
+      "sugar free brownies"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chewable vitamins",
+     "aliases": [
+      "gummy vitamins",
+      "vitamins",
+      "multivitamin",
+      "childrens vitamins"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mio",
+     "aliases": [
+      "mio water enhancer",
+      "water enhancer",
+      "water flavoring"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Salad dressing",
+     "aliases": [
+      "dressing",
+      "sugar free dressing",
+      "french dressing",
+      "raspberry vinaigrette"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Teriyaki sauce",
+     "aliases": [
+      "teriyaki"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sweet chili sauce",
+     "aliases": [
+      "sweet chilli sauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ice tea mix",
+     "aliases": [
+      "iced tea mix",
+      "tea mix"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sorbet",
+     "aliases": [
+      "sugar free sorbet",
+      "sherbet"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Fudgsicle",
+     "aliases": [
+      "fudge pops",
+      "fudge bar"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mentos",
+     "aliases": [
+      "mentos gum",
+      "mentos pure fresh"
+     ],
+     "count": 1
+    },
+    {
+     "text": "BodyArmor",
+     "aliases": [
+      "body armor",
+      "body armor zero",
+      "bodyarmor zero sugar"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Stride",
+     "aliases": [
+      "stride gum"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hawaiian Punch",
+     "aliases": [
+      "hawaiian punch zero"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Squash",
+     "aliases": [
+      "fruit squash",
+      "cordial",
+      "robinsons",
+      "robinsons squash",
+      "no added sugar squash"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sunkist",
+     "aliases": [
+      "diet sunkist",
+      "sunkist zero"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Squirt",
+     "aliases": [
+      "diet squirt"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Irn-Bru",
+     "aliases": [
+      "iron brew",
+      "irn bru xtra"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Crush",
+     "aliases": [
+      "crush soda",
+      "crush zero",
+      "orange crush"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cream soda",
+     "aliases": [
+      "diet cream soda"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Brach's",
+     "aliases": [
+      "brachs sugar free"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Caramels",
+     "aliases": [
+      "sugar free caramels"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cranberry juice",
+     "aliases": [
+      "ocean spray",
+      "diet cranberry juice",
+      "cranberry juice cocktail",
+      "cran juice"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p4",
+   "prompt": "Name a part of the ear",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Eardrum",
+     "aliases": [
+      "ear drum",
+      "tympanic membrane",
+      "tm",
+      "tympanum",
+      "drum"
+     ],
+     "count": 232
+    },
+    {
+     "text": "Cochlea",
+     "aliases": [
+      "cochlear",
+      "snail"
+     ],
+     "count": 140
+    },
+    {
+     "text": "Earlobe",
+     "aliases": [
+      "ear lobe",
+      "lobe",
+      "lobule"
+     ],
+     "count": 120
+    },
+    {
+     "text": "Ear canal",
+     "aliases": [
+      "auditory canal",
+      "external auditory canal",
+      "external auditory meatus",
+      "eam",
+      "eac",
+      "external acoustic meatus",
+      "canal",
+      "outer ear canal",
+      "ear hole"
+     ],
+     "count": 75
+    },
+    {
+     "text": "Stirrup (stapes)",
+     "aliases": [
+      "stapes",
+      "stirrup",
+      "stirrup bone",
+      "stapes bone",
+      "stapes footplate",
+      "footplate"
+     ],
+     "count": 60
+    },
+    {
+     "text": "Hammer (malleus)",
+     "aliases": [
+      "malleus",
+      "hammer",
+      "hammer bone",
+      "malleus bone",
+      "manubrium",
+      "handle of malleus"
+     ],
+     "count": 50
+    },
+    {
+     "text": "Anvil (incus)",
+     "aliases": [
+      "incus",
+      "anvil",
+      "anvil bone",
+      "incus bone"
+     ],
+     "count": 40
+    },
+    {
+     "text": "Eustachian tube",
+     "aliases": [
+      "auditory tube",
+      "pharyngotympanic tube",
+      "eustacian tube",
+      "eustachian",
+      "ear tube"
+     ],
+     "count": 32
+    },
+    {
+     "text": "Semicircular canals",
+     "aliases": [
+      "semi circular canals",
+      "semicircular ducts",
+      "balance canals"
+     ],
+     "count": 30
+    },
+    {
+     "text": "Inner ear",
+     "aliases": [
+      "internal ear"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Middle ear",
+     "aliases": [],
+     "count": 18
+    },
+    {
+     "text": "Outer ear",
+     "aliases": [
+      "external ear"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Earwax",
+     "aliases": [
+      "ear wax",
+      "cerumen",
+      "wax"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Tragus",
+     "aliases": [
+      "tragi"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Pinna",
+     "aliases": [
+      "auricle",
+      "ear flap",
+      "outer ear flap",
+      "auricula"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Auditory nerve",
+     "aliases": [
+      "cochlear nerve",
+      "vestibulocochlear nerve",
+      "acoustic nerve",
+      "cn viii",
+      "cn 8",
+      "cranial nerve 8",
+      "cranial nerve viii",
+      "eighth cranial nerve",
+      "8th cranial nerve",
+      "hearing nerve",
+      "vestibulocochlear"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Helix",
+     "aliases": [
+      "helix rim",
+      "ear rim",
+      "rim",
+      "outer rim"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ossicles",
+     "aliases": [
+      "ear bones",
+      "auditory ossicles",
+      "middle ear bones",
+      "ossicular chain",
+      "hearing bones",
+      "three bones",
+      "tiny bones"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Vestibule",
+     "aliases": [
+      "vestibular apparatus",
+      "vestibular system",
+      "vestibular"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Oval window",
+     "aliases": [
+      "fenestra ovalis",
+      "fenestra vestibuli"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Hair cells",
+     "aliases": [
+      "cilia",
+      "stereocilia",
+      "inner hair cells",
+      "outer hair cells",
+      "kinocilium",
+      "sensory hair cells"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Organ of Corti",
+     "aliases": [
+      "corti",
+      "spiral organ",
+      "organ of corti cells"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Round window",
+     "aliases": [
+      "fenestra rotunda",
+      "fenestra cochleae"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Concha",
+     "aliases": [
+      "conch",
+      "conchae",
+      "concha bowl",
+      "cavum conchae",
+      "cymba conchae"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Cartilage",
+     "aliases": [
+      "ear cartilage",
+      "auricular cartilage",
+      "cartilage of the ear"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Antihelix",
+     "aliases": [
+      "anthelix",
+      "anti helix",
+      "rook"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Basilar membrane",
+     "aliases": [
+      "basilar"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Utricle",
+     "aliases": [
+      "utriculus"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Saccule",
+     "aliases": [
+      "sacculus"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Endolymph",
+     "aliases": [
+      "endolymph fluid"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Labyrinth",
+     "aliases": [
+      "bony labyrinth",
+      "membranous labyrinth",
+      "osseous labyrinth",
+      "inner ear labyrinth"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Perilymph",
+     "aliases": [
+      "perilymph fluid"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Tympanic cavity",
+     "aliases": [
+      "middle ear cavity"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Mastoid air cells",
+     "aliases": [
+      "mastoid antrum",
+      "mastoid cells",
+      "mastoid",
+      "mastoid process",
+      "mastoid bone"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Antitragus",
+     "aliases": [
+      "anti tragus"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Darwin's tubercle",
+     "aliases": [
+      "darwinian tubercle",
+      "darwins point"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Otoliths",
+     "aliases": [
+      "otoconia",
+      "ear crystals",
+      "ear stones",
+      "otoconium"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Stapedius",
+     "aliases": [
+      "stapedius muscle"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Ear hair",
+     "aliases": [
+      "hair"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Tensor tympani",
+     "aliases": [
+      "tensor tympani muscle"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tectorial membrane",
+     "aliases": [
+      "tectorial"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Reissner's membrane",
+     "aliases": [
+      "vestibular membrane",
+      "reissner membrane"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Scala vestibuli",
+     "aliases": [
+      "vestibular duct"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Scala tympani",
+     "aliases": [
+      "tympanic duct"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cochlear duct",
+     "aliases": [
+      "scala media"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ampulla",
+     "aliases": [
+      "ampullae"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cupula",
+     "aliases": [
+      "cupulae"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Spiral ganglion",
+     "aliases": [
+      "spiral ganglia"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Modiolus",
+     "aliases": [
+      "modiolus of cochlea"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Helicotrema",
+     "aliases": [
+      "helicotrema of cochlea"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Stria vascularis",
+     "aliases": [
+      "stria"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Endolymphatic sac",
+     "aliases": [
+      "endolymphatic duct"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Vestibular nerve",
+     "aliases": [
+      "balance nerve",
+      "vestibular nerve branch"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Umbo",
+     "aliases": [
+      "umbo of tympanic membrane"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pars flaccida",
+     "aliases": [
+      "shrapnells membrane",
+      "shrapnell membrane"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pars tensa",
+     "aliases": [
+      "pars tensa of tympanic membrane"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ceruminous glands",
+     "aliases": [
+      "wax glands",
+      "cerumen glands"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Epitympanic recess",
+     "aliases": [
+      "attic",
+      "epitympanum"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Promontory",
+     "aliases": [
+      "cochlear promontory"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Intertragic notch",
+     "aliases": [
+      "incisura intertragica",
+      "intertragic incisure"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Triangular fossa",
+     "aliases": [
+      "fossa triangularis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Scaphoid fossa",
+     "aliases": [
+      "scapha"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Crus of helix",
+     "aliases": [
+      "crus",
+      "helical crus",
+      "crura",
+      "crus helicis",
+      "daith"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tympanic annulus",
+     "aliases": [
+      "annulus",
+      "tympanic ring"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Macula",
+     "aliases": [
+      "maculae",
+      "macula of utricle",
+      "macula of saccule"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chorda tympani",
+     "aliases": [
+      "chorda tympani nerve",
+      "chorda"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Auricular muscles",
+     "aliases": [
+      "ear muscles",
+      "auricularis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Internal acoustic meatus",
+     "aliases": [
+      "internal auditory meatus",
+      "internal auditory canal",
+      "iac",
+      "internal acoustic canal"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Otic capsule",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Facial nerve canal",
+     "aliases": [
+      "facial canal",
+      "fallopian canal"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p5",
+   "prompt": "Name a verb for something you do with your teeth",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Chew",
+     "aliases": [
+      "chewing",
+      "chewed",
+      "chew gum",
+      "chewing gum"
+     ],
+     "count": 268
+    },
+    {
+     "text": "Bite",
+     "aliases": [
+      "biting",
+      "bit",
+      "bitten",
+      "bite down",
+      "bite into",
+      "bite your nails",
+      "bite nails",
+      "nail biting",
+      "bite your lip",
+      "bite off",
+      "bite my nails",
+      "bite my lip"
+     ],
+     "count": 210
+    },
+    {
+     "text": "Grind",
+     "aliases": [
+      "grinding",
+      "grind your teeth",
+      "grinding teeth",
+      "grind teeth",
+      "ground",
+      "grind my teeth"
+     ],
+     "count": 80
+    },
+    {
+     "text": "Brush",
+     "aliases": [
+      "brushing",
+      "brush teeth",
+      "brushing teeth",
+      "brushed",
+      "brush your teeth",
+      "brush my teeth"
+     ],
+     "count": 75
+    },
+    {
+     "text": "Floss",
+     "aliases": [
+      "flossing",
+      "flossed"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Chomp",
+     "aliases": [
+      "chomping",
+      "chomped",
+      "chomp down"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Clench",
+     "aliases": [
+      "clenching",
+      "clenched",
+      "clench your teeth",
+      "clench teeth",
+      "clench my teeth"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Gnaw",
+     "aliases": [
+      "gnawing",
+      "gnawed",
+      "knaw"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Nibble",
+     "aliases": [
+      "nibbling",
+      "nibbled"
+     ],
+     "count": 25
+    },
+    {
+     "text": "Smile",
+     "aliases": [
+      "smiling",
+      "smiled"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Chatter",
+     "aliases": [
+      "chattering",
+      "chattered",
+      "teeth chattering",
+      "clatter",
+      "clattering"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Gnash",
+     "aliases": [
+      "gnashing",
+      "gnashed",
+      "gnash teeth"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Crunch",
+     "aliases": [
+      "crunching",
+      "crunched"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Eat",
+     "aliases": [
+      "eating",
+      "ate",
+      "eaten"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Munch",
+     "aliases": [
+      "munching",
+      "munched"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Tear",
+     "aliases": [
+      "tearing",
+      "tore",
+      "torn",
+      "tear apart"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Grit",
+     "aliases": [
+      "gritting",
+      "grit your teeth",
+      "gritted",
+      "grit teeth",
+      "grit my teeth"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Grin",
+     "aliases": [
+      "grinning",
+      "grinned"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Masticate",
+     "aliases": [
+      "mastication",
+      "masticating",
+      "masticated"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Rip",
+     "aliases": [
+      "ripping",
+      "ripped"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Whiten",
+     "aliases": [
+      "whitening",
+      "whitened"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Crack",
+     "aliases": [
+      "cracking",
+      "crack nuts",
+      "crack open"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Nip",
+     "aliases": [
+      "nipping",
+      "nipped"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Snap",
+     "aliases": [
+      "snapping",
+      "snapped"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Bare",
+     "aliases": [
+      "baring",
+      "bare your teeth",
+      "bared",
+      "bear your teeth",
+      "bear teeth",
+      "bearing teeth",
+      "bare my teeth",
+      "bear my teeth"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Clean",
+     "aliases": [
+      "cleaning",
+      "cleaned"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pick",
+     "aliases": [
+      "picking",
+      "pick your teeth",
+      "picked",
+      "pick my teeth"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Shred",
+     "aliases": [
+      "shredding",
+      "shredded"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Crush",
+     "aliases": [
+      "crushing",
+      "crushed"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Snarl",
+     "aliases": [
+      "snarling",
+      "snarled"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Teethe",
+     "aliases": [
+      "teething",
+      "teethed"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Champ",
+     "aliases": [
+      "champing",
+      "champ at the bit"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Clamp",
+     "aliases": [
+      "clamping",
+      "clamped"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Click",
+     "aliases": [
+      "clicking",
+      "clicked"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Mash",
+     "aliases": [
+      "mashing",
+      "mashed"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Bleach",
+     "aliases": [
+      "bleaching",
+      "bleached"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Brux",
+     "aliases": [
+      "bruxism",
+      "bruxing"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Open",
+     "aliases": [
+      "opening",
+      "open packages",
+      "open bottles",
+      "open a bag",
+      "open things"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Whistle",
+     "aliases": [
+      "whistling",
+      "whistled"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Talk",
+     "aliases": [
+      "talking",
+      "speak",
+      "speaking",
+      "enunciate",
+      "pronounce"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Lose",
+     "aliases": [
+      "losing",
+      "lost"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Scrape",
+     "aliases": [
+      "scraping",
+      "scraped"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Clack",
+     "aliases": [
+      "clacking"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Grate",
+     "aliases": [
+      "grating"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hold",
+     "aliases": [
+      "holding",
+      "hold in your teeth",
+      "hold in my teeth"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Carry",
+     "aliases": [
+      "carrying"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tug",
+     "aliases": [
+      "tugging"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Sink",
+     "aliases": [
+      "sink your teeth into",
+      "sinking",
+      "sink my teeth into"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pierce",
+     "aliases": [
+      "piercing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Puncture",
+     "aliases": [
+      "puncturing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Grip",
+     "aliases": [
+      "gripping"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Strip",
+     "aliases": [
+      "stripping",
+      "strip wires"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lisp",
+     "aliases": [
+      "lisping"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Suck",
+     "aliases": [
+      "sucking",
+      "suck your teeth",
+      "kiss your teeth",
+      "kiss teeth",
+      "suck teeth",
+      "suck my teeth",
+      "kiss my teeth"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Flash",
+     "aliases": [
+      "flash a smile",
+      "flashing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Show",
+     "aliases": [
+      "showing",
+      "show your teeth",
+      "show my teeth"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Straighten",
+     "aliases": [
+      "straightening"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Polish",
+     "aliases": [
+      "polishing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rinse",
+     "aliases": [
+      "rinsing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Peel",
+     "aliases": [
+      "peeling"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cut",
+     "aliases": [
+      "cutting"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chaw",
+     "aliases": [
+      "chawing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rend",
+     "aliases": [
+      "rending"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tap",
+     "aliases": [
+      "tapping",
+      "tap your teeth",
+      "tap my teeth"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mince",
+     "aliases": [
+      "mincing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Shear",
+     "aliases": [
+      "shearing"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Grimace",
+     "aliases": [
+      "grimacing",
+      "grimaced"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pull",
+     "aliases": [
+      "pulling",
+      "pulled",
+      "pull out"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Untie",
+     "aliases": [
+      "untying",
+      "untie knots",
+      "untie a knot"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Wiggle",
+     "aliases": [
+      "wiggling",
+      "wiggle a loose tooth"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Chip",
+     "aliases": [
+      "chipping",
+      "chipped",
+      "chip a tooth"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p6",
+   "prompt": "Name a word that rhymes with \"floss\"",
+   "category": "general",
+   "answers": [
+    {
+     "text": "Boss",
+     "aliases": [],
+     "count": 222
+    },
+    {
+     "text": "Toss",
+     "aliases": [],
+     "count": 130
+    },
+    {
+     "text": "Moss",
+     "aliases": [],
+     "count": 120
+    },
+    {
+     "text": "Loss",
+     "aliases": [],
+     "count": 100
+    },
+    {
+     "text": "Cross",
+     "aliases": [],
+     "count": 90
+    },
+    {
+     "text": "Gloss",
+     "aliases": [],
+     "count": 60
+    },
+    {
+     "text": "Sauce",
+     "aliases": [],
+     "count": 45
+    },
+    {
+     "text": "Across",
+     "aliases": [
+      "acrosss"
+     ],
+     "count": 35
+    },
+    {
+     "text": "Lacrosse",
+     "aliases": [
+      "la crosse",
+      "lacross"
+     ],
+     "count": 30
+    },
+    {
+     "text": "Ross",
+     "aliases": [
+      "ross geller"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Albatross",
+     "aliases": [
+      "albatros"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Applesauce",
+     "aliases": [
+      "apple sauce"
+     ],
+     "count": 15
+    },
+    {
+     "text": "Crisscross",
+     "aliases": [
+      "criss cross"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Lip gloss",
+     "aliases": [
+      "lipgloss"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Bob Ross",
+     "aliases": [
+      "bob ross painter"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Emboss",
+     "aliases": [],
+     "count": 4
+    },
+    {
+     "text": "Double-cross",
+     "aliases": [
+      "doublecross"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Red Cross",
+     "aliases": [],
+     "count": 3
+    },
+    {
+     "text": "Dross",
+     "aliases": [
+      "dross metal"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hoss",
+     "aliases": [
+      "hoss cartwright"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Chaos",
+     "aliases": [
+      "chaos theory"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Kate Moss",
+     "aliases": [
+      "kate moss model"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hugo Boss",
+     "aliases": [
+      "hugo"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Coin toss",
+     "aliases": [
+      "cointoss"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Weight loss",
+     "aliases": [
+      "weightloss"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hot sauce",
+     "aliases": [
+      "hotsauce"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Motocross",
+     "aliases": [
+      "moto cross",
+      "motocross racing"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Tooth loss",
+     "aliases": [
+      "toothloss",
+      "teeth loss"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Joss",
+     "aliases": [
+      "joss stick"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Diana Ross",
+     "aliases": [
+      "diana"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Randy Moss",
+     "aliases": [
+      "randy"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Ring toss",
+     "aliases": [
+      "ringtoss"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hair loss",
+     "aliases": [
+      "hairloss"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Bone loss",
+     "aliases": [
+      "boneloss"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Soy sauce",
+     "aliases": [
+      "soysauce"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Kris Kross",
+     "aliases": [
+      "kriss kross",
+      "kris cross"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Tartar sauce",
+     "aliases": [
+      "tartar",
+      "tartare sauce"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Kos",
+     "aliases": [
+      "kos island"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Os",
+     "aliases": [
+      "os bone"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Doss",
+     "aliases": [
+      "doss down"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ethos",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Pathos",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Southern Cross",
+     "aliases": [
+      "southern cross constellation"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Iron Cross",
+     "aliases": [
+      "iron cross medal"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Holy Cross",
+     "aliases": [
+      "holy cross college"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Blue Cross",
+     "aliases": [
+      "blue cross blue shield"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Spanish moss",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Peat moss",
+     "aliases": [
+      "peatmoss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mob boss",
+     "aliases": [
+      "mobboss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Girlboss",
+     "aliases": [
+      "girl boss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hearing loss",
+     "aliases": [
+      "hearingloss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Blood loss",
+     "aliases": [
+      "bloodloss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Memory loss",
+     "aliases": [
+      "memoryloss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cyclocross",
+     "aliases": [
+      "cyclo cross"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Autocross",
+     "aliases": [
+      "auto cross"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Uncross",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Kings Cross",
+     "aliases": [
+      "kings cross station"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Charing Cross",
+     "aliases": [
+      "charing cross road"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Victoria Cross",
+     "aliases": [
+      "victoria cross medal"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Stirling Moss",
+     "aliases": [
+      "sterling moss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Rick Ross",
+     "aliases": [
+      "rick ross rapper"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Betsy Ross",
+     "aliases": [
+      "betsy ross flag"
+     ],
+     "count": 1
+    },
+    {
+     "text": "BBQ sauce",
+     "aliases": [
+      "barbecue sauce",
+      "barbeque sauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cranberry sauce",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Big boss",
+     "aliases": [
+      "bigboss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Secret sauce",
+     "aliases": [
+      "secretsauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Recross",
+     "aliases": [
+      "re cross"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Final boss",
+     "aliases": [
+      "finalboss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Boss Baby",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Elisabeth Moss",
+     "aliases": [
+      "elizabeth moss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Carrie-Anne Moss",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Supercross",
+     "aliases": [
+      "super cross"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Celtic cross",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Fish sauce",
+     "aliases": [
+      "fishsauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pasta sauce",
+     "aliases": [
+      "tomato sauce",
+      "spaghetti sauce",
+      "marinara sauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cheese sauce",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Worcestershire sauce",
+     "aliases": [
+      "worcester sauce"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Attachment loss",
+     "aliases": [
+      "clinical attachment loss"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cosmos",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Bathos",
+     "aliases": [],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "d17p7",
+   "prompt": "Name a medical term ending in \"-osis\"",
+   "category": "clinical",
+   "answers": [
+    {
+     "text": "Halitosis",
+     "aliases": [
+      "halitoses",
+      "halatosis"
+     ],
+     "count": 150
+    },
+    {
+     "text": "Osteoporosis",
+     "aliases": [
+      "osteoperosis",
+      "osteoporsis"
+     ],
+     "count": 140
+    },
+    {
+     "text": "Scoliosis",
+     "aliases": [
+      "scholiosis"
+     ],
+     "count": 80
+    },
+    {
+     "text": "Tuberculosis",
+     "aliases": [
+      "tb",
+      "tuberculoses"
+     ],
+     "count": 64
+    },
+    {
+     "text": "Cystic fibrosis",
+     "aliases": [
+      "cf"
+     ],
+     "count": 42
+    },
+    {
+     "text": "Multiple sclerosis",
+     "aliases": [
+      "ms"
+     ],
+     "count": 38
+    },
+    {
+     "text": "Diagnosis",
+     "aliases": [
+      "diagnoses",
+      "differential diagnosis"
+     ],
+     "count": 31
+    },
+    {
+     "text": "Mononucleosis",
+     "aliases": [
+      "mono",
+      "infectious mononucleosis"
+     ],
+     "count": 22
+    },
+    {
+     "text": "Cirrhosis",
+     "aliases": [
+      "cirrhosis of the liver",
+      "liver cirrhosis",
+      "cirosis"
+     ],
+     "count": 22
+    },
+    {
+     "text": "Fibrosis",
+     "aliases": [
+      "fibroses"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Psychosis",
+     "aliases": [
+      "psychoses"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Fluorosis",
+     "aliases": [
+      "dental fluorosis",
+      "flourosis",
+      "skeletal fluorosis"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Endometriosis",
+     "aliases": [
+      "endo"
+     ],
+     "count": 20
+    },
+    {
+     "text": "Thrombosis",
+     "aliases": [
+      "thromboses",
+      "cavernous sinus thrombosis",
+      "venous sinus thrombosis",
+      "venous thrombosis"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Necrosis",
+     "aliases": [
+      "necroses",
+      "pulp necrosis",
+      "pulpal necrosis",
+      "tissue necrosis"
+     ],
+     "count": 18
+    },
+    {
+     "text": "Sclerosis",
+     "aliases": [
+      "scleroses",
+      "dentinal sclerosis",
+      "pulpal sclerosis"
+     ],
+     "count": 12
+    },
+    {
+     "text": "Atherosclerosis",
+     "aliases": [],
+     "count": 12
+    },
+    {
+     "text": "Neurosis",
+     "aliases": [
+      "neuroses"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Prognosis",
+     "aliases": [
+      "prognoses"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Cyanosis",
+     "aliases": [
+      "cyanoses"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Stenosis",
+     "aliases": [
+      "stenoses",
+      "spinal stenosis",
+      "aortic stenosis",
+      "pyloric stenosis",
+      "mitral stenosis",
+      "carotid stenosis"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Ketosis",
+     "aliases": [
+      "ketoses"
+     ],
+     "count": 10
+    },
+    {
+     "text": "Deep vein thrombosis",
+     "aliases": [
+      "dvt"
+     ],
+     "count": 8
+    },
+    {
+     "text": "Hypnosis",
+     "aliases": [
+      "hypnoses"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Acidosis",
+     "aliases": [
+      "metabolic acidosis",
+      "respiratory acidosis",
+      "lactic acidosis"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Kyphosis",
+     "aliases": [
+      "kyphoses"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Osmosis",
+     "aliases": [
+      "osmoses"
+     ],
+     "count": 6
+    },
+    {
+     "text": "Ketoacidosis",
+     "aliases": [
+      "dka",
+      "diabetic ketoacidosis"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Mitosis",
+     "aliases": [
+      "mitoses"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Sarcoidosis",
+     "aliases": [
+      "sarcoid"
+     ],
+     "count": 5
+    },
+    {
+     "text": "Arteriosclerosis",
+     "aliases": [],
+     "count": 4
+    },
+    {
+     "text": "Lordosis",
+     "aliases": [
+      "lordoses"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Ankylosis",
+     "aliases": [
+      "tooth ankylosis",
+      "tmj ankylosis"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Osteonecrosis",
+     "aliases": [
+      "osteonecrosis of the jaw",
+      "avascular necrosis",
+      "avn",
+      "mronj",
+      "bronj",
+      "medication related osteonecrosis of the jaw",
+      "bisphosphonate osteonecrosis",
+      "jaw osteonecrosis"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Toxoplasmosis",
+     "aliases": [
+      "toxo"
+     ],
+     "count": 4
+    },
+    {
+     "text": "Alkalosis",
+     "aliases": [
+      "metabolic alkalosis",
+      "respiratory alkalosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Meiosis",
+     "aliases": [
+      "meioses"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Apoptosis",
+     "aliases": [
+      "apoptoses"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Amyloidosis",
+     "aliases": [
+      "amyloid"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hemochromatosis",
+     "aliases": [
+      "haemochromatosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Actinomycosis",
+     "aliases": [
+      "cervicofacial actinomycosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Neurofibromatosis",
+     "aliases": [
+      "nf1",
+      "nf2"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Keratosis",
+     "aliases": [
+      "actinic keratosis",
+      "seborrheic keratosis",
+      "keratoses",
+      "solar keratosis",
+      "keratosis pilaris"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hyperhidrosis",
+     "aliases": [],
+     "count": 3
+    },
+    {
+     "text": "Ptosis",
+     "aliases": [
+      "eyelid ptosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Diverticulosis",
+     "aliases": [
+      "diverticuloses"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Pulmonary fibrosis",
+     "aliases": [
+      "ipf",
+      "idiopathic pulmonary fibrosis",
+      "lung fibrosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Amyotrophic lateral sclerosis",
+     "aliases": [
+      "als"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Hypercementosis",
+     "aliases": [
+      "hyper cementosis"
+     ],
+     "count": 3
+    },
+    {
+     "text": "Phagocytosis",
+     "aliases": [
+      "phagocytoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Hyperkeratosis",
+     "aliases": [
+      "hyperkeratoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Acanthosis",
+     "aliases": [
+      "acanthosis nigricans"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Histoplasmosis",
+     "aliases": [
+      "histo"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Leptospirosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Listeriosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Salmonellosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Aspergillosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Mucormycosis",
+     "aliases": [
+      "zygomycosis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Onychomycosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Silicosis",
+     "aliases": [
+      "silicoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Asbestosis",
+     "aliases": [
+      "asbestoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Leukocytosis",
+     "aliases": [
+      "leucocytosis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Anastomosis",
+     "aliases": [
+      "anastomoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Exostosis",
+     "aliases": [
+      "exostoses",
+      "bony exostosis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Craniosynostosis",
+     "aliases": [
+      "craniosynostoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Fibromatosis",
+     "aliases": [
+      "gingival fibromatosis",
+      "hereditary gingival fibromatosis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Thyrotoxicosis",
+     "aliases": [
+      "toxicosis"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Periodontosis",
+     "aliases": [
+      "periodontoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Osteoradionecrosis",
+     "aliases": [
+      "orn",
+      "osteoradionecroses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Candidosis",
+     "aliases": [
+      "oral candidosis",
+      "candidoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Agranulocytosis",
+     "aliases": [],
+     "count": 2
+    },
+    {
+     "text": "Melanosis",
+     "aliases": [
+      "smokers melanosis",
+      "oral melanosis",
+      "melanoses"
+     ],
+     "count": 2
+    },
+    {
+     "text": "Exocytosis",
+     "aliases": [
+      "exocytoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Endocytosis",
+     "aliases": [
+      "endocytoses",
+      "pinocytosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Brucellosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Psittacosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Mycosis",
+     "aliases": [
+      "mycoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Coccidioidomycosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Blastomycosis",
+     "aliases": [
+      "blasto"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Cryptococcosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Trichinosis",
+     "aliases": [
+      "trichinellosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Babesiosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Ehrlichiosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Cryptosporidiosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Parakeratosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Dyskeratosis",
+     "aliases": [
+      "dyskeratosis congenita"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ichthyosis",
+     "aliases": [
+      "ichthyoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dermatosis",
+     "aliases": [
+      "dermatoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Xerosis",
+     "aliases": [
+      "xerosis cutis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Proptosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Miosis",
+     "aliases": [
+      "myosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Narcosis",
+     "aliases": [
+      "nitrogen narcosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pneumoconiosis",
+     "aliases": [
+      "coal workers pneumoconiosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nephrosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Hydronephrosis",
+     "aliases": [
+      "hydronephroses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Steatosis",
+     "aliases": [
+      "hepatic steatosis",
+      "hepatosteatosis",
+      "liver steatosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Lymphocytosis",
+     "aliases": [
+      "lymphocytoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Thrombocytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Spherocytosis",
+     "aliases": [
+      "hereditary spherocytosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Synostosis",
+     "aliases": [
+      "synostoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Osteopetrosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Osteosclerosis",
+     "aliases": [
+      "osteoscleroses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Spondylosis",
+     "aliases": [
+      "cervical spondylosis",
+      "lumbar spondylosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Arthrosis",
+     "aliases": [
+      "arthroses",
+      "osteoarthrosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Adenomyosis",
+     "aliases": [
+      "adenomyoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Otosclerosis",
+     "aliases": [
+      "otospongiosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Tuberous sclerosis",
+     "aliases": [
+      "tsc",
+      "tuberous sclerosis complex"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Systemic sclerosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Submucous fibrosis",
+     "aliases": [
+      "oral submucous fibrosis",
+      "osmf"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Polyposis",
+     "aliases": [
+      "familial adenomatous polyposis",
+      "fap"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Myelofibrosis",
+     "aliases": [
+      "myelofibroses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Papillomatosis",
+     "aliases": [
+      "recurrent respiratory papillomatosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Mastocytosis",
+     "aliases": [
+      "mastocytoses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Histiocytosis",
+     "aliases": [
+      "langerhans cell histiocytosis",
+      "lch"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Erythrocytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Nocardiosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Sporotrichosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Borreliosis",
+     "aliases": [
+      "lyme borreliosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pediculosis",
+     "aliases": [
+      "pediculosis capitis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pyknosis",
+     "aliases": [
+      "pycnosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hidrosis",
+     "aliases": [
+      "anhidrosis",
+      "bromhidrosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Hemosiderosis",
+     "aliases": [
+      "siderosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Ochronosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Sialosis",
+     "aliases": [
+      "sialadenosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Calcific metamorphosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Hyperostosis",
+     "aliases": [
+      "diffuse idiopathic skeletal hyperostosis",
+      "dish",
+      "infantile cortical hyperostosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Restenosis",
+     "aliases": [
+      "in stent restenosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Myonecrosis",
+     "aliases": [
+      "clostridial myonecrosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Osteochondrosis",
+     "aliases": [
+      "osteochondroses"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nephrocalcinosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Calcinosis",
+     "aliases": [
+      "calcinosis cutis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Nephrosclerosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Glomerulosclerosis",
+     "aliases": [
+      "fsgs",
+      "focal segmental glomerulosclerosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Monocytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Poikilocytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Anisocytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Elliptocytosis",
+     "aliases": [
+      "hereditary elliptocytosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Byssinosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Berylliosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Anthracosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Shigellosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Cysticercosis",
+     "aliases": [
+      "neurocysticercosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Echinococcosis",
+     "aliases": [
+      "hydatidosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Dermatophytosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Paracoccidioidomycosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Campylobacteriosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Legionellosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Anaplasmosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Rickettsiosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Bartonellosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Melioidosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Mucopolysaccharidosis",
+     "aliases": [
+      "mps"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Glycogenosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Gliosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Hallucinosis",
+     "aliases": [
+      "alcoholic hallucinosis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Pneumatosis",
+     "aliases": [
+      "pneumatosis intestinalis"
+     ],
+     "count": 1
+    },
+    {
+     "text": "Varicosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Lipomatosis",
+     "aliases": [],
+     "count": 1
+    },
+    {
+     "text": "Porokeratosis",
+     "aliases": [],
+     "count": 1
+    }
+   ]
+  }
+ ]
+}
