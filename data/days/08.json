@@ -4271,6 +4271,10 @@
       "id": "d08p6",
       "prompt": "Name a word that rhymes with \"smile\"",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "rel_rhy": "smile"
+      },
       "answers": [
         {
           "text": "Mile",

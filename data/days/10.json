@@ -2889,6 +2889,15 @@
       "id": "d10p5",
       "prompt": "Name a famous boxer or MMA fighter",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q11338576",
+          "Q11607585"
+        ],
+        "label": "boxer or MMA fighter",
+        "path": "occupation"
+      },
       "answers": [
         {
           "text": "Muhammad Ali",
@@ -5098,6 +5107,10 @@
       "id": "d10p7",
       "prompt": "Name a surgical procedure ending in \"-ectomy\"",
       "category": "clinical",
+      "live": {
+        "source": "datamuse",
+        "sp": "*ectomy"
+      },
       "answers": [
         {
           "text": "Appendectomy",

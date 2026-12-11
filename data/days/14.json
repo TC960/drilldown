@@ -5,6 +5,13 @@
       "id": "d14p1",
       "prompt": "Name a type of tea",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q6097"
+        ],
+        "label": "tea"
+      },
       "answers": [
         {
           "text": "Green tea",
@@ -3871,6 +3878,10 @@
       "id": "d14p7",
       "prompt": "Name a word or phrase with \"lip\" in it",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "sp": "*lip*"
+      },
       "mustContain": "lip",
       "answers": [
         {

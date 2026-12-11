@@ -2037,6 +2037,14 @@
    "id": "d16p4",
    "prompt": "Name a part of the eye",
    "category": "clinical",
+   "live": {
+     "source": "wikidata",
+     "classes": [
+       "Q7364"
+     ],
+     "label": "part of the eye",
+     "path": "part"
+   },
    "answers": [
     {
      "text": "Retina",

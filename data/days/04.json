@@ -101,6 +101,13 @@
       "id": "d04p2",
       "prompt": "Name a bone in the human body",
       "category": "clinical",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q25513701"
+        ],
+        "label": "human bone"
+      },
       "answers": [
         {"text":"Femur","aliases":["thigh bone","thighbone","femer"],"count":231},
         {"text":"Rib","aliases":["rib cage","ribcage","floating rib","true rib","false rib"],"count":83},
@@ -338,6 +345,13 @@
       "id": "d04p5",
       "prompt": "Name a famous fairy from stories, movies, or folklore",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q30318131"
+        ],
+        "label": "fairy"
+      },
       "answers": [
         {"text":"Tinker Bell","aliases":["tinkerbell","tink","tinkerbelle","tinker belle"],"count":279},
         {"text":"Tooth Fairy","aliases":[],"count":192},
@@ -420,6 +434,10 @@
       "id": "d04p6",
       "prompt": "Name a word that rhymes with \"drill\"",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "rel_rhy": "drill"
+      },
       "answers": [
         {"text":"Hill","aliases":[],"count":136},
         {"text":"Fill","aliases":[],"count":114},

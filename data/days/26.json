@@ -3758,6 +3758,14 @@
       "id": "d26p7",
       "prompt": "Name a famous dentist, real or fictional",
       "category": "clinical",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q27349"
+        ],
+        "label": "dentist",
+        "path": "occupation"
+      },
       "answers": [
         {
           "text": "Doc Holliday",

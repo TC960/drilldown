@@ -9,8 +9,9 @@ import { TIERS, PROMPTS_PER_DAY, SECONDS_PER_PROMPT, MAX_SCORE } from './tiers.j
 import { normalize } from './normalize.js';
 import {
   LAUNCH_DATE, dayNumber, contentDay, dateKey, loadDay, loadWordList, matchAnswer, scoreRound,
-  topAnswers, nerveExamples, shareText, storage, stats,
+  topAnswers, nerveExamples, shareText, storage, stats, suggest, allAnswers, answerCount,
 } from './engine.js';
+import { liveLookup } from './live.js';
 import { toothSVG, mascotSVG, toothColumnFractions } from './tooth.js';
 
 // ---------------------------------------------------------------------------
@@ -27,6 +28,7 @@ const NERVE = TIERS.length - 1;
 const TIMER_MS = SECONDS_PER_PROMPT * 1000;
 const ACCIDENTAL_MS = 350;  // ignore Enter/clicks this soon after a screen appears
 const REVEAL_KEY_MS = 1000; // the reveal ignores Enter/Space this long (the drill-in runs ~1 s)
+const LIVE_WAIT_MS = 1500;  // longest we wait on a live lookup before calling it a miss
 const DRAFT_SAVE_MS = 400;  // debounce for saving the typed draft of a daily prompt
 
 const ICONS = {
@@ -209,7 +211,12 @@ function holesFor(results, count = results.length) {
 function tooth(opts) {
   try { return toothSVG(opts); } catch (err) { console.error('toothSVG failed', err); return ''; }
 }
+// Moods with generated art in assets/art/; anything else falls back to the SVG mascot.
+const ART_MOODS = new Set(['happy', 'wow', 'ouch', 'cheer', 'sleepy']);
 function mascot(mood) {
+  if (ART_MOODS.has(mood)) {
+    return `<img src="assets/art/mascot-${mood}.png" alt="" width="768" height="768" decoding="async">`;
+  }
   try { return mascotSVG(mood); } catch (err) { console.error('mascotSVG failed', err); return ''; }
 }
 
@@ -230,6 +237,13 @@ function usablePrompts(day) {
     .slice(0, PROMPTS_PER_DAY);
 }
 
+function cleanAttempts(list) {
+  return (Array.isArray(list) ? list : [])
+    .filter((a) => typeof a === 'string' && a.trim())
+    .slice(0, 20)
+    .map((a) => a.slice(0, 60));
+}
+
 // Stored results, trusted only as far as their shape. Stops at the first gap.
 function cleanResults(list) {
   const out = [];
@@ -243,6 +257,8 @@ function cleanResults(list) {
       tier,
       points: TIERS[tier].points,
       timedOut: !!r.timedOut,
+      ...(cleanAttempts(r.attempts).length ? { attempts: cleanAttempts(r.attempts) } : {}),
+      ...(r.source === 'live' ? { source: 'live' } : {}),
     });
   }
   return out;
@@ -520,24 +536,32 @@ function progressTop(k, { revealed = false } = {}) {
     revealed ? null : h('div', { class: 'mini-tooth', 'aria-hidden': 'true', svg: tooth({ holes: holesFor(game.results, k), active: k, size: 'small' }) }));
 }
 
-function matchResult(k, raw, timedOut) {
+function matchOf(k, raw) {
+  return matchAnswer(raw, game.prompts[k], realWords ? { realWords } : undefined);
+}
+
+// `extra`: { attempts: rejected texts, live: { text, tier } from a live lookup }
+function matchResult(k, raw, timedOut, extra = {}) {
   const prompt = game.prompts[k];
-  const m = matchAnswer(raw, prompt, realWords ? { realWords } : undefined);
-  const tier = tierOf(m?.tier);
+  const m = extra.live ? null : matchOf(k, raw);
+  const tier = extra.live ? tierOf(extra.live.tier) : tierOf(m?.tier);
+  const attempts = cleanAttempts(extra.attempts);
   return {
     promptId: prompt.id ?? `p${k + 1}`,
     input: String(raw ?? '').trim(),
-    answerText: m?.answer && typeof m.answer.text === 'string' ? m.answer.text : null,
+    answerText: extra.live ? String(extra.live.text) : m?.answer && typeof m.answer.text === 'string' ? m.answer.text : null,
     tier,
     points: TIERS[tier].points,
     timedOut: !!timedOut,
+    ...(attempts.length ? { attempts } : {}),
+    ...(extra.live ? { source: 'live' } : {}),
   };
 }
 
 // Lock in prompt k's answer, save the daily round so far, show the reveal.
-function commitAnswer(k, raw, timedOut) {
+function commitAnswer(k, raw, timedOut, extra) {
   if (takeOverFromStorage(k)) return;
-  game.results[k] = matchResult(k, raw, timedOut);
+  game.results[k] = matchResult(k, raw, timedOut, extra);
   game.results.length = k + 1;
   saveProgress((cur) => {
     cur.results = game.results.slice();
@@ -558,7 +582,8 @@ function renderPrompt(k, { resume = null } = {}) {
   let deadlineAt = resume && Number.isFinite(Number(resume.deadline)) ? Number(resume.deadline) : nowMs + TIMER_MS;
   deadlineAt = Math.min(deadlineAt, nowMs + TIMER_MS);
   const draft = resume && typeof resume.draft === 'string' ? resume.draft.slice(0, 60) : '';
-  if (deadlineAt <= nowMs) { commitAnswer(k, draft, true); return; }
+  const attempts = cleanAttempts(resume?.attempts); // rejected tries so far (not scored)
+  if (deadlineAt <= nowMs) { commitAnswer(k, draft, true, { attempts }); return; }
   if (!resume) saveProgress((cur) => { cur.current = { k, deadline: deadlineAt, draft: '' }; });
 
   const titleId = `prompt-title-${k}`;
@@ -585,6 +610,12 @@ function renderPrompt(k, { resume = null } = {}) {
     h('span', { svg: ICONS.drill, 'aria-hidden': 'true', class: 'btn-icon' }), 'Drill');
   const form = h('form', { class: 'answer-form', autocomplete: 'off', novalidate: true }, input, drillBtn);
   const hint = h('p', { class: 'answer-hint', id: hintId, text: hintText });
+  // Retry area: message, "Did you mean" chips, struck-through rejected tries.
+  // Not a live region itself; rejections are announced through #live-assertive.
+  const retryMsg = h('p', { class: 'retry__msg' });
+  const chipRow = h('div', { class: 'retry__chips', role: 'group', 'aria-label': 'Did you mean' });
+  const triedList = h('ul', { class: 'retry__tried', 'aria-label': 'Answers we could not find' });
+  const retry = h('div', { class: 'retry', hidden: true }, retryMsg, chipRow, triedList);
 
   const secs = h('span', { class: 'timer__secs', text: String(SECONDS_PER_PROMPT) });
   const timer = h('div', { class: 'timer', 'aria-hidden': 'true' },
@@ -599,14 +630,19 @@ function renderPrompt(k, { resume = null } = {}) {
       h('h1', { class: 'prompt-text', id: titleId, text: prompt.prompt }),
       timer,
       form,
+      retry,
       hint));
 
   setHeaderTag(true);
   const shownAt = mount(screen, input, 'prompt');
   const deadline = shownAt + (deadlineAt - Date.now());
   let locked = false;
+  let busy = false;     // a live lookup is in flight
+  let expired = false;  // the clock ran out while that lookup was in flight
   let warned10 = false;
   let warned5 = false;
+  const tried = attempts.slice();
+  const triedKeys = new Set(tried.map((t) => normalize(t)));
 
   // Enter on an empty box does nothing (one stray Enter must not cost a
   // prompt). The timeout still drills a blank as Missed.
@@ -617,19 +653,105 @@ function renderPrompt(k, { resume = null } = {}) {
     try { input.focus({ preventScroll: true }); } catch { input.focus(); }
   }
 
-  function submit(timedOut) {
-    if (locked) return;
-    const raw = String(input.value ?? '');
-    if (!timedOut) {
-      if (performance.now() - shownAt < ACCIDENTAL_MS) return;
-      if (!raw.trim()) { nudge(); return; }
-    }
+  function lock(raw, timedOut, extra) {
     locked = true;
     clearTimers();
     input.readOnly = true;
     drillBtn.disabled = true;
-    commitAnswer(k, raw, timedOut);
+    for (const b of chipRow.querySelectorAll('button')) b.disabled = true;
+    commitAnswer(k, raw, timedOut, { ...extra, attempts: tried });
   }
+
+  function setBusy(on) {
+    busy = on;
+    drillBtn.disabled = on;
+    input.readOnly = on;
+    form.classList.toggle('is-checking', on);
+    for (const b of chipRow.querySelectorAll('button')) b.disabled = on;
+    if (on) {
+      retry.hidden = false;
+      retryMsg.textContent = 'Checking…';
+      retryMsg.className = 'retry__msg is-checking';
+      announce('Checking.');
+    }
+  }
+
+  function renderTried() {
+    triedList.replaceChildren(...tried.map((t) => h('li', null, h('s', { text: t }))));
+  }
+
+  function reject(raw) {
+    const text = raw.trim();
+    const key = normalize(text);
+    if (text && !triedKeys.has(key)) {
+      triedKeys.add(key);
+      tried.push(text);
+      saveProgress((cur) => { if (cur.current && Number(cur.current.k) === k) cur.current.attempts = tried.slice(); });
+    }
+    let picks = [];
+    try { picks = suggest(text, prompt, 3) || []; } catch (err) { console.error(err); }
+    retry.hidden = false;
+    retryMsg.className = 'retry__msg';
+    retryMsg.textContent = 'Not in our chart. Try another.';
+    chipRow.replaceChildren(...(picks.length ? [h('span', { class: 'retry__lead', text: 'Did you mean' })] : []),
+      ...picks.map((p) => h('button', {
+        class: 'suggest-chip', type: 'button', onclick: () => submitText(p.text),
+      }, p.text)));
+    renderTried();
+    announce(`Not in our chart. Try another.${picks.length ? ' Did you mean ' + picks.map((p) => p.text).join(', or ') + '?' : ''}`, true);
+    input.readOnly = false;
+    form.classList.remove('is-shaking');
+    void form.offsetWidth; // restart the shake
+    form.classList.add('is-shaking');
+    try { input.focus({ preventScroll: true }); input.select(); } catch { /* ignore */ }
+    try { retry.scrollIntoView({ block: 'nearest' }); } catch { /* ignore */ }
+  }
+
+  // Ask the live lookup (if the prompt allows it), but never wait past LIVE_WAIT_MS.
+  async function lookLive(raw) {
+    if (!prompt.live) return null;
+    let timer;
+    try {
+      const hit = await Promise.race([
+        Promise.resolve().then(() => liveLookup(raw, prompt)),
+        new Promise((resolve) => { timer = setTimeout(() => resolve(null), LIVE_WAIT_MS); }),
+      ]);
+      const t = Number(hit?.tier);
+      return hit && typeof hit.text === 'string' && hit.text && Number.isInteger(t) && t >= 1 && t < TIERS.length
+        ? { text: hit.text, tier: t } : null;
+    } catch {
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function submitText(text, timedOut = false) {
+    if (locked || busy) return;
+    const raw = String(text ?? '');
+    if (!timedOut) {
+      if (performance.now() - shownAt < ACCIDENTAL_MS) return;
+      if (!raw.trim()) { nudge(); return; }
+      input.value = raw;
+    }
+    // 1. The chart (with typo tolerance).
+    if (matchOf(k, raw).answer || !raw.trim()) { lock(raw, timedOut, {}); return; }
+    // 2. Live fallback, then 3. retry or (out of time) Missed.
+    const token = screenToken;
+    const repeat = triedKeys.has(normalize(raw)) && !timedOut;
+    let live = null;
+    if (prompt.live && !repeat) {
+      setBusy(true);
+      live = await lookLive(raw);
+      if (token !== screenToken || locked) return;
+      setBusy(false);
+    }
+    if (live) { lock(raw, timedOut || expired, { live }); return; }
+    if (timedOut || expired) { lock(raw, true, {}); return; }
+    reject(raw);
+  }
+
+  function submit(timedOut) { return submitText(input.value, timedOut); }
 
   function tick() {
     if (locked) return;
@@ -647,17 +769,23 @@ function renderPrompt(k, { resume = null } = {}) {
       timer.classList.add('is-critical');
       announce(`${Math.max(s, 1)} seconds left`, true);
     }
-    if (left <= 0) submit(true);
+    if (left <= 0) {
+      if (busy) expired = true; // the lookup in flight finishes the prompt
+      else submit(true);
+    }
   }
 
   // Keep the typed draft with the saved round (debounced, and on page hide).
   const saveDraft = () => {
     if (locked || isPractice()) return;
     const value = String(input.value ?? '').slice(0, 60);
-    saveProgress((cur) => { if (cur.current && Number(cur.current.k) === k) cur.current.draft = value; });
+    saveProgress((cur) => {
+      if (cur.current && Number(cur.current.k) === k) { cur.current.draft = value; cur.current.attempts = tried.slice(); }
+    });
   };
   let draftTimer = null;
   input.addEventListener('input', () => {
+    form.classList.remove('is-shaking');
     if (hint.classList.contains('is-nudge') && input.value.trim()) {
       hint.classList.remove('is-nudge');
       hint.textContent = hintText;
@@ -667,6 +795,7 @@ function renderPrompt(k, { resume = null } = {}) {
     draftTimer = later(saveDraft, DRAFT_SAVE_MS);
   });
   flushDraft = saveDraft;
+  if (tried.length) { retry.hidden = false; retryMsg.textContent = 'Not in our chart. Try another.'; renderTried(); }
 
   form.addEventListener('submit', (e) => { e.preventDefault(); submit(false); });
   input.addEventListener('keydown', (e) => {
@@ -695,10 +824,17 @@ function answerLine(result, timedOut) {
   kids.push(h('q', { text: said }));
   if (!result.answerText) {
     kids.push(h('span', { class: 'muted', text: ", which isn't in our answer chart." }));
+  } else if (result.source === 'live') {
+    kids.push(', found by a live lookup: ', h('q', { text: result.answerText }), '.');
   } else if (!sameAnswer(said, result.answerText)) {
     kids.push(', counted as ', h('q', { text: result.answerText }), '.');
   } else {
     kids.push('.');
+  }
+  const tries = cleanAttempts(result.attempts).filter((t) => !sameAnswer(t, said));
+  if (tries.length) {
+    kids.push(h('span', { class: 'reveal-tries' }, ' Not in our chart: ',
+      tries.map((t, i) => [i ? ', ' : '', h('s', { text: t })])));
   }
   return h('p', { class: 'reveal-answer' }, kids);
 }
@@ -714,6 +850,146 @@ function barRow(item, i, maxPm, { isYou = false, rank = i + 1 } = {}) {
         isYou ? h('span', { class: 'you-tag', text: 'you' }) : null),
       h('span', { class: 'bar-row__tier', text: TIERS[tier].name })),
     h('span', { class: 'bar-row__track', 'aria-hidden': 'true' }, h('span', { class: 'bar-row__fill' })));
+}
+
+// ---------------------------------------------------------------------------
+// "See all N answers" dialog. Grouped by layer, searchable, and lazy: each
+// group paints 100 rows and adds more on request, so thousands stay fast.
+
+const GROUP_PAGE = 100;
+let answersDialog = null;
+
+function seeAllButton(prompt, result, label = null) {
+  let n = 0;
+  try { n = answerCount(prompt); } catch { n = 0; }
+  if (!n) return null;
+  const btn = h('button', { class: 'see-all', type: 'button' }, label || `See all ${n.toLocaleString()} answers`);
+  btn.addEventListener('click', () => openAnswersDialog(prompt, result, btn));
+  return btn;
+}
+
+function closeAnswersDialog() {
+  if (answersDialog) answersDialog.close();
+}
+
+function openAnswersDialog(prompt, result, opener) {
+  if (answersDialog) return;
+  let all = [];
+  try { all = allAnswers(prompt) || []; } catch (err) { console.error(err); }
+  if (!all.length) return;
+  const mine = result && result.answerText ? result.answerText : null;
+  const rows = all.map((a) => ({ ...a, hay: normalize(a.text) + ' ' + a.text.toLowerCase() }));
+
+  const titleId = 'answers-title';
+  const search = h('input', {
+    class: 'answer-input answers-search', type: 'search', placeholder: 'Search answers', autocomplete: 'off',
+    autocapitalize: 'off', spellcheck: 'false', 'aria-label': `Search the ${all.length} answers`,
+  });
+  const summary = h('p', { class: 'answers-summary', role: 'status' });
+  const body = h('div', { class: 'answers-body' });
+  const closeBtn = h('button', { class: 'answers-close', type: 'button', 'aria-label': 'Close' }, '×');
+  const dlg = h('dialog', { class: 'answers-dialog', 'aria-labelledby': titleId },
+    h('div', { class: 'answers-head' },
+      h('div', { class: 'answers-head__text' },
+        h('h2', { class: 'section-title', id: titleId, text: `All ${all.length.toLocaleString()} answers` }),
+        h('p', { class: 'section-note', text: prompt.prompt })),
+      closeBtn),
+    search, summary, body);
+
+  const limits = new Map(); // tier -> rows shown
+  let query = '';
+
+  function groupRow(a) {
+    const isYou = mine !== null && a.text === mine;
+    return h('li', { class: `answers-row${isYou ? ' answers-row--you' : ''}`, ...(isYou ? { 'data-you': '1' } : {}) },
+      h('span', { class: 'answers-row__text' }, a.text, isYou ? h('span', { class: 'you-tag', text: 'you' }) : null),
+      h('span', { class: 'answers-row__count', title: 'Estimated answers out of about 1000 players' },
+        String(a.count), h('span', { class: 'sr-only', text: ' estimated' })));
+  }
+
+  function paint(focusMoreTier = null) {
+    const matches = query ? rows.filter((r) => r.hay.includes(query)) : rows;
+    const byTier = new Map();
+    for (const r of matches) {
+      if (!byTier.has(r.tier)) byTier.set(r.tier, []);
+      byTier.get(r.tier).push(r);
+    }
+    summary.textContent = query
+      ? `${matches.length.toLocaleString()} of ${all.length.toLocaleString()} answers match`
+      : 'Estimated counts out of about 1000 players. Most common first.';
+    const groups = [];
+    for (let t = 1; t < TIERS.length; t++) {
+      const list = byTier.get(t) || [];
+      if (!list.length) continue;
+      const shown = Math.min(list.length, limits.get(t) || GROUP_PAGE);
+      const items = list.slice(0, shown).map(groupRow);
+      // Keep the player's own answer visible even when it sits past the cut.
+      if (!query && mine !== null && shown < list.length) {
+        const idx = list.findIndex((a) => a.text === mine);
+        if (idx >= shown) items.push(h('li', { class: 'answers-gap', 'aria-hidden': 'true', text: '· · ·' }), groupRow(list[idx]));
+      }
+      const more = list.length - shown;
+      const moreBtn = more > 0
+        ? h('button', { class: 'text-link answers-more', type: 'button', 'data-tier': t, onclick: () => {
+          limits.set(t, shown + GROUP_PAGE);
+          paint(t);
+        } }, `Show more (${more.toLocaleString()} left)`)
+        : null;
+      groups.push(h('section', { class: `answers-group ${tierClass(t)}`, 'aria-labelledby': `ag-${t}` },
+        h('h3', { class: 'answers-group__title', id: `ag-${t}` },
+          h('span', { class: 'answers-group__dot', 'aria-hidden': 'true' }),
+          TIERS[t].name, h('small', { text: ` ${list.length.toLocaleString()}` })),
+        h('ol', { class: 'answers-list' }, items),
+        moreBtn));
+    }
+    if (!groups.length) groups.push(h('p', { class: 'answers-empty', text: 'Nothing in our chart matches that.' }));
+    body.replaceChildren(...groups);
+    if (focusMoreTier !== null) {
+      const sel = body.querySelector(`.answers-more[data-tier="${focusMoreTier}"]`) || body.querySelector('.answers-more');
+      if (sel) sel.focus({ preventScroll: true });
+    }
+  }
+
+  let searchTimer = null;
+  search.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      query = normalize(search.value) || search.value.trim().toLowerCase();
+      if (!search.value.trim()) query = '';
+      paint();
+    }, 80);
+  });
+
+  function onKey(e) {
+    if (e.key !== 'Tab') return;
+    const f = [...dlg.querySelectorAll('button, input, [href], [tabindex]:not([tabindex="-1"])')].filter((el) => !el.disabled && el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+  dlg.addEventListener('keydown', onKey);
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); }); // backdrop
+  closeBtn.addEventListener('click', () => dlg.close());
+  dlg.addEventListener('close', () => {
+    clearTimeout(searchTimer);
+    document.documentElement.classList.remove('has-dialog');
+    dlg.remove();
+    answersDialog = null;
+    if (opener && opener.isConnected) { try { opener.focus({ preventScroll: true }); } catch { opener.focus(); } }
+  });
+
+  paint();
+  document.body.append(dlg);
+  answersDialog = dlg;
+  document.documentElement.classList.add('has-dialog');
+  if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  if (typeof dlg.showModal !== 'function') {
+    dlg.addEventListener('keydown', (e) => { if (e.key === 'Escape') dlg.dispatchEvent(new Event('close')); });
+  }
+  const you = body.querySelector('[data-you]');
+  if (you) you.scrollIntoView({ block: 'center' });
+  closeBtn.focus({ preventScroll: true });
 }
 
 function popularityBars(prompt, result) {
@@ -740,7 +1016,8 @@ function popularityBars(prompt, result) {
   return h('section', { class: 'card card--flat', 'aria-labelledby': 'bars-title' },
     h('h2', { class: 'section-title', id: 'bars-title', text: 'How common each answer is' }),
     h('p', { class: 'section-note', text: 'Estimated from our answer chart, not live player data. Longer bar = more common.' }),
-    h('ol', { class: 'bars' }, rows));
+    h('ol', { class: 'bars' }, rows),
+    seeAllButton(prompt, result));
 }
 
 function deepCuts(prompt, result) {
@@ -993,12 +1270,14 @@ function renderResults({ fresh }) {
         h('span', { class: 'log__answer' },
           r.input ? ['You: ', h('q', { text: r.input })] : h('span', { text: 'No answer' }),
           r.answerText && r.input && !sameAnswer(r.input, r.answerText) ? [' as ', h('q', { text: r.answerText })] : null),
-        tierChip(t)));
+        tierChip(t),
+        p ? seeAllButton(p, r, 'See all answers') : null));
   });
 
   const titleText = isPractice() ? `Practice day ${game.contentDayNum}` : `Drilldown #${game.puzzleNumber}`;
   const screen = h('section', { class: 'screen screen--results', 'aria-labelledby': 'results-title' },
     h('header', { class: 'results-head' },
+      h('div', { class: 'mascot-wrap results-mascot', 'aria-hidden': 'true', svg: mascot(score >= 350 ? 'cheer' : score < 100 ? 'sleepy' : 'happy') }),
       h('h1', { class: 'eyebrow', id: 'results-title', tabindex: '-1', text: `${titleText} · ${isPractice() ? 'not saved' : formatDate(game.dayKey)}` }),
       h('p', { class: 'score' }, scoreNum,
         h('span', { class: 'score__max', 'aria-hidden': 'true', text: `/${MAX_SCORE}` }),

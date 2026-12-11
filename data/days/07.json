@@ -3846,6 +3846,13 @@
       "id": "d07p5",
       "prompt": "Name a famous fictional rabbit",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q20965826"
+        ],
+        "label": "fictional rabbit"
+      },
       "answers": [
         {
           "text": "Bugs Bunny",

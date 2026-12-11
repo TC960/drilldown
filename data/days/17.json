@@ -5,6 +5,13 @@
    "id": "d17p1",
    "prompt": "Name a vampire from books, movies, or TV",
    "category": "general",
+   "live": {
+     "source": "wikidata",
+     "classes": [
+       "Q30061417"
+     ],
+     "label": "vampire"
+   },
    "answers": [
     {
      "text": "Dracula",
@@ -2561,6 +2568,14 @@
    "id": "d17p4",
    "prompt": "Name a part of the ear",
    "category": "clinical",
+   "live": {
+     "source": "wikidata",
+     "classes": [
+       "Q7362"
+     ],
+     "label": "part of the ear",
+     "path": "part"
+   },
    "answers": [
     {
      "text": "Eardrum",
@@ -3782,6 +3797,10 @@
    "id": "d17p6",
    "prompt": "Name a word that rhymes with \"floss\"",
    "category": "general",
+   "live": {
+     "source": "datamuse",
+     "rel_rhy": "floss"
+   },
    "answers": [
     {
      "text": "Boss",

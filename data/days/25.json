@@ -4612,6 +4612,10 @@
       "id": "d25p7",
       "prompt": "Name a word that rhymes with \"gum\"",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "rel_rhy": "gum"
+      },
       "answers": [
         {
           "text": "Drum",

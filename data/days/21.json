@@ -5,6 +5,13 @@
       "id": "d21p1",
       "prompt": "Name a type of chair",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q15026"
+        ],
+        "label": "chair"
+      },
       "answers": [
         {
           "text": "Rocking chair",

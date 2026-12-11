@@ -5,6 +5,13 @@
    "id": "d18p1",
    "prompt": "Name a type of cookie",
    "category": "general",
+   "live": {
+     "source": "wikidata",
+     "classes": [
+       "Q13266"
+     ],
+     "label": "cookie"
+   },
    "answers": [
     {
      "text": "Chocolate chip",

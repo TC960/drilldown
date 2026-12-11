@@ -5,6 +5,13 @@
       "id": "d06p1",
       "prompt": "Name a breakfast cereal",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q768267"
+        ],
+        "label": "breakfast cereal"
+      },
       "answers": [
         {"text":"Cheerios","aliases":["cherrios","multigrain cheerios","frosted cheerios","apple cinnamon cheerios"],"count":156},
         {"text":"Frosted Flakes","aliases":["frosties"],"count":85},

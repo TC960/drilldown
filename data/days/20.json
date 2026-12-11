@@ -5,6 +5,13 @@
       "id": "d20p1",
       "prompt": "Name a power tool",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q1327701"
+        ],
+        "label": "power tool"
+      },
       "answers": [
         {
           "text": "Drill",
@@ -5265,6 +5272,10 @@
       "id": "d20p7",
       "prompt": "Name a word that contains the letters \"cap\"",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "sp": "*cap*"
+      },
       "mustContain": "cap",
       "answers": [
         {

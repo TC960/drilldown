@@ -401,6 +401,106 @@ export function resultFor(prompt, input) {
 }
 
 // ---------------------------------------------------------------------------
+// Suggestions ("Did you mean ...?")
+//
+// Offered only for input that matchAnswer did NOT auto-accept, so they never
+// change scoring: the player has to tap one. Three kinds of near miss, best
+// first: a word-prefix of a chart answer ("grac" -> Gracey curette), a small
+// edit distance (about 35% of the input's length), and shared whole words.
+// Within a kind the closer spelling wins, and only then the more common answer,
+// so a typo of a common answer is never ranked behind an obscure one.
+
+const SUGGEST_STOP = new Set(['and', 'the', 'for', 'with', 'of', 'to', 'in', 'on', 'my', 'your']);
+
+function suggestEditLimit(length) {
+  if (length < 4) return 0;
+  return Math.max(1, Math.floor(length * 0.35));
+}
+
+function significantWords(phrase) {
+  return phrase.split(' ').filter((w) => w.length >= 3 && !SUGGEST_STOP.has(w));
+}
+
+// Best near-miss reading of one input form against one key, or null.
+function nearMiss(f, key) {
+  const cf = compactOf(f);
+  const ck = compactOf(key);
+  if (!cf || !ck) return null;
+  const kw = key.split(' ');
+
+  // 1. Word-prefix: the input starts the whole answer or one of its words.
+  if (cf.length >= 3 && ck !== cf) {
+    if (key.startsWith(f) || ck.startsWith(cf) || (!f.includes(' ') && kw.some((w) => w.length > f.length && w.startsWith(f)))) {
+      return { kind: 0, dist: 0 };
+    }
+  }
+
+  // 2. Edit distance, whole phrase (spacing ignored) or one word of the answer.
+  const limit = suggestEditLimit(cf.length);
+  if (limit > 0) {
+    let best = null;
+    if (Math.abs(ck.length - cf.length) <= limit) {
+      const d = damerauLevenshtein(cf, ck);
+      if (d <= limit) best = d;
+    }
+    if (!f.includes(' ')) {
+      for (const w of kw) {
+        if (w.length < 4 || Math.abs(w.length - cf.length) > limit) continue;
+        const d = damerauLevenshtein(cf, w) + 0.5; // partial: a bit weaker than the whole answer
+        if (d - 0.5 <= limit && (best === null || d < best)) best = d;
+      }
+    }
+    if (best !== null) return { kind: 1, dist: best };
+  }
+
+  // 3. Shared whole words ("dental mirror thing" -> Dental mirror).
+  const iw = significantWords(f);
+  const kws = significantWords(key);
+  if (iw.length && kws.length && (kws.length > 1 || iw.length > 1)) {
+    let shared = 0;
+    for (const w of iw) {
+      if (kws.some((k) => k === w || (w.length >= 5 && k.length >= 5 && damerauLevenshtein(w, k) <= 1))) shared++;
+    }
+    if (shared) return { kind: 2, dist: 1 - shared / Math.max(iw.length, kws.length) };
+  }
+  return null;
+}
+
+// -> [{ text, tier }] up to n near misses from the prompt's own answers. Empty
+// for input under 3 letters, keyboard noise, or anything matchAnswer accepts.
+export function suggest(input, prompt, n = 3) {
+  const max = Math.max(0, Math.floor(Number(n)) || 0);
+  if (!max) return [];
+  const raw = baseForm(input);
+  const compact = compactOf(raw);
+  if (compact.length < 3 || !/[a-z]/.test(compact) || new Set(compact).size < 2) return [];
+  const { entries } = promptIndex(prompt);
+  if (!entries.length) return [];
+  if (matchAnswer(input, prompt).answer) return [];
+
+  const normalized = normalize(input);
+  const forms = raw !== normalized ? [normalized, raw] : [normalized];
+  const bestByAnswer = new Map();
+  for (const entry of entries) {
+    for (const f of forms) {
+      for (const key of entry.forms) {
+        const hit = nearMiss(f, key);
+        if (!hit) continue;
+        const cand = { answer: entry.answer, tier: entry.tier, count: entry.count, ...hit };
+        const prev = bestByAnswer.get(entry.answer);
+        if (!prev || cand.kind < prev.kind || (cand.kind === prev.kind && cand.dist < prev.dist)) {
+          bestByAnswer.set(entry.answer, cand);
+        }
+      }
+    }
+  }
+  return [...bestByAnswer.values()]
+    .sort((a, b) => a.kind - b.kind || a.dist - b.dist || b.count - a.count || a.answer.text.localeCompare(b.answer.text))
+    .slice(0, max)
+    .map((c) => ({ text: c.answer.text, tier: c.tier }));
+}
+
+// ---------------------------------------------------------------------------
 // Scoring and reveal
 
 function validTier(t) {
@@ -442,6 +542,15 @@ function rankedAnswers(prompt) {
 // perMille is unrounded (count / prompt total * 1000); round it for display.
 export function topAnswers(prompt, n = 8) {
   return rankedAnswers(prompt).slice(0, Math.max(0, n));
+}
+
+// Every answer in the chart: [{ text, count, tier }], count desc then A to Z.
+export function allAnswers(prompt) {
+  return rankedAnswers(prompt).map(({ text, count, tier }) => ({ text, count, tier }));
+}
+
+export function answerCount(prompt) {
+  return rankedAnswers(prompt).length;
 }
 
 // One answer's row plus its 1-based rank, for showing the player's answer
@@ -509,6 +618,10 @@ function cleanResult(r) {
     answerText: typeof r?.answerText === 'string' ? r.answerText : null,
     tier,
     points: TIERS[tier].points,
+    ...(Array.isArray(r?.attempts) && r.attempts.length
+      ? { attempts: r.attempts.filter((a) => typeof a === 'string' && a).slice(0, 20).map((a) => a.slice(0, 60)) }
+      : {}),
+    ...(r?.source === 'live' ? { source: 'live' } : {}),
   };
 }
 

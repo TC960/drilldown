@@ -4848,6 +4848,10 @@
       "id": "d01p7",
       "prompt": "Name a word that contains the letters \"dent\"",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "sp": "*dent*"
+      },
       "mustContain": "dent",
       "answers": [
         {

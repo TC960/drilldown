@@ -5,6 +5,13 @@
       "id": "d11p1",
       "prompt": "Name a type of cheese",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q10943"
+        ],
+        "label": "cheese"
+      },
       "answers": [
         {
           "text": "Cheddar",

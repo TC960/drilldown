@@ -53,6 +53,22 @@ for (const file of files) {
     }
     const fits = (s) => !must.length || must.some((m) => baseForm(s).replace(/ /g, '').includes(m));
 
+    // Optional live lookup config (see js/live.js): consulted only after the chart misses.
+    if (p.live !== undefined) {
+      const L = p.live;
+      const isQ = (q) => typeof q === 'string' && /^Q\d+$/.test(q);
+      const strs = (v) => (typeof v === 'string' && v) || (Array.isArray(v) && v.length && v.every((x) => typeof x === 'string' && x));
+      if (!L || typeof L !== 'object' || Array.isArray(L)) errors.push(at('live must be an object'));
+      else if (L.source === 'datamuse') {
+        if (!(strs(L.sp) || (typeof L.rel_rhy === 'string' && L.rel_rhy))) errors.push(at('live datamuse needs "sp" (string|array) or "rel_rhy"'));
+        if (L.sp !== undefined && !strs(L.sp)) errors.push(at('live.sp must be a non-empty string or array of strings'));
+      } else if (L.source === 'wikidata') {
+        if (!Array.isArray(L.classes) || !L.classes.length || !L.classes.every(isQ)) errors.push(at('live.classes must be a non-empty array of QIDs'));
+        if (L.not !== undefined && !(Array.isArray(L.not) && L.not.every(isQ))) errors.push(at('live.not must be an array of QIDs'));
+        if (L.path !== undefined && !['class', 'taxon', 'occupation', 'part'].includes(L.path)) errors.push(at('live.path must be class|taxon|occupation|part'));
+      } else errors.push(at('live.source must be datamuse|wikidata'));
+    }
+
     const answers = Array.isArray(p.answers) ? p.answers : [];
     if (answers.length < 25) errors.push(at(`only ${answers.length} answers (min 25)`));
     const total = answers.reduce((s, a) => s + (a.count || 0), 0);

@@ -3936,6 +3936,10 @@
       "id": "d24p6",
       "prompt": "Name a word with \"bit\" in it (those three letters in a row)",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "sp": "*bit*"
+      },
       "mustContain": "bit",
       "answers": [
         {

@@ -1485,6 +1485,13 @@
       "id": "d02p3",
       "prompt": "Name a famous bridge (not the dental kind)",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q12280"
+        ],
+        "label": "bridge"
+      },
       "answers": [
         {
           "text": "Golden Gate Bridge",
@@ -6013,6 +6020,13 @@
       "id": "d02p6",
       "prompt": "Name a word or phrase with \"tooth\" or \"teeth\" in it",
       "category": "general",
+      "live": {
+        "source": "datamuse",
+        "sp": [
+          "*tooth*",
+          "*teeth*"
+        ]
+      },
       "mustContain": [
         "tooth",
         "teeth"

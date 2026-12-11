@@ -11,7 +11,7 @@ import {
   dayNumber, contentDay, dateKey, msUntilNextPuzzle,
   dayUrl, loadDay, wordListUrl, loadWordList,
   damerauLevenshtein, fuzzyLimit, matchAnswer, resultFor, promptTotal,
-  scoreRound, topAnswers, answerRank, nerveExamples, shareText,
+  scoreRound, topAnswers, answerRank, nerveExamples, shareText, suggest, allAnswers, answerCount,
   storage, createStorage, emptyState, stats,
 } from '../js/engine.js';
 import { TIERS, tierForShare, MAX_SCORE } from '../js/tiers.js';
@@ -445,6 +445,116 @@ describe('topAnswers', () => {
   });
 });
 
+describe('allAnswers / answerCount', () => {
+  test('every answer, count desc then A to Z, with tier', () => {
+    const p = { id: 'a', answers: [
+      { text: 'Zeta', count: 5 }, { text: 'Eta', count: 5 }, { text: 'Mu', count: 990 }, { text: 'Bad' }, { text: 7 },
+    ] };
+    const all = allAnswers(p);
+    assert.deepEqual(all.map((a) => a.text), ['Mu', 'Eta', 'Zeta', 'Bad']);
+    assert.deepEqual(Object.keys(all[0]).sort(), ['count', 'text', 'tier']);
+    assert.equal(all[0].tier, 1);
+    assert.equal(answerCount(p), 4);
+  });
+
+  test('is not capped at 8 and matches topAnswers order', () => {
+    const p = cleaning();
+    assert.equal(allAnswers(p).length, p.answers.length);
+    assert.equal(answerCount(p), p.answers.length);
+    assert.deepEqual(allAnswers(p).slice(0, 8).map((a) => a.text), topAnswers(p).map((a) => a.text));
+  });
+
+  test('empty or missing prompts give nothing', () => {
+    assert.deepEqual(allAnswers(null), []);
+    assert.equal(answerCount({ answers: [] }), 0);
+  });
+});
+
+describe('suggest', () => {
+  const p = () => ({
+    id: 's',
+    answers: [
+      { text: 'Mirror', aliases: ['mouth mirror'], count: 400 },
+      { text: 'Gracey curette', aliases: ['gracey'], count: 6 },
+      { text: 'Explorer', count: 200 },
+      { text: 'Scaler', count: 150 },
+      { text: 'Forceps', count: 100 },
+      { text: 'Elevator', count: 90 },
+      { text: 'Dremel', count: 1, aliases: [] },
+      { text: 'Dental drill', count: 30 },
+      { text: 'Dental mirror', count: 20 },
+    ],
+  });
+
+  test('a valid answer missing from the chart gets no suggestion from nothing', () => {
+    assert.deepEqual(suggest('hammer', p()), []);
+  });
+
+  test('nothing for short input, noise, empty, or accepted answers', () => {
+    assert.deepEqual(suggest('', p()), []);
+    assert.deepEqual(suggest('ex', p()), []);
+    assert.deepEqual(suggest('  ', p()), []);
+    assert.deepEqual(suggest('zzzzzz', p()), []);
+    assert.deepEqual(suggest('qwxjkv', p()), []);
+    assert.deepEqual(suggest('123', p()), []);
+    assert.deepEqual(suggest('mirror', p()), []);   // exact: auto-accepted
+    assert.deepEqual(suggest('mirror', p(), 0), []);
+  });
+
+  test('word prefix of 3+ chars', () => {
+    const s = suggest('cure', p());
+    assert.deepEqual(s.map((x) => x.text), ['Gracey curette']);
+    assert.equal(s[0].tier, allAnswers(p()).find((a) => a.text === 'Gracey curette').tier);
+    assert.deepEqual(suggest('exp', p()).map((x) => x.text), ['Explorer']);
+    assert.deepEqual(suggest('de', p()), []);
+  });
+
+  test('prefixes rank common answers first and respect n', () => {
+    const s = suggest('den', p(), 5);
+    assert.deepEqual(s.map((x) => x.text), ['Dental drill', 'Dental mirror']);
+    assert.equal(suggest('den', p(), 1).length, 1);
+  });
+
+  test('edit distance up to about 35% of the length', () => {
+    assert.equal(suggest('fercepz', p())[0].text, 'Forceps');
+    assert.equal(suggest('elavatxr', p())[0].text, 'Elevator');
+    assert.deepEqual(suggest('xylophone', p()), []);
+  });
+
+  test('word overlap', () => {
+    const s = suggest('dental thing', p());
+    assert.deepEqual(s.map((x) => x.text).sort(), ['Dental drill', 'Dental mirror']);
+  });
+
+  test('a typo of a common answer is never ranked behind an obscure one', () => {
+    const q = { id: 'safe', answers: [
+      { text: 'Floss', count: 600 }, { text: 'Flossing aid', count: 2 }, { text: 'Flosser', count: 1 },
+      { text: 'Fossil', count: 1 }, { text: 'Toothbrush', count: 390 },
+    ] };
+    assert.equal(suggest('flos', q)[0].text, 'Floss');
+    for (const typo of ['flos', 'flasss', 'floess', 'flosz', 'lfoss']) {
+      const first = suggest(typo, q)[0];
+      const accepted = matchAnswer(typo, q).answer;
+      assert.ok((accepted && accepted.text === 'Floss') || (first && first.text === 'Floss'), typo);
+    }
+    // and suggest never changes what matchAnswer auto-accepts
+    assert.equal(matchAnswer('flos', q).answer, null);
+  });
+
+  test('suggestions are unique answers, with text and tier only', () => {
+    const s = suggest('mirr', p(), 10);
+    assert.equal(new Set(s.map((x) => x.text)).size, s.length);
+    for (const x of s) assert.deepEqual(Object.keys(x).sort(), ['text', 'tier']);
+  });
+
+  test('stays fast with thousands of answers', () => {
+    const answers = Array.from({ length: 4000 }, (_, i) => ({ text: `Answer number ${i} widget${i % 97}`, count: 1 }));
+    const t0 = Date.now();
+    suggest('widgit', { id: 'big', answers });
+    assert.ok(Date.now() - t0 < 1500);
+  });
+});
+
 describe('nerveExamples', () => {
   test('returns only tier-6 answers, most common first', () => {
     const ex = nerveExamples(cleaning());
@@ -785,6 +895,21 @@ function stateWith(entries) {
   }
   return s;
 }
+
+describe('storage: attempts and source', () => {
+  test('keeps rejected attempts and the live source, drops junk', () => {
+    const mem = {};
+    const st = createStorage(() => ({ getItem: (k) => mem[k] ?? null, setItem: (k, v) => { mem[k] = v; } }));
+    st.recordRound('2026-12-08', 2, [
+      { promptId: 'a', input: 'dremel', answerText: 'Drill', tier: 3, points: 1, attempts: ['dremmel', 5, '', 'x'], source: 'live' },
+      { promptId: 'b', input: 'z', answerText: null, tier: 0, points: 0, attempts: [], source: 'evil' },
+    ]);
+    const r = st.getRound('2026-12-08').results;
+    assert.deepEqual(r[0].attempts, ['dremmel', 'x']);
+    assert.equal(r[0].source, 'live');
+    assert.ok(!('attempts' in r[1]) && !('source' in r[1]));
+  });
+});
 
 describe('stats', () => {
   test('empty state', () => {

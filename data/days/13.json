@@ -5,6 +5,13 @@
       "id": "d13p1",
       "prompt": "Name a coffee drink you could order at a café",
       "category": "general",
+      "live": {
+        "source": "wikidata",
+        "classes": [
+          "Q37756327"
+        ],
+        "label": "coffee drink"
+      },
       "answers": [
         {
           "text": "Latte",
